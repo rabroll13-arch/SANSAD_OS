@@ -3,6 +3,16 @@
 Code and checked data behind a dashboard of Indian election results, candidates' declarations, Delhi 2025 booth
 results, and recorded votes (divisions) in the Lok Sabha and Rajya Sabha.
 
+## The website
+
+`docs/` is the dashboard as a standalone website for GitHub Pages: the page plus the data files it reads.
+To turn it on: on GitHub, open the repository's **Settings → Pages**, set **Source** to *Deploy from a branch*,
+choose branch `main` and folder `/docs`, and save. The site appears at `https://<your-user-name>.github.io/<repository-name>/`
+a minute or two later. Each page has its own address, for example `#map`, `#results` or `#people`.
+
+After changing the data or the page, rebuild it with `python scripts/11_build_site.py` then `python scripts/23_pages.py`,
+and commit the changed files in `docs/`.
+
 ## What is in this repository
 
 | Folder | What it holds |

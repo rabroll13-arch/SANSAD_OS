@@ -16,6 +16,9 @@
 /dashboard/_preview.html
 /dashboard/_s.js
 
+# the website for GitHub Pages, built by scripts/23_pages.py
+!/docs/
+
 !/form20/
 /form20/*
 !/form20/booths.json

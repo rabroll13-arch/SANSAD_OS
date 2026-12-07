@@ -1,0 +1,71 @@
+no,seat,winner,runner_up,margin_pct,booths_read,coverage,booths_won,included
+1,Nerela,BJP,AAAP,4.95,285,96.3,151,yes
+2,Burari,AAAP,JD(U),8.17,289,84.0,212,yes
+3,Timarpur,BJP,AAAP,0.97,173,94.8,104,yes
+4,Adarsh Nagar,BJP,AAAP,11.47,157,97.4,108,yes
+5,Badli,BJP,AAAP,10.1,233,100.0,158,yes
+6,Rithala,BJP,AAAP,15.93,260,96.6,229,yes
+7,Bawana,BJP,AAAP,13.77,0,,,no
+8,Mundka,BJP,AAAP,5.56,267,91.6,160,yes
+9,Kirari,AAAP,BJP,10.88,251,93.1,192,yes
+10,Sultanpur Majra,AAAP,BJP,15.25,160,98.2,129,yes
+11,Nangloi Jat,BJP,AAAP,16.57,235,99.1,194,yes
+12,Mangol Puri,BJP,AAAP,5.1,170,96.6,97,yes
+13,Rohini,BJP,AAAP,35.28,171,96.5,157,yes
+14,Shalimar Bagh,BJP,AAAP,26.19,153,96.6,126,yes
+15,Shakur Basti,BJP,AAAP,21.21,139,92.9,112,yes
+16,Tri Nagar,BJP,AAAP,14.45,148,94.7,96,yes
+17,Wazirpur,BJP,AAAP,10.76,172,97.0,102,yes
+18,Model Town,BJP,AAAP,14.03,149,97.5,88,yes
+19,Sadar Bazar,AAAP,BJP,5.35,167,95.5,75,yes
+20,Chandni Chowk,AAAP,BJP,23.37,0,,,no
+21,Matia Mahal,AAAP,BJP,50.71,0,,,no
+22,Ballimaran,AAAP,BJP,30.44,0,,,no
+23,Karol Bagh,AAAP,BJP,7.27,160,96.1,109,yes
+24,Patel Nagar,AAAP,BJP,3.47,143,84.1,76,yes
+25,Moti Nagar,BJP,AAAP,10.73,169,97.2,108,yes
+26,Madipur,BJP,AAAP,9.72,0,,,no
+27,Rajouri Garden,BJP,AAAP,15.95,147,90.4,119,yes
+28,Hari Nagar,BJP,AAAP,6.48,144,93.0,96,yes
+29,Tilak Nagar,AAAP,BJP,12.15,131,92.1,84,yes
+30,Janakpuri,BJP,AAAP,15.12,174,95.2,128,yes
+31,Vikaspuri,BJP,AAAP,4.73,379,95.5,227,yes
+32,Uttam Nagar,BJP,AAAP,15.26,261,96.5,225,yes
+33,Dwarka,BJP,AAAP,5.64,174,93.0,124,yes
+34,Matiala,BJP,AAAP,10.37,339,86.9,223,yes
+35,Najafgarh,BJP,AAAP,16.21,225,91.0,175,yes
+36,Bijwasan,BJP,AAAP,8.69,173,95.0,116,yes
+37,Palam,BJP,AAAP,5.54,213,96.6,135,yes
+38,Delhi Cantt,AAAP,BJP,4.31,77,88.7,39,yes
+39,Rajinder Nagar,BJP,AAAP,1.27,136,91.2,69,yes
+40,New Delhi,BJP,AAAP,6.67,0,,,no
+41,Jangpura,BJP,AAAP,0.79,119,85.8,52,yes
+42,Kasturba Nagar,BJP,INC,13.15,138,97.2,104,yes
+43,Malviya Nagar,BJP,AAAP,2.52,137,95.7,92,yes
+44,R. K. Puram,BJP,AAAP,19.03,118,89.8,107,yes
+45,Mehrauli,BJP,AAAP,1.55,129,70.1,60,yes
+46,Chhatarpur,BJP,AAAP,3.82,208,93.5,129,yes
+47,Deoli,AAAP,LJPRV,23.57,195,93.6,178,yes
+48,Ambedkar Nagar,AAAP,BJP,4.37,138,95.1,81,yes
+49,Sangam Vihar,BJP,AAAP,0.27,0,,,no
+50,Greater Kailash,BJP,AAAP,3.09,154,97.5,90,yes
+51,Kalkaji,AAAP,BJP,3.31,0,,,no
+52,Tughlakabad,AAAP,BJP,12.86,165,92.8,119,yes
+53,Badarpur,AAAP,BJP,12.5,276,94.3,151,yes
+54,Okhla,AAAP,BJP,11.31,0,,,no
+55,Trilokpuri,BJP,AAAP,0.31,146,91.3,73,yes
+56,Kondli,AAAP,BJP,4.92,160,96.6,71,yes
+57,Patparganj,BJP,AAAP,20.35,172,96.0,148,yes
+58,Laxmi Nagar,BJP,AAAP,9.18,0,,,no
+59,Vishwas Nagar,BJP,AAAP,20.2,152,91.9,111,yes
+60,Krishna Nagar,BJP,AAAP,13.66,189,95.8,150,yes
+61,Gandhi Nagar,BJP,AAAP,12.14,139,94.2,97,yes
+62,Shahdara,BJP,AAAP,4.11,158,88.0,105,yes
+63,Seemapuri,AAAP,BJP,7.6,169,96.3,78,yes
+64,Rohtas Nagar,BJP,AAAP,19.42,136,70.9,110,yes
+65,Seelam Pur,AAAP,BJP,31.92,0,,,no
+66,Ghonda,BJP,AAAP,18.64,194,96.8,166,yes
+67,Babarpur,AAAP,BJP,13.3,0,,,no
+68,Gokalpur,AAAP,BJP,4.96,0,,,no
+69,Mustafabad,BJP,AAAP,8.76,0,,,no
+70,Karawal Nagar,BJP,AAAP,11.66,229,87.7,175,yes
