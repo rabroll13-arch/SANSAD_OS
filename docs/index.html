@@ -12,9 +12,14 @@
 --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:24px;--cds-pad-lg:16px;--cds-radius:8px;
 --cds-font-weight-medium:500;--cds-ease-out:cubic-bezier(.2,.8,.2,1)}
 [hidden]{display:none!important}
-body{margin:0;font-family:var(--font-anthropic-sans)}
-#dash-root{max-width:1200px;margin:0 auto;padding:16px}
-#ei-loading{padding:48px 16px;text-align:center;font-size:15px}
+/* the dashboard's dark theme and grid fill the whole window; the content keeps a readable width, centred */
+html{color-scheme:dark;background:#0a111f}
+body{margin:0;min-height:100vh;font-family:var(--font-anthropic-sans);color:#e8eefb;-webkit-text-size-adjust:100%;
+background:#0a111f linear-gradient(#111c31 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#111c31 1px,transparent 1px) 0 0/44px 44px}
+#dash-root{width:100%;max-width:1400px;margin:0 auto;box-sizing:border-box}
+#dash-root .ei{background:transparent;padding-top:8px}
+#dash-root svg{max-width:100%}
+#ei-loading{padding:48px 16px;text-align:center;font-size:15px;color:#9db0d0}
 </style>
 </head>
 <body>
@@ -678,7 +683,9 @@ dash.draw('hemi', (el) => {
   if (!S || S.key !== key || !el.contains(S.svg.node())) {
     el.replaceChildren();
     const tip = tipFor(el), L = hemiSeats(N, W, T);
-    const svg = d3.select(el).insert('svg', '.ei-tip').attr('viewBox', `0 0 ${W} ${L.H}`).attr('height', L.H).attr('role', 'img');
+    // on a phone the hole in the middle is too small for the count: put it under the arc instead
+    const low = W < 520, HH = L.H + (low ? 48 : 0);
+    const svg = d3.select(el).insert('svg', '.ei-tip').attr('viewBox', `0 0 ${W} ${HH}`).attr('height', HH).attr('role', 'img');
     const g = svg.append('g');
     const cut = svg.append('g').attr('transform', `translate(${L.cx},${L.cy})`).attr('class', 'ei-cut');
     const line = cut.append('line').attr('x1', L.rin).attr('x2', L.rout + 4).attr('y1', 0).attr('y2', 0);
@@ -687,11 +694,11 @@ dash.draw('hemi', (el) => {
     const cut2 = svg.append('g').attr('transform', `translate(${L.cx},${L.cy})`).attr('class', 'ei-cut');
     const line2 = cut2.append('line').attr('x1', L.rin - 2).attr('x2', L.rout + 4).attr('y1', 0).attr('y2', 0).style('stroke', GOT).style('stroke-dasharray', 'none').style('stroke-width', '2px');
     const lab2 = svg.append('text').attr('class', 'ei-cutlab').style('fill', GOT);
-    const big = svg.append('text').attr('x', L.cx).attr('y', L.cy - 30).attr('text-anchor', 'middle').attr('class', 'ei-hemibig');
-    const small = svg.append('text').attr('x', L.cx).attr('y', L.cy - 10).attr('text-anchor', 'middle').attr('class', 'ei-hemismall');
+    const big = svg.append('text').attr('x', L.cx).attr('y', low ? L.cy + 28 : L.cy - 30).attr('text-anchor', 'middle').attr('class', 'ei-hemibig');
+    const small = svg.append('text').attr('x', L.cx).attr('y', low ? L.cy + 44 : L.cy - 10).attr('text-anchor', 'middle').attr('class', 'ei-hemismall');
     const msg = svg.append('text').attr('x', L.cx).attr('y', T + L.H * 0.42).attr('text-anchor', 'middle').attr('class', 'ei-hemismall');
     const ring = svg.append('circle').attr('r', L.dot + 3).attr('cx', 0).attr('cy', 0).attr('class', 'ei-ring').style('display', 'none');
-    S = el._hemi = {key, svg, g, cut, line, lab, cut2, line2, lab2, big, small, msg, ring, tip, L};
+    S = el._hemi = {key, svg, g, cut, line, lab, cut2, line2, lab2, big, small, msg, ring, tip, L, low};
   }
   const {svg, g, L, tip, ring} = S;
   const order = seatOrder(all), d = divFor(h), t = d ? tally(d, N) : null, novote = !!hBill && !d;
@@ -733,7 +740,7 @@ dash.draw('hemi', (el) => {
     S.lab2.attr('text-anchor', 'middle').style('transform', `translate(${gx.toFixed(1)}px, ${(gy + 4).toFixed(1)}px)`).text(`${fmt(t.ayes)} got`);
   }
   const held = seats.filter((s) => s.party !== 'Vacant');
-  S.big.style('font-size', `${Math.round(Math.min(30, L.rin / (d ? 4.2 : 3)))}px`);
+  S.big.style('font-size', S.low ? '22px' : `${Math.round(Math.min(30, L.rin / (d ? 4.2 : 3)))}px`);
   if (d) {
     S.big.text(`${fmt(t.ayes)}–${fmt(t.noes)}`);
     S.small.text(`Ayes–Noes${t.need === null ? '' : t.ayes >= t.need ? ' · passed' : ' · not passed'}`);

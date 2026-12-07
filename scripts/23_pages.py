@@ -32,9 +32,14 @@ head = '''<!doctype html>
 --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:24px;--cds-pad-lg:16px;--cds-radius:8px;
 --cds-font-weight-medium:500;--cds-ease-out:cubic-bezier(.2,.8,.2,1)}
 [hidden]{display:none!important}
-body{margin:0;font-family:var(--font-anthropic-sans)}
-#dash-root{max-width:1200px;margin:0 auto;padding:16px}
-#ei-loading{padding:48px 16px;text-align:center;font-size:15px}
+/* the dashboard's dark theme and grid fill the whole window; the content keeps a readable width, centred */
+html{color-scheme:dark;background:#0a111f}
+body{margin:0;min-height:100vh;font-family:var(--font-anthropic-sans);color:#e8eefb;-webkit-text-size-adjust:100%;
+background:#0a111f linear-gradient(#111c31 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#111c31 1px,transparent 1px) 0 0/44px 44px}
+#dash-root{width:100%;max-width:1400px;margin:0 auto;box-sizing:border-box}
+#dash-root .ei{background:transparent;padding-top:8px}
+#dash-root svg{max-width:100%}
+#ei-loading{padding:48px 16px;text-align:center;font-size:15px;color:#9db0d0}
 </style>
 </head>
 <body>
