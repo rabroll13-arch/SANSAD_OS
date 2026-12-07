@@ -1,0 +1,4 @@
+division_id,house,date,term,bill,bill_type,question,final,ayes,noes,abstain,ayes_read,noes_read,abstain_read,unmatched,check,source,page_line
+LS-2025-04-02-1,LS,2025-04-02,18,"THE WAQF (AMENDMENT) BILL, 2025",ordinary,other,no,288,232,,288,232,0,0,ok,6d6cf308-12fd-480b-b96e-91447e9a3c7b,43164
+LS-2025-04-02-2,LS,2025-04-02,18,"THE WAQF (AMENDMENT) BILL, 2025",ordinary,amendment,no,231,289,,231,289,0,0,ok,6d6cf308-12fd-480b-b96e-91447e9a3c7b,44730
+LS-2025-04-02-3,LS,2025-04-02,18,"THE WAQF (AMENDMENT) BILL, 2025",ordinary,passing,yes,288,232,,288,232,0,0,ok,6d6cf308-12fd-480b-b96e-91447e9a3c7b,46401

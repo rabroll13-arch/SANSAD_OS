@@ -1,0 +1,19 @@
+﻿election_id,type,name,state,year,source_category
+LS2024,Lok Sabha,Lok Sabha 2024,All India,2024,1
+AE2024-AndhraPradesh,State Assembly,Andhra Pradesh 2024,Andhra Pradesh,2024,2
+AE2024-ArunachalPradesh,State Assembly,Arunachal Pradesh 2024,Arunachal Pradesh,2024,3
+AE2024-Odisha,State Assembly,Odisha 2024,Odisha,2024,4
+AE2024-Sikkim,State Assembly,Sikkim 2024,Sikkim,2024,5
+AE2024-Haryana,State Assembly,Haryana 2024,Haryana,2024,6
+AE2024-JammuandKashmir,State Assembly,Jammu and Kashmir 2024,Jammu and Kashmir,2024,7
+AE2024-Maharashtra,State Assembly,Maharashtra 2024,Maharashtra,2024,8
+AE2024-Jharkhand,State Assembly,Jharkhand 2024,Jharkhand,2024,9
+AE2025-NCTofDelhi,State Assembly,NCT of Delhi 2025,NCT of Delhi,2025,10
+AE2025-Bihar,State Assembly,Bihar 2025,Bihar,2025,16
+AE2026-Assam,State Assembly,Assam 2026,Assam,2026,23
+AE2026-Kerala,State Assembly,Kerala 2026,Kerala,2026,24
+AE2026-Puducherry,State Assembly,Puducherry 2026,Puducherry,2026,25
+AE2026-TamilNadu,State Assembly,Tamil Nadu 2026,Tamil Nadu,2026,26
+AE2026-WestBengal,State Assembly,West Bengal 2026,West Bengal,2026,28
+BE2025,Bye-election,Bye-elections 2025,Multiple,2025,0
+BE2026,Bye-election,Bye-elections 2026,Multiple,2026,0

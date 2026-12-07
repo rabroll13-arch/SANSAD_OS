@@ -1,0 +1,305 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.ei { display: grid; gap: var(--cds-gap-xl); color: var(--color-fg); }
+.ei > * { min-width: 0; }
+.ei-h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: calc(var(--cds-font-size-title) * 1.3); margin: 0; text-wrap: balance; }
+.ei-lead { margin: var(--cds-gap-sm) 0 0; max-width: 72ch; line-height: 1.55; }
+.ei-lead b { font-weight: var(--cds-font-weight-medium); }
+.ei-filters { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; }
+.ei-filters label { display: grid; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); min-width: 0; max-width: 100%; }
+.ei-filters select { max-width: 100%; }
+.ei-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--cds-gap-md); }
+.ei-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.ei-k { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.ei-v { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: 4px; }
+.ei-s { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 4px; }
+.ei-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: var(--cds-gap-md); }
+.ei-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.ei-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 4px 0 var(--cds-gap-md); }
+.ei-chart { position: relative; min-height: 220px; }
+.ei-chart svg { display: block; width: 100%; overflow: visible; }
+.ei-chart text { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); font-variant-numeric: tabular-nums; }
+.ei-chart text.ei-strong { fill: var(--color-fg); }
+.ei-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 10px; font-size: var(--cds-font-size-caption); max-width: 220px; white-space: pre-line; z-index: 3; }
+.ei-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-bottom: var(--cds-gap-sm); }
+.ei-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+.ei-scroll { overflow-x: auto; }
+.ei-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-body); }
+.ei-table th, .ei-table td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.ei-table th { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+.ei-table .ei-n { text-align: right; font-variant-numeric: tabular-nums; }
+.ei-table tbody.ei-pick tr { cursor: pointer; }
+.ei-table tbody.ei-pick tr:hover, .ei-table tr.ei-on { background: color-mix(in srgb, var(--color-fg) 7%, transparent); }
+.ei-table tr:focus-visible { outline: 2px solid var(--color-fg); outline-offset: -2px; }
+.ei-sort { all: unset; cursor: pointer; }
+.ei-sort:focus-visible { outline: 2px solid var(--color-fg); }
+.ei-sort:hover { color: var(--color-fg); text-decoration: underline; }
+.ei-input, .ei-btn { font: inherit; color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 6px 10px; max-width: 100%; }
+.ei-btn { cursor: pointer; }
+.ei-bar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: center; margin-bottom: var(--cds-gap-md); }
+.ei-foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 80ch; line-height: 1.5; }
+</style>
+<div class="ei">
+  <header id="top">
+    <h1 class="ei-h1" id="title">India Elections 2024–2026</h1>
+    <p class="ei-lead" id="lead"><b data-draw="kpi" data-source="kpi" data-field="election_name" data-row="0">—</b>: <b data-draw="kpi" data-source="kpi" data-field="top_party" data-row="0">—</b> won <b data-draw="kpi" data-source="kpi" data-field="top_seats" data-row="0">—</b> of <b data-draw="kpi" data-source="kpi" data-field="seats" data-row="0">—</b> seats with <b data-draw="kpi" data-source="kpi" data-field="top_share" data-row="0">—</b> of valid votes. Turnout was <b data-draw="kpi" data-source="kpi" data-field="turnout" data-row="0">—</b>.</p>
+  </header>
+
+  <div class="ei-filters" id="filters">
+    <label>Election <select class="dash-select" data-draw="election" aria-label="Election" data-source="elections"></select></label>
+    <label>State or UT <select class="dash-select" data-draw="state" aria-label="State or UT" data-source="seats"></select></label>
+    <button class="ei-btn" type="button" id="reset">Reset</button>
+  </div>
+
+  <div class="ei-kpis" id="kpis">
+    <div class="ei-card" id="k-turnout"><div class="ei-k">Turnout</div><div class="ei-v" data-draw="kpi" data-source="kpi" data-field="turnout" data-row="0">—</div><div class="ei-s">Votes polled, postal included, as a share of electors</div></div>
+    <div class="ei-card" id="k-gap"><div class="ei-k">Women’s turnout minus men’s</div><div class="ei-v" data-draw="kpi" data-source="kpi" data-field="gap" data-row="0">—</div><div class="ei-s">Percentage points, polling stations only</div></div>
+    <div class="ei-card" id="k-women"><div class="ei-k">Women elected</div><div class="ei-v" data-draw="kpi" data-source="kpi" data-field="women_won" data-row="0">—</div><div class="ei-s"><span data-draw="kpi" data-source="kpi" data-field="women_won_pct" data-row="0">—</span> of seats; women were <span data-draw="kpi" data-source="kpi" data-field="women_cand_pct" data-row="0">—</span> of candidates</div></div>
+    <div class="ei-card" id="k-margin"><div class="ei-k">Median winning margin</div><div class="ei-v" data-draw="kpi" data-source="kpi" data-field="median_margin" data-row="0">—</div><div class="ei-s">Share of valid votes</div></div>
+    <div class="ei-card" id="k-nota"><div class="ei-k">NOTA</div><div class="ei-v" data-draw="kpi" data-source="kpi" data-field="nota" data-row="0">—</div><div class="ei-s">Share of valid votes plus NOTA</div></div>
+    <div class="ei-card" id="k-dep"><div class="ei-k">Deposits lost</div><div class="ei-v" data-draw="kpi" data-source="kpi" data-field="deposit_pct" data-row="0">—</div><div class="ei-s">Of <span data-draw="kpi" data-source="kpi" data-field="candidates" data-row="0">—</span> candidates</div></div>
+  </div>
+
+  <div class="ei-two">
+    <section class="ei-card" id="seats-by-party">
+      <h2 class="ei-h2">Seats won by party</h2>
+      <p class="ei-note">Parties that won a seat, up to the ten largest. The rest are grouped.</p>
+      <div class="ei-chart" data-draw="seatbars" data-source="partybars"></div>
+    </section>
+    <section class="ei-card" id="votes-vs-seats">
+      <h2 class="ei-h2">Vote share and seat share</h2>
+      <p class="ei-note">The eight parties with the most votes. A wide gap shows votes not turning into seats, or the reverse.</p>
+      <div data-source="partyshare">
+        <div class="ei-legend"><span><i style="background: var(--cds-chart-muted)"></i>Vote share</span><span><i class="ei-sw"></i>Seat share</span></div>
+        <div class="ei-chart" data-draw="shares"></div>
+      </div>
+    </section>
+    <section class="ei-card" id="margins">
+      <h2 class="ei-h2">How close the contests were</h2>
+      <p class="ei-note">Contested seats by winning margin, as a share of valid votes.</p>
+      <div class="ei-chart" data-draw="margins" data-source="marginbins"></div>
+    </section>
+    <section class="ei-card" id="turnouts">
+      <h2 class="ei-h2">Turnout across seats</h2>
+      <p class="ei-note">Contested seats by turnout, in bands of five points.</p>
+      <div class="ei-chart" data-draw="turnouts" data-source="turnoutbins"></div>
+    </section>
+  </div>
+
+  <section class="ei-card" id="seat-table">
+    <h2 class="ei-h2">Every seat</h2>
+    <p class="ei-note">Choose a row to see all its candidates. Choose a column heading to sort.</p>
+    <div class="ei-bar"><input class="ei-input" id="seat-search" type="search" placeholder="Search seat, winner or party" aria-label="Search seat, winner or party"><span class="ei-k"><span data-draw="shown">—</span> seats match</span></div>
+    <div class="ei-scroll">
+      <table class="ei-table" data-source="seatrows" data-row-key="id">
+        <thead><tr>
+          <th data-field="constituency"><button class="ei-sort" type="button" data-sort="constituency">Seat</button></th>
+          <th data-field="state"><button class="ei-sort" type="button" data-sort="state">State</button></th>
+          <th data-field="reservation"><button class="ei-sort" type="button" data-sort="reservation">Type</button></th>
+          <th data-field="winner"><button class="ei-sort" type="button" data-sort="winner">Winner</button></th>
+          <th data-field="party"><button class="ei-sort" type="button" data-sort="party">Party</button></th>
+          <th data-field="runner_up_party"><button class="ei-sort" type="button" data-sort="runner_up_party">Runner-up</button></th>
+          <th class="ei-n" data-field="margin"><button class="ei-sort" type="button" data-sort="margin">Margin</button></th>
+          <th class="ei-n" data-field="margin_pct"><button class="ei-sort" type="button" data-sort="margin_pct">Margin %</button></th>
+          <th class="ei-n" data-field="turnout_pct"><button class="ei-sort" type="button" data-sort="turnout_pct">Turnout %</button></th>
+        </tr></thead>
+        <tbody class="ei-pick" data-draw="seatbody"></tbody>
+      </table>
+    </div>
+    <p><button class="ei-btn" type="button" id="more">Show 25 more</button></p>
+  </section>
+
+  <section class="ei-card" id="seat-detail">
+    <h2 class="ei-h2">Candidates in <span data-draw="pickname">—</span></h2>
+    <p class="ei-note">Vote share is of valid votes, NOTA excluded. A blank means the seat was uncontested.</p>
+    <div class="ei-scroll">
+      <table class="ei-table" data-source="seatcands" data-row-key="rank">
+        <thead><tr><th class="ei-n" data-field="rank">#</th><th data-field="candidate">Candidate</th><th data-field="party">Party</th><th data-field="gender">Gender</th><th class="ei-n" data-field="votes">Votes</th><th class="ei-n" data-field="vote_share">Vote share %</th><th data-field="result">Result</th></tr></thead>
+        <tbody data-draw="candbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="ei-two">
+    <section class="ei-card" id="across-turnout">
+      <h2 class="ei-h2">Men’s and women’s turnout, all elections</h2>
+      <p class="ei-note">Polling-station votes as a share of electors. Not affected by the filters.</p>
+      <div data-source="across">
+        <div class="ei-legend"><span><i style="background: var(--cds-chart-muted)"></i>Men</span><span><i class="ei-sw"></i>Women</span></div>
+        <div class="ei-chart" data-draw="acrossT"></div>
+      </div>
+    </section>
+    <section class="ei-card" id="across-women">
+      <h2 class="ei-h2">Women as candidates and winners, all elections</h2>
+      <p class="ei-note">Women’s share of candidates and of seats won. Not affected by the filters.</p>
+      <div data-source="across">
+        <div class="ei-legend"><span><i style="background: var(--cds-chart-muted)"></i>Share of candidates</span><span><i class="ei-sw"></i>Share of winners</span></div>
+        <div class="ei-chart" data-draw="acrossW"></div>
+      </div>
+    </section>
+  </div>
+
+  <details class="ei-foot" id="method"><summary>How these figures are worked out</summary>
+    <p>Source: Election Commission of India statistical reports. ECI prepared them for academic and research purposes from secondary Index Card data; the statutory forms held by Returning Officers are final.</p>
+    <p>Vote share excludes NOTA. Seats won unopposed (Surat in 2024 and ten in Arunachal Pradesh in 2024) count as seats, but not in turnout, margins, NOTA or deposits. A deposit is lost at one-sixth of valid votes or less, unless the candidate won. Independents are grouped as IND and are not one party. Parties are counted singly, not as alliances, under the abbreviations ECI uses; two Maharashtra parties share BTJSP. West Bengal 2026 includes AC 144 (Falta). Bye-elections are grouped by year.</p>
+  </details>
+</div>
+<style>.ei-sw { background: var(--cds-chart-1, currentColor); }</style>
+<script>
+const P = () => dash.params();
+dash.calc('seatrows', {inputs: ['seats'], title: 'Seats in this view', description: 'Seats of the chosen election and state.', fn: (seats) => {
+  const p = dash.params(), n = (v) => v === null || v === '' || v === undefined ? null : Number(v);
+  return seats.filter((s) => s.election === (p.election || 'LS2024') && (!p.state || s.state === p.state)).map((s) => ({...s,
+    electors: n(s.electors), electors_m: n(s.electors_m), electors_f: n(s.electors_f), voters: n(s.voters), voters_m: n(s.voters_m), voters_f: n(s.voters_f),
+    valid_votes: n(s.valid_votes), nota_votes: n(s.nota_votes), margin: n(s.margin), margin_pct: n(s.margin_pct), turnout_pct: n(s.turnout_pct), uncontested: n(s.uncontested)}));
+}});
+dash.calc('parties_view', {inputs: ['candidates', 'parties'], title: 'Parties in this view', description: 'Seats, votes and shares by party for the chosen election and state.', fn: (candidates, parties) => {
+  const p = dash.params(), name = new Map(parties.map((x) => [x.party, x.party_name])), m = new Map();
+  let votes = 0, seats = 0;
+  for (const c of candidates) {
+    if (c.election !== (p.election || 'LS2024') || (p.state && c.state !== p.state)) continue;
+    const r = m.get(c.party) || {party: c.party, party_name: name.get(c.party) || c.party, seats: 0, votes: 0, contested: 0};
+    r.contested++; r.votes += Number(c.votes || 0); r.seats += Number(c.won); votes += Number(c.votes || 0); seats += Number(c.won); m.set(c.party, r);
+  }
+  return [...m.values()].map((r) => ({...r, vote_share: votes ? 100 * r.votes / votes : 0, seat_share: seats ? 100 * r.seats / seats : 0})).sort((a, b) => b.seats - a.seats || b.votes - a.votes);
+}});
+dash.calc('partybars', {inputs: ['parties_view'], title: 'Seats by party', description: 'Ten largest parties by seats, and all others together.', fn: (parties_view) => {
+  const w = (parties_view || []).filter((r) => r.seats > 0), top = w.slice(0, 10), rest = w.slice(10);
+  return rest.length ? [...top, {party: 'Others', party_name: rest.length + ' other parties', seats: rest.reduce((a, r) => a + r.seats, 0)}] : top;
+}});
+dash.calc('partyshare', {inputs: ['parties_view'], title: 'Vote and seat share', description: 'Eight parties with the most votes; independents left out.', fn: (parties_view) =>
+  (parties_view || []).filter((r) => r.party !== 'IND').sort((a, b) => b.votes - a.votes).slice(0, 8)});
+dash.calc('kpi', {inputs: ['seatrows', 'parties_view', 'candidates', 'elections'], title: 'Headline figures', description: 'Totals for the chosen election and state.', fn: (seatrows, parties_view, candidates, elections) => {
+  const p = dash.params(), id = p.election || 'LS2024', S = seatrows || [], C = S.filter((s) => !s.uncontested), top = (parties_view || [])[0] || {};
+  const sum = (k) => C.reduce((a, s) => a + (s[k] || 0), 0), pct = (a, b) => b ? 100 * a / b : null;
+  const K = candidates.filter((c) => c.election === id && (!p.state || c.state === p.state)), f = K.filter((c) => c.gender === 'Female'), polled = K.filter((c) => c.votes !== null && c.votes !== '');
+  const mg = C.map((s) => s.margin_pct).filter((v) => v !== null).sort((a, b) => a - b), h = mg.length >> 1;
+  const won = f.filter((c) => c.won === '1').length, e = elections.find((x) => x.election === id);
+  return [{election_name: (e ? e.name : id) + (p.state ? ', ' + p.state : ''), top_party: top.party_name || null, top_seats: top.seats ?? null, seats: S.length, top_share: top.vote_share ?? null,
+    turnout: pct(sum('voters'), sum('electors')), gap: pct(sum('voters_f'), sum('electors_f')) - pct(sum('voters_m'), sum('electors_m')),
+    women_won: won, women_won_pct: pct(won, S.length), women_cand_pct: pct(f.length, K.length), median_margin: mg.length ? (mg.length % 2 ? mg[h] : (mg[h - 1] + mg[h]) / 2) : null,
+    nota: pct(sum('nota_votes'), sum('nota_votes') + sum('valid_votes')), deposit_pct: pct(polled.filter((c) => c.deposit_lost === '1').length, polled.length), candidates: K.length}];
+}});
+dash.calc('marginbins', {inputs: ['seatrows'], title: 'Margins', description: 'Contested seats counted by margin band.', fn: (seatrows) => {
+  const e = [0, 2, 5, 10, 15, 20, 30, 50, 101], l = ['Under 2%', '2–5%', '5–10%', '10–15%', '15–20%', '20–30%', '30–50%', '50%+'];
+  return l.map((band, i) => ({band, seats: (seatrows || []).filter((s) => s.margin_pct !== null && s.margin_pct >= e[i] && s.margin_pct < e[i + 1]).length}));
+}});
+dash.calc('turnoutbins', {inputs: ['seatrows'], title: 'Turnout bands', description: 'Contested seats counted by five-point turnout band.', fn: (seatrows) => {
+  const v = (seatrows || []).map((s) => s.turnout_pct).filter((x) => x !== null); if (!v.length) return [];
+  const lo = Math.floor(Math.min(...v) / 5) * 5, hi = Math.floor(Math.max(...v) / 5) * 5, out = [];
+  for (let b = lo; b <= hi; b += 5) out.push({band: b + '–' + (b + 5) + '%', seats: v.filter((x) => x >= b && x < b + 5).length});
+  return out;
+}});
+dash.calc('across', {inputs: ['seats', 'candidates', 'elections'], title: 'All elections compared', description: 'Turnout by gender and women’s shares for each election.', fn: (seats, candidates, elections) => elections.map((e) => {
+  const S = seats.filter((s) => s.election === e.election), C = S.filter((s) => s.uncontested !== '1'), K = candidates.filter((c) => c.election === e.election), F = K.filter((c) => c.gender === 'Female');
+  const sum = (k) => C.reduce((a, s) => a + Number(s[k] || 0), 0);
+  return {election: e.name, men: 100 * sum('voters_m') / sum('electors_m'), women: 100 * sum('voters_f') / sum('electors_f'), cand: 100 * F.length / K.length, won: 100 * F.filter((c) => c.won === '1').length / S.length};
+})});
+dash.calc('seatcands', {inputs: ['candidates', 'seatrows'], title: 'Candidates in a seat', description: 'Everyone who stood in the chosen seat.', fn: (candidates, seatrows) => {
+  const p = dash.params(), S = seatrows || [], s = S.find((x) => x.id === p.seat) || S[0]; if (!s) return [];
+  return candidates.filter((c) => c.seat === s.id).sort((a, b) => Number(b.votes || 0) - Number(a.votes || 0)).map((c, i) => ({rank: String(i + 1), candidate: c.candidate, party: c.party, gender: c.gender,
+    votes: c.votes === null || c.votes === '' ? null : Number(c.votes), vote_share: c.vote_share === null || c.vote_share === '' ? null : Number(c.vote_share), result: c.won === '1' ? (c.votes ? 'Won' : 'Unopposed') : c.deposit_lost === '1' ? 'Deposit lost' : '', seat_name: s.constituency + ', ' + s.state}));
+}});
+
+const pct1 = (v) => v === null || v === undefined || Number.isNaN(v) ? '—' : v.toFixed(1) + '%';
+const KF = {top_share: pct1, turnout: pct1, women_won_pct: pct1, women_cand_pct: pct1, median_margin: pct1, nota: pct1, deposit_pct: pct1,
+  gap: (v) => Number.isFinite(v) ? (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(1) : '—', candidates: d3.format(','), seats: d3.format(','), top_seats: d3.format(','), women_won: d3.format(',')};
+dash.draw('kpi', (el) => {
+  const d = dash.data('kpi'), f = el.dataset.field, v = d.status === 'ok' && d.data && d.data[0] ? d.data[0][f] : null;
+  el.textContent = v === null || v === undefined ? '—' : (KF[f] || String)(v);
+});
+dash.draw('election', (sel) => {
+  const g = dash.data('elections'), rows = g.status === 'ok' ? g.data : [];
+  sel.replaceChildren(...d3.groups(rows, (r) => r.type).map(([t, rs]) => { const o = document.createElement('optgroup'); o.label = t; o.append(...rs.map((r) => new Option(r.name, r.election))); return o; }));
+  sel.value = P().election || 'LS2024';
+  sel.onchange = () => { limit = 25; dash.setParams({election: sel.value, state: '', seat: ''}); };
+});
+dash.draw('state', (sel) => {
+  const g = dash.data('seats'), id = P().election || 'LS2024';
+  const st = g.status === 'ok' ? [...new Set(g.data.filter((s) => s.election === id).map((s) => s.state))].sort() : [];
+  sel.replaceChildren(new Option(st.length === 1 ? st[0] : 'All states', ''), ...(st.length > 1 ? st.map((s) => new Option(s)) : []));
+  sel.value = P().state || ''; sel.disabled = st.length < 2;
+  sel.onchange = () => { limit = 25; dash.setParams({state: sel.value, seat: ''}); };
+});
+let limit = 25, sortKey = 'margin_pct', asc = true, q = '';
+document.querySelectorAll('#reset').forEach((b) => b.addEventListener('click', () => { limit = 25; dash.resetParams(); }));
+document.querySelectorAll('#more').forEach((b) => b.addEventListener('click', () => { limit += 25; dash.draw('seatbody'); }));
+document.querySelectorAll('#seat-search').forEach((i) => i.addEventListener('input', () => { q = i.value.trim().toLowerCase(); limit = 25; dash.draw('seatbody'); dash.draw('shown'); }));
+document.querySelectorAll('.ei-sort').forEach((b) => b.addEventListener('click', () => { asc = sortKey === b.dataset.sort ? !asc : true; sortKey = b.dataset.sort; dash.draw('seatbody'); }));
+
+function problem(el, d) {
+  if (d.status === 'ok') return false;
+  el.replaceChildren(document.createTextNode(d.status === 'error' ? 'This part could not be loaded.' : '')); return true;
+}
+function tipFor(el) {
+  const t = document.createElement('div'); t.className = 'ei-tip'; t.hidden = true; el.append(t);
+  return {show(ev, text) { t.textContent = text; t.hidden = false; const b = el.getBoundingClientRect(); const x = ev.clientX - b.left, y = ev.clientY - b.top;
+    t.style.left = Math.max(0, Math.min(x + 12, el.clientWidth - t.offsetWidth)) + 'px'; t.style.top = Math.max(0, y - t.offsetHeight - 10) + 'px'; }, hide() { t.hidden = true; }};
+}
+function widest(svg, labels) { const g = svg.append('g'); let w = 0; labels.forEach((l) => { const t = g.append('text').text(l); w = Math.max(w, t.node().getComputedTextLength()); }); g.remove(); return Math.ceil(w); }
+function hbars(el, rows, label, value, full, aria) {
+  el.replaceChildren(); if (!rows.length) { el.textContent = 'No seats in this view.'; return; }
+  const W = el.clientWidth, rh = 28, H = rows.length * rh + 4, svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', aria);
+  const L = Math.min(widest(svg, rows.map((r) => r[label])) + 10, W * 0.4), x = d3.scaleLinear([0, d3.max(rows, (r) => r[value]) || 1], [0, Math.max(10, W - L - 44)]), tip = tipFor(el);
+  const g = svg.selectAll('g.r').data(rows).join('g').attr('class', 'r').attr('transform', (r, i) => `translate(0,${i * rh})`);
+  g.append('text').attr('x', L - 8).attr('y', rh / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((r) => r[label]);
+  g.append('path').attr('d', (r) => { const w = x(r[value]), c = Math.min(4, w); return `M${L},5h${w - c}q${c},0 ${c},${c}v${rh - 10 - 2 * c}q0,${c} ${-c},${c}h${-(w - c)}z`; }).style('fill', (r) => r[label] === 'Others' ? 'var(--cds-chart-muted)' : dash.colors[0]);
+  g.append('text').attr('class', 'ei-strong').attr('x', (r) => L + x(r[value]) + 6).attr('y', rh / 2).attr('dy', '0.35em').text((r) => d3.format(',')(r[value]));
+  g.append('rect').attr('width', W).attr('height', rh).style('fill', 'transparent').on('pointermove', (ev, r) => tip.show(ev, full(r))).on('pointerleave', () => tip.hide());
+}
+function columns(el, rows, aria) {
+  el.replaceChildren(); if (!rows.length) { el.textContent = 'No contested seats in this view.'; return; }
+  const W = el.clientWidth, H = 240, svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', aria);
+  const wide = widest(svg, rows.map((r) => r.band)), tilt = wide + 6 > W / rows.length, B = tilt ? Math.ceil(wide * 0.71) + 18 : 24;
+  const x = d3.scaleBand(rows.map((r) => r.band), [0, W]).paddingInner(0.12), y = d3.scaleLinear([0, d3.max(rows, (r) => r.seats) || 1], [H - B, 18]), tip = tipFor(el);
+  svg.append('line').attr('x2', W).attr('y1', H - B).attr('y2', H - B).style('stroke', 'var(--cds-chart-axis)');
+  const g = svg.selectAll('g.r').data(rows).join('g').attr('class', 'r').attr('transform', (r) => `translate(${x(r.band)},0)`), w = x.bandwidth();
+  g.append('path').attr('d', (r) => { const h = H - B - y(r.seats), c = Math.min(4, h, w / 2); return h > 0 ? `M0,${H - B}v${-(h - c)}q0,${-c} ${c},${-c}h${w - 2 * c}q${c},0 ${c},${c}v${h - c}z` : ''; }).style('fill', dash.colors[0]);
+  g.append('text').attr('class', 'ei-strong').attr('x', w / 2).attr('y', (r) => y(r.seats) - 5).attr('text-anchor', 'middle').text((r) => r.seats || '');
+  const t = g.append('text').text((r) => r.band);
+  if (tilt) t.attr('transform', `translate(${w / 2 + 3},${H - B + 12}) rotate(-45)`).attr('text-anchor', 'end'); else t.attr('x', w / 2).attr('y', H - 7).attr('text-anchor', 'middle');
+  g.append('rect').attr('width', w).attr('height', H).style('fill', 'transparent').on('pointermove', (ev, r) => tip.show(ev, `${r.band}\n${d3.format(',')(r.seats)} seats`)).on('pointerleave', () => tip.hide());
+}
+function dumbbell(el, rows, label, a, b, an, bn, aria, title) {
+  el.replaceChildren(); if (!rows.length) { el.textContent = 'No data in this view.'; return; }
+  el.parentElement.querySelectorAll('.ei-sw').forEach((s) => { s.style.background = dash.colors[0]; });
+  const W = el.clientWidth, rh = 28, H = rows.length * rh + 26, svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', aria);
+  const L = Math.min(widest(svg, rows.map((r) => r[label])) + 14, W * 0.48), x = d3.scaleLinear(d3.extent(rows.flatMap((r) => [r[a], r[b]])), [L + 6, W - 14]).nice(5), tip = tipFor(el);
+  svg.selectAll('g.t').data(x.ticks(Math.max(2, Math.min(5, (W - L) / 70)))).join('g').attr('class', 't').attr('transform', (v) => `translate(${x(v)},0)`).call((g) => { g.append('line').attr('y2', H - 22).style('stroke', 'var(--cds-chart-grid)'); g.append('text').attr('y', H - 6).attr('text-anchor', 'middle').text((v) => v + '%'); });
+  const g = svg.selectAll('g.r').data(rows).join('g').attr('class', 'r').attr('transform', (r, i) => `translate(0,${i * rh + rh / 2})`);
+  g.append('text').attr('x', L - 10).attr('dy', '0.35em').attr('text-anchor', 'end').text((r) => r[label]);
+  g.append('line').attr('x1', (r) => x(r[a])).attr('x2', (r) => x(r[b])).style('stroke', 'var(--cds-chart-reference)').style('stroke-width', 2);
+  g.append('circle').attr('cx', (r) => x(r[a])).attr('r', 5).style('fill', 'var(--cds-chart-muted)').style('stroke', 'var(--color-panel)').style('stroke-width', 2);
+  g.append('circle').attr('cx', (r) => x(r[b])).attr('r', 5).style('fill', dash.colors[0]).style('stroke', 'var(--color-panel)').style('stroke-width', 2);
+  g.append('rect').attr('y', -rh / 2).attr('width', W).attr('height', rh).style('fill', 'transparent').on('pointermove', (ev, r) => tip.show(ev, `${title ? r[title] : r[label]}\n${an}: ${pct1(r[a])}\n${bn}: ${pct1(r[b])}`)).on('pointerleave', () => tip.hide());
+}
+dash.draw('seatbars', (el) => { const d = dash.data('partybars'); if (!problem(el, d)) hbars(el, d.data || [], 'party', 'seats', (r) => `${r.party_name}\n${r.seats} seats` + (r.contested ? `\n${r.contested} contested` : ''), 'Bar chart of seats won by party'); });
+dash.draw('shares', (el) => { const d = dash.data('partyshare'); if (!problem(el, d)) dumbbell(el, d.data || [], 'party', 'vote_share', 'seat_share', 'Vote share', 'Seat share', 'Dot chart of vote share and seat share by party', 'party_name'); });
+dash.draw('margins', (el) => { const d = dash.data('marginbins'); if (!problem(el, d)) columns(el, d.data || [], 'Column chart of seats by winning margin'); });
+dash.draw('turnouts', (el) => { const d = dash.data('turnoutbins'); if (!problem(el, d)) columns(el, d.data || [], 'Column chart of seats by turnout'); });
+dash.draw('acrossT', (el) => { const d = dash.data('across'); if (!problem(el, d)) dumbbell(el, d.data || [], 'election', 'men', 'women', 'Men', 'Women', 'Dot chart of men’s and women’s turnout by election'); });
+dash.draw('acrossW', (el) => { const d = dash.data('across'); if (!problem(el, d)) dumbbell(el, d.data || [], 'election', 'cand', 'won', 'Of candidates', 'Of winners', 'Dot chart of women’s share of candidates and winners by election'); });
+
+const matches = () => { const d = dash.data('seatrows'); return (d.status === 'ok' ? d.data || [] : []).filter((s) => !q || [s.constituency, s.winner, s.party, s.state].some((v) => String(v || '').toLowerCase().includes(q))); };
+const cell = (tr, v, n) => { const td = document.createElement('td'); td.textContent = v === null || v === undefined || v === '' ? '—' : v; if (n) td.className = 'ei-n'; tr.append(td); };
+const c0 = d3.format(','), f1 = (v) => v === null ? null : v.toFixed(2);
+dash.draw('shown', (el) => { el.textContent = c0(matches().length); });
+dash.draw('seatbody', (tb) => {
+  const rows = matches().sort((a, b) => { const x = a[sortKey], y = b[sortKey]; if (x === null) return 1; if (y === null) return -1; return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * (asc ? 1 : -1); }).slice(0, limit);
+  const picked = P().seat;
+  tb.replaceChildren(...rows.map((s) => {
+    const tr = document.createElement('tr'); tr.dataset.key = s.id; tr.tabIndex = 0; if (s.id === picked) tr.className = 'ei-on';
+    cell(tr, s.constituency); cell(tr, s.state); cell(tr, s.reservation); cell(tr, s.winner); cell(tr, s.party); cell(tr, s.runner_up_party);
+    cell(tr, s.margin === null ? null : c0(s.margin), 1); cell(tr, f1(s.margin_pct), 1); cell(tr, f1(s.turnout_pct), 1);
+    const go = () => { dash.setParams({seat: s.id}); document.querySelectorAll('#seat-detail').forEach((e) => e.scrollIntoView({block: 'nearest'})); };
+    tr.onclick = go; tr.onkeydown = (ev) => { if (ev.key === 'Enter') go(); };
+    return tr;
+  }));
+});
+dash.draw('pickname', (el) => { const d = dash.data('seatcands'); el.textContent = d.status === 'ok' && d.data && d.data[0] ? d.data[0].seat_name : '—'; });
+dash.draw('candbody', (tb) => {
+  const d = dash.data('seatcands');
+  tb.replaceChildren(...(d.status === 'ok' ? d.data || [] : []).map((r) => { const tr = document.createElement('tr'); tr.dataset.key = r.rank; cell(tr, r.rank, 1); cell(tr, r.candidate); cell(tr, r.party); cell(tr, r.gender); cell(tr, r.votes === null ? null : c0(r.votes), 1); cell(tr, f1(r.vote_share), 1); cell(tr, r.result); return tr; }));
+});
+</script>

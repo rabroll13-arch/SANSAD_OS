@@ -1,0 +1,45 @@
+# Allow-list: everything is ignored unless named below.
+# Raw data anyone can download again (ECI, sansad.in, CEO Delhi, the map repositories) stays out;
+# so do the candidates' affidavits (they hold PAN numbers and addresses) and the OCR environment.
+/*
+
+!/.gitignore
+!/README.md
+
+# code
+!/scripts/
+/scripts/__pycache__/
+
+# data built and checked by this project
+!/data/
+!/dashboard/
+/dashboard/_preview.html
+/dashboard/_s.js
+
+!/form20/
+/form20/*
+!/form20/booths.json
+
+!/parliament/
+/parliament/*
+!/parliament/rs_divisions.csv
+!/parliament/rs_votes.csv
+!/parliament/ls_divisions.csv
+!/parliament/ls_votes.csv
+!/parliament/ls_shortlist.csv
+!/parliament/HOW_TO_DOWNLOAD.md
+
+!/sansad/
+/sansad/*
+!/sansad/reports.json
+
+# never commit, even if un-ignored above by mistake
+affidavits/
+.ocr/
+raw/
+converted/
+map/
+*.pdf
+*.log
+.env
+*.env

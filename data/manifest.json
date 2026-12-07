@@ -1,0 +1,2702 @@
+[
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 1,
+  "title": "1.The Schedule of GE To Lok Sabha",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/1-The-Schedule-of-GE-to-Lok-Sabha.xls",
+  "file": "raw/01/1_1_The_Schedule_of_GE_To_Lok_Sabha.xls",
+  "bytes": 10752
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 2,
+  "title": "1(A).Other Abbreviations and Descriptions",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/1A-Other-Abbreviations-And-Description.xlsx",
+  "file": "raw/01/2_1_A_Other_Abbreviations_and_Descriptions.xlsx",
+  "bytes": 7614
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 3,
+  "title": "2.Highlights",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/2-Highlights.xls",
+  "file": "raw/01/3_2_Highlights.xls",
+  "bytes": 10240
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 4,
+  "title": "2(A).Constituency Data Summary For PC-SURAT",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/2A-Constituency-Data-Summery-Report-For-pc-Surat.xls",
+  "file": "raw/01/4_2_A_Constituency_Data_Summary_For_PC_SURAT.xls",
+  "bytes": 7680
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 5,
+  "title": "3.List of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/3-List-Of-Political-Parties-Participated.xlsx",
+  "file": "raw/01/5_3_List_of_Political_Parties_Participated.xlsx",
+  "bytes": 41097
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 6,
+  "title": "4.List of Successful Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/4-List-Of-Successful-Candidate.xls",
+  "file": "raw/01/6_4_List_of_Successful_Candidate.xls",
+  "bytes": 231424
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 7,
+  "title": "5.Number and Type of Constituencies",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/5-Number-And-Types-Of-Constituencies.xls",
+  "file": "raw/01/7_5_Number_and_Type_of_Constituencies.xls",
+  "bytes": 10752
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 8,
+  "title": "6.State Wise Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/6-State-Wise-Candidate-data-Summary.xlsx",
+  "file": "raw/01/8_6_State_Wise_Candidate_Data_Summary.xlsx",
+  "bytes": 14660
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 9,
+  "title": "7.Constituency Wise Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/7-Constituency-(PC)-Wise-Summary.xls",
+  "file": "raw/01/9_7_Constituency_Wise_Summary.xls",
+  "bytes": 131072
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 10,
+  "title": "8.Number of Candidates per Constituency",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/8-Number-of-Candidates-Per-Constituency.xls",
+  "file": "raw/01/10_8_Number_of_Candidates_per_Constituency.xls",
+  "bytes": 14848
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 11,
+  "title": "9.State Wise Number of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/9-State-Wise-Number-Of-Electors.xls",
+  "file": "raw/01/11_9_State_Wise_Number_of_Electors.xls",
+  "bytes": 18944
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 12,
+  "title": "10.Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/10-Voters-Information.xls",
+  "file": "raw/01/12_10_Voters_Information.xls",
+  "bytes": 48640
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 13,
+  "title": "11.State Wise Participation of Overseas Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/11-State-Wise-Participation-of-Overseas-Electors-Voters.xls",
+  "file": "raw/01/13_11_State_Wise_Participation_of_Overseas_Electors.xls",
+  "bytes": 32256
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 14,
+  "title": "12.State Wise Voters Turnout",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/12-State-Wise-Voters-Turn-Out.xls",
+  "file": "raw/01/14_12_State_Wise_Voters_Turnout.xls",
+  "bytes": 13312
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 15,
+  "title": "13.PC Wise Voters Turn Out",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/13-PC-Wise-Voters-Turn-Out.xls",
+  "file": "raw/01/15_13_PC_Wise_Voters_Turn_Out.xls",
+  "bytes": 213504
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 16,
+  "title": "14.PC Wise Distribution Votes Polled",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/14-PC-WISE-DISTRIBUTION-OF-VOTES-POLLED.xls",
+  "file": "raw/01/16_14_PC_Wise_Distribution_Votes_Polled.xls",
+  "bytes": 203776
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 17,
+  "title": "15.Assembly Segment Wise Information Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/15-Assembly-SegmentWise-Information-Electors.xls",
+  "file": "raw/01/17_15_Assembly_Segment_Wise_Information_Of_Electors.xls",
+  "bytes": 1415680
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 18,
+  "title": "16.Details of Re-poll Held",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/16-Details-of-Repoll-Held.xls",
+  "file": "raw/01/18_16_Details_of_Re_poll_Held.xls",
+  "bytes": 8704
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 19,
+  "title": "17.Statewise Seat Won and Valid votes polled by political party",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/17-State-Wise-Seat-Won-&-Valid-Votes-Polled-by-Political-Parties.xls",
+  "file": "raw/01/19_17_Statewise_Seat_Won_and_Valid_votes_polled_by_political_party.xls",
+  "bytes": 223232
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 20,
+  "title": "18.Party Wise Seat Won and Valid Votes Polled in Each State",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/18-Party-Wise-Seat-Won-&-Valid-Votes-Polled-in-Each-State20241225122257.xls",
+  "file": "raw/01/20_18_Party_Wise_Seat_Won_and_Valid_Votes_Polled_in_Each_State.xls",
+  "bytes": 22528
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 21,
+  "title": "19.Political Party wise Deposits Forefeited",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/19-Political-Party-Wise-Deposit-Forfeited.xls",
+  "file": "raw/01/21_19_Political_Party_wise_Deposits_Forefeited.xls",
+  "bytes": 20480
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 22,
+  "title": "20.Performance Of National Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/20-PERFORMANCE-OF-NATIONAL-PARTY.xls",
+  "file": "raw/01/22_20_Performance_Of_National_Parties.xls",
+  "bytes": 7680
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 23,
+  "title": "21.Performance Of State Party",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/21-Performance-of-State-Parties.xls",
+  "file": "raw/01/23_21_Performance_Of_State_Party.xls",
+  "bytes": 33280
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 24,
+  "title": "22.Performance of Registered Unrecognised Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/22-PERFORMANCE-OF-REGISTERED-(UNRECOGNISED)-PARTIES.xls",
+  "file": "raw/01/24_22_Performance_of_Registered_Unrecognised_Parties.xls",
+  "bytes": 176640
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 25,
+  "title": "22(A).Performance of Independent Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/22-A-PERFORMANCE-OF-INDEPENDENT-CANDIDATE.xls",
+  "file": "raw/01/25_22_A_Performance_of_Independent_Candidates.xls",
+  "bytes": 7168
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 26,
+  "title": "23.Participation Of Women Electors in Poll",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/23-Participation-Of-Women-Electors-In-Polls.xls",
+  "file": "raw/01/26_23_Participation_Of_Women_Electors_in_Poll.xls",
+  "bytes": 15872
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 27,
+  "title": "24.Participation of Women candidates in Poll",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/24-Participation-of-Women-Candidates.xls",
+  "file": "raw/01/27_24_Participation_of_Women_candidates_in_Poll.xls",
+  "bytes": 26112
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 28,
+  "title": "25.Individual Performance of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/25-INDIVIDUAL-PERFORMANCE-OF-WOMEN-CANDIDATES.xlsx",
+  "file": "raw/01/28_25_Individual_Performance_of_Women_Candidate.xlsx",
+  "bytes": 59603
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 29,
+  "title": "26.Participation of Women In National Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/26-Participation-of-Women-In-National-Parties.xls",
+  "file": "raw/01/29_26_Participation_of_Women_In_National_Parties.xls",
+  "bytes": 8704
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 30,
+  "title": "27.Participation of Women in State Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/27-Participation-of-Women-In-State-Parties.xls",
+  "file": "raw/01/30_27_Participation_of_Women_in_State_Parties.xls",
+  "bytes": 15872
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 31,
+  "title": "28.Participation Of Women In Registered Unrecognised Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/28-PARTICIPATION-OF-WOMEN-IN-REGISTERED-(UNRECOGNISED)-PARTIES.xls",
+  "file": "raw/01/31_28_Participation_Of_Women_In_Registered_Unrecognised_Parties.xls",
+  "bytes": 49664
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 32,
+  "title": "29.Participation Of Women as Independent Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/29-Participation-of-Women-as-independent-Candidate.xls",
+  "file": "raw/01/32_29_Participation_Of_Women_as_Independent_Candidates.xls",
+  "bytes": 7168
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 33,
+  "title": "30.Winning Candidates Analysis Over Total Valid Votes",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/30-WINNING-CANDIDATES-ANALYSIS-OVER-TOTAL-VALID-VOTES.xls",
+  "file": "raw/01/33_30_Winning_Candidates_Analysis_Over_Total_Valid_Votes.xls",
+  "bytes": 16896
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 34,
+  "title": "31.Winning Candidates Analysis Over Total Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/31-Winning-Candidate-Analysis-Over-Total-Electors.xls",
+  "file": "raw/01/34_31_Winning_Candidates_Analysis_Over_Total_Electors.xls",
+  "bytes": 16896
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 35,
+  "title": "32.Constituency Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls",
+  "file": "raw/01/35_32_Constituency_Data_Summary.xls",
+  "bytes": 2001920
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 36,
+  "title": "33.Constituency Wise Detailed Result",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls",
+  "file": "raw/01/36_33_Constituency_Wise_Detailed_Result.xls",
+  "bytes": 2812928
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 37,
+  "title": "34.Details of Assembly Segment of PC",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/34-Details-Of-Assembly-Segment-Of-PC.xls",
+  "file": "raw/01/37_34_Details_of_Assembly_Segment_of_PC.xls",
+  "bytes": 12604928
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 38,
+  "title": "35.National Level Electors & Candidate Data(Including PC- Surat)",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/35-National_level_elector_candidate_summary20241225123344.xls",
+  "file": "raw/01/38_35_National_Level_Electors_Candidate_Data_Including_PC_Surat.xls",
+  "bytes": 8192
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 39,
+  "title": "36.State Level Electors Data(Including PC- Surat)",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/36-state_level_Electors_Data20241225123355.xls",
+  "file": "raw/01/39_36_State_Level_Electors_Data_Including_PC_Surat.xls",
+  "bytes": 23552
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 40,
+  "title": "36(A).State Level Candidate Data(Including PC- Surat)",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/36(A)-state_level_candidate_data20241225123414.xls",
+  "file": "raw/01/40_36_A_State_Level_Candidate_Data_Including_PC_Surat.xls",
+  "bytes": 18432
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 41,
+  "title": "37.PC Level Electors Data(Including PC- Surat)",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/37-pc_level_elector_data20241225123432.xls",
+  "file": "raw/01/41_37_PC_Level_Electors_Data_Including_PC_Surat.xls",
+  "bytes": 227840
+ },
+ {
+  "category_id": 1,
+  "election": "General Election to Loksabha-2024",
+  "id": 42,
+  "title": "37 (A).PC Level Candidate Data(Including PC- Surat)",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/37-A-pc_level_candidate_data20241225123453.xls",
+  "file": "raw/01/42_37_A_PC_Level_Candidate_Data_Including_PC_Surat.xls",
+  "bytes": 165888
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 43,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/1-Other-Abbreviations-And-Description.xlsx",
+  "file": "raw/02/43_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7663
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 44,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/2-List-of-Successful-Candidates.xlsx",
+  "file": "raw/02/44_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 25444
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 45,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/3-List-Of-Political-Parties-Participated.xlsx",
+  "file": "raw/02/45_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 9909
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 46,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/4-Highlight.xlsx",
+  "file": "raw/02/46_4_Highlight.xlsx",
+  "bytes": 8633
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 47,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/5-Performance-of-Political-Parties.xlsx",
+  "file": "raw/02/47_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 11577
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 48,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/6-Electors-Data-Summary.xlsx",
+  "file": "raw/02/48_6_Electors_Data_Summary.xlsx",
+  "bytes": 8240
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 49,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/7-Individual-Performance-Of-Women-Candidate.xlsx",
+  "file": "raw/02/49_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 23060
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 50,
+  "title": "8-Constituency Data Summary Report",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/8-Constituency-Data-Summery-Report.xlsx",
+  "file": "raw/02/50_8_Constituency_Data_Summary_Report.xlsx",
+  "bytes": 459700
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 51,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/9-Candidate-Data-Summary.xlsx",
+  "file": "raw/02/51_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7545
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 52,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/10-Detailed-Results.xlsx",
+  "file": "raw/02/52_10_Detailed_Results.xlsx",
+  "bytes": 203965
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 53,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/11-AC-Wise-Number-Of-Electors.xlsx",
+  "file": "raw/02/53_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 23302
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 54,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/12-AC-Wise-Voters-Information.xlsx",
+  "file": "raw/02/54_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 28093
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 55,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/13-AC-Wise-Candidate-data-Summary.xlsx",
+  "file": "raw/02/55_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 59142
+ },
+ {
+  "category_id": 2,
+  "election": "Andhra Pradesh Legislative Assembly Election- 2024",
+  "id": 56,
+  "title": "14-Electors Data Summary Annexure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/14-Electors-Data-Summary-Annxure-1.xlsx",
+  "file": "raw/02/56_14_Electors_Data_Summary_Annexure_1.xlsx",
+  "bytes": 7098
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 57,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/1-Other-Abbreviations-And-Description.xlsx",
+  "file": "raw/03/57_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7663
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 58,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/2-List-of-Successful-Candidates.xlsx",
+  "file": "raw/03/58_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 12769
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 59,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/3-List-Of-Political-Parties-Participated.xlsx",
+  "file": "raw/03/59_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 7259
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 60,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/4-Highlight.xlsx",
+  "file": "raw/03/60_4_Highlight.xlsx",
+  "bytes": 8831
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 61,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/5-Performance-of-Political-Parties.xlsx",
+  "file": "raw/03/61_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 10468
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 62,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/6-Electors-Data-Summary.xlsx",
+  "file": "raw/03/62_6_Electors_Data_Summary.xlsx",
+  "bytes": 8276
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 63,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/7-Individual-Performance-Of-Women-Candidate.xlsx",
+  "file": "raw/03/63_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 7752
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 64,
+  "title": "8-Constituency Data Summary Report",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/8-Constituency-Data-Summery-Report.xlsx",
+  "file": "raw/03/64_8_Constituency_Data_Summary_Report.xlsx",
+  "bytes": 158528
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 65,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/9-Candidate-Data-Summary.xlsx",
+  "file": "raw/03/65_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7650
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 66,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/10-Detailed-Results.xlsx",
+  "file": "raw/03/66_10_Detailed_Results.xlsx",
+  "bytes": 24410
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 67,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/11-AC-Wise-Number-Of-Electors.xlsx",
+  "file": "raw/03/67_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 11509
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 68,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/12-AC-Wise-Voters-Information.xlsx",
+  "file": "raw/03/68_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 13106
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 69,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/13-AC-Wise-Candidate-data-Summary.xlsx",
+  "file": "raw/03/69_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 21156
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 70,
+  "title": "14-Electors Data Summary Annexure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/14-Electors-Data-Summary-Annxure-1.xlsx",
+  "file": "raw/03/70_14_Electors_Data_Summary_Annexure_1.xlsx",
+  "bytes": 7275
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 71,
+  "title": "15-Electors Candidate Data",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/15-electors_candidate_data.xlsx",
+  "file": "raw/03/71_15_Electors_Candidate_Data.xlsx",
+  "bytes": 8253
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 72,
+  "title": "16(a)-AC Wise Candidate Data (All 60 ACs)",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/16(a)-AC-wise-Electors-Data-(All-60-ACs).xlsx",
+  "file": "raw/03/72_16_a_AC_Wise_Candidate_Data_All_60_ACs.xlsx",
+  "bytes": 10350
+ },
+ {
+  "category_id": 3,
+  "election": "Arunachal Pradesh Legislative Assembly Election-2024",
+  "id": 73,
+  "title": "16-AC wise Electors Data (All 60 ACs)",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AR/16-AC-wise-Electors-Data-(All-60-ACs).xlsx",
+  "file": "raw/03/73_16_AC_wise_Electors_Data_All_60_ACs.xlsx",
+  "bytes": 13163
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 74,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/1-Other-Abbreviations-And-Description.xlsx",
+  "file": "raw/04/74_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7662
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 75,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/2-List-of-Successful-Candidates.xlsx",
+  "file": "raw/04/75_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 22096
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 76,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/3-List-Of-Political-Parties-Participated.xlsx",
+  "file": "raw/04/76_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 8591
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 77,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/4-Highlight.xlsx",
+  "file": "raw/04/77_4_Highlight.xlsx",
+  "bytes": 8638
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 78,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/5-Performance-of-Political-Parties.xlsx",
+  "file": "raw/04/78_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 9805
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 79,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/6-Electors-Data-Summary.xlsx",
+  "file": "raw/04/79_6_Electors_Data_Summary.xlsx",
+  "bytes": 8229
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 80,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/7-Individual-Performance-Of-Women-Candidate.xlsx",
+  "file": "raw/04/80_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 19358
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 81,
+  "title": "8-Constituency Data Summary Report",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/8-Constituency-Data-Summery-Report.xlsx",
+  "file": "raw/04/81_8_Constituency_Data_Summary_Report.xlsx",
+  "bytes": 384068
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 82,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/9-Candidate-Data-Summary.xlsx",
+  "file": "raw/04/82_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7518
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 83,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/10-Detailed-Results.xlsx",
+  "file": "raw/04/83_10_Detailed_Results.xlsx",
+  "bytes": 120469
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 84,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/11-AC-Wise-Number-Of-Electors.xlsx",
+  "file": "raw/04/84_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 20412
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 85,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/12-AC-Wise-Voters-Information.xlsx",
+  "file": "raw/04/85_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 24690
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 86,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/13-AC-Wise-Candidate-data-Summary.xlsx",
+  "file": "raw/04/86_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 48313
+ },
+ {
+  "category_id": 4,
+  "election": "Odisha Legislative Assembly Election-2024",
+  "id": 87,
+  "title": "14-Electors Data Summary Annexure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-OR/14-Electors-Data-Summary-Annxure-1.xlsx",
+  "file": "raw/04/87_14_Electors_Data_Summary_Annexure_1.xlsx",
+  "bytes": 7096
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 88,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/1-Other-Abbreviations-And-Description.xlsx",
+  "file": "raw/05/88_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7701
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 89,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/2-List-of-Successful-Candidates.xlsx",
+  "file": "raw/05/89_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 10779
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 90,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/3-List-Of-Political-Parties-Participated.xlsx",
+  "file": "raw/05/90_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 7215
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 91,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/4-Highlight.xlsx",
+  "file": "raw/05/91_4_Highlight.xlsx",
+  "bytes": 8724
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 92,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/5-Performance-of-Political-Parties.xlsx",
+  "file": "raw/05/92_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 7845
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 93,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/6-Electors-Data-Summary.xlsx",
+  "file": "raw/05/93_6_Electors_Data_Summary.xlsx",
+  "bytes": 8330
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 94,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/7-Individual-Performance-Of-Women-Candidate.xlsx",
+  "file": "raw/05/94_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 8249
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 95,
+  "title": "8-Constituency Data Summary Report",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/8-Constituency-Data-Summery-Report.xlsx",
+  "file": "raw/05/95_8_Constituency_Data_Summary_Report.xlsx",
+  "bytes": 87993
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 96,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/9-Candidate-Data-Summary.xlsx",
+  "file": "raw/05/96_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7651
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 97,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/10-Detailed-Results.xlsx",
+  "file": "raw/05/97_10_Detailed_Results.xlsx",
+  "bytes": 22731
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 98,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/11-AC-Wise-Number-Of-Electors.xlsx",
+  "file": "raw/05/98_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 9983
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 99,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/12-AC-Wise-Voters-Information.xlsx",
+  "file": "raw/05/99_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 11066
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 100,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/13-AC-Wise-Candidate-data-Summary.xlsx",
+  "file": "raw/05/100_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 18288
+ },
+ {
+  "category_id": 5,
+  "election": "Sikkim Legislative Assembly Election-2024",
+  "id": 101,
+  "title": "14-Electors Data Summary Annexure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-SK/14-Electors-Data-Summary-Annxure-1.xlsx",
+  "file": "raw/05/101_14_Electors_Data_Summary_Annexure_1.xlsx",
+  "bytes": 7211
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 102,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/1-Other-Abbreviations-And-Description.xlsx",
+  "file": "raw/06/102_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7663
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 103,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/2-List-of-Successful-Candidates.xlsx",
+  "file": "raw/06/103_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 16275
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 104,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/3-List-Of-Political-Parties-Participated.xlsx",
+  "file": "raw/06/104_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 9050
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 105,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/4-Highlight.xlsx",
+  "file": "raw/06/105_4_Highlight.xlsx",
+  "bytes": 8636
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 106,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/5-Performance-of-Political-Parties.xlsx",
+  "file": "raw/06/106_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 10352
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 107,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/6-Electors-Data-Summary.xlsx",
+  "file": "raw/06/107_6_Electors_Data_Summary.xlsx",
+  "bytes": 8147
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 108,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/7-Individual-Performance-Of-Women-Candidate.xlsx",
+  "file": "raw/06/108_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 14006
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 109,
+  "title": "8-Constituency Data Summary Report",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/8-Constituency-Data-Summery-Report.xlsx",
+  "file": "raw/06/109_8_Constituency_Data_Summary_Report.xlsx",
+  "bytes": 237699
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 110,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/9-Candidate-Data-Summary.xlsx",
+  "file": "raw/06/110_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7511
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 111,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/10-Detailed-Results.xlsx",
+  "file": "raw/06/111_10_Detailed_Results.xlsx",
+  "bytes": 93267
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 112,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/11-AC-Wise-Number-Of-Electors.xlsx",
+  "file": "raw/06/112_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 15513
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 113,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/12-AC-Wise-Voters-Information.xlsx",
+  "file": "raw/06/113_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 17988
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 114,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/13-AC-Wise-Candidate-data-Summary.xlsx",
+  "file": "raw/06/114_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 33945
+ },
+ {
+  "category_id": 6,
+  "election": "Haryana Legislative Assembly Election - 2024",
+  "id": 115,
+  "title": "14-Electors Data Summary Annexure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-HR/14-Electors-Data-Summary-Annxure-1.xlsx",
+  "file": "raw/06/115_14_Electors_Data_Summary_Annexure_1.xlsx",
+  "bytes": 7082
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 116,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/1-Other-Abbreviations-And-Description.xlsx",
+  "file": "raw/07/116_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7663
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 117,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/2-List-of-Successful-Candidates.xlsx",
+  "file": "raw/07/117_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 16705
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 118,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/3-List-Of-Political-Parties-Participated.xlsx",
+  "file": "raw/07/118_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 8568
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 119,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/4-Highlight.xlsx",
+  "file": "raw/07/119_4_Highlight.xlsx",
+  "bytes": 8636
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 120,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/5-Performance-of-Political-Parties.xlsx",
+  "file": "raw/07/120_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 9769
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 121,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/6-Electors-Data-Summary.xlsx",
+  "file": "raw/07/121_6_Electors_Data_Summary.xlsx",
+  "bytes": 8150
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 122,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/7-Individual-Performance-Of-Women-Candidate.xlsx",
+  "file": "raw/07/122_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 10363
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 123,
+  "title": "8-Constituency Data Summary Report",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/8-Constituency-Data-Summery-Report.xlsx",
+  "file": "raw/07/123_8_Constituency_Data_Summary_Report.xlsx",
+  "bytes": 236978
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 124,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/9-Candidate-Data-Summary.xlsx",
+  "file": "raw/07/124_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7488
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 125,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/10-Detailed-Results.xlsx",
+  "file": "raw/07/125_10_Detailed_Results.xlsx",
+  "bytes": 83051
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 126,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/11-AC-Wise-Number-Of-Electors.xlsx",
+  "file": "raw/07/126_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 15112
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 127,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/12-AC-Wise-Voters-Information.xlsx",
+  "file": "raw/07/127_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 17723
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 128,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/13-AC-Wise-Candidate-data-Summary.xlsx",
+  "file": "raw/07/128_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 32733
+ },
+ {
+  "category_id": 7,
+  "election": "Jammu and Kashmir Legislative Assembly Election - 2024",
+  "id": 129,
+  "title": "14-Electors Data Summary Annexure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-JK/14-Electors-Data-Summary-Annxure-1.xlsx",
+  "file": "raw/07/129_14_Electors_Data_Summary_Annexure_1.xlsx",
+  "bytes": 7092
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 130,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/1_-_Other_Abbreviations_And_Description_1744889310.xlsx",
+  "file": "raw/08/130_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7663
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 131,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/2-List_of_Successful_Candidates_1744889384.xlsx",
+  "file": "raw/08/131_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 37613
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 132,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/3-List_Of_Political_Parties_Participated_1744889410.xlsx",
+  "file": "raw/08/132_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 12197
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 133,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/4-Highlight_1744889461.xlsx",
+  "file": "raw/08/133_4_Highlight.xlsx",
+  "bytes": 8648
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 134,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/5-Performance_of_Political_Parties_1744889528.xlsx",
+  "file": "raw/08/134_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 15162
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 135,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/6-Electors_Data_Summary_1744889574.xlsx",
+  "file": "raw/08/135_6_Electors_Data_Summary.xlsx",
+  "bytes": 8227
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 136,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/7-Individual_Performance_Of_Women_Candidate_1744889625.xlsx",
+  "file": "raw/08/136_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 32636
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 137,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/8-Constituency_Data_Summery_Report_1744893159.xlsx",
+  "file": "raw/08/137_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 752152
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 138,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/9-Candidate_Data_Summary_1744893273.xlsx",
+  "file": "raw/08/138_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7560
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 139,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/10-Detailed_Results_1744893339.xlsx",
+  "file": "raw/08/139_10_Detailed_Results.xlsx",
+  "bytes": 355794
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 140,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/11_-_AC_Wise_Number_Of_Electors_1744893408.xlsx",
+  "file": "raw/08/140_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 33151
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 141,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/12_-_AC_Wise_Voters_Information_1744893469.xlsx",
+  "file": "raw/08/141_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 41137
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 142,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/13_-_AC_Wise_Candidate_data_Summary_1744893529.xlsx",
+  "file": "raw/08/142_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 92428
+ },
+ {
+  "category_id": 8,
+  "election": "Maharashtra Legislative Assembly Election  2024",
+  "id": 215,
+  "title": "14-Electors Data Summary - Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Maharashtra_Legislative_Assembly_Election__2024_2024/14-Electors_Data_Summary_-_Annxure_1_1744893568.xlsx",
+  "file": "raw/08/215_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7093
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 143,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/1_-_Other_Abbreviations_And_Description_1744890529.xlsx",
+  "file": "raw/09/143_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7663
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 144,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/2-List_of_Successful_Candidates_1744890558.xlsx",
+  "file": "raw/09/144_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 15697
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 145,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/3-List_Of_Political_Parties_Participated_1744890626.xlsx",
+  "file": "raw/09/145_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 9380
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 146,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/4-Highlight_1744890673.xlsx",
+  "file": "raw/09/146_4_Highlight.xlsx",
+  "bytes": 8637
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 147,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/5-Performance_of_Political_Parties_1744890715.xlsx",
+  "file": "raw/09/147_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 10980
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 148,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/6-Electors_Data_Summary_1744890742.xlsx",
+  "file": "raw/09/148_6_Electors_Data_Summary.xlsx",
+  "bytes": 8204
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 149,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/7-Individual_Performance_Of_Women_Candidate_1744890774.xlsx",
+  "file": "raw/09/149_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 15692
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 154,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/8-Constituency_Data_Summery_Report_1744892077.xlsx",
+  "file": "raw/09/154_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 214679
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 155,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/9-Candidate_Data_Summary_1744892146.xlsx",
+  "file": "raw/09/155_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7509
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 156,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/10-Detailed_Results_1744892172.xlsx",
+  "file": "raw/09/156_10_Detailed_Results.xlsx",
+  "bytes": 105961
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 158,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/11_-_AC_Wise_Number_Of_Electors_1744892283.xlsx",
+  "file": "raw/09/158_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 14603
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 159,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/12_-_AC_Wise_Voters_Information_1744892305.xlsx",
+  "file": "raw/09/159_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 17027
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 160,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/13_-_AC_Wise_Candidate_data_Summary_1744892332.xlsx",
+  "file": "raw/09/160_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 30757
+ },
+ {
+  "category_id": 9,
+  "election": "Jharkhand Legislative Assembly Election  2024",
+  "id": 162,
+  "title": "14-Electors Data Summary - Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Jharkhand_Legislative_Assembly_Election__2024_2024/14-Electors_Data_Summary_-_Annxure_1_1744892363.xlsx",
+  "file": "raw/09/162_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7094
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 378,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/1_-_Other_Abbreviations_And_Description_1744913103.xlsx",
+  "file": "raw/10/378_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7664
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 379,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/2-List_of_Successful_Candidates_1744913182.xlsx",
+  "file": "raw/10/379_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 14208
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 380,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/3-List_Of_Political_Parties_Participated_1744913224.xlsx",
+  "file": "raw/10/380_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 10411
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 381,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/4-Highlight_1744913263.xlsx",
+  "file": "raw/10/381_4_Highlight.xlsx",
+  "bytes": 8639
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 382,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/5-Performance_of_Political_Parties_1744913310.xlsx",
+  "file": "raw/10/382_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 12196
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 383,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/6-Electors_Data_Summary_1744913344.xlsx",
+  "file": "raw/10/383_6_Electors_Data_Summary.xlsx",
+  "bytes": 8130
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 384,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/7-Individual_Performance_Of_Women_Candidate_1744913379.xlsx",
+  "file": "raw/10/384_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 13561
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 385,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/8-Constituency_Data_Summery_Report_1744913412.xlsx",
+  "file": "raw/10/385_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 186342
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 386,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/9-Candidate_Data_Summary_1744913460.xlsx",
+  "file": "raw/10/386_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7495
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 387,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/10-Detailed_Results_1744913508.xlsx",
+  "file": "raw/10/387_10_Detailed_Results.xlsx",
+  "bytes": 67183
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 388,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/11_-_AC_Wise_Number_Of_Electors_1744913543.xlsx",
+  "file": "raw/10/388_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 13695
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 389,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/12_-_AC_Wise_Voters_Information_1744913586.xlsx",
+  "file": "raw/10/389_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 15742
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 390,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/13_-_AC_Wise_Candidate_data_Summary_1744913624.xlsx",
+  "file": "raw/10/390_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 28151
+ },
+ {
+  "category_id": 10,
+  "election": "NCT of Delhi Legislative Assembly Election 2025",
+  "id": 391,
+  "title": "14-Electors Data Summary-Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/NCT_of_Delhi_Legislative_Assembly_Election_2025_2025/14-Electors_Data_Summary-Annxure_1_1744913653.xlsx",
+  "file": "raw/10/391_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7079
+ },
+ {
+  "category_id": 12,
+  "election": "Bye Elections to  273 Milkipur  Uttar Pradesh and 98  Erode  Tamil Nadu",
+  "id": 717,
+  "title": "98 - Erode (East) Tamil Nadu",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_to__273_Milkipur__Uttar_Pradesh_and_98__Erode__Tamil_Nadu_2025/98_-_Erode_(East)_Tamil_Nadu_1750147676.xlsx",
+  "file": "raw/12/717_98_Erode_East_Tamil_Nadu.xlsx",
+  "bytes": 12633
+ },
+ {
+  "category_id": 12,
+  "election": "Bye Elections to  273 Milkipur  Uttar Pradesh and 98  Erode  Tamil Nadu",
+  "id": 716,
+  "title": "273- Milkipur (SC) Uttar Pradesh",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_to__273_Milkipur__Uttar_Pradesh_and_98__Erode__Tamil_Nadu_2025/273-_Milkipur_(SC)_Uttar_Pradesh_1750147638.xlsx",
+  "file": "raw/12/716_273_Milkipur_SC_Uttar_Pradesh.xlsx",
+  "bytes": 10222
+ },
+ {
+  "category_id": 13,
+  "election": "Bye Election  May to  June 2025",
+  "id": 718,
+  "title": "24 - Kadi (SC) Gujarat",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_to__273_Milkipur__Uttar_Pradesh_and_98__Erode__Tamil_Nadu_2025/Gujarat_-_Mahesana_24_KADI_-_SC_1750830818.xlsx",
+  "file": "raw/13/718_24_Kadi_SC_Gujarat.xlsx",
+  "bytes": 13044
+ },
+ {
+  "category_id": 13,
+  "election": "Bye Election  May to  June 2025",
+  "id": 719,
+  "title": "87 - Visavadar Gujarat",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_to__273_Milkipur__Uttar_Pradesh_and_98__Erode__Tamil_Nadu_2025/Gujarat_-__Junagadh__87_-_VISAVADAR_1750830931.xlsx",
+  "file": "raw/13/719_87_Visavadar_Gujarat.xlsx",
+  "bytes": 13555
+ },
+ {
+  "category_id": 13,
+  "election": "Bye Election  May to  June 2025",
+  "id": 720,
+  "title": "35 - Nilambur Kerala",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_to__273_Milkipur__Uttar_Pradesh_and_98__Erode__Tamil_Nadu_2025/Kerala_-__MALAPPURAM__35_-_NILAMBUR_1750831021.xlsx",
+  "file": "raw/13/720_35_Nilambur_Kerala.xlsx",
+  "bytes": 13068
+ },
+ {
+  "category_id": 13,
+  "election": "Bye Election  May to  June 2025",
+  "id": 721,
+  "title": "64 - Ludhiana West Punjab",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_to__273_Milkipur__Uttar_Pradesh_and_98__Erode__Tamil_Nadu_2025/Punjab_-_Ludhiana_-__64_-_LUDHIANA_WEST_1750831123.xlsx",
+  "file": "raw/13/721_64_Ludhiana_West_Punjab.xlsx",
+  "bytes": 13406
+ },
+ {
+  "category_id": 13,
+  "election": "Bye Election  May to  June 2025",
+  "id": 722,
+  "title": "80 - Kaliganj West Bengal",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_to__273_Milkipur__Uttar_Pradesh_and_98__Erode__Tamil_Nadu_2025/West_Bengal_-_NADIA_-_80_KALIGANJ_1750831173.xlsx",
+  "file": "raw/13/722_80_Kaliganj_West_Bengal.xlsx",
+  "bytes": 12498
+ },
+ {
+  "category_id": 14,
+  "election": "Bye Election to 8  Assembly  Constituencies October to November  2025",
+  "id": 723,
+  "title": "Odisha-71-Nuapada",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8__Assembly__Constituencies_October_to_November__2025_2025/Odisha-71-Nuapada_1763377428.xlsx",
+  "file": "raw/14/723_Odisha_71_Nuapada.xlsx",
+  "bytes": 10516
+ },
+ {
+  "category_id": 14,
+  "election": "Bye Election to 8  Assembly  Constituencies October to November  2025",
+  "id": 724,
+  "title": "Mizoram-2-Dampa",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8__Assembly__Constituencies_October_to_November__2025_2025/Mizoram-2-Dampa_1763377534.xlsx",
+  "file": "raw/14/724_Mizoram_2_Dampa.xlsx",
+  "bytes": 9870
+ },
+ {
+  "category_id": 14,
+  "election": "Bye Election to 8  Assembly  Constituencies October to November  2025",
+  "id": 725,
+  "title": "Punjab-21-Tarn taran",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8__Assembly__Constituencies_October_to_November__2025_2025/Punjab-21-Tarn_taran_1763377517.xlsx",
+  "file": "raw/14/725_Punjab_21_Tarn_taran.xlsx",
+  "bytes": 10603
+ },
+ {
+  "category_id": 14,
+  "election": "Bye Election to 8  Assembly  Constituencies October to November  2025",
+  "id": 726,
+  "title": "Telangana-61-Jubilee hills",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8__Assembly__Constituencies_October_to_November__2025_2025/Telangana-61-Jubilee_hills_1763377453.xlsx",
+  "file": "raw/14/726_Telangana_61_Jubilee_hills.xlsx",
+  "bytes": 13738
+ },
+ {
+  "category_id": 14,
+  "election": "Bye Election to 8  Assembly  Constituencies October to November  2025",
+  "id": 727,
+  "title": "Jharkhand-45-Ghatsila",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8__Assembly__Constituencies_October_to_November__2025_2025/Jharkhand-45-Ghatsila_1763377556.xlsx",
+  "file": "raw/14/727_Jharkhand_45_Ghatsila.xlsx",
+  "bytes": 10502
+ },
+ {
+  "category_id": 14,
+  "election": "Bye Election to 8  Assembly  Constituencies October to November  2025",
+  "id": 728,
+  "title": "Rajasthan-193-Anta",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8__Assembly__Constituencies_October_to_November__2025_2025/Rajasthan-193-Anta_1763377490.xlsx",
+  "file": "raw/14/728_Rajasthan_193_Anta.xlsx",
+  "bytes": 10615
+ },
+ {
+  "category_id": 14,
+  "election": "Bye Election to 8  Assembly  Constituencies October to November  2025",
+  "id": 729,
+  "title": "Jammu and Kashmir-27-Budgam",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8__Assembly__Constituencies_October_to_November__2025_2025/Jammu_and_Kashmir-27-Budgam_1763377612.xlsx",
+  "file": "raw/14/729_Jammu_and_Kashmir_27_Budgam.xlsx",
+  "bytes": 11025
+ },
+ {
+  "category_id": 14,
+  "election": "Bye Election to 8  Assembly  Constituencies October to November  2025",
+  "id": 730,
+  "title": "Jammu and Kashmir-77-Nagrota",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8__Assembly__Constituencies_October_to_November__2025_2025/Jammu_and_Kashmir-77-Nagrota_1763377580.xlsx",
+  "file": "raw/14/730_Jammu_and_Kashmir_77_Nagrota.xlsx",
+  "bytes": 10302
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 974,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/1_-_Other_Abbreviations_And_Description_1763549311.xlsx",
+  "file": "raw/16/974_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7638
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 975,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/2-List_of_Successful_Candidates_1763549337.xlsx",
+  "file": "raw/16/975_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 31131
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 976,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/3-List_Of_Political_Parties_Participated_1763549416.xlsx",
+  "file": "raw/16/976_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 12150
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 977,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/4-Highlight_1763549443.xlsx",
+  "file": "raw/16/977_4_Highlight.xlsx",
+  "bytes": 8623
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 978,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/5-Performance_of_Political_Parties_1763549481.xlsx",
+  "file": "raw/16/978_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 15245
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 979,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/6-Electors_Data_Summary_1763549505.xlsx",
+  "file": "raw/16/979_6_Electors_Data_Summary.xlsx",
+  "bytes": 8161
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 980,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/7-Individual_Performance_Of_Women_Candidate_1763549529.xlsx",
+  "file": "raw/16/980_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 24611
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 981,
+  "title": "8-Constituency Data Summary Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/8-Constituency_Data_Summery_Report_1763549558.xlsx",
+  "file": "raw/16/981_8_Constituency_Data_Summary_Report.xlsx",
+  "bytes": 630404
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 982,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/9-Candidate_Data_Summary_1763549605.xlsx",
+  "file": "raw/16/982_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7513
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 983,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/10-Detailed_Results_1763549630.xlsx",
+  "file": "raw/16/983_10_Detailed_Results.xlsx",
+  "bytes": 227969
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 984,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/11_-_AC_Wise_Number_Of_Electors_1763549649.xlsx",
+  "file": "raw/16/984_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 28931
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 985,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/12_-_AC_Wise_Voters_Information_1763549686.xlsx",
+  "file": "raw/16/985_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 35476
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 986,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/13_-_AC_Wise_Candidate_data_Summary_1763549707.xlsx",
+  "file": "raw/16/986_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 75332
+ },
+ {
+  "category_id": 16,
+  "election": "General Election to the Legislative Assembly of Bihar October to November 2025 Statistical Report",
+  "id": 987,
+  "title": "14-Electors Data Summary-Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Bihar_October_to_November_2025_Statistical_Report_2025/14-Electors_Data_Summary-Annxure_1_1763549728.xlsx",
+  "file": "raw/16/987_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7077
+ },
+ {
+  "category_id": 17,
+  "election": "Bye Elections of 7 Acs of 5 States",
+  "id": 988,
+  "title": "Gujarat-111-Umreth",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8_Assembly_Constituencies_March_to_May_2026_2026/Gujarat-111-Umreth_1778142813.xlsx",
+  "file": "raw/17/988_Gujarat_111_Umreth.xlsx",
+  "bytes": 10018
+ },
+ {
+  "category_id": 17,
+  "election": "Bye Elections of 7 Acs of 5 States",
+  "id": 989,
+  "title": "Karnataka-107-Davanagere south",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8_Assembly_Constituencies_March_to_May_2026_2026/Karnataka-107-Davanagere_south_1778142813.xlsx",
+  "file": "raw/17/989_Karnataka_107_Davanagere_south.xlsx",
+  "bytes": 11366
+ },
+ {
+  "category_id": 17,
+  "election": "Bye Elections of 7 Acs of 5 States",
+  "id": 990,
+  "title": "Karnataka-24-Bagalkot",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8_Assembly_Constituencies_March_to_May_2026_2026/Karnataka-24-Bagalkot_1778142813.xlsx",
+  "file": "raw/17/990_Karnataka_24_Bagalkot.xlsx",
+  "bytes": 10252
+ },
+ {
+  "category_id": 17,
+  "election": "Bye Elections of 7 Acs of 5 States",
+  "id": 991,
+  "title": "Maharashtra-201-Baramati",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8_Assembly_Constituencies_March_to_May_2026_2026/Maharashtra-201-Baramati_1778142813.xlsx",
+  "file": "raw/17/991_Maharashtra_201_Baramati.xlsx",
+  "bytes": 11190
+ },
+ {
+  "category_id": 17,
+  "election": "Bye Elections of 7 Acs of 5 States",
+  "id": 992,
+  "title": "Maharashtra-223-Rahuri",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8_Assembly_Constituencies_March_to_May_2026_2026/Maharashtra-223-Rahuri_1778142813.xlsx",
+  "file": "raw/17/992_Maharashtra_223_Rahuri.xlsx",
+  "bytes": 10128
+ },
+ {
+  "category_id": 17,
+  "election": "Bye Elections of 7 Acs of 5 States",
+  "id": 993,
+  "title": "Nagaland-28-Koridang",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8_Assembly_Constituencies_March_to_May_2026_2026/Nagaland-28-Koridang_1778142813.xlsx",
+  "file": "raw/17/993_Nagaland_28_Koridang.xlsx",
+  "bytes": 9921
+ },
+ {
+  "category_id": 17,
+  "election": "Bye Elections of 7 Acs of 5 States",
+  "id": 994,
+  "title": "Tripura-56-Dharmanagar",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Election_to_8_Assembly_Constituencies_March_to_May_2026_2026/Tripura-56-Dharmanagar_1778142813.xlsx",
+  "file": "raw/17/994_Tripura_56_Dharmanagar.xlsx",
+  "bytes": 9992
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1819,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/1_-_Other_Abbreviations_And_Description_1778163955.xlsx",
+  "file": "raw/23/1819_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7638
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1820,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/2-List_of_Successful_Candidates_1778163955.xlsx",
+  "file": "raw/23/1820_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 20154
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1821,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/3-List_Of_Political_Parties_Participated_1778163955.xlsx",
+  "file": "raw/23/1821_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 7990
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1822,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/4-Highlight_1778163955.xlsx",
+  "file": "raw/23/1822_4_Highlight.xlsx",
+  "bytes": 8613
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1823,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/5-Performance_of_Political_Parties_1778163955.xlsx",
+  "file": "raw/23/1823_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 9018
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1824,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/6-Electors_Data_Summary_1778163955.xlsx",
+  "file": "raw/23/1824_6_Electors_Data_Summary.xlsx",
+  "bytes": 8169
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1825,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/7-Individual_Performance_Of_Women_Candidate_1778163955.xlsx",
+  "file": "raw/23/1825_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 11714
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1826,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/8-Constituency_Data_Summery_Report_1778163955.xlsx",
+  "file": "raw/23/1826_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 329479
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1827,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/9-Candidate_Data_Summary_1778163955.xlsx",
+  "file": "raw/23/1827_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7476
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1828,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/10-Detailed_Results_1778163955.xlsx",
+  "file": "raw/23/1828_10_Detailed_Results.xlsx",
+  "bytes": 77940
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1829,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/11_-_AC_Wise_Number_Of_Electors_1778163955.xlsx",
+  "file": "raw/23/1829_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 19720
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1830,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/12_-_AC_Wise_Voters_Information_1778163955.xlsx",
+  "file": "raw/23/1830_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 21994
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1831,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/13_-_AC_Wise_Candidate_data_Summary_1778163955.xlsx",
+  "file": "raw/23/1831_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 41414
+ },
+ {
+  "category_id": 23,
+  "election": "General Election to the Legislative Assembly of Assam 2026",
+  "id": 1832,
+  "title": "14-Electors Data Summary-Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Assam_2026_2026/14-Electors_Data_Summary-Annxure_1_1778163955.xlsx",
+  "file": "raw/23/1832_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7077
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1833,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/1_-_Other_Abbreviations_And_Description_1778164525.xlsx",
+  "file": "raw/24/1833_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7638
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1834,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/2-List_of_Successful_Candidates_1778164525.xlsx",
+  "file": "raw/24/1834_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 21838
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1835,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/3-List_Of_Political_Parties_Participated_1778164525.xlsx",
+  "file": "raw/24/1835_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 8354
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1836,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/4-Highlight_1778164525.xlsx",
+  "file": "raw/24/1836_4_Highlight.xlsx",
+  "bytes": 8611
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1837,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/5-Performance_of_Political_Parties_1778164525.xlsx",
+  "file": "raw/24/1837_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 9575
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1838,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/6-Electors_Data_Summary_1778164525.xlsx",
+  "file": "raw/24/1838_6_Electors_Data_Summary.xlsx",
+  "bytes": 8217
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1839,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/7-Individual_Performance_Of_Women_Candidate_1778164525.xlsx",
+  "file": "raw/24/1839_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 13996
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1840,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/8-Constituency_Data_Summery_Report_1778164525.xlsx",
+  "file": "raw/24/1840_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 368199
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1841,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/9-Candidate_Data_Summary_1778164525.xlsx",
+  "file": "raw/24/1841_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7478
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1842,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/10-Detailed_Results_1778164525.xlsx",
+  "file": "raw/24/1842_10_Detailed_Results.xlsx",
+  "bytes": 93046
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1843,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/11_-_AC_Wise_Number_Of_Electors_1778164525.xlsx",
+  "file": "raw/24/1843_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 21907
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1844,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/12_-_AC_Wise_Voters_Information_1778164525.xlsx",
+  "file": "raw/24/1844_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 23941
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1845,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/13_-_AC_Wise_Candidate_data_Summary_1778164525.xlsx",
+  "file": "raw/24/1845_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 46225
+ },
+ {
+  "category_id": 24,
+  "election": "General Election to the Legislative Assembly of Kerala 2026",
+  "id": 1846,
+  "title": "14-Electors Data Summary-Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/14-Electors_Data_Summary-Annxure_1_1778164525.xlsx",
+  "file": "raw/24/1846_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7073
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1847,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/1_-_Other_Abbreviations_And_Description_1778164807.xlsx",
+  "file": "raw/25/1847_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7638
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1848,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/2-List_of_Successful_Candidates_1778164807.xlsx",
+  "file": "raw/25/1848_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 10925
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1849,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/3-List_Of_Political_Parties_Participated_1778164807.xlsx",
+  "file": "raw/25/1849_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 7870
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1850,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/4-Highlight_1778164807.xlsx",
+  "file": "raw/25/1850_4_Highlight.xlsx",
+  "bytes": 8603
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1851,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/5-Performance_of_Political_Parties_1778164807.xlsx",
+  "file": "raw/25/1851_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 8709
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1852,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/6-Electors_Data_Summary_1778164807.xlsx",
+  "file": "raw/25/1852_6_Electors_Data_Summary.xlsx",
+  "bytes": 8071
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1853,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/7-Individual_Performance_Of_Women_Candidate_1778164807.xlsx",
+  "file": "raw/25/1853_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 9945
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1854,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/8-Constituency_Data_Summery_Report_1778164807.xlsx",
+  "file": "raw/25/1854_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 83145
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1855,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/9-Candidate_Data_Summary_1778164807.xlsx",
+  "file": "raw/25/1855_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7459
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1856,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/10-Detailed_Results_1778164807.xlsx",
+  "file": "raw/25/1856_10_Detailed_Results.xlsx",
+  "bytes": 33259
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1857,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/11_-_AC_Wise_Number_Of_Electors_1778164807.xlsx",
+  "file": "raw/25/1857_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 10086
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1858,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/12_-_AC_Wise_Voters_Information_1778164807.xlsx",
+  "file": "raw/25/1858_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 10815
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1859,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/13_-_AC_Wise_Candidate_data_Summary_1778164807.xlsx",
+  "file": "raw/25/1859_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 16488
+ },
+ {
+  "category_id": 25,
+  "election": "General Election to the Legislative Assembly of Puducherry 2026",
+  "id": 1860,
+  "title": "14-Electors Data Summary-Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Puducherry_2026_2026/14-Electors_Data_Summary-Annxure_1_1778164807.xlsx",
+  "file": "raw/25/1860_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7054
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1861,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/1_-_Other_Abbreviations_And_Description_1778165153.xlsx",
+  "file": "raw/26/1861_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7638
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1862,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/2-List_of_Successful_Candidates_1778165153.xlsx",
+  "file": "raw/26/1862_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 30636
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1863,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/3-List_Of_Political_Parties_Participated_1778165153.xlsx",
+  "file": "raw/26/1863_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 10497
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1864,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/4-Highlight_1778165153.xlsx",
+  "file": "raw/26/1864_4_Highlight.xlsx",
+  "bytes": 8624
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1865,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/5-Performance_of_Political_Parties_1778165153.xlsx",
+  "file": "raw/26/1865_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 12370
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1866,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/6-Electors_Data_Summary_1778165153.xlsx",
+  "file": "raw/26/1866_6_Electors_Data_Summary.xlsx",
+  "bytes": 8195
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1867,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/7-Individual_Performance_Of_Women_Candidate_1778165153.xlsx",
+  "file": "raw/26/1867_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 35322
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1868,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/8-Constituency_Data_Summery_Report_1778165153.xlsx",
+  "file": "raw/26/1868_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 610285
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1869,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/9-Candidate_Data_Summary_1778165153.xlsx",
+  "file": "raw/26/1869_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7537
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1870,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/10-Detailed_Results_1778165153.xlsx",
+  "file": "raw/26/1870_10_Detailed_Results.xlsx",
+  "bytes": 320599
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1871,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/11_-_AC_Wise_Number_Of_Electors_1778165153.xlsx",
+  "file": "raw/26/1871_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 30743
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1872,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/12_-_AC_Wise_Voters_Information_1778165153.xlsx",
+  "file": "raw/26/1872_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 34772
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1873,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/13_-_AC_Wise_Candidate_data_Summary_1778165154.xlsx",
+  "file": "raw/26/1873_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 77153
+ },
+ {
+  "category_id": 26,
+  "election": "General Election to the Legislative Assembly of Tamil Nadu 2026",
+  "id": 1874,
+  "title": "14-Electors Data Summary-Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/14-Electors_Data_Summary-Annxure_1_1778165154.xlsx",
+  "file": "raw/26/1874_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7073
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1875,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/1_-_Other_Abbreviations_And_Description_1778165388.xlsx",
+  "file": "raw/27/1875_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7638
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1876,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/2-List_of_Successful_Candidates_1778165388.xlsx",
+  "file": "raw/27/1876_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 35938
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1877,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/3-List_Of_Political_Parties_Participated_1778165388.xlsx",
+  "file": "raw/27/1877_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 9072
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1878,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/4-Highlight_1778165388.xlsx",
+  "file": "raw/27/1878_4_Highlight.xlsx",
+  "bytes": 8693
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1879,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/5-Performance_of_Political_Parties_1778165388.xlsx",
+  "file": "raw/27/1879_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 10520
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1880,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/6-Electors_Data_Summary_1778165388.xlsx",
+  "file": "raw/27/1880_6_Electors_Data_Summary.xlsx",
+  "bytes": 8284
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1881,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/7-Individual_Performance_Of_Women_Candidate_1778165388.xlsx",
+  "file": "raw/27/1881_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 32677
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1882,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/8-Constituency_Data_Summery_Report_1778165388.xlsx",
+  "file": "raw/27/1882_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 759725
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1883,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/9-Candidate_Data_Summary_1778165388.xlsx",
+  "file": "raw/27/1883_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7581
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1884,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/10-Detailed_Results_1778165388.xlsx",
+  "file": "raw/27/1884_10_Detailed_Results.xlsx",
+  "bytes": 256102
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1885,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/11_-_AC_Wise_Number_Of_Electors_1778165388.xlsx",
+  "file": "raw/27/1885_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 35984
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1886,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/12_-_AC_Wise_Voters_Information_1778165388.xlsx",
+  "file": "raw/27/1886_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 41065
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1887,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/13_-_AC_Wise_Candidate_data_Summary_1778165388.xlsx",
+  "file": "raw/27/1887_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 87240
+ },
+ {
+  "category_id": 27,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026",
+  "id": 1888,
+  "title": "14-Electors Data Summary-Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_2026/14-Electors_Data_Summary-Annxure_1_1778165388.xlsx",
+  "file": "raw/27/1888_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7153
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1889,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/1_-_Other_Abbreviations_And_Description_1779878755.xlsx",
+  "file": "raw/28/1889_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7638
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1890,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/2-List_of_Successful_Candidates_1779878793.xlsx",
+  "file": "raw/28/1890_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 36056
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1891,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/3-List_Of_Political_Parties_Participated_1779878853.xlsx",
+  "file": "raw/28/1891_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 9072
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1892,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/4-Highlight_1779878931.xlsx",
+  "file": "raw/28/1892_4_Highlight.xlsx",
+  "bytes": 8695
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1893,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/5-Performance_of_Political_Parties_1779878964.xlsx",
+  "file": "raw/28/1893_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 10516
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1894,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/6-Electors_Data_Summary_1779878995.xlsx",
+  "file": "raw/28/1894_6_Electors_Data_Summary.xlsx",
+  "bytes": 8275
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1895,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/7-Individual_Performance_Of_Women_Candidate_1779879032.xlsx",
+  "file": "raw/28/1895_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 32680
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1896,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/8-Constituency_Data_Summery_Report_1779879065.xlsx",
+  "file": "raw/28/1896_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 762359
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1897,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/9-Candidate_Data_Summary_1779879091.xlsx",
+  "file": "raw/28/1897_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7584
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1898,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/10-Detailed_Results_1779879116.xlsx",
+  "file": "raw/28/1898_10_Detailed_Results.xlsx",
+  "bytes": 256689
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1899,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/11_-_AC_Wise_Number_Of_Electors_1779879147.xlsx",
+  "file": "raw/28/1899_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 36074
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1900,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/12_-_AC_Wise_Voters_Information_1779879171.xlsx",
+  "file": "raw/28/1900_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 41181
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1901,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/13_-_AC_Wise_Candidate_data_Summary_1779879196.xlsx",
+  "file": "raw/28/1901_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 87500
+ },
+ {
+  "category_id": 28,
+  "election": "General Election to the Legislative Assembly of West Bengal 2026 Including AC 144",
+  "id": 1902,
+  "title": "14-Electors Data Summary-Annxure 1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_West_Bengal_2026_Including_AC_144_2026/14-Electors_Data_Summary-Annxure_1_1779879219.xlsx",
+  "file": "raw/28/1902_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7154
+ },
+ {
+  "category_id": 37,
+  "election": "Bye Elections  July to August 2026",
+  "id": 2069,
+  "title": "Bihar-182-Bankipur",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__July_to_August_2026_2026/Bihar-182-Bankipur_1785923194.xlsx",
+  "file": "raw/37/2069_Bihar_182_Bankipur.xlsx",
+  "bytes": 11335
+ },
+ {
+  "category_id": 37,
+  "election": "Bye Elections  July to August 2026",
+  "id": 2070,
+  "title": "Gujarat-145-Manjalpur",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__July_to_August_2026_2026/Gujarat-145-Manjalpur_1785923240.xlsx",
+  "file": "raw/37/2070_Gujarat_145_Manjalpur.xlsx",
+  "bytes": 9698
+ },
+ {
+  "category_id": 37,
+  "election": "Bye Elections  July to August 2026",
+  "id": 2071,
+  "title": "Madhya Pradesh-22-Datia",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__July_to_August_2026_2026/Madhya_Pradesh-22-Datia_1785923258.xlsx",
+  "file": "raw/37/2071_Madhya_Pradesh_22_Datia.xlsx",
+  "bytes": 11109
+ },
+ {
+  "category_id": 38,
+  "election": "Bye Elections  September to October 2026",
+  "id": 2072,
+  "title": "Tamil Nadu, 35-Madurantakam, AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__September_to_October_2026_2026/35-Tamil_Nadu-Madurantakam_1791797844.xlsx",
+  "file": "raw/38/2072_Tamil_Nadu_35_Madurantakam_AC.xlsx",
+  "bytes": 11461
+ },
+ {
+  "category_id": 38,
+  "election": "Bye Elections  September to October 2026",
+  "id": 2073,
+  "title": "Tamil Nadu, 101-Dharapuram, AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__September_to_October_2026_2026/101-Tamil_Nadu-Dharapuram_1791797899.xlsx",
+  "file": "raw/38/2073_Tamil_Nadu_101_Dharapuram_AC.xlsx",
+  "bytes": 11084
+ },
+ {
+  "category_id": 38,
+  "election": "Bye Elections  September to October 2026",
+  "id": 2074,
+  "title": "Puducherry, 9-Thattanchavady, AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__September_to_October_2026_2026/9-Puducherry-Thattanchavady_1791797958.xlsx",
+  "file": "raw/38/2074_Puducherry_9_Thattanchavady_AC.xlsx",
+  "bytes": 10341
+ },
+ {
+  "category_id": 38,
+  "election": "Bye Elections  September to October 2026",
+  "id": 2075,
+  "title": "West Bengal, 70-Rejinagar, AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__September_to_October_2026_2026/70-West_Bengal-Rejinagar_1791797999.xlsx",
+  "file": "raw/38/2075_West_Bengal_70_Rejinagar_AC.xlsx",
+  "bytes": 10674
+ },
+ {
+  "category_id": 38,
+  "election": "Bye Elections  September to October 2026",
+  "id": 2076,
+  "title": "West Bengal, 210-Nandigram, AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__September_to_October_2026_2026/210-West_Bengal-Nandigram_1791798047.xlsx",
+  "file": "raw/38/2076_West_Bengal_210_Nandigram_AC.xlsx",
+  "bytes": 10265
+ },
+ {
+  "category_id": 38,
+  "election": "Bye Elections  September to October 2026",
+  "id": 2077,
+  "title": "Assam, 9-Nagaon, PC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__September_to_October_2026_2026/9-Assam-Nagaon_1791798166.xlsx",
+  "file": "raw/38/2077_Assam_9_Nagaon_PC.xlsx",
+  "bytes": 12647
+ }
+]
