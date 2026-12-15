@@ -34,7 +34,7 @@ t = sub(t, '<html lang="en">', '<html lang="en" data-theme="dark">')
 t = re.sub(r'<link rel="preconnect"[^>]*>\s*<link href="https://fonts.googleapis.com[^>]*>\s*', '', t)
 # the site's colours and type; fixed heights, because the frame grows to fit the page (a height in vh would chase itself)
 t = sub(t, '</style>', '''/* restyled for the elections site: its navy ground, gold accent and type */
-:root{--bg:#161616;--panel:#1f1f1f;--ink:#ececea;--mut:#adadaa;--line:#333333;--rel:#8c8c8a;--band:#b9563d;--gold:#e0b25a;--link:#b4c7cc}
+:root{--bg:#161616;--panel:#1f1f1f;--ink:#ececea;--mut:#adadaa;--line:#333333;--rel:#8c8c8a;--band:#b9563d;--gold:#e0b25a;--link:#b4c7cc;--fa:rgba(210,184,142,.62);--mo:rgba(210,184,142,.62);--sp:rgba(210,184,142,.62)}
 body{background:transparent;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 #net text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .zoom button{font-family:inherit}
@@ -48,6 +48,13 @@ main{background:var(--bg);border:1px solid var(--line);border-radius:12px;overfl
 footer.band{border-top:0;padding:16px 0 0}
 @media(max-width:900px){.fig{height:520px}}
 </style>''')
+# colour is for parties only, the same validated set as the home page's seat chart; every family link is one soft buff,
+# told apart by line style (father solid, mother dashed, spouse dotted), as the legend already shows
+t = sub(t, "const COL={BJP:'#f07d00',INC:'#1565c0',SP:'#d32f2f',AITC:'#2e9e5b',DMK:'#6d2a8c',TDP:'#e0b000',SHS:'#8d5524','JD(U)':'#00838f','NCP-SP':'#c2185b',IND:'#4a4a4a'};",
+        "const COL={BJP:'#d06a2a',INC:'#3987e5',SP:'#c2477d',AITC:'#a8892a',DMK:'#8b6fe0',TDP:'#2f9a5c','JD(U)':'#4a95c8'};")
+t = sub(t, "const OTHER='#93a39c';", "const OTHER='#77777a';")
+t = sub(t, 'height="10" rx="1.5" fill="#1565c0"', 'height="10" rx="1.5" fill="#3987e5"')   # legend swatch, Congress blue as elsewhere
+t = sub(t, "const tcol=t=>mix('#cfe9dc','#08372a',(t-1)/7);", "const tcol=t=>mix('#4f4b45','#f2dcb0',(t-1)/7);   // more terms, brighter")
 # load the data instead of having it written in, and tell the site how tall the page is
 t = sub(t, '<script>\n{\nconst D=/*DATA*/null;', '''<script>
 fetch('families.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((D) => {''')
