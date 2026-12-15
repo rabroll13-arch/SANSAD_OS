@@ -383,6 +383,32 @@ def bill_on(date, lines, i):
     return best[1]
 
 
+# ---- the bill a division is on, from the question put to the House
+CABRX = re.compile(r'Con\w{4,9}\s*\(\s*[A-Za-z0-9,\- ]+?Amendment\s*\)\s*Bill,?\s*\d{4}', re.I)
+NOT_BILL = re.compile(r'at the end of the Motion|chosen as the Deputy Chairman|disapproves the decision|Motion and the Address|Address be presented', re.I)
+
+
+def last_question(near):
+    """The question last put: the text after the last 'The question is'."""
+    near = re.sub(r'\s+', ' ', near)
+    return re.split(r'question is\s*[:\-]*', near, flags=re.I)[-1] if re.search(r'question is', near, re.I) else ''
+
+
+def cab_named(lines, i, upto=20000):
+    """The nearest 'Constitution (... Amendment) Bill, 2010' named above line i."""
+    for j in range(i - 1, max(0, i - upto), -1):
+        m = CABRX.search(re.sub(r'\s+', ' ', lines[j - 1].strip() + ' ' + lines[j].strip()))
+        if m:
+            return re.sub(r'\s+', ' ', m[0])
+    return None
+
+
+def cabs_on(date):
+    d = pd.Timestamp(date)
+    c = B[B.rs.isin([str((d + pd.Timedelta(days=x)).date()) for x in (0, 1)])].drop_duplicates('billName')
+    return c[c.billCategory.astype(str).str.strip() == 'Constitutional Amendment Bill']
+
+
 div, votes = [], []
 files = sorted(SRC.glob('RS_*.pdf'))
 for f in files:
@@ -391,7 +417,7 @@ for f in files:
         subprocess.run(['pdftotext', '-layout', '-q', str(f), str(t)])
     lines = t.read_text(encoding='utf8', errors='replace').splitlines()
     date = f.stem[3:]
-    n = 0
+    n, last_cab, last_i = 0, None, 0
     for i, ln in enumerate(lines):
         if not re.search(r'House (?:then )?divided', ln, re.I):
             continue
@@ -402,11 +428,45 @@ for f in files:
         n += 1
         did = f'RS-{date}-{n}'
         bill, q, near = context(lines, i)
+        wide = ' '.join(l.strip() for l in lines[max(0, i - 45):i])
+        qt = last_question(wide)
         r = bill_on(date, lines, i)
-        if r is not None:
+        bmatch = None
+        pm = re.search(r"Bill further to amend the (.+?),?\s+(?:as passed|be taken)", qt)
+        if pm and re.search(r"Private\s*\[?[A-Z ]*\]?\s*Members'?\s*Bills", wide):   # a Private Member's Bill: not in the Government's bill list
+            r, bill, btype, bmatch = None, f"Private Member's Bill to amend the {pm[1].strip(' ,')}", 'ordinary', 'private member'
+        if r is not None and not (pm and bmatch == 'private member'):
             bill, btype, bmatch = re.sub(r'\s+', ' ', r.billName.strip(' .')), CAT.get(str(r.billCategory).strip()), f"no. {r.billNumber} of {r.billYear}, {str(r.billCategory).strip()}"
-        else:
+        elif bmatch != 'private member':
             btype, bmatch = bill_type(bill)
+        # a Constitution (Amendment) Bill: the question says so, or the run of votes on one goes on (clauses, title, passing)
+        same_run = last_cab is not None and not re.search(r'taken into consideration|leave be granted', ' '.join(lines[last_i:max(last_i, i - 45)]), re.I)
+        cab_q = re.search(r'amend the Con\w{4,9} of India', qt, re.I) or (re.search(r'Constitution \(Amendment\) Bill|majority of the total membership', wide, re.I)) or re.search(r'Divis\w* is mandatory|made by Lok\s+Sabha in the Con\w{4,9}\s*\(', ' '.join(lines[max(0, i - 150):i]), re.I)
+        if re.search(r'leave be granted to introduce', qt, re.I):
+            bill, btype, bmatch, q = None, None, None, 'introduction'
+        elif NOT_BILL.search(qt) or NOT_BILL.search(wide[-1500:]) and not re.search(r'stands? part of the Bill|be passed', qt, re.I):
+            bill, btype, bmatch, q = None, None, None, 'motion'
+        elif cab_q or (same_run and btype != 'constitution' and not re.search(r'Bill (?:further )?to (?!amend the Constitution of India)', qt)):
+            c = cabs_on(date)
+            if btype == 'constitution':
+                pass
+            elif cab_q and len(c) == 1:
+                rr = c.iloc[0]
+                bill, btype, bmatch = re.sub(r'\s+', ' ', rr.billName.strip(' .')), 'constitution', f"no. {rr.billNumber} of {rr.billYear}, Constitutional Amendment Bill"
+            elif same_run and not re.search(r'amend the Con\w{4,9} of India', qt, re.I):
+                bill, btype, bmatch = last_cab
+            else:
+                bill, btype, bmatch = cab_named(lines, i), 'constitution', 'named in the debate'
+        if bill:
+            bill = re.sub(r'^(?:The\s+)?Con\w{4,9}\s*\(\s*', 'The Constitution (', bill) if CABRX.match(re.sub(r'^The\s+', '', bill)) else bill
+            bill = {'The Constitution (95,h Amendment) Bill, 2003': 'The Constitution (Ninety-fifth Amendment) Bill, 2003',
+                    'The Constitution (96th Amendment) Bill, 2003': 'The Constitution (Ninety-sixth Amendment) Bill, 2003'}.get(bill, bill)
+        if bill and CABRX.search(bill):
+            btype = 'constitution'                            # bills.csv lists 'The Constitution (Ninety-third Amendment) Bill, 2001' as ordinary
+        if btype == 'constitution':
+            last_cab, last_i = (bill, btype, bmatch), i
+        elif bill is not None or q == 'introduction':
+            last_cab = None
         unmatched = 0
         for kind, names in L.items():
             for nm in names:

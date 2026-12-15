@@ -1,0 +1,177 @@
+table,title,unit,pages,rows,rows_with_problems,unknown_states,status,source,edition
+1,STATE-WISE GROSS ENROLMENT RATIO- 2023-24,,17-19,111,0,,clean,"Report on Unified District Information System for Education Plus (UDISE+), Ministry of Education, Government of India (UDISE+ is an updated and improved version",2025-26
+2,STATE-WISE BIRTH RATE,Per Thousand,20-21,76,0,,clean,"Sample Registration System (SRS) Bulletin, various issues, Office of the Registrar General and Census Commissioner, Ministry of Home Affairs,",2025-26
+3,STATE-WISE DEATH RATE,Per Thousand,22-23,76,0,,clean,"Sample Registration System (SRS) Bulletin, various issues, Office of the Registrar General and Census Commissioner, Ministry of Home Affairs,",2025-26
+4,STATE-WISE INFANT MORTALITY RATE,Per Thousand,24-25,76,0,,clean,"Sample Registration System (SRS) Bulletin, various issues, Office of the Registrar General and Census Commissioner, Ministry of Home Affairs,",2025-26
+5,STATE-WISE MATERNAL MORTALITY RATIO,,26-26,21,0,,clean,"Sample Registration System (SRS) Bulletin, various issues, Office of Registrar General and Census Commissioner, Ministry of Home Affairs,",2025-26
+6,STATE-WISE TOTAL FERTILITY RATE,,27-28,46,0,,clean,"Sample Registration System (SRS) Bulletin, various issues, Office of Registrar General and Census Commissioner, Ministry of Home Affairs,",2025-26
+7,STATE-WISE LIFE EXPECTANCY,Years,29-35,161,0,,clean,"Sample Registration System (SRS) Abridged Life Tables, various issues, Office of the Registrar General and Census Commissioner, Ministry of",2025-26
+8,STATE-WISE UNEMPLOYMENT RATE – USUAL STATUS (Adjusted),Per Thousands,36-38,114,0,,clean,"NSSO Employment & Unemployment Survey Reports; and Periodic Labour Force Survey (PLFS), NSO.",2025-26
+9,STATE-WISE UNEMPLOYMENT RATE – USUAL STATUS (Adjusted),Per Thousands,39-41,114,0,,clean,"NSSO Employment & Unemployment Survey Reports; and Periodic Labour Force Survey (PLFS), NSO.",2025-26
+10,STATE-WISE POVERTY ESTIMATES - MULTI-DIMENSIONAL POVERTY INDEX,,42-42,38,0,,clean,"NITI Aayog (National Multi-dimensional Poverty Index, A Progress Review 2023). The estimates are based on India and States/UTs populations for",2025-26
+11,STATE-WISE NATURAL POPULATION GROWTH RATE,Per Thousands,43-46,160,0,,clean,"Sample Registration System (SRS) Bulletin, various issues, Office of the Registrar General and Census Commissioner, Census of India, Ministry of Home Affairs,",2025-26
+12,STATE-WISE GENDER PARITY INDEX OF GROSS ENROLMENT RATIO BY LEVEL OF,,47-52,222,0,,clean,"Report on Unified District Information System for Education Plus (UDISE+), Ministry of Education, Government of India (UDISE+ is an updated and improved version",2025-26
+13,STATE-WISE DOMESTIC TOURIST VISITS,,53-53,37,0,,clean,"India Tourism Statistics, various issues, Ministry of Tourism.",2025-26
+14,STATE-WISE CHILDREN AGED 6-59 MONTHS WHO ARE ANAEMIC,,57-57,0,0,,check,"National Health Profile (NHP), various issues.",2025-26
+15,STATE-WISE PREGNANT WOMEN AGED 15-49 YEARS WHO ARE ANAEMIC,,58-58,0,0,,check,"National Health Profile (NHP), various issues.",2025-26
+16,STATE-WISE HEALTH INFRASTRUCTURE - DOCTORS AND SPECIALISTS,,59-72,0,0,,check,"Health Dynamics of lndia, Rural Health Statistics, various issues, Ministry of Health and Family Welfare, Government of India.",2025-26
+17,STATE-WISE NUMBER OF GOVERNMENT HOSPITALS AND BEDS as on 31.12.2022,,73-73,0,0,,check,"National Health Profile released by the Central Bureau of Health Intelligence, Ministry of Health & Family Welfare, Government of India.",2025-26
+18,STATE-WISE PUBLIC EXPENDITURE ON HEALTH,,74-74,36,0,,clean,"National Health Profile (NHP) various issues, Central Bureau of Health Intelligence, Directorate General of Health Services, Ministry of Health & Family",2025-26
+19,PER CAPITA NET STATE DOMESTIC PRODUCT,₹,77-78,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+20,PER CAPITA NET STATE DOMESTIC PRODUCT,₹,79-80,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+21,GROSS STATE DOMESTIC PRODUCT,₹ Lakh,81-82,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+22,GROSS STATE DOMESTIC PRODUCT,₹ Lakh,83-84,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+23,NET STATE DOMESTIC PRODUCT,₹ Lakh,85-86,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+24,NET STATE DOMESTIC PRODUCT,₹ Lakh,87-88,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+25,GROSS STATE VALUE ADDED,₹ Lakh,89-90,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+26,GROSS STATE VALUE ADDED,₹ Lakh,91-92,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+27,NET STATE VALUE ADDED,₹ Lakh,93-94,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+28,NET STATE VALUE ADDED,₹ Lakh,95-96,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+29,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - AGRICULTURE,₹ Lakh,97-98,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+30,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - AGRICULTURE,₹ Lakh,99-100,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+31,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY - AGRICULTURE,₹ Lakh,101-102,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+32,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY - AGRICULTURE,₹ Lakh,103-104,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+33,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - MANUFACTURING,₹ Lakh,105-106,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+34,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - MANUFACTURING,₹ Lakh,107-108,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+35,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY - MANUFACTURING,₹ Lakh,109-110,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+36,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY - MANUFACTURING,₹ Lakh,111-112,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+37,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - CONSTRUCTION,₹ Lakh,113-114,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+38,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - CONSTRUCTION,₹ Lakh,115-116,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+39,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY – CONSTRUCTION,₹ Lakh,117-118,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+40,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY – CONSTRUCTION,₹ Lakh,119-120,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+41,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - INDUSTRY,₹ Lakh,121-122,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+42,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - INDUSTRY,₹ Lakh,123-124,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+43,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY - INDUSTRY,₹ Lakh,125-126,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+44,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY - INDUSTRY,₹ Lakh,127-128,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+45,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - FINANCIAL SERVICES,₹ Lakh,129-130,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+46,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - FINANCIAL SERVICES,₹ Lakh,131-132,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+47,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY - FINANCIAL SERVICES,₹ Lakh,133-134,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+48,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY - FINANCIAL SERVICES,₹ Lakh,135-136,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+49,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY - SERVICES,₹ Lakh,137-138,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+50,GROSS STATE VALUE ADDED BY ECONOMIC ACTIVITY – SERVICES,₹ Lakh,139-140,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+51,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY – SERVICES,₹ Lakh,141-142,68,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+52,NET STATE VALUE ADDED BY ECONOMIC ACTIVITY - SERVICES,₹ Lakh,143-144,66,0,,clean,"National Statistics Office, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+53,STATE-WISE PATTERN OF LAND USE - GROSS SOWN AREA,Thousand Hectares,147-148,78,0,,clean,"Land Use Statistics- At a Glance, Ministry of Agriculture and Farmers Welfare, Government of India.",2025-26
+54,STATE-WISE PATTERN OF LAND USE - NET SOWN AREA,Thousand Hectares,149-150,78,0,,clean,"Land Use Statistics- At a Glance, Ministry of Agriculture and Farmers Welfare, Government of India.",2025-26
+55,STATE-WISE PATTERN OF LAND USE - GROSS IRRIGATED AREA,Thousand Hectares,151-152,78,0,,clean,"Land Use Statistics- At a Glance, Ministry of Agriculture and Farmers Welfare, Government of India.",2025-26
+56,STATE-WISE PATTERN OF LAND USE - NET IRRIGATED AREA,Thousand Hectares,153-154,78,0,,clean,"Land Use Statistics- At a Glance, Ministry of Agriculture and Farmers Welfare, Government of India.",2025-26
+57,STATE-WISE PATTERN OF LAND USE - CROPPING INTENSITY,Per Cent,155-156,78,0,,clean,"Land Use Statistics- At a Glance, Ministry of Agriculture and Farmers Welfare, Government of India.",2025-26
+58,STATE-WISE PRODUCTION OF FOODGRAINS - RICE,Thousand Tonnes,157-158,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+59,STATE-WISE PRODUCTION OF FOODGRAINS - WHEAT,Thousand Tonnes,159-160,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+60,STATE-WISE PRODUCTION OF FOODGRAINS - COARSE CEREALS,Thousand Tonnes,161-162,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+61,STATE-WISE PRODUCTION OF FOODGRAINS - PULSES,Thousand Tonnes,163-164,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+62,STATE-WISE PRODUCTION OF TOTAL FOODGRAINS,Thousand Tonnes,165-166,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+63,STATE-WISE PRODUCTION OF NON-FOODGRAINS - OILSEEDS,Thousand Tonnes,167-168,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+64,STATE-WISE PRODUCTION OF NON-FOODGRAINS - COTTON (LINT),Thousand Bales,169-170,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+65,STATE-WISE PRODUCTION OF NON-FOODGRAINS - SUGARCANE,Thousand Tonnes,171-172,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+66,STATE-WISE PRODUCTION OF NON-FOODGRAINS - RAW JUTE & MESTA,Thousand Bales,173-174,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+67,STATE-WISE AREA OF FOODGRAINS - RICE,Thousand Hectares,175-176,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+68,STATE-WISE AREA OF FOODGRAINS - WHEAT,Thousand Hectares,177-178,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+69,STATE-WISE AREA OF FOODGRAINS - COARSE CEREALS,Thousand Hectares,179-180,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+70,STATE-WISE AREA OF FOODGRAINS - PULSES,Thousand Hectares,181-182,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+71,STATE-WISE AREA OF TOTAL FOODGRAINS,Thousand Hectares,183-184,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+72,STATE-WISE AREA OF TOTAL FRUITS,Thousand Hectares,185-186,58,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+73,STATE-WISE AREA OF TOTAL VEGETABLES,Thousand Hectares,187-188,58,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+74,STATE-WISE PRODUCTION OF TOTAL FRUITS,Thousand Tonnes,189-190,58,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+75,STATE-WISE PRODUCTION OF TOTAL VEGETABLES,Thousand Tonnes,191-192,58,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+76,STATE-WISE AREA OF NON-FOODGRAINS - OILSEEDS,Thousand Hectares,193-194,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+77,STATE-WISE AREA OF NON-FOODGRAINS - COTTON (LINT),Thousand Hectares,195-196,52,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+78,STATE-WISE AREA OF NON-FOODGRAINS - SUGARCANE,Thousand Hectares,197-198,60,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+79,STATE-WISE AREA OF NON-FOODGRAINS - RAW JUTE & MESTA,Thousand Hectares,199-200,38,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+80,STATE-WISE ESTIMATES OF YIELD - RICE,Kg. Per Hectare,201-202,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+81,STATE-WISE ESTIMATES OF YIELD - WHEAT,Kg. Per Hectare,203-204,56,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+82,STATE-WISE ESTIMATES OF YIELD - COARSE CEREALS,Kg. Per Hectare,205-206,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+83,STATE-WISE ESTIMATES OF YIELD - PULSES,Kg. Per Hectare,207-208,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+84,STATE-WISE ESTIMATES OF YIELD - TOTAL FOODGRAINS,Kg. Per Hectare,209-210,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+85,STATE-WISE ESTIMATES OF YIELD - OILSEEDS,Kg. Per Hectare,211-212,64,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+86,STATE-WISE ESTIMATES OF YIELD - COTTON (LINT),Kg. Per Hectare,213-214,50,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+87,STATE-WISE ESTIMATES OF YIELD - SUGARCANE,Kg. Per Hectare,215-216,60,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+88,STATE-WISE ESTIMATES OF YIELD - RAW JUTE & MESTA,Kg. Per Hectare,217-218,32,0,,clean,"Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+89,"STATE-WISE CONSUMPTION OF FERTILISER (N, P & K)",Thousand Tonnes,219-220,92,0,EAST ZONE(Sub Total); NORTH EAST ZONE(Sub Total); NORTH ZONE(Sub Total); SOUTH ZONE(Sub Total); WEST ZONE(Sub Total),check,"Agricultural Statistics At a Glance, Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+90,STATE-WISE MEAT PRODUCTION,Thousand Tonnes,221-222,74,0,,clean,"Basic Animal Husbandry Statistics, Ministry of Fisheries, Animal Husbandry & Dairying, Government of India.",2025-26
+91,STATE-WISE MILK PRODUCTION,Thousand Tonnes,223-224,74,0,,clean,"Basic Animal Husbandry Statistics, Ministry of Fisheries, Animal Husbandry & Dairying, Government of India.",2025-26
+92,STATE-WISE EGG PRODUCTION,Lakh Nos.,225-226,74,0,,clean,"Basic Animal Husbandry Statistics, Ministry of Fisheries, Animal Husbandry & Dairying, Government of India.",2025-26
+93,STATE-WISE FISH PRODUCTION,Lakh Tonnes,227-228,74,0,,clean,"Handbook on Fisheries Statistics, Ministry of Fisheries, Agricultural Statistics at a Glance, Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+94,STATE-WISE WOOL PRODUCTION,Thousand Kgs,229-230,74,0,,clean,"Basic Animal Husbandry Statistics, Ministry of Fisheries, Animal Husbandry & Dairying, Government of India.",2025-26
+95,STATE-WISE RIDF SANCTION AND DISBURSEMENTS,,231-234,0,0,,check,"NABARD Annual Statistical Statements, National Bank for Agriculture and Rural Development (NABARD).",2025-26
+96,STATE-WISE STORAGE CAPACITY OF FOODGRAINS,Lakh Metric Tonnes,235-236,86,0,A&N Islands; Arunanchal Pradesh; D&N Haveli; Grand Total; Total East Zone; Total North Zone; Total North-East Zone; Total South Zone; Total West Zone,check,"1. Agricultural Statistics at a Glance, Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+97,STORAGE CAPACITY FOR FOODGRAINS AND UTILISATION UNDER FCI,,237-240,0,0,,check,"Monthly Foodgrain Bulletin, Ministry of Consumer Affairs, Food & Public Distribution, Government of India.",2025-26
+98,STATE-WISE COLD STORAGE CAPACITY,,241-242,72,0,NHB/States,check,"Agriculture Statistics at a Glance, Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+99,STATE-WISE FOREST COVER,,245-247,114,0,,clean,"India State of Forest Report, Various issues, Forest Survey of India, Ministry of Environment, Forest and Climate Change, Government of India.",2025-26
+100,STATE-WISE AFFORESTATION UNDER DIFFERENT SCHEMES,Thousand Hectares,248-249,62,0,,clean,"EnviStats India various issues, Environment Statistics, Ministry of Statistics & Programme Implementation, Government of India.",2025-26
+101,STATE-WISE TREE COVER,,250-250,38,0,,clean,"India State of Forest Report, Various issues, Forest Survey of India, Ministry of Environment, Forest and Climate Change, Government of India.",2025-26
+102,SUB-DIVISION-WISE ANNUAL RAINFALL,,251-253,108,0,"Assam & Meghalaya; Coastal Andhra Pradesh; Coastal Karnataka; East Madhya Pradesh; East Rajasthan; East Uttar Pradesh; Gangetic West Bengal; Gujarat Region; Haryana, Delhi & Chandigarh; Himalayan West Bengal & Sikkim; Konkan & Goa; Madhya Maharashtra; Marathwada; Naga Mani Mizo Tripura; North Interior Karnataka; Rayalseema; Saurashtra & Kutch; South Interior Karnataka; Vidarbha; West Madhya Pradesh; West Rajasthan; West Uttar Pradesh",check,"Annual Climate Summary, India Meteorological Department, Pune, Government of India.",2025-26
+103,STATE-WISE AVERAGE NUMBER OF COLD WAVE DAYS,,254-254,23,0,,clean,"ENVISTATS India various issues : Environment Statistics, various issues, Ministry of Statistics and Programme Implementation (MoSPI),",2025-26
+104,STATE-WISE AVERAGE NUMBER OF HEAT WAVE DAYS,,255-255,19,0,,clean,"ENVISTATS India various issues : Environment Statistics, various issues, Ministry of Statistics and Programme Implementation (MoSPI), Govern-",2025-26
+107,STATE-WISE STATUS OF GROUND WATER EXTRACTION IN INDIA,,259-261,0,0,,check,"National Compilation on Dynamic Ground Water Resources of India, Central Ground Water Board, Ministry of Jal Shakti.",2025-26
+108,STATE-WISE AVERAGE INFLATION (CPI) - GENERAL,Per cent,265-265,36,0,,clean,"Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+109,STATE-WISE AVERAGE INFLATION (CPI) - FOOD AND BEVERAGES,Per cent,266-266,36,0,,clean,"Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+110,STATE-WISE AVERAGE INFLATION (CPI) - FUEL AND LIGHT,Per cent,267-267,36,0,,clean,"Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+111,STATE-WISE AVERAGE INFLATION (CPI) - HOUSING (URBAN),Per cent,268-268,36,0,,clean,"Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+112,STATE-WISE AVERAGE DAILY WAGE RATES IN RURAL INDIA,₹,269-269,21,0,,clean,"Indian Labour Journal, Labour Bureau, Government of India, various issues.",2025-26
+113,STATE-WISE AVERAGE DAILY WAGE RATES IN RURAL INDIA,₹,270-270,21,0,,clean,"Indian Labour Journal, Labour Bureau, Government of India, various issues.",2025-26
+114,STATE-WISE AVERAGE DAILY WAGE RATES IN RURAL INDIA,₹,271-271,21,0,,clean,"Indian Labour Journal, Labour Bureau, Government of India, various issues.",2025-26
+115,STATE-WISE AVERAGE DAILY WAGE RATES IN RURAL INDIA,₹,272-272,21,0,,clean,"Indian Labour Journal, Labour Bureau, Government of India, various issues.",2025-26
+116,STATE-WISE NUMBER OF FACTORIES,Units,275-276,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+117,STATE-WISE FIXED CAPITAL,₹ Lakh,277-278,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+118,STATE-WISE WORKING CAPITAL,₹ Lakh,279-280,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+119,STATE-WISE PHYSICAL WORKING CAPITAL,₹ Lakh,281-282,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+120,STATE-WISE PRODUCTIVE CAPITAL,₹ Lakh,283-284,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+121,STATE-WISE INVESTED CAPITAL,₹ Lakh,285-286,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+122,STATE-WISE NUMBER OF WORKERS,Numbers,287-288,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+123,STATE-WISE TOTAL PERSONS ENGAGED,Numbers,289-290,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+124,STATE-WISE TOTAL EMOLUMENTS,₹ Lakh,291-292,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+125,STATE-WISE TOTAL INPUT,₹ Lakh,293-294,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+126,STATE-WISE VALUE OF GROSS OUTPUT,₹ Lakh,295-296,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+127,STATE-WISE NET VALUE ADDED,₹ Lakh,297-298,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+128,STATE-WISE GROSS VALUE ADDED,₹ Lakh,299-300,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+129,STATE-WISE NET FIXED CAPITAL FORMATION,₹ Lakh,301-302,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+130,STATE-WISE GROSS FIXED CAPITAL FORMATION,₹ Lakh,303-304,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+131,STATE-WISE GROSS CAPITAL FORMATION,₹ Lakh,305-306,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+132,STATE-WISE NUMBER OF EMPLOYEES,Numbers,307-308,68,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+133,STATE-WISE NUMBER OF MANDAYS - EMPLOYEES,Thousands,309-310,84,0,,clean,"Annual Survey of Industries (ASI), Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+134,STATE-WISE PER CAPITA AVAILABILITY OF POWER,,313-314,74,0,,clean,"Central Electricity Authority, Ministry of Power, Government of India.",2025-26
+135,STATE-WISE AVAILABILITY OF POWER,,315-316,74,0,,clean,"Central Electricity Authority, Ministry of Power, Government of India.",2025-26
+136,STATE-WISE INSTALLED CAPACITY OF POWER,,317-318,74,0,,clean,"Central Electricity Authority, Ministry of Power, Government of India.",2025-26
+137,STATE-WISE POWER REQUIREMENT,,319-320,74,0,,clean,"Central Electricity Authority, Ministry of Power, Government of India.",2025-26
+138,STATE-WISE ACTUAL POWER SUPPLY POSITION IN TERMS OF,,321-326,253,3,Daman & Diu and Dadra & Nagar Haveli; Damodar Valley Corporation; Eastern Region; North-Eastern Region; Northern Region; Southern Region; Western Region,check,"Central Electricity Authority, Ministry of Power, Government of India.",2025-26
+139,STATE-WISE TOTAL INSTALLED CAPACITY OF,Megawatt,327-328,76,0,Total,check,"Energy Statistics, Ministry of Statistics and Programme Implementation, Government of India.",2025-26
+140,STATE-WISE LENGTH OF NATIONAL HIGHWAYS,Kms,329-330,68,0,,clean,"Ministry of Road Transport and Highways, Government of India.",2025-26
+141,STATE-WISE RAILWAY ROUTE,Kms,331-332,64,0,,clean,"Ministry of Railways, Government of India.",2025-26
+142,STATE-WISE LENGTH OF ROADS,Kms,333-334,74,0,,clean,"Ministry of Road Transport and Highways, Government of India.",2025-26
+143,STATE-WISE LENGTH OF STATE HIGHWAYS,Kms,335-336,64,0,,clean,"Ministry of Road Transport and Highways, Government of India.",2025-26
+144,STATE-WISE ELECTRICITY TRANSMISSION & DISTRIBUTION LOSSES,Per cent,337-338,74,0,,clean,"Central Electricity Authority, Ministry of Power, Government of India.",2025-26
+145,STATE-WISE TELEPHONES PER 100 POPULATION,,339-340,56,0,Chennai; Kolkata; Mumbai; North East-I; North East-II; Uttar Pradesh-(E&W),check,"Department of Telecommunications, Ministry of Communication, Government of India.",2025-26
+146,STATE-WISE ROAD CONSTRUCTED UNDER PMGSY,Km,341-341,31,0,,clean,"National Rural Infrastructure Development Agency, Ministry of Rural Development, Government of India.",2025-26
+147,STATE-WISE NUMBER OF SCHOOLS BY MANAGEMENT AND AVAILABILITY OF,,342-348,260,0,,clean,"Unified District Information System for Education Plus, Department of School Education and Literacy, Ministry of Education, Government of India.",2025-26
+148,STATE-WISE DISTRIBUTION OF OFFICES OF,Number of Offices as at end-March,351-352,88,893,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+149,STATE-WISE CREDIT- DEPOSIT RATIO OF SCHEDULED COMMERCIAL BANKS,Per cent,353-354,90,958,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+150,STATE-WISE CREDIT-DEPOSIT RATIO OF SCHEDULED COMMERCIAL BANKS,Per cent,355-356,90,958,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+151,STATE-WISE DEPOSITS OF SCHEDULED COMMERCIAL BANKS IN INDIA,₹ Crore,357-358,90,958,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+152,STATE-WISE CREDIT OF SCHEDULED COMMERCIAL BANKS IN INDIA,₹ Crore,359-360,90,958,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+153,STATE-WISE CREDIT TO AGRICULTURE BY SCHEDULED COMMERCIAL BANKS,₹ Crore,361-362,90,958,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+154,STATE-WISE CREDIT TO INDUSTRY BY SCHEDULED COMMERCIAL BANKS,₹ Crore,363-364,90,957,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+155,STATE-WISE PERSONAL LOANS BY SCHEDULED COMMERCIAL BANKS,₹ Crore,365-366,90,958,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+156,STATE-WISE DEPOSITS OF REGIONAL RURAL BANKS,₹ Crore,367-368,90,785,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+157,STATE-WISE CREDIT OF REGIONAL RURAL BANKS,₹ Crore,369-370,90,795,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+158,STATE-WISE CREDIT-DEPOSIT RATIO OF REGIONAL RURAL BANKS,Per cent,371-372,90,785,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+159,STATE-WISE NUMBER OF BRANCHES OF REGIONAL RURAL BANKS,,373-374,90,785,,check,"Basic Statistical Returns of Scheduled Commercial Banks in India, Reserve Bank of India, various issues.",2025-26
+160,STATE-WISE GROSS FISCAL DEFICIT,₹ Crore,377-378,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India, various issues.",2025-26
+161,STATE-WISE REVENUE DEFICIT,₹ Crore,379-380,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India, various issues.",2025-26
+162,STATE-WISE REVENUE EXPENDITURE,₹ Crore,381-382,64,0,,clean,"State Finances: A Study of Budgets, Reserve Bank of India, various issues.",2025-26
+163,STATE-WISE PRIMARY DEFICIT,₹ Crore,383-384,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India, various issues.",2025-26
+164,STATE-WISE OWN TAX REVENUE,₹ Crore,385-386,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India, various issues.",2025-26
+165,STATE-WISE OWN NON-TAX REVENUE,₹ Crore,387-388,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India, various issues.",2025-26
+166,STATE-WISE INTEREST PAYMENTS,₹ Crore,389-390,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India, various issues.",2025-26
+167,STATE-WISE PENSION,₹ Crore,391-392,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India, various issues.",2025-26
+168,STATE-WISE CAPITAL RECEIPTS,₹ Crore,393-394,64,0,,clean,"State Finances: A Study of Budgets, Reserve Bank of India, various issues.",2025-26
+169,STATE-WISE CAPITAL EXPENDITURE,₹ Crore,395-396,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India.",2025-26
+170,STATE-WISE CAPITAL OUTLAY,₹ Crore,397-398,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India, various issues.",2025-26
+171,STATE-WISE SOCIAL SECTOR EXPENDITURE,₹ Crore,399-400,64,0,,clean,"‘Handbook of Statistics on State Government Finances-2010’ and ‘State Finances: A Study of Budgets’, Reserve Bank of India.",2025-26
+172,STATE-WISE COMPOSITION OF OUTSTANDING LIABILITIES - 2016,₹ Crore,401-422,715,0,,check,"Land Use Statistics - At a Glance, Ministry of Agriculture and Farmers’ Welfare, Government of India.",2025-26
+173,STATE-WISE OUTSTANDING GUARANTEES OF STATE GOVERNMENTS,₹ Crore,423-424,66,0,Per cent of GDP,check,"State Finances: A Study of Budgets, Reserve Bank of India, various issues.",2025-26
+174,MARKET BORROWINGS OF STATE GOVERNMENTS,₹ Crore,425-427,93,0,Jammu & Kashmir UT; Total,check,"State Finances: A Study of Budgets, Reserve Bank of India, various issues.",2025-26
+175,STATE-WISE AND GENDER-WISE SUBSCRIBERS OF NATIONAL PENSION,,428-431,148,0,Chhatishgarh; Lakhswadeep; Tamilnadu,check,"Handbook of National Pension System Statistics, Pension Fund Regulatory Development Authority.",2025-26
+176,STATE-WISE GENDER-WISE ENROLMENTS UNDER,,432-435,144,0,Others (NRI/Defense),check,"Handbook of National Pension System Statistics, Pension Fund Regulatory Development Authority.",2025-26
+177,STATE-WISE EXPORTS,,439-439,37,0,Andaman & Nicobar Island; Daman & Diu And Dadra & Nagar Haveli,check,"1. Niryat Portal, Department of Commerce, Ministry of Commerce & Industry (Data for FY 2017-18 to 2024-25).",2025-26
+178,STATE-WISE FOREIGN TOURIST VISITS,In Lakhs,440-440,37,0,,clean,"India Tourism Statistics, various issues, Ministry of Tourism.",2025-26

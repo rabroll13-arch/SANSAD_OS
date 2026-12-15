@@ -7,12 +7,15 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 SRC, OUT = R / 'dashboard', R / 'docs'
-DATA = ['seats', 'candidates', 'elections', 'parties', 'booths', 'boothseats', 'people', 'members', 'divisions', 'votes', 'benches']
+DATA = ['seats', 'candidates', 'elections', 'parties', 'booths', 'boothseats', 'people', 'members', 'divisions', 'votes', 'benches', 'state_economy']
 
 OUT.mkdir(exist_ok=True)
 for n in DATA:
     shutil.copyfile(SRC / f'{n}.csv', OUT / f'{n}.csv')
 shutil.copyfile(SRC / 'map.json', OUT / 'map.json')
+for f in ('families.html', 'families.json'):   # the Families page, loaded only when its tab is opened (30_families.py)
+    if (SRC / f).exists():
+        shutil.copyfile(SRC / f, OUT / f)
 (OUT / '.nojekyll').write_text('')        # serve the files as they are, without GitHub's Jekyll step
 
 h = (SRC / 'site.html').read_text(encoding='utf8')
@@ -32,14 +35,14 @@ head = '''<!doctype html>
 --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:24px;--cds-pad-lg:16px;--cds-radius:8px;
 --cds-font-weight-medium:500;--cds-ease-out:cubic-bezier(.2,.8,.2,1)}
 [hidden]{display:none!important}
-/* the dashboard's dark theme and grid fill the whole window; the content keeps a readable width, centred */
-html{color-scheme:dark;background:#0a111f}
-body{margin:0;min-height:100vh;font-family:var(--font-anthropic-sans);color:#e8eefb;-webkit-text-size-adjust:100%;
-background:#0a111f linear-gradient(#111c31 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#111c31 1px,transparent 1px) 0 0/44px 44px}
-#dash-root{width:100%;max-width:1400px;margin:0 auto;box-sizing:border-box}
+/* the dashboard fills the whole window: the top bar and the quote ribbon run edge to edge, the content uses the full width */
+html{color-scheme:dark;background:#161616}
+body{margin:0;min-height:100vh;font-family:var(--font-anthropic-sans);color:#ececea;-webkit-text-size-adjust:100%;
+background:#161616}
+#dash-root{width:100%;box-sizing:border-box}
 #dash-root .ei{background:transparent;padding-top:8px}
 #dash-root svg{max-width:100%}
-#ei-loading{padding:48px 16px;text-align:center;font-size:15px;color:#9db0d0}
+#ei-loading{padding:48px 16px;text-align:center;font-size:15px;color:#adadaa}
 </style>
 </head>
 <body>

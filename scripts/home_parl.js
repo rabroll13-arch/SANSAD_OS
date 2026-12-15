@@ -3,13 +3,17 @@
 // colour follows the party, never its rank; validated for colour-blind separation on the dark surface. Other parties share grey.
 const PCOL = {BJP: '#d06a2a', INC: '#3987e5', SP: '#c2477d', AITC: '#a8892a', DMK: '#8b6fe0', TDP: '#2f9a5c', 'JD(U)': '#4a95c8'};
 const GOT = '#9be7b4';   // the 'votes got' line; the 'votes needed' line keeps its dashed gold
-const OTHER = '#6d788c', VCOL ={Aye: '#3fae6a', No: '#e5484d', Abstain: '#f2b233'}, NONE = '#3a4560';
+const OTHER = '#77777a', VCOL ={Aye: '#3fae6a', No: '#e5484d', Abstain: '#f2b233'}, NONE = '#424242', DNV = '#e5484d';   // DNV: seats that did not vote, red, kept together between the Noes and the Ayes
 const HOUSE = {LS: 'Lok Sabha', RS: 'Rajya Sabha'};
 const BTYPE = {ordinary: 'Ordinary Bill (Article 107)', money: 'Money Bill (Article 110)', financial: 'Financial Bill (Article 117)', constitution: 'Constitution Amendment Bill (Article 368)'};
 let hParty = '', hBill = '', hDiv = '';
 const pcol = (p) => PCOL[p] || OTHER;
 const rowsOf = (id) => { const d = dash.data(id); return d.status === 'ok' ? d.data || [] : []; };
-const hRedraw = () => { dash.draw('pbill'); dash.draw('pq'); dash.draw('pchips'); dash.draw('hemi'); dash.draw('pvsum'); dash.draw('pbillnote'); };
+const hRedraw = () => { const q = document.querySelector('[data-draw="pq"]'); if (q) q.closest('label').hidden = false;   // a hidden picker is never drawn: show it, and 'pq' hides it again if there is one vote
+  dash.draw('pbill'); dash.draw('pq'); dash.draw('pchips'); dash.draw('hemi'); dash.draw('pvsum'); dash.draw('pbillnote'); };
+// the outcome: 'passed' only for the vote that passes the bill; any other question is carried or not
+const verdictOf = (d, t) => t.need === null ? '' : String(d.final).toLowerCase() === 'yes' ? (t.ayes >= t.need ? 'passed' : 'not passed') : (t.ayes >= t.need ? 'carried' : 'not carried');
+const namesHidden = (d) => !!(d && String(d.names_note || '').trim());   // totals only: the printed names did not add up, so none are shown
 const num = (v) => (v === null || v === undefined || v === '' || isNaN(Number(v)) ? null : Number(v));
 const fmt = (v) => (v === null ? '—' : v.toLocaleString('en-IN'));
 // party order for the buttons: most seats in both Houses first; independents, nominated and vacancies last
@@ -34,11 +38,12 @@ dash.calc('parlstats', {inputs: ['members'], title: 'Seats in Parliament', descr
   return [out];
 }});
 dash.draw('parlstat', (el) => { const d = dash.data('parlstats'); if (d.status !== 'ok' || !d.data || !d.data[0]) { el.textContent = '—'; return; } const v = d.data[0][el.dataset.field]; el.textContent = typeof v === 'number' ? v.toLocaleString('en-IN') : (v || '—'); });
-// the division shown in House h for the chosen bill: the one picked, else that House's final vote, else its latest
+// the division shown in House h for the chosen bill: the one picked, else that House's latest final vote, else its latest
 function divFor(h) {
   if (!hBill) return null;
   const rows = rowsOf('divisions').filter((d) => d.bill_id === hBill && d.house === h);
-  return rows.find((d) => d.division_id === hDiv) || rows.find((d) => String(d.final).toLowerCase() === 'yes') || rows.sort((a, b) => String(b.date).localeCompare(String(a.date)))[0] || null;
+  rows.sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.division_id).localeCompare(String(a.division_id), undefined, {numeric: true}));   // latest first: a bill back from the other House is passed again
+  return rows.find((d) => d.division_id === hDiv) || rows.find((d) => String(d.final).toLowerCase() === 'yes') || rows[0] || null;
 }
 // counts and the votes needed, by bill type. N is the House's full strength, vacancies included
 function tally(d, N) {
@@ -52,9 +57,11 @@ function tally(d, N) {
   }
   return {ayes, noes, pv, type, need: Math.floor(pv / 2) + 1, rule: `simple majority: more than half of the ${fmt(pv)} present and voting`};
 }
-// the bill filter: one option per bill, newest first; works across both Houses
+// the bill filter: one option per bill, newest first by the year in its name ('..., 2023'; an 'Other vote' by its date), then by its latest vote; works across both Houses
+const billYear = (b) => (String(b.bill).match(/Bill,\s*(\d{4})\s*\.?\s*$/i) || [])[1] || b.date.slice(0, 4);
 dash.draw('pbill', (sel) => {
-  const dv = rowsOf('divisions'), bills = d3.rollups(dv, (v) => ({bill: v[0].bill, type: String(v[0].bill_type || '').toLowerCase(), date: d3.max(v, (x) => String(x.date))}), (d) => d.bill_id).sort((a, b) => b[1].date.localeCompare(a[1].date));
+  const dv = rowsOf('divisions'), bills = d3.rollups(dv, (v) => ({bill: v[0].bill, type: String(v[0].bill_type || '').toLowerCase(), date: d3.max(v, (x) => String(x.date))}), (d) => d.bill_id)
+    .sort((a, b) => billYear(b[1]).localeCompare(billYear(a[1])) || b[1].date.localeCompare(a[1].date));
   const opts = [new Option(dv.length ? 'No bill: colour by party' : 'No recorded votes added yet', '')];
   bills.forEach(([id, b]) => opts.push(new Option(`${b.bill}${BTYPE[b.type] ? ' · ' + BTYPE[b.type].replace(/ \(.*/, '') : ''}`, id)));
   sel.replaceChildren(...opts); sel.disabled = !dv.length; sel.value = hBill;
@@ -62,8 +69,8 @@ dash.draw('pbill', (sel) => {
 });
 // which vote on the bill: shown only when a bill has more than one recorded vote
 dash.draw('pq', (sel) => {
-  const dv = rowsOf('divisions').filter((d) => d.bill_id === hBill).sort((a, b) => String(a.date).localeCompare(String(b.date)) || String(a.house).localeCompare(String(b.house)));
-  sel.replaceChildren(new Option('Final vote in each House', ''), ...dv.map((d) => new Option(`${HOUSE[d.house] || d.house}, ${d.date}: ${d.question || 'vote'}`, d.division_id)));
+  const dv = rowsOf('divisions').filter((d) => d.bill_id === hBill).sort((a, b) => String(a.date).localeCompare(String(b.date)) || String(a.house).localeCompare(String(b.house)) || String(a.division_id).localeCompare(String(b.division_id), undefined, {numeric: true}));
+  sel.replaceChildren(new Option('Final vote in each House', ''), ...dv.map((d) => new Option(`${HOUSE[d.house] || d.house}, ${d.date}: ${d.question || 'vote'}${namesHidden(d) ? ' (totals only)' : ''}`, d.division_id)));
   sel.value = hDiv; sel.closest('label').hidden = dv.length < 2;
   sel.onchange = () => { hDiv = sel.value; hRedraw(); };
 });
@@ -75,12 +82,13 @@ dash.draw('pbillnote', (el) => {
   for (const h of ['LS', 'RS']) {
     const d = divFor(h); if (!d) continue;
     const t = tally(d, all.filter((x) => x.house === h).length);
-    const verdict = t.need === null ? '' : t.ayes >= t.need ? ' Passed.' : ' Not passed.';
-    kids.push(document.createTextNode(`${HOUSE[h]}, ${d.date}: Ayes ${fmt(t.ayes)}, Noes ${fmt(t.noes)}${num(d.abstain) ? ', abstained ' + fmt(num(d.abstain)) : ''}. ${t.need === null ? t.rule + '.' : 'Needed ' + fmt(t.need) + ', by ' + t.rule + '.'}${verdict} `));
+    const v = verdictOf(d, t), verdict = v ? ' ' + v[0].toUpperCase() + v.slice(1) + '.' : '';
+    kids.push(document.createTextNode(`${HOUSE[h]}, ${d.date}${String(d.final).toLowerCase() === 'yes' ? '' : d.question && d.question !== 'Vote' ? ` (${d.question.toLowerCase()}, not the vote passing the bill)` : ' (one of the votes on the bill)'}: Ayes ${fmt(t.ayes)}, Noes ${fmt(t.noes)}${num(d.abstain) ? ', abstained ' + fmt(num(d.abstain)) : ''}. ${t.need === null ? t.rule + '.' : 'Needed ' + fmt(t.need) + ', by ' + t.rule + '.'}${verdict} `));
     if (d.source_url && /^https:\/\//.test(d.source_url)) { const a = document.createElement('a'); a.href = d.source_url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = d.source || 'Source'; kids.push(a, document.createTextNode(' ')); }
+    if (namesHidden(d)) kids.push(document.createTextNode(d.names_note + ' '));
   }
   if (String(first.bill_type).toLowerCase() === 'constitution') kids.push(document.createTextNode('Amendments to federal provisions also need half the state legislatures. '));
-  kids.push(document.createTextNode('The chart shows the members who voted that day, each in their party colour: Ayes (circles) move to the right and Noes (squares) to the left, whatever their party; dark seats did not vote. The dashed gold line marks the Ayes needed and the solid green line the Ayes the bill got. Party is each member\'s party now, as listed on sansad.in, not their party on the day of the vote: members who have since changed party are shown under their new party.'));
+  kids.push(document.createTextNode('The chart shows the members who voted that day, each in their party colour: Ayes (circles) move to the right and Noes (squares) to the left, whatever their party; red diamonds in the middle were absent (did not vote). The dashed gold line marks the Ayes needed and the solid green line the Ayes the bill got. Party is each member\'s party now, as listed on sansad.in, not their party on the day of the vote: members who have since changed party are shown under their new party.'));
   el.replaceChildren(...kids);
 });
 // party buttons, built from the data
@@ -138,28 +146,28 @@ dash.draw('hemi', (el) => {
     S = el._hemi = {key, svg, g, cut, line, lab, cut2, line2, lab2, big, small, msg, ring, tip, L, low};
   }
   const {svg, g, L, tip, ring} = S;
-  const order = seatOrder(all), d = divFor(h), t = d ? tally(d, N) : null, novote = !!hBill && !d;
+  const order = seatOrder(all), d = divFor(h), t = d ? tally(d, N) : null, novote = !!hBill && !d, hide = namesHidden(d);
   // with a vote shown, the House is the members who voted that day (former members too), and the other seats are 'did not vote'
   const now = new Map(m.map((x) => [x.member_id, x]));
   let roster = m.map((x) => ({...x, v: null}));
-  if (d) {
+  if (d && !hide) {
     const vs = rowsOf('votes').filter((v) => v.division_id === d.division_id).slice(0, N);
     roster = vs.map((v) => ({...(now.get(v.member_id) || {}), member_id: v.member_id, name: v.name, party: v.party || 'Unknown', party_name: v.party_name, v: v.vote}));
     for (let i = roster.length; i < N; i++) roster.push({member_id: `${h}-nv-${i}`, party: '', pad: true, v: null});
   }
   // with a vote shown: No on the left, then Abstain, did not vote, and Aye on the right
-  const grp = (s) => !d ? 0 : s.v === 'No' ? 0 : s.v === 'Abstain' ? 1 : s.v === 'Aye' ? 4 : 2;
+  const grp = (s) => !d || hide ? 0 : s.v === 'No' ? 0 : s.v === 'Abstain' ? 1 : s.v === 'Aye' ? 4 : 2;
   const seats = roster
     .sort((a, b) => grp(a) - grp(b) || order.indexOf(a.party) - order.indexOf(b.party) || String(a.state).localeCompare(String(b.state)) || String(a.name).localeCompare(String(b.name)));
   seats.forEach((s, i) => Object.assign(s, L.pts[i], {i}));
   const lit = (s) => !hParty || s.party === hParty;
   // seats keep their party colour in a vote too: the vote shows in the position (Ayes right, Noes left) and the shape
-  const fill = (s) => s.party === 'Vacant' ? 'transparent' : s.pad ? NONE : pcol(s.party);
+  const fill = (s) => s.party === 'Vacant' ? 'transparent' : s.pad ? DNV : pcol(s.party);
   const isNo = (s) => d && s.v === 'No';
   g.selectAll('rect').data(seats, (s) => s.member_id).join('rect')
-    .attr('x', -L.dot).attr('y', -L.dot).attr('width', 2 * L.dot).attr('height', 2 * L.dot).attr('rx', (s) => isNo(s) ? L.dot * 0.3 : L.dot)
-    .style('transform', (s) => `translate(${s.x.toFixed(2)}px, ${s.y.toFixed(2)}px)`).style('transition-delay', (s) => `${Math.round(500 * s.i / N)}ms`)
-    .style('fill', fill).style('stroke', (s) => s.party === 'Vacant' ? '#7f93b6' : d && s.v === 'Abstain' ? VCOL.Abstain : 'none').style('stroke-width', (s) => d && s.v === 'Abstain' ? '1.6px' : null).style('opacity', (s) => novote ? 0.18 : lit(s) ? 1 : 0.14);
+    .attr('x', -L.dot).attr('y', -L.dot).attr('width', 2 * L.dot).attr('height', 2 * L.dot).attr('rx', (s) => s.pad ? 0 : isNo(s) ? L.dot * 0.3 : L.dot)
+    .style('transform', (s) => `translate(${s.x.toFixed(2)}px, ${s.y.toFixed(2)}px)${s.pad ? ' rotate(45deg) scale(0.8)' : ''}`).style('transition-delay', (s) => `${Math.round(500 * s.i / N)}ms`)
+    .style('fill', fill).style('stroke', (s) => s.party === 'Vacant' ? '#8c8c8a' : d && s.v === 'Abstain' ? VCOL.Abstain : 'none').style('stroke-width', (s) => d && s.v === 'Abstain' ? '1.6px' : null).style('opacity', (s) => novote || hide ? 0.18 : lit(s) ? 1 : 0.14);
   // the line: votes needed for this bill, or a majority of the full House when no bill is chosen
   const need = d ? t.need : Math.floor(N / 2) + 1, a = need === null || novote ? null : cutAngle(L.pts, need);
   S.cut.style('display', a === null ? 'none' : null); S.lab.style('display', a === null ? 'none' : null);
@@ -180,18 +188,18 @@ dash.draw('hemi', (el) => {
   S.big.style('font-size', S.low ? '22px' : `${Math.round(Math.min(30, L.rin / (d ? 4.2 : 3)))}px`);
   if (d) {
     S.big.text(`${fmt(t.ayes)}–${fmt(t.noes)}`);
-    S.small.text(`Ayes–Noes${t.need === null ? '' : t.ayes >= t.need ? ' · passed' : ' · not passed'}`);
+    S.small.text(`Ayes–Noes${verdictOf(d, t) ? ' · ' + verdictOf(d, t) : ''}`);
   } else {
     const shown = hParty ? held.filter(lit).length : held.length;
     S.big.text(novote ? '' : fmt(shown));
     S.small.text(novote ? '' : hParty ? `${hParty} of ${fmt(N)} seats` : `of ${fmt(N)} seats${N - held.length ? ', ' + (N - held.length) + ' vacant' : ''}`);
   }
   const moneyRS = d && t.need === null;
-  S.msg.text(novote ? `No recorded vote on this bill in the ${HOUSE[h]}` : moneyRS ? 'Money Bill: the Rajya Sabha only recommends' : '');
+  S.msg.text(novote ? `No recorded vote on this bill in the ${HOUSE[h]}` : hide ? 'Totals only: names not shown for this vote' : moneyRS ? 'Money Bill: the Rajya Sabha only recommends' : '');
   svg.attr('aria-label', `${HOUSE[h]}: ${N} seats${hParty ? ', ' + hParty + ' highlighted' : ''}${d ? `, vote on ${d.bill}: Ayes ${t.ayes}, Noes ${t.noes}${t.need === null ? '' : ', ' + t.need + ' needed'}` : ''}`);
   const D = d3.Delaunay.from(seats, (s) => s.x, (s) => s.y);
   const near = (ev) => { const [x, y] = d3.pointer(ev, svg.node()), s = seats[D.find(x, y)]; return s && Math.hypot(s.x - x, s.y - y) < Math.max(10, L.dot * 2.5) ? s : null; };
-  const say = (s) => s.pad ? 'Did not vote\n(absent, in the Chair, or a vacant seat)' : s.party === 'Vacant' ? 'Vacant seat' : `${s.name}\n${d ? 'Party now: ' : ''}${s.party_name || s.party}${s.seat ? '\n' + s.seat + ', ' + s.state : s.state ? '\n' + s.state : ''}${d ? '\nVote: ' + (s.v || 'did not vote') : ''}`;
+  const dv = d && !hide, say = (s) => s.pad ? 'Absent: did not vote\n(away, in the Chair, or a vacant seat)' : s.party === 'Vacant' ? 'Vacant seat' : `${s.name}\n${dv ? 'Party now: ' : ''}${s.party_name || s.party}${s.seat ? '\n' + s.seat + ', ' + s.state : s.state ? '\n' + s.state : ''}${dv ? '\nVote: ' + (s.v || 'did not vote') : ''}`;
   svg.on('pointermove', (ev) => { const s = near(ev); if (!s) { tip.hide(); ring.style('display', 'none'); return; } ring.style('transform', `translate(${s.x}px, ${s.y}px)`).style('display', null); tip.show(ev, say(s)); })
     .on('pointerleave', () => { tip.hide(); ring.style('display', 'none'); })
     .on('click', (ev) => { const s = near(ev); if (s && !s.pad && s.party !== 'Vacant') { hParty = hParty === s.party ? '' : s.party; hRedraw(); } });
@@ -201,17 +209,19 @@ dash.draw('pvsum', (el) => {
   el.replaceChildren();
   const ds = ['LS', 'RS'].map(divFor).filter(Boolean); if (!ds.length) return;
   const k = document.createElement('div'); k.className = 'ei-key';
-  [['Aye: circle, right side', 'circle', '#c9d1e0'], ['No: square, left side', 'square', '#c9d1e0'], ['Abstain: yellow ring', 'ring', '#c9d1e0'], ['Did not vote', 'circle', NONE]].forEach(([lab, sh, bg]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = bg; i.style.borderRadius = sh === 'square' ? '2px' : '50%'; if (sh === 'ring') i.style.boxShadow = `0 0 0 2px ${VCOL.Abstain}`; s.append(i, document.createTextNode(lab)); k.append(s); });
+  [['Aye: circle, right side', 'circle', '#c9d1e0'], ['No: square, left side', 'square', '#c9d1e0'], ['Abstain: yellow ring', 'ring', '#c9d1e0'], ['Absent: red diamond, in the middle', 'diamond', DNV]].forEach(([lab, sh, bg]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = bg; i.style.borderRadius = sh === 'square' ? '2px' : sh === 'diamond' ? '0' : '50%'; if (sh === 'diamond') i.style.transform = 'rotate(45deg) scale(0.8)'; if (sh === 'ring') i.style.boxShadow = `0 0 0 2px ${VCOL.Abstain}`; s.append(i, document.createTextNode(lab)); k.append(s); });
   k.append(Object.assign(document.createElement('span'), {textContent: 'Colour is the party.'}));
   const t = document.createElement('table'); t.className = 'ei-table'; const hd = t.createTHead().insertRow();
   ['House', 'Party now', 'Aye', 'No', 'Abstain', 'Voted'].forEach((c, i) => { const th = document.createElement('th'); th.textContent = c; if (i > 1) th.className = 'ei-n'; hd.append(th); });
   const tb = t.createTBody();
-  for (const d of ds) {
+  const notes = ds.filter(namesHidden).map((d) => Object.assign(document.createElement('p'), {className: 'ei-note', textContent: `${HOUSE[d.house]}, ${d.date}: ${d.names_note}`}));
+  if (notes.length === ds.length) { el.append(...notes); return; }
+  for (const d of ds.filter((x) => !namesHidden(x))) {
     const vs = rowsOf('votes').filter((v) => v.division_id === d.division_id), c = (v, w) => v.filter((x) => x.vote === w).length;
     d3.rollups(vs, (v) => ({Aye: c(v, 'Aye'), No: c(v, 'No'), Abstain: c(v, 'Abstain'), n: v.length}), (x) => x.party || 'Unknown')
       .sort((a, b) => b[1].n - a[1].n).filter(([p]) => !hParty || p === hParty)
       .forEach(([p, c]) => { const r = tb.insertRow(); [HOUSE[d.house], p, c.Aye, c.No, c.Abstain, c.n].forEach((v, i) => { const td = r.insertCell(); td.textContent = v; if (i > 1) td.className = 'ei-n'; }); });
   }
   const w = document.createElement('div'); w.className = 'ei-scroll'; w.style.maxHeight = '320px'; w.style.overflowY = 'auto'; w.append(t);
-  el.append(k, w);
+  el.append(k, w, ...notes);
 });

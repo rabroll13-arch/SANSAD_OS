@@ -1,4 +1,160 @@
-division_id,house,date,term,bill,bill_type,question,final,ayes,noes,abstain,ayes_read,noes_read,abstain_read,unmatched,check,source,page_line
-LS-2025-04-02-1,LS,2025-04-02,18,"THE WAQF (AMENDMENT) BILL, 2025",ordinary,other,no,288,232,,288,232,0,0,ok,6d6cf308-12fd-480b-b96e-91447e9a3c7b,43164
-LS-2025-04-02-2,LS,2025-04-02,18,"THE WAQF (AMENDMENT) BILL, 2025",ordinary,amendment,no,231,289,,231,289,0,0,ok,6d6cf308-12fd-480b-b96e-91447e9a3c7b,44730
-LS-2025-04-02-3,LS,2025-04-02,18,"THE WAQF (AMENDMENT) BILL, 2025",ordinary,passing,yes,288,232,,288,232,0,0,ok,6d6cf308-12fd-480b-b96e-91447e9a3c7b,46401
+division_id,house,date,term,bill,bill_type,question,final,ayes,noes,abstain,ayes_said,noes_said,abstain_said,ayes_read,noes_read,abstain_read,unmatched,check,source,page_line
+LS-2025-04-02-1,LS,2025-04-02,18,"THE WAQF (AMENDMENT) BILL, 2025",ordinary,other,no,288,232,,288,232,,288,232,0,0,ok,6d6cf308-12fd-480b-b96e-91447e9a3c7b,43164
+LS-2025-04-02-2,LS,2025-04-02,18,"THE WAQF (AMENDMENT) BILL, 2025",ordinary,amendment,no,231,289,,231,289,,231,289,0,0,ok,6d6cf308-12fd-480b-b96e-91447e9a3c7b,44730
+LS-2025-04-02-3,LS,2025-04-02,18,"THE WAQF (AMENDMENT) BILL, 2025",ordinary,passing,yes,288,232,0.0,288,232,0.0,288,232,0,0,ok,6d6cf308-12fd-480b-b96e-91447e9a3c7b,46401
+LS-2019-07-24-1,LS,2019-07-24,17,"The Unlawful Activities (Prevention) Amendment Bill, 2019",ordinary,amendment,no,287,8,0.0,287,8,0.0,287,8,0,0,ok,1046b6fb-9da6-4b91-98f8-fe2224e33159,4779
+LS-2019-07-25-1,LS,2019-07-25,17,"The Muslim Women (Protection of Rights on Marriage) Bill, 2019",ordinary,other,no,303,82,2.0,303,82,2.0,303,82,2,0,ok,2244d0d1-be61-40e6-b5da-ec40e0c77979,7332
+LS-2016-08-08-1,LS,2016-08-08,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,450,0,,429,0,,450,0,0,0,ok,26ec5609-b6ed-421a-90dd-e145194e5a53,7319
+LS-2016-08-08-2,LS,2016-08-08,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,451,0,,435,0,,451,0,0,0,ok,26ec5609-b6ed-421a-90dd-e145194e5a53,7880
+LS-2016-08-08-3,LS,2016-08-08,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,other,no,451,2,,427,9,,451,2,0,0,ok,26ec5609-b6ed-421a-90dd-e145194e5a53,8460
+LS-2016-08-08-4,LS,2016-08-08,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,21,419,8.0,20,400,7.0,21,420,8,0,counts differ,26ec5609-b6ed-421a-90dd-e145194e5a53,9083
+LS-2016-08-08-5,LS,2016-08-08,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,435,1,,417,0,,435,1,0,0,ok,26ec5609-b6ed-421a-90dd-e145194e5a53,9678
+LS-2016-08-08-6,LS,2016-08-08,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,other,no,455,0,,434,0,,455,0,0,0,ok,26ec5609-b6ed-421a-90dd-e145194e5a53,10257
+LS-2016-08-08-7,LS,2016-08-08,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,passing,yes,450,0,,443,0,,450,0,0,0,ok,26ec5609-b6ed-421a-90dd-e145194e5a53,10820
+LS-2021-08-10-1,LS,2021-08-10,17,"The Constitution (One Hundred and Fifth Amendment) Bill, 2021",constitution,other,no,386,0,,386,0,,386,0,0,0,ok,2766e529-93db-42d6-a471-0ff2dcfb00c4,6361
+LS-2021-08-10-2,LS,2021-08-10,17,"The Constitution (One Hundred and Fifth Amendment) Bill, 2021",constitution,amendment,no,71,305,3.0,71,305,3.0,71,305,3,0,ok,2766e529-93db-42d6-a471-0ff2dcfb00c4,6880
+LS-2021-08-10-3,LS,2021-08-10,17,"The Constitution (One Hundred and Fifth Amendment) Bill, 2021",constitution,other,no,372,0,10.0,372,0,10.0,372,0,10,0,ok,2766e529-93db-42d6-a471-0ff2dcfb00c4,7361
+LS-2021-08-10-4,LS,2021-08-10,17,"The Constitution (One Hundred and Fifth Amendment) Bill, 2021",constitution,amendment,no,386,0,,386,0,,386,0,0,0,ok,2766e529-93db-42d6-a471-0ff2dcfb00c4,7910
+LS-2021-08-10-5,LS,2021-08-10,17,"The Constitution (One Hundred and Fifth Amendment) Bill, 2021",constitution,other,no,380,0,,380,0,,380,0,0,0,ok,2766e529-93db-42d6-a471-0ff2dcfb00c4,8407
+LS-2021-08-10-6,LS,2021-08-10,17,"The Constitution (One Hundred and Fifth Amendment) Bill, 2021",constitution,passing,yes,385,0,,385,0,,385,0,0,0,ok,2766e529-93db-42d6-a471-0ff2dcfb00c4,8891
+LS-2011-12-12-1,LS,2011-12-12,15,"The Life Insurance Corporation (Amendment) Bill, 2011",financial,other,no,17,113,,17,107,,17,113,0,0,ok,3fe99da4-bff7-4a77-9653-f9b0b750bf2e,4804
+LS-2009-08-04-1,LS,2009-08-04,15,"The Constitution (Ninety-fifth Amendment) Bill, 2009",constitution,consideration,no,383,0,,375,1,,383,1,0,1,names unmatched,42485c6e-113c-4db7-9053-1a28fd380067,3864
+LS-2009-08-04-2,LS,2009-08-04,15,"The Constitution (Ninety-fifth Amendment) Bill, 2009",constitution,clause,no,357,0,0.0,343,0,1.0,357,0,0,2,names unmatched,42485c6e-113c-4db7-9053-1a28fd380067,4334
+LS-2009-08-04-3,LS,2009-08-04,15,"The Constitution (Ninety-fifth Amendment) Bill, 2009",constitution,clause,no,390,0,0.0,384,0,1.0,390,0,0,2,names unmatched,42485c6e-113c-4db7-9053-1a28fd380067,4789
+LS-2009-08-04-4,LS,2009-08-04,15,"The Constitution (Ninety-fifth Amendment) Bill, 2009",constitution,passing,yes,390,0,0.0,385,1,1.0,390,1,0,2,names unmatched,42485c6e-113c-4db7-9053-1a28fd380067,5271
+LS-2015-03-03-1,LS,2015-03-03,16,"The Insurance Laws (Amendment) Bill, 2015",ordinary,other,no,144,45,,131,45,,144,45,0,0,ok,500bdd06-2c82-4ced-8498-565d78e96102,2747
+LS-2015-03-03-2,LS,2015-03-03,16,"The Mines and Minerals (Development and Regulation) Amendment Bill, 2015",ordinary,amendment,no,51,216,,45,176,,51,216,0,0,ok,500bdd06-2c82-4ced-8498-565d78e96102,3724
+LS-2015-03-03-3,LS,2015-03-03,16,"The Mines and Minerals (Development and Regulation) Amendment Bill, 2015",ordinary,amendment,no,63,220,,43,184,,63,220,0,0,ok,500bdd06-2c82-4ced-8498-565d78e96102,4516
+LS-2015-03-03-4,LS,2015-03-03,16,"The Mines and Minerals (Development and Regulation) Amendment Bill, 2015",ordinary,other,no,64,219,,42,180,,64,219,0,0,ok,500bdd06-2c82-4ced-8498-565d78e96102,4958
+LS-2015-03-03-5,LS,2015-03-03,16,"The Mines and Minerals (Development and Regulation) Amendment Bill, 2015",ordinary,other,no,64,233,,51,193,,64,233,0,0,ok,500bdd06-2c82-4ced-8498-565d78e96102,5427
+LS-2015-03-03-6,LS,2015-03-03,16,"The Mines and Minerals (Development and Regulation) Amendment Bill, 2015",ordinary,other,no,55,232,,49,194,,55,232,0,0,ok,500bdd06-2c82-4ced-8498-565d78e96102,6064
+LS-2015-03-03-7,LS,2015-03-03,16,"The Mines and Minerals (Development and Regulation) Amendment Bill, 2015",ordinary,other,no,64,220,0.0,57,177,1.0,64,220,0,0,ok,500bdd06-2c82-4ced-8498-565d78e96102,6538
+LS-2019-01-08-1,LS,2019-01-08,16,"The Constitution (One Hundred and Third Amendment) Bill, 2019",constitution,consideration,no,328,4,0.0,319,4,0.0,328,4,0,0,ok,5d583586-b5de-4c27-9e19-c68a0be90b20,10503
+LS-2019-01-08-2,LS,2019-01-08,16,"The Constitution (One Hundred and Third Amendment) Bill, 2019",constitution,clause,no,327,4,0.0,316,5,0.0,327,4,0,0,ok,5d583586-b5de-4c27-9e19-c68a0be90b20,10955
+LS-2019-01-08-3,LS,2019-01-08,16,"The Constitution (One Hundred and Third Amendment) Bill, 2019",constitution,clause,no,329,3,0.0,323,3,0.0,329,3,0,0,ok,5d583586-b5de-4c27-9e19-c68a0be90b20,11404
+LS-2019-01-08-4,LS,2019-01-08,16,"The Constitution (One Hundred and Third Amendment) Bill, 2019",constitution,passing,yes,328,3,0.0,323,3,0.0,328,3,0,0,ok,5d583586-b5de-4c27-9e19-c68a0be90b20,11852
+LS-2019-07-22-1,LS,2019-07-22,17,"The Right to Information (Amendment) Bill, 2019",ordinary,other,no,218,79,1.0,218,79,1.0,218,79,1,0,ok,6724db66-05c1-4b4b-8431-8ceeaa025f11,5210
+LS-2015-03-04-1,LS,2015-03-04,16,"The Coal Mines (Special Provisions) Bill, 2015",financial,other,no,26,208,0.0,23,190,2.0,26,207,0,0,counts differ,6b37c15f-0be7-439a-81f7-9e32db39c04c,4080
+LS-2015-03-04-2,LS,2015-03-04,16,"The Insurance Laws (Amendment) Bill, 2015",ordinary,other,no,10,185,13.0,9,177,13.0,10,185,13,0,ok,6b37c15f-0be7-439a-81f7-9e32db39c04c,6633
+LS-2015-03-04-3,LS,2015-03-04,16,"The Insurance Laws (Amendment) Bill, 2015",ordinary,other,no,22,185,1.0,21,179,1.0,22,185,1,0,ok,6b37c15f-0be7-439a-81f7-9e32db39c04c,6944
+LS-2013-08-26-1,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,172,239,1.0,172,239,1.0,176,244,1,4,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,13542
+LS-2013-08-26-2,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,141,277,,141,277,,146,280,0,4,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,14143
+LS-2013-08-26-3,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,149,258,1.0,149,258,1.0,156,265,1,2,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,14925
+LS-2013-08-26-4,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,144,241,0.0,144,241,1.0,150,257,0,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,15621
+LS-2013-08-26-5,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,141,266,1.0,138,266,1.0,141,275,1,2,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,16243
+LS-2013-08-26-6,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,amendment,no,150,255,1.0,147,255,1.0,150,266,1,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,16960
+LS-2013-08-26-7,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,amendment,no,145,254,1.0,145,254,2.0,149,267,1,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,17557
+LS-2013-08-26-8,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,amendment,no,158,244,0.0,155,244,1.0,158,259,0,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,18304
+LS-2013-08-26-9,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,clause,no,252,141,,252,141,,271,146,0,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,18929
+LS-2013-08-26-10,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,119,284,4.0,117,284,4.0,119,292,4,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,19821
+LS-2013-08-26-11,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,115,250,1.0,114,250,2.0,115,259,1,2,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,20795
+LS-2013-08-26-12,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,109,235,,109,235,,114,248,0,2,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,21310
+LS-2013-08-26-13,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,110,249,0.0,110,249,1.0,117,251,0,2,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,21836
+LS-2013-08-26-14,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,clause,no,241,110,1.0,241,109,1.0,250,110,1,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,22852
+LS-2013-08-26-15,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,116,235,,113,235,,116,244,0,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,23399
+LS-2013-08-26-16,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,101,234,0.0,100,234,1.0,101,243,0,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,23914
+LS-2013-08-26-17,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,amendment,no,117,232,0.0,117,232,2.0,114,246,0,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,24373
+LS-2013-08-26-18,LS,2013-08-26,15,"The National Food Security Bill,2013",financial,other,no,102,227,1.0,102,227,1.0,102,232,1,3,counts differ,6dccd23f-5525-4b44-aa9c-12c6c3655d53,24862
+LS-2016-03-11-1,LS,2016-03-11,16,"The Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Bill, 2016",money,other,no,18,61,1.0,14,58,1.0,18,61,1,0,ok,7183977f-c2f8-494d-86d7-fce1dc4c8893,5604
+LS-2019-08-02-1,LS,2019-08-02,17,"The Jallianwala Bagh National Memorial (Amendment) Bill, 2019",ordinary,other,no,223,35,0.0,214,30,0.0,223,35,0,0,ok,746f2689-98ae-421e-9deb-a38fd60a3bff,3652
+LS-2019-08-02-2,LS,2019-08-02,17,"The Jallianwala Bagh National Memorial (Amendment) Bill, 2019",ordinary,amendment,no,35,221,0.0,33,156,0.0,35,221,0,0,ok,746f2689-98ae-421e-9deb-a38fd60a3bff,4018
+LS-2019-08-02-3,LS,2019-08-02,17,"The Jallianwala Bagh National Memorial (Amendment) Bill, 2019",ordinary,amendment,no,36,222,0.0,28,199,1.0,36,222,0,0,ok,746f2689-98ae-421e-9deb-a38fd60a3bff,4611
+LS-2010-11-09-1,LS,2010-11-09,15,"The Constitution (One Hundred and Thirteenth Amendment) Bill, 2010",constitution,consideration,no,294,0,,287,1,,294,1,0,1,names unmatched,75a88028-f075-400c-a4b1-0f781be8717b,3276
+LS-2010-11-09-2,LS,2010-11-09,15,"The Constitution (One Hundred and Thirteenth Amendment) Bill, 2010",constitution,clause,no,296,0,0.0,277,0,1.0,296,0,0,1,names unmatched,75a88028-f075-400c-a4b1-0f781be8717b,3660
+LS-2010-11-09-3,LS,2010-11-09,15,"The Constitution (One Hundred and Thirteenth Amendment) Bill, 2010",constitution,passing,yes,298,0,,294,0,,298,0,0,1,names unmatched,75a88028-f075-400c-a4b1-0f781be8717b,4075
+LS-2012-12-18-1,LS,2012-12-18,15,"The Constitution (One Hundred-Eighteenth Amendment) Bill, 2012",constitution,consideration,no,349,0,,343,0,,349,0,0,3,names unmatched,79987291-aa13-49c0-a337-2017e30dc242,4405
+LS-2012-12-18-2,LS,2012-12-18,15,"The Constitution (One Hundred-Eighteenth Amendment) Bill, 2012",constitution,clause,no,347,0,,342,0,,347,0,0,3,names unmatched,79987291-aa13-49c0-a337-2017e30dc242,4830
+LS-2012-12-18-3,LS,2012-12-18,15,"The Constitution (One Hundred-Eighteenth Amendment) Bill, 2012",constitution,clause,no,349,0,,348,0,,349,0,0,3,names unmatched,79987291-aa13-49c0-a337-2017e30dc242,5267
+LS-2012-12-18-4,LS,2012-12-18,15,"The Constitution (One Hundred-Eighteenth Amendment) Bill, 2012",constitution,passing,yes,348,0,,347,0,,348,0,0,3,names unmatched,79987291-aa13-49c0-a337-2017e30dc242,5696
+LS-2012-12-18-5,LS,2012-12-18,15,"The Companies Bill, 2011",financial,amendment,no,27,206,1.0,27,205,1.0,27,206,1,1,names unmatched,79987291-aa13-49c0-a337-2017e30dc242,8040
+LS-2013-08-29-1,LS,2013-08-29,15,"The Land Acquisition, Rehabilitation and Resettlement Bill, 2011",financial,amendment,no,28,228,,28,226,,28,227,0,2,counts differ,79de8263-d3f4-435b-8a36-8bb1e5cf64ee,9951
+LS-2013-08-29-2,LS,2013-08-29,15,"The Land Acquisition, Rehabilitation and Resettlement Bill, 2011",financial,other,no,28,225,,28,224,,28,224,0,2,names unmatched,79de8263-d3f4-435b-8a36-8bb1e5cf64ee,11042
+LS-2013-08-29-3,LS,2013-08-29,15,"The Land Acquisition, Rehabilitation and Resettlement Bill, 2011",financial,other,no,28,198,,28,196,,28,197,0,3,counts differ,79de8263-d3f4-435b-8a36-8bb1e5cf64ee,14523
+LS-2013-08-29-4,LS,2013-08-29,15,"The Land Acquisition, Rehabilitation and Resettlement Bill, 2011",financial,other,no,27,189,,27,186,,27,188,0,2,counts differ,79de8263-d3f4-435b-8a36-8bb1e5cf64ee,15577
+LS-2013-08-29-5,LS,2013-08-29,15,"The Land Acquisition, Rehabilitation and Resettlement Bill, 2011",financial,amendment,no,27,188,,27,186,,27,186,0,2,names unmatched,79de8263-d3f4-435b-8a36-8bb1e5cf64ee,15867
+LS-2013-08-29-6,LS,2013-08-29,15,"The Land Acquisition, Rehabilitation and Resettlement Bill, 2011",financial,passing,yes,218,19,,216,19,,217,19,0,2,counts differ,79de8263-d3f4-435b-8a36-8bb1e5cf64ee,16940
+LS-2013-09-04-1,LS,2013-09-04,15,"The Pension Fund Regulatory and Development Authority Bill, 2011",financial,amendment,no,31,204,,32,202,,31,204,0,2,names unmatched,7ba2240d-0a1b-437e-b86e-90da5c058e88,4437
+LS-2013-09-04-2,LS,2013-09-04,15,"The Pension Fund Regulatory and Development Authority Bill, 2011",financial,other,no,31,205,,31,204,,31,205,0,2,names unmatched,7ba2240d-0a1b-437e-b86e-90da5c058e88,4777
+LS-2013-09-04-3,LS,2013-09-04,15,"The Pension Fund Regulatory and Development Authority Bill, 2011",financial,amendment,no,42,202,,40,198,,42,202,0,2,names unmatched,7ba2240d-0a1b-437e-b86e-90da5c058e88,5269
+LS-2013-09-04-4,LS,2013-09-04,15,"The Pension Fund Regulatory and Development Authority Bill, 2011",financial,passing,yes,198,44,,174,33,,198,44,0,2,names unmatched,7ba2240d-0a1b-437e-b86e-90da5c058e88,5763
+LS-2017-04-10-1,LS,2017-04-10,16,"The Motor Vehicles (Amendment) Bill, 2016",ordinary,other,no,38,228,4.0,37,221,3.0,38,228,4,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,4494
+LS-2017-04-10-2,LS,2017-04-10,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,consideration,no,361,2,,345,4,,361,2,0,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,7792
+LS-2017-04-10-3,LS,2017-04-10,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,clause,no,360,1,0.0,352,1,0.0,360,1,0,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,8252
+LS-2017-04-10-4,LS,2017-04-10,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,other,no,56,281,4.0,56,276,4.0,56,281,4,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,8756
+LS-2017-04-10-5,LS,2017-04-10,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,clause,no,333,1,,312,5,,333,1,0,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,9239
+LS-2017-04-10-6,LS,2017-04-10,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,other,no,63,305,,64,288,,63,305,0,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,9757
+LS-2017-04-10-7,LS,2017-04-10,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,other,no,79,285,,74,275,,79,285,0,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,10263
+LS-2017-04-10-8,LS,2017-04-10,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,other,no,338,26,,320,28,,338,26,0,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,10713
+LS-2017-04-10-9,LS,2017-04-10,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,clause,no,370,2,0.0,356,1,0.0,370,2,0,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,11215
+LS-2017-04-10-10,LS,2017-04-10,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,passing,yes,365,1,,360,2,,365,1,0,0,ok,7c9a2cff-b248-4946-b248-77fc01def904,11709
+LS-2019-12-10-1,LS,2019-12-10,17,"The Constitution (One Hundred and Fourth Amendment) Bill, 2019",constitution,other,no,363,0,0.0,353,2,0.0,363,0,0,0,ok,7d0496c3-37bb-4d19-a65c-13a30bc24571,6443
+LS-2019-12-10-2,LS,2019-12-10,17,"The Constitution (One Hundred and Fourth Amendment) Bill, 2019",constitution,amendment,no,360,0,0.0,331,1,0.0,360,0,0,0,ok,7d0496c3-37bb-4d19-a65c-13a30bc24571,6961
+LS-2019-12-10-3,LS,2019-12-10,17,"The Constitution (One Hundred and Fourth Amendment) Bill, 2019",constitution,amendment,no,358,0,0.0,351,0,0.0,358,0,0,0,ok,7d0496c3-37bb-4d19-a65c-13a30bc24571,7459
+LS-2019-12-10-4,LS,2019-12-10,17,"The Constitution (One Hundred and Fourth Amendment) Bill, 2019",constitution,passing,yes,360,0,0.0,352,0,0.0,360,0,0,0,ok,7d0496c3-37bb-4d19-a65c-13a30bc24571,7924
+LS-2010-08-25-1,LS,2010-08-25,15,"The Civil Liability for Nuclear Damage Bill, 2010",financial,other,no,26,265,2.0,25,252,1.0,26,265,0,3,counts differ,90eb7435-2808-473e-9b3c-185d8143e633,5921
+LS-2018-08-02-1,LS,2018-08-02,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,amendment,no,86,320,,84,302,,86,320,0,0,ok,a01563e6-cc06-4bf9-9e13-bc7a3aaed8a6,6397
+LS-2018-08-02-2,LS,2018-08-02,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,amendment,no,409,0,,393,0,,409,0,0,0,ok,a01563e6-cc06-4bf9-9e13-bc7a3aaed8a6,7068
+LS-2018-08-02-3,LS,2018-08-02,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,amendment,no,410,0,,405,0,,410,0,0,0,ok,a01563e6-cc06-4bf9-9e13-bc7a3aaed8a6,7739
+LS-2018-08-02-4,LS,2018-08-02,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,amendment,no,409,0,,394,0,,409,0,0,0,ok,a01563e6-cc06-4bf9-9e13-bc7a3aaed8a6,8272
+LS-2018-08-02-5,LS,2018-08-02,16,"The Constitution (One Hundred and Twenty-third Amendment) Bill, 2017",constitution,passing,yes,411,0,,406,0,,411,0,0,0,ok,a01563e6-cc06-4bf9-9e13-bc7a3aaed8a6,8808
+LS-2011-12-22-1,LS,2011-12-22,15,"The Constitution (One Hundred and Eleventh Amendment) Bill, 2011",constitution,consideration,no,331,0,0.0,317,0,1.0,331,0,0,3,names unmatched,a5d71231-1124-41f4-bbba-7e994ed54ef0,1797
+LS-2011-12-22-2,LS,2011-12-22,15,"The Constitution (One Hundred and Eleventh Amendment) Bill, 2011",constitution,clause,no,334,0,,320,0,,334,0,0,2,names unmatched,a5d71231-1124-41f4-bbba-7e994ed54ef0,2252
+LS-2011-12-22-3,LS,2011-12-22,15,"The Constitution (One Hundred and Eleventh Amendment) Bill, 2011",constitution,clause,no,375,16,,369,16,,375,16,0,4,names unmatched,a5d71231-1124-41f4-bbba-7e994ed54ef0,2767
+LS-2011-12-22-4,LS,2011-12-22,15,"The Constitution (One Hundred and Eleventh Amendment) Bill, 2011",constitution,clause,no,379,6,,374,7,,379,6,0,4,names unmatched,a5d71231-1124-41f4-bbba-7e994ed54ef0,3330
+LS-2011-12-22-5,LS,2011-12-22,15,"The Constitution (One Hundred and Eleventh Amendment) Bill, 2011",constitution,passing,yes,398,1,,394,1,,398,1,0,4,names unmatched,a5d71231-1124-41f4-bbba-7e994ed54ef0,4305
+LS-2014-08-13-1,LS,2014-08-13,16,"The Constitution (Ninety-ninth Amendment) Bill, 2014",constitution,consideration,no,315,0,33.0,315,0,33.0,315,0,33,0,ok,bf2a3396-e787-4a74-b6b8-60bcda43dcdc,3349
+LS-2014-08-13-2,LS,2014-08-13,16,"The Constitution (Ninety-ninth Amendment) Bill, 2014",constitution,clause,no,315,0,32.0,315,0,32.0,315,0,32,0,ok,bf2a3396-e787-4a74-b6b8-60bcda43dcdc,3773
+LS-2014-08-13-3,LS,2014-08-13,16,"The Constitution (Ninety-ninth Amendment) Bill, 2014",constitution,clause,no,367,0,35.0,367,0,35.0,367,0,35,0,ok,bf2a3396-e787-4a74-b6b8-60bcda43dcdc,4232
+LS-2014-08-13-4,LS,2014-08-13,16,"The Constitution (Ninety-ninth Amendment) Bill, 2014",constitution,passing,yes,367,0,35.0,367,0,35.0,367,0,35,0,ok,bf2a3396-e787-4a74-b6b8-60bcda43dcdc,4708
+LS-2019-07-29-1,LS,2019-07-29,17,"The National Medical Commission Bill, 2019",financial,other,no,260,48,,260,48,,260,48,0,0,ok,c171665a-b0c7-4426-92aa-ceb25cdf88e9,5319
+LS-2019-08-06-1,LS,2019-08-06,17,"THE JAMMU AND KASHMIR REORGANISATION BILL, 2019",ordinary,other,no,374,78,1.0,351,72,1.0,373,78,1,0,counts differ,c2a1bc3c-9fcc-4609-8d5f-896842abbe17,6700
+LS-2019-08-06-2,LS,2019-08-06,17,"THE JAMMU AND KASHMIR REORGANISATION BILL, 2019",ordinary,other,no,378,78,0.0,366,66,1.0,378,78,0,0,ok,c2a1bc3c-9fcc-4609-8d5f-896842abbe17,7327
+LS-2019-08-06-3,LS,2019-08-06,17,"THE JAMMU AND KASHMIR REORGANISATION BILL, 2019",ordinary,other,no,378,77,1.0,370,70,1.0,377,77,1,0,counts differ,c2a1bc3c-9fcc-4609-8d5f-896842abbe17,7976
+LS-2015-05-07-1,LS,2015-05-07,16,"The Juvenile Justice (Care and Protection of Children) Bill, 2015",financial,other,no,32,186,0.0,32,183,0.0,32,186,0,0,ok,d4c0f385-f6dd-4155-88d9-40dca54e4bac,4088
+LS-2015-05-07-2,LS,2015-05-07,16,"THE CONSTITUTION ( ONE HUNDRED AND NINETEENTH AMENDMENT) BILL, 2013",constitution,consideration,no,348,0,0.0,320,1,0.0,348,0,0,0,ok,d4c0f385-f6dd-4155-88d9-40dca54e4bac,7256
+LS-2015-05-07-3,LS,2015-05-07,16,"THE CONSTITUTION ( ONE HUNDRED AND NINETEENTH AMENDMENT) BILL, 2013",constitution,clause,no,349,0,0.0,323,0,0.0,349,0,0,0,ok,d4c0f385-f6dd-4155-88d9-40dca54e4bac,7730
+LS-2015-05-07-4,LS,2015-05-07,16,"THE CONSTITUTION ( ONE HUNDRED AND NINETEENTH AMENDMENT) BILL, 2013",constitution,clause,no,350,0,0.0,318,0,0.0,350,0,0,0,ok,d4c0f385-f6dd-4155-88d9-40dca54e4bac,8268
+LS-2015-05-07-5,LS,2015-05-07,16,"THE CONSTITUTION ( ONE HUNDRED AND NINETEENTH AMENDMENT) BILL, 2013",constitution,clause,no,361,0,0.0,333,0,0.0,361,0,0,0,ok,d4c0f385-f6dd-4155-88d9-40dca54e4bac,8745
+LS-2015-05-07-6,LS,2015-05-07,16,"THE CONSTITUTION ( ONE HUNDRED AND NINETEENTH AMENDMENT) BILL, 2013",constitution,passing,yes,362,0,0.0,331,0,0.0,362,0,0,0,ok,d4c0f385-f6dd-4155-88d9-40dca54e4bac,9225
+LS-2015-05-06-1,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,consideration,no,363,22,10.0,336,11,10.0,363,22,10,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,3773
+LS-2015-05-06-2,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,46,306,3.0,44,283,3.0,46,306,3,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,4312
+LS-2015-05-06-3,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,372,2,5.0,354,5,5.0,372,2,5,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,4809
+LS-2015-05-06-4,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,352,36,0.0,334,20,0.0,352,36,0,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,5302
+LS-2015-05-06-5,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,355,14,1.0,344,11,1.0,355,14,1,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,5878
+LS-2015-05-06-6,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,355,1,2.0,340,1,2.0,355,1,2,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,6362
+LS-2015-05-06-7,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,352,8,0.0,350,8,0.0,352,8,0,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,6818
+LS-2015-05-06-8,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,53,324,0.0,52,312,0.0,53,324,0,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,7367
+LS-2015-05-06-9,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,353,9,0.0,338,10,0.0,353,9,0,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,7855
+LS-2015-05-06-10,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,354,1,0.0,342,2,0.0,354,1,0,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,8314
+LS-2015-05-06-11,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,58,341,1.0,56,329,2.0,58,341,1,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,8786
+LS-2015-05-06-12,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,340,23,0.0,329,24,0.0,340,23,0,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,9301
+LS-2015-05-06-13,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,358,35,1.0,351,24,1.0,358,35,1,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,9768
+LS-2015-05-06-14,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,69,314,2.0,64,304,2.0,69,314,2,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,10292
+LS-2015-05-06-15,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,349,0,1.0,340,0,1.0,349,0,1,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,10793
+LS-2015-05-06-16,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,354,0,1.0,348,0,1.0,354,0,1,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,11275
+LS-2015-05-06-17,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,72,321,1.0,67,318,1.0,72,321,1,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,11749
+LS-2015-05-06-18,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,73,310,0.0,70,304,0.0,73,310,0,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,12240
+LS-2015-05-06-19,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,334,9,1.0,324,9,1.0,334,9,1,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,12708
+LS-2015-05-06-20,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,346,0,0.0,341,0,0.0,346,0,0,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,13138
+LS-2015-05-06-21,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,amendment,no,55,329,2.0,54,324,2.0,55,329,2,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,13604
+LS-2015-05-06-22,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,356,33,1.0,345,18,1.0,356,33,1,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,14081
+LS-2015-05-06-23,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,clause,no,353,28,0.0,348,26,0.0,353,28,0,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,14589
+LS-2015-05-06-24,LS,2015-05-06,16,"The Constitution (One Hundred and Twenty-Second Amendment) Bill, 2014",constitution,passing,yes,358,37,10.0,352,37,10.0,358,37,10,0,ok,dc39c9d8-006d-46e7-810e-f5e6129f2517,15104
+LS-2011-12-27-1,LS,2011-12-27,15,"The Lokpal and Lokayuktas Bill, 2013",financial,other,no,70,250,2.0,69,247,2.0,70,250,2,4,names unmatched,de05fd2d-8a12-4fde-8f53-5cb5b6aa3157,9374
+LS-2011-12-27-2,LS,2011-12-27,15,"The Lokpal and Lokayuktas Bill, 2013",financial,other,no,191,249,2.0,189,247,2.0,191,249,2,3,names unmatched,de05fd2d-8a12-4fde-8f53-5cb5b6aa3157,10755
+LS-2011-12-27-3,LS,2011-12-27,15,"The Constitution (One Hundred and Sixteenth Amendment) Bill, 2011",constitution,consideration,no,333,75,2.0,321,71,2.0,333,75,2,3,names unmatched,de05fd2d-8a12-4fde-8f53-5cb5b6aa3157,11370
+LS-2011-12-27-4,LS,2011-12-27,15,"The Constitution (One Hundred and Sixteenth Amendment) Bill, 2011",constitution,amendment,no,175,253,1.0,174,249,1.0,175,253,1,3,names unmatched,de05fd2d-8a12-4fde-8f53-5cb5b6aa3157,11942
+LS-2011-12-27-5,LS,2011-12-27,15,"The Constitution (One Hundred and Sixteenth Amendment) Bill, 2011",constitution,amendment,no,184,251,1.0,182,249,1.0,184,251,1,3,names unmatched,de05fd2d-8a12-4fde-8f53-5cb5b6aa3157,12512
+LS-2011-12-27-6,LS,2011-12-27,15,"The Constitution (One Hundred and Sixteenth Amendment) Bill, 2011",constitution,clause,no,251,179,2.0,251,179,2.0,251,179,2,3,names unmatched,de05fd2d-8a12-4fde-8f53-5cb5b6aa3157,13039
+LS-2011-12-27-7,LS,2011-12-27,15,"The Constitution (One Hundred and Sixteenth Amendment) Bill, 2011",constitution,clause,no,250,172,11.0,247,171,11.0,250,172,11,3,names unmatched,de05fd2d-8a12-4fde-8f53-5cb5b6aa3157,13624
+LS-2011-12-27-8,LS,2011-12-27,15,"The Constitution (One Hundred and Sixteenth Amendment) Bill, 2011",constitution,amendment,no,250,178,3.0,242,175,3.0,250,178,3,3,names unmatched,de05fd2d-8a12-4fde-8f53-5cb5b6aa3157,14191
+LS-2011-12-27-9,LS,2011-12-27,15,"The Constitution (One Hundred and Sixteenth Amendment) Bill, 2011",constitution,clause,no,252,180,1.0,250,180,1.0,252,180,1,3,names unmatched,de05fd2d-8a12-4fde-8f53-5cb5b6aa3157,14726
+LS-2023-09-20-1,LS,2023-09-20,17,"THE CONSTITUTION (ONE HUNDRED AND TWENTY-EIGHTH AMENDMENT) BILL, 2023",constitution,other,no,454,2,,454,2,,454,2,0,0,ok,de295d72-cd1e-48ed-9098-963e4481a977,6415
+LS-2023-09-20-2,LS,2023-09-20,17,"THE CONSTITUTION (ONE HUNDRED AND TWENTY-EIGHTH AMENDMENT) BILL, 2023",constitution,amendment,no,454,2,,454,2,,454,2,0,0,ok,de295d72-cd1e-48ed-9098-963e4481a977,7059
+LS-2023-09-20-3,LS,2023-09-20,17,"THE CONSTITUTION (ONE HUNDRED AND TWENTY-EIGHTH AMENDMENT) BILL, 2023",constitution,amendment,no,454,2,,454,2,,454,2,0,0,ok,de295d72-cd1e-48ed-9098-963e4481a977,7646
+LS-2023-09-20-4,LS,2023-09-20,17,"THE CONSTITUTION (ONE HUNDRED AND TWENTY-EIGHTH AMENDMENT) BILL, 2023",constitution,amendment,no,454,2,,454,2,,454,2,0,0,ok,de295d72-cd1e-48ed-9098-963e4481a977,8211
+LS-2023-09-20-5,LS,2023-09-20,17,"THE CONSTITUTION (ONE HUNDRED AND TWENTY-EIGHTH AMENDMENT) BILL, 2023",constitution,amendment,no,452,2,,452,2,,452,2,0,0,ok,de295d72-cd1e-48ed-9098-963e4481a977,8822
+LS-2023-09-20-6,LS,2023-09-20,17,"THE CONSTITUTION (ONE HUNDRED AND TWENTY-EIGHTH AMENDMENT) BILL, 2023",constitution,amendment,no,453,2,,453,2,,453,2,0,0,ok,de295d72-cd1e-48ed-9098-963e4481a977,9390
+LS-2023-09-20-7,LS,2023-09-20,17,"THE CONSTITUTION (ONE HUNDRED AND TWENTY-EIGHTH AMENDMENT) BILL, 2023",constitution,amendment,no,453,2,,453,2,,453,2,0,0,ok,de295d72-cd1e-48ed-9098-963e4481a977,9954
+LS-2023-09-20-8,LS,2023-09-20,17,"THE CONSTITUTION (ONE HUNDRED AND TWENTY-EIGHTH AMENDMENT) BILL, 2023",constitution,passing,yes,454,2,,454,2,,454,2,0,0,ok,de295d72-cd1e-48ed-9098-963e4481a977,10497
+LS-2014-11-28-1,LS,2014-11-28,16,"THE LABOUR LAWS (EXEMPTION FROM FURNISHING RETURNS AND MAINTAINING REGISTERS BY CERTAIN ESTABLISHMENTS) AMENDMENT BILL, 2011",ordinary,other,no,14,151,,10,116,,14,151,7,0,counts differ,ee187743-c825-4e74-a8c9-b6f4a97f518f,4013

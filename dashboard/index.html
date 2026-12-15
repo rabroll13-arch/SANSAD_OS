@@ -124,7 +124,7 @@
   <div class="ei-two">
     <section class="ei-card" id="across-turnout">
       <h2 class="ei-h2">Men’s and women’s turnout, all elections</h2>
-      <p class="ei-note">Polling-station votes as a share of electors. Not affected by the filters.</p>
+      <p class="ei-note">Polling-station votes as a share of electors. Not affected by the filters. Elections whose ECI files give no turnout by gender are left out.</p>
       <div data-source="across">
         <div class="ei-legend"><span><i style="background: var(--cds-chart-muted)"></i>Men</span><span><i class="ei-sw"></i>Women</span></div>
         <div class="ei-chart" data-draw="acrossT"></div>
@@ -177,7 +177,7 @@ dash.calc('kpi', {inputs: ['seatrows', 'parties_view', 'candidates', 'elections'
   const mg = C.map((s) => s.margin_pct).filter((v) => v !== null).sort((a, b) => a - b), h = mg.length >> 1;
   const won = f.filter((c) => c.won === '1').length, e = elections.find((x) => x.election === id);
   return [{election_name: (e ? e.name : id) + (p.state ? ', ' + p.state : ''), top_party: top.party_name || null, top_seats: top.seats ?? null, seats: S.length, top_share: top.vote_share ?? null,
-    turnout: pct(sum('voters'), sum('electors')), gap: pct(sum('voters_f'), sum('electors_f')) - pct(sum('voters_m'), sum('electors_m')),
+    turnout: pct(sum('voters'), sum('electors')), gap: sum('voters_f') && sum('voters_m') ? pct(sum('voters_f'), sum('electors_f')) - pct(sum('voters_m'), sum('electors_m')) : null,
     women_won: won, women_won_pct: pct(won, S.length), women_cand_pct: pct(f.length, K.length), median_margin: mg.length ? (mg.length % 2 ? mg[h] : (mg[h - 1] + mg[h]) / 2) : null,
     nota: pct(sum('nota_votes'), sum('nota_votes') + sum('valid_votes')), deposit_pct: pct(polled.filter((c) => c.deposit_lost === '1').length, polled.length), candidates: K.length}];
 }});
@@ -194,7 +194,7 @@ dash.calc('turnoutbins', {inputs: ['seatrows'], title: 'Turnout bands', descript
 dash.calc('across', {inputs: ['seats', 'candidates', 'elections'], title: 'All elections compared', description: 'Turnout by gender and women’s shares for each election.', fn: (seats, candidates, elections) => elections.map((e) => {
   const S = seats.filter((s) => s.election === e.election), C = S.filter((s) => s.uncontested !== '1'), K = candidates.filter((c) => c.election === e.election), F = K.filter((c) => c.gender === 'Female');
   const sum = (k) => C.reduce((a, s) => a + Number(s[k] || 0), 0);
-  return {election: e.name, men: 100 * sum('voters_m') / sum('electors_m'), women: 100 * sum('voters_f') / sum('electors_f'), cand: 100 * F.length / K.length, won: 100 * F.filter((c) => c.won === '1').length / S.length};
+  return {election: e.name, men: sum('voters_m') ? 100 * sum('voters_m') / sum('electors_m') : null, women: sum('voters_f') ? 100 * sum('voters_f') / sum('electors_f') : null, cand: 100 * F.length / K.length, won: 100 * F.filter((c) => c.won === '1').length / S.length};
 })});
 dash.calc('seatcands', {inputs: ['candidates', 'seatrows'], title: 'Candidates in a seat', description: 'Everyone who stood in the chosen seat.', fn: (candidates, seatrows) => {
   const p = dash.params(), S = seatrows || [], s = S.find((x) => x.id === p.seat) || S[0]; if (!s) return [];
@@ -278,7 +278,7 @@ dash.draw('seatbars', (el) => { const d = dash.data('partybars'); if (!problem(e
 dash.draw('shares', (el) => { const d = dash.data('partyshare'); if (!problem(el, d)) dumbbell(el, d.data || [], 'party', 'vote_share', 'seat_share', 'Vote share', 'Seat share', 'Dot chart of vote share and seat share by party', 'party_name'); });
 dash.draw('margins', (el) => { const d = dash.data('marginbins'); if (!problem(el, d)) columns(el, d.data || [], 'Column chart of seats by winning margin'); });
 dash.draw('turnouts', (el) => { const d = dash.data('turnoutbins'); if (!problem(el, d)) columns(el, d.data || [], 'Column chart of seats by turnout'); });
-dash.draw('acrossT', (el) => { const d = dash.data('across'); if (!problem(el, d)) dumbbell(el, d.data || [], 'election', 'men', 'women', 'Men', 'Women', 'Dot chart of men’s and women’s turnout by election'); });
+dash.draw('acrossT', (el) => { const d = dash.data('across'); if (!problem(el, d)) dumbbell(el, (d.data || []).filter((r) => r.men !== null && r.women !== null), 'election', 'men', 'women', 'Men', 'Women', 'Dot chart of men’s and women’s turnout by election'); });
 dash.draw('acrossW', (el) => { const d = dash.data('across'); if (!problem(el, d)) dumbbell(el, d.data || [], 'election', 'cand', 'won', 'Of candidates', 'Of winners', 'Dot chart of women’s share of candidates and winners by election'); });
 
 const matches = () => { const d = dash.data('seatrows'); return (d.status === 'ok' ? d.data || [] : []).filter((s) => !q || [s.constituency, s.winner, s.party, s.state].some((v) => String(v || '').toLowerCase().includes(q))); };

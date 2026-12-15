@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parliament party and family network</title>
+<meta name="claude:search" content="An interactive network of the sitting members of India's 18th Lok Sabha: each MP is a dot inside their party's cluster, with small rings for the father, mother and spouse named on their official profile. Relatives who were themselves Lok Sabha members appear as square nodes joined by gold family links. Search, click a dot to see a small family tree, colour by party or terms, and see the published source behind each confirmed family link. Looks like a clustered node graph or dynasty map beside a party seat list.">
+<style>
+/* VOICE work: a reference tool for a researcher, calm and exact
+   IDEA the Lok Sabha chamber's green benches, each MP a seat clustered with their party, family around them
+   PICTURE party discs of MP dots ringed by parents and spouses; earlier MPs in the family as squares joined by gold arcs
+   COLOUR chamber green band, white ground, party colours on the dots, gold for family
+   TYPE Mukta 800 display + Mukta text
+   LAYOUT green title band with figures; network left, panel right; phone: title, network, panel */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1513);--ink:light-dark(#14201c,#e6eeea);--mut:light-dark(#5a6b64,#9db0a8);--line:light-dark(#dde6e2,#25332e);--rel:light-dark(#7b8c85,#8fa49b);--band:#0b5d45;--gold:#c99a00;--panel:light-dark(#f4f8f6,#141e1b);--link:light-dark(#0b5d45,#7fd3b2);--fa:light-dark(#283593,#9fa8ff);--mo:light-dark(#ad1457,#f48fb1);--sp:light-dark(#00796b,#5fd3c4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Mukta,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,36px) max(4vw,16px)}
+header{background:var(--band);color:#fff}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;font-weight:800;text-wrap:balance;max-width:28ch}
+.figs{display:flex;flex-wrap:wrap;gap:8px 32px;margin:0;padding:0;list-style:none}
+.figs b{display:block;font-size:28px;line-height:1.1;font-weight:800}
+.figs span{font-size:14px;opacity:.85}
+main{display:grid;grid-template-columns:minmax(0,1fr) 380px;max-width:1440px;margin:0 auto}
+.stage{position:relative;border-right:1px solid var(--line)}
+.fig{position:relative;height:min(78svh,780px);min-height:420px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none}
+.fig>svg.drag{cursor:grabbing}
+.zoom{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:6px}
+.zoom button{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 20px Mukta,sans-serif;cursor:pointer}
+.tools{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:12px max(2vw,16px);border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--ink);font:inherit;font-size:15px;padding:8px 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--band);color:#fff}
+.tog{display:inline-flex;align-items:center;gap:6px;font-size:15px;cursor:pointer;min-height:40px;font-weight:400;margin:0}
+.tog input{width:18px;height:18px;accent-color:var(--band)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--mut);padding:8px max(2vw,16px) 0}
+.key span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.key svg{width:30px;height:14px;overflow:visible}
+.key b{color:var(--ink);font-weight:600}
+.key i{display:inline-block;width:16px;height:11px;border-radius:2px}
+aside{background:var(--panel);padding:16px max(2vw,16px) 28px;display:flex;flex-direction:column;gap:22px}
+label{font-weight:600;font-size:15px;display:block;margin-bottom:4px}
+.combo{position:relative}
+#sugg{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 4px);margin:0;padding:4px;list-style:none;background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.16);max-height:360px;overflow:auto}
+#sugg li{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:6px;cursor:pointer;min-height:40px}
+#sugg li[aria-selected=true],#sugg li:hover{background:var(--panel)}
+#sugg img,#sugg .ini{width:28px;height:34px;flex:none;object-fit:cover;object-position:top;border-radius:4px;background:var(--panel);display:grid;place-items:center;font-size:11px;font-weight:700;color:var(--muted,#777)}
+#sugg b{display:block;font-size:15px;font-weight:600}
+#sugg small{display:block;color:var(--muted,#666);font-size:12.5px}
+#sugg mark{background:none;color:inherit;text-decoration:underline;text-underline-offset:2px}
+#sugg .more{color:var(--muted,#666);font-size:13px;cursor:default;min-height:0}
+input[type=search]{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+h2{font-size:20px;margin:0 0 8px;line-height:1.2}
+h2 small{font-size:14px;font-weight:400;color:var(--mut)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h3{margin:0;font-size:22px;line-height:1.15}
+.ph{float:right;width:72px;height:90px;object-fit:cover;object-position:top;border-radius:8px;margin:0 0 8px 12px;background:var(--panel)}
+.av{width:30px;height:38px;object-fit:cover;object-position:top;border-radius:4px;float:left;margin:0 8px 0 0}
+.mlist .pn{display:flow-root}
+.chip{display:inline-block;font-size:13px;font-weight:600;color:#fff;border-radius:4px;padding:1px 7px;margin:6px 6px 0 0}
+.chip.out{color:var(--ink);border:1px solid var(--line)}
+.tree{margin:14px 0 4px;display:grid;justify-items:center;font-size:14px;line-height:1.25}
+.gen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;width:100%}
+.pn{border:1.5px solid var(--rel);border-radius:8px;padding:6px 8px;text-align:center;background:var(--bg);color:var(--ink);font:inherit}
+.pn small{display:block;color:var(--mut);font-size:13px}
+.pn.late{border-style:dashed}
+.pn.me{border-color:var(--ink);border-width:2px;font-weight:600}
+.pn.mp{border-color:var(--gold);border-width:2px;cursor:pointer}
+.pn.weak{border-style:dashed}
+.pn.none{color:var(--mut);border-style:dotted}
+.stem{width:2px;height:14px;background:var(--rel)}
+.kids{color:var(--mut);margin-top:2px}
+dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:3px 10px;margin:12px 0 0;font-size:15px}
+dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
+.card a{color:var(--link);font-weight:600}
+.why{font-size:14px;color:var(--mut);margin:8px 0 0}
+.empty{color:var(--mut);font-size:15px;margin:0}
+.ftabs{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}
+.ftabs button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:4px 12px;min-height:36px;cursor:pointer}
+.ftabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.fam{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:420px;overflow:auto}
+.fam button{width:100%;text-align:left;font:inherit;font-size:15px;line-height:1.3;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;padding:8px 10px;cursor:pointer;min-height:44px}
+.fam button[data-f=fa]{border-left-color:var(--fa)}.fam button[data-f=mo]{border-left-color:var(--mo);border-left-style:dashed}.fam button[data-f=sp]{border-left-color:var(--sp);border-left-style:dotted}
+.pn.mp[data-f=fa]{border-color:var(--fa)}.pn.mp[data-f=mo]{border-color:var(--mo)}.pn.mp[data-f=sp]{border-color:var(--sp)}
+.xp{display:inline-block;font-size:12px;font-weight:600;border:1.5px solid var(--ink);border-radius:999px;padding:0 7px;margin-left:6px;vertical-align:1px}
+.pp{display:inline-block;width:9px;height:9px;border-radius:2px;margin:0 3px 0 0;vertical-align:0}
+.fam small{display:block;color:var(--mut);font-size:13px}
+.fam button{border-left-color:var(--ink)}
+.fam b{font-weight:600}
+.fam .mem{display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:3px;color:var(--mut);font-size:13px}
+.fam button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-1px}
+.rel{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:15px}
+.rel li{border-left:4px solid var(--line);padding:2px 0 2px 9px}
+.rel li[data-f=fa]{border-left-color:var(--fa)}.rel li[data-f=mo]{border-left-color:var(--mo);border-left-style:dashed}.rel li[data-f=sp]{border-left-color:var(--sp);border-left-style:dotted}
+.rel small{display:block;color:var(--mut);font-size:13px}
+.mlist{display:grid;gap:6px;margin-top:12px}
+.mlist .pn{text-align:left}
+.plist{display:grid;gap:2px}
+.prow{display:grid;grid-template-columns:5.2em minmax(0,1fr) 2.4em;gap:8px;align-items:center;font-size:14px;padding:4px 6px;border-radius:6px;cursor:pointer;border:0;background:transparent;color:var(--ink);font-family:inherit;text-align:left;min-height:30px}
+.prow:hover{background:color-mix(in srgb,var(--band) 10%,transparent)}
+.prow[aria-pressed=true]{background:color-mix(in srgb,var(--band) 18%,transparent)}
+.prow b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:10px;border-radius:2px}
+.prow em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+#tip.hc{z-index:20;white-space:normal;width:250px;max-width:250px;padding:10px;background:var(--bg,#fff);color:var(--ink);border:1px solid var(--line,#ccc);box-shadow:0 6px 20px rgba(0,0,0,.18);transform:none;font-size:13px;line-height:1.35;display:flow-root;border-radius:10px}
+#tip.hc img{float:left;width:64px;height:80px;object-fit:cover;object-position:top;border-radius:6px;margin:0 10px 0 0;background:var(--panel)}
+#tip.hc .noph{float:left;width:64px;height:80px;border-radius:6px;margin:0 10px 0 0;background:var(--panel);display:grid;place-items:center;font-size:22px;font-weight:700;color:var(--muted,#777)}
+#tip.hc b{display:block;font-size:15px;line-height:1.2;margin-bottom:3px}
+#tip.hc .pc{display:inline-block;padding:1px 6px;border-radius:999px;color:#fff;font-size:12px;margin-bottom:4px}
+#tip.hc div{color:var(--muted,#555)}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;padding:4px 8px;border-radius:6px;white-space:nowrap;opacity:0;transform:translate(-50%,-130%);max-width:80vw;overflow:hidden;text-overflow:ellipsis}
+#net text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink);font:600 15px Mukta,system-ui,sans-serif;pointer-events:none}
+footer{font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
+footer p{margin:0 0 6px;max-width:95ch}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}.stage{border-right:0}.fig{height:62svh;min-height:380px}}
+/* restyled for the elections site: its navy ground, gold accent and type */
+:root{--bg:#161616;--panel:#1f1f1f;--ink:#ececea;--mut:#adadaa;--line:#333333;--rel:#8c8c8a;--band:#b9563d;--gold:#e0b25a;--link:#b4c7cc}
+body{background:transparent;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+#net text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.zoom button{font-family:inherit}
+header.band{background:transparent;color:var(--ink);padding:4px 0 18px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:24px;letter-spacing:0;color:#e4cba2}
+.figs b{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:#f4f4f2}.figs span{color:var(--mut);opacity:1}
+main{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;max-width:none}
+.seg button[aria-pressed=true]{background:#b9563d;color:#fbf3e8}
+.ftabs button[aria-pressed=true]{background:#b9563d;color:#fbf3e8;border-color:#b9563d}
+.fig{height:720px}
+footer.band{border-top:0;padding:16px 0 0}
+@media(max-width:900px){.fig{height:520px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <h1 id="title">Lok Sabha MPs by party</h1>
+  <ul class="figs" id="figs"></ul>
+</header>
+<main>
+  <section class="stage" aria-label="Network of MPs by party">
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Which families" id="view">
+        <button data-v="cur" aria-pressed="true">Current MPs</button>
+        <button data-v="all" aria-pressed="false">All relations since 1952</button>
+      </div>
+      <div class="seg" role="group" aria-label="Colour dots by">
+        <button id="byParty" aria-pressed="true">Colour by party</button>
+        <button id="byTerms" aria-pressed="false">By terms</button>
+      </div>
+      <div class="seg" role="group" aria-label="Show House" id="house">
+        <button data-h="all" aria-pressed="true">Both Houses</button>
+        <button data-h="LS" aria-pressed="false">Lok Sabha</button>
+        <button data-h="RS" aria-pressed="false">Rajya Sabha</button>
+      </div>
+      <label class="tog" for="showRel"><input type="checkbox" id="showRel" checked> Parents and spouses</label>
+    </div>
+    <div class="key" id="key"></div>
+    <div class="fig" id="fig">
+      <svg id="net" role="img" aria-label="Each dot is a sitting MP inside their party's cluster, Rajya Sabha members drawn with a hole; small shapes are parents and spouses; squares are relatives who were members of Parliament"></svg>
+      <div id="tip"></div>
+      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Fit whole network" style="font-size:14px">Fit</button></div>
+    </div>
+  </section>
+  <aside>
+    <div>
+      <label for="q">Find an MP by name</label>
+      <div class="combo">
+        <input type="search" id="q" placeholder="Type the first letters, e.g. Ra" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
+        <ul id="sugg" role="listbox" hidden></ul>
+      </div>
+    </div>
+    <div>
+      <h2>Selected</h2>
+      <div id="card"><p class="empty">Click a dot, ring or square, or search, to see the family tree and official profile details.</p></div>
+    </div>
+    <div>
+      <h2>Families <small id="famCount"></small></h2>
+      <div class="ftabs" role="group" aria-label="Show families" id="ftabs">
+        <button data-k="all" aria-pressed="true">All</button>
+        <button data-k="cross" aria-pressed="false">Across parties</button>
+        <button data-k="same" aria-pressed="false">One party</button>
+      </div>
+      <ul class="fam" id="fam"></ul>
+    </div>
+    <div>
+      <h2>Seats by party <small>Lok Sabha + Rajya Sabha</small></h2>
+      <div class="plist" id="plist"></div>
+    </div>
+  </aside>
+</main>
+<footer class="band">
+  <p id="src"></p>
+  <p>Photographs are the official member photographs published on sansad.in. Members of the Provisional Parliament (1950–52) come from the Lok Sabha Secretariat's <i>Parliament of India – Who's Who</i>, 2nd edition (October 1951), in the Parliament e-library; that edition leaves out members who had died or resigned by then, and the Constituent Assembly of 1946–49 is not included.</p>
+  <p>How family links are found: each parent or spouse named on a sitting MP's profile is compared, word for word and ignoring titles, with every member of the Lok Sabha and the Rajya Sabha since 1952. Impossible matches are dropped automatically (a relative listed as "Late" against a sitting member, an impossible age gap, two MPs naming different spouses, a common name from another state). Every remaining match was then checked against a published news or official source, never Wikipedia; only matches the source confirms are drawn, and each link names its source. Matches that turned out to be a different person with the same name are not shown.</p>
+  <p>Cross-party links compare the sitting MP's party with the party the relative last sat for in Parliament. Congress and Congress (I) count as the Indian National Congress, and the Lok Jan Shakti Party and LJP (Ram Vilas) count as one party, so a renamed or split party is not counted as a crossing. A relative may have changed party after leaving Parliament.</p>
+</footer>
+<script>
+fetch('families.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((D) => {
+const NS='http://www.w3.org/2000/svg';
+const COL={BJP:'#f07d00',INC:'#1565c0',SP:'#d32f2f',AITC:'#2e9e5b',DMK:'#6d2a8c',TDP:'#e0b000',SHS:'#8d5524','JD(U)':'#00838f','NCP-SP':'#c2185b',IND:'#4a4a4a'};
+const OTHER='#93a39c';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mps=D.mps, formers=D.formers, edges=D.edges;
+const byId=new Map([...mps,...formers].map(m=>[m.id,m]));
+const isFormer=id=>id[0]==='f';
+const pcol=p=>COL[p]||COL[LINE[p]]||OTHER;
+const mix=(a,b,t)=>{const h=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16));const A=h(a),B=h(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(',')+')';};
+const tcol=t=>mix('#cfe9dc','#08372a',(t-1)/7);
+const isLate=s=>/^\s*\(?late\b/i.test(s||'');
+const weak=()=>false;
+let mode='party', sel=null, hiParty=null, showRel=true, famFilter='all', house='all', view='cur';
+const HN={LS:'Lok Sabha',RS:'Rajya Sabha'};
+const inHouse=m=>house==='all'||m.h===house;
+const fHouses=f=>[f.pp?'Provisional Parliament '+f.pp:'',f.ls?'Lok Sabha '+f.ls:'',f.rs?'Rajya Sabha '+f.rs:''].filter(Boolean).join('; ');
+const photo=(o,cls)=>o.ph?`<img class="${cls}" src="data:image/jpeg;base64,${o.ph}" alt="${cls==='ph'?'Photo of '+esc(o.n):''}" loading="lazy">`:'';
+// relation styles: colour + line pattern + ring shape
+const RS={fa:{c:'var(--fa)',dash:'none',name:'Father'},mo:{c:'var(--mo)',dash:'9 5',name:'Mother'},sp:{c:'var(--sp)',dash:'0.1 6',name:'Spouse'}};
+const shape=(f,x,y,s)=>f==='fa'?`M${x},${y-s*1.25}L${x+s*1.15},${y+s*.75}L${x-s*1.15},${y+s*.75}Z`
+  :f==='sp'?`M${x},${y-s*1.3}L${x+s*1.3},${y}L${x},${y+s*1.3}L${x-s*1.3},${y}Z`
+  :`M${x-s},${y}a${s},${s} 0 1,0 ${2*s},0a${s},${s} 0 1,0 ${-2*s},0`;
+// party lineage: renamed or split parties count as the same party
+const LINE={'TRS':'BRS','CONG(I)':'INC','Congress(I)':'INC','Congress':'INC','INC(I)':'INC','LJSP':'LJP(RV)','LJP':'LJP(RV)'};
+const lin=p=>LINE[p]||p;
+edges.forEach(e=>{e.cross=lin(byId.get(e.mp).p)!==lin(byId.get(e.rel_id).p);});
+const crossN=edges.filter(e=>e.cross).length;
+// families: everyone joined by confirmed links, across both Houses, is one family
+const par=new Map(),fnd=x=>{while(par.get(x)!==x){par.set(x,par.get(par.get(x)));x=par.get(x);}return x;};
+edges.forEach(e=>{[e.mp,e.rel_id].forEach(id=>{if(!par.has(id))par.set(id,id);});par.set(fnd(e.mp),fnd(e.rel_id));});
+const fmap=new Map();edges.forEach(e=>{const r=fnd(e.mp);if(!fmap.has(r))fmap.set(r,{ids:new Set(),edges:[]});const F=fmap.get(r);F.ids.add(e.mp);F.ids.add(e.rel_id);F.edges.push(e);});
+const families=[...fmap.values()].map(F=>{const ids=[...F.ids],deg=id=>F.edges.filter(e=>e.mp===id||e.rel_id===id).length;
+  // named after the most connected member; on a tie, the earlier MP (the older generation)
+  const head=ids.slice().sort((a,b)=>deg(b)-deg(a)||(isFormer(b)-isFormer(a))||byId.get(a).n.localeCompare(byId.get(b).n))[0];
+  ids.sort((a,b)=>(isFormer(b)-isFormer(a))||byId.get(a).n.localeCompare(byId.get(b).n));
+  const ps=[...new Set(ids.map(id=>lin(byId.get(id).p)))];
+  return {ids,edges:F.edges,head,name:`${byId.get(head).n} family`,parties:ps,cross:ps.length>1,cur:ids.some(id=>!isFormer(id))};})
+  .sort((a,b)=>b.ids.length-a.ids.length||a.name.localeCompare(b.name));
+const famOf=new Map();families.forEach((F,i)=>F.ids.forEach(id=>famOf.set(id,i)));
+let selFam=null;
+const sat=(o,h)=>isFormer(o.id)?(h==='LS'?!!o.ls:!!o.rs):o.h===h;
+const famVis=F=>(view==='all'||F.cur)&&(famFilter==='all'||(famFilter==='cross')===F.cross)&&(house==='all'||F.ids.some(id=>sat(byId.get(id),house)));
+const visE=e=>famVis(families[famOf.get(e.mp)]);
+const who=o=>isFormer(o.id)?'former MP':`${HN[o.h]} MP`;
+const pchip=p=>`<span class="pp" style="background:${pcol(p)}"></span>${esc(p)}`;
+
+// relatives that are Lok Sabha members are drawn as their own node, not as a ring
+const merged=new Map(); edges.forEach(e=>{merged.set(e.mp+'|'+e.f,e);if(e.f==='sp'&&!isFormer(e.rel_id))merged.set(e.rel_id+'|sp',e);});
+const REL=[['fa','Father',-2.36],['mo','Mother',-0.79],['sp','Spouse',1.57]];
+mps.forEach(m=>{m.r=3+m.t*.6;});
+const rels=[];
+mps.forEach(m=>REL.forEach(([f,label,ang])=>{
+  if(!m[f]||merged.has(m.id+'|'+f))return;
+  const d=m.r+7;rels.push({mp:m,f,label,name:m[f],late:isLate(m[f]),x:m.x+d*Math.cos(ang),y:m.y+d*Math.sin(ang)});
+}));
+const linksOf=id=>edges.filter(e=>e.mp===id||e.rel_id===id);
+
+// header
+const allP=D.parties, parties=allP.filter(c=>!c.ghost), max=parties[0].n;
+const mpsWithFam=new Set(edges.flatMap(e=>[e.mp,e.rel_id]).filter(id=>!isFormer(id))).size;
+document.getElementById('title').textContent=`${mpsWithFam} sitting MPs have a parent or spouse who also sat in Parliament`;
+document.getElementById('figs').innerHTML=[[mps.filter(m=>m.h==='LS').length,'Lok Sabha MPs'],[mps.filter(m=>m.h==='RS').length,'Rajya Sabha MPs'],[parties.length,'parties and independents'],[(rels.length+edges.length).toLocaleString('en-IN'),'parents and spouses named'],[formers.length,'earlier MPs in these families'],[families.filter(F=>F.cur).length,'families with a sitting MP'],[families.length,'political families since 1952'],[families.filter(F=>F.cross).length,'families spanning parties'],[edges.length,'confirmed family links']]
+  .map(([n,l])=>`<li><b>${esc(n)}</b><span>${esc(l)}</span></li>`).join('');
+document.getElementById('src').textContent=`Source: sansad.in bio-profiles of sitting Lok Sabha and Rajya Sabha members, and the lists of all ${'5,427'} Lok Sabha and ${D.rs_all.toLocaleString('en-IN')} Rajya Sabha members since 1952, downloaded ${D.source_date}. ${543-mps.filter(m=>m.h==='LS').length} of 543 Lok Sabha seats have no profile in this file.`;
+
+// party list
+const plist=document.getElementById('plist');
+plist.innerHTML=parties.map(c=>`<button class="prow" data-p="${esc(c.p)}" aria-pressed="false" title="${esc(c.pf)}"><b>${esc(c.p)}</b><span class="bar" style="width:${Math.max(2,c.n/max*100)}%;background:${pcol(c.p)}"></span><em>${c.n}</em></button>`).join('');
+plist.addEventListener('click',e=>{const b=e.target.closest('.prow');if(!b)return;hiParty=hiParty===b.dataset.p?null:b.dataset.p;sel=null;selFam=null;renderCard();renderFam();paint();});
+
+// family list
+const fam=document.getElementById('fam');
+function renderFam(){
+  const list=families.map((F,i)=>[F,i]).filter(([F])=>famVis(F));
+  document.getElementById('famCount').textContent=`${list.length} shown · ${list.reduce((n,[F])=>n+F.ids.length,0)} people`;
+  fam.innerHTML=list.map(([F,i])=>`<li><button data-fam="${i}" aria-pressed="${selFam===i}"><b>${esc(F.name)}</b>${F.cross?'<span class="xp">Across parties</span>':''}
+    <span class="mem">${F.ids.map(id=>{const o=byId.get(id);return `<span>${pchip(o.p)} ${esc(o.n)} <i>(${isFormer(id)?'former':o.h})</i></span>`;}).join('')}</span></button></li>`).join('')||'<li class="empty">None.</li>';
+}
+fam.addEventListener('click',e=>{const b=e.target.closest('button');if(b)selectFam(+b.dataset.fam);});
+document.getElementById('ftabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;famFilter=b.dataset.k;
+  document.querySelectorAll('#ftabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderFam();paint();});
+
+// draw
+const svg=document.getElementById('net'), fig=document.getElementById('fig');
+const mk=(tag,attrs,parent)=>{const el=document.createElementNS(NS,tag);for(const k in attrs)el.setAttribute(k,attrs[k]);parent&&parent.appendChild(el);return el;};
+const g=mk('g',{},svg);
+const gDisc=mk('g',{},g), gRelLine=mk('g',{stroke:'var(--rel)','stroke-width':.8,opacity:.7},g), gRel=mk('g',{},g), gFam=mk('g',{fill:'none','stroke-linecap':'round'},g), gX=mk('g',{},g), gMp=mk('g',{},g), gFormer=mk('g',{},g), gLab=mk('g',{},g);
+const discs=allP.map(c=>mk('circle',{cx:c.x,cy:c.y,r:c.R,fill:pcol(c.p),'fill-opacity':c.ghost?.03:.07,stroke:pcol(c.p),'stroke-opacity':.45,'stroke-width':1,'stroke-dasharray':c.ghost?'3 3':'none'},gDisc));
+rels.forEach((r,i)=>{
+  mk('line',{x1:r.mp.x,y1:r.mp.y,x2:r.x,y2:r.y},gRelLine);
+  r.el=mk('path',{d:shape(r.f,r.x,r.y,2.7),fill:'var(--bg)',stroke:RS[r.f].c,'stroke-width':1.3,'stroke-linejoin':'round','stroke-dasharray':r.late?'1.6 1.2':'none','data-r':i,style:'cursor:pointer'},gRel);
+});
+edges.forEach((e,i)=>{const a=byId.get(e.rel_id),b=byId.get(e.mp),dx=b.x-a.x,dy=b.y-a.y,L=Math.hypot(dx,dy)||1,bend=Math.min(Math.max(8,L*.3),120);
+  const cx=(a.x+b.x)/2-dy/L*bend,cy=(a.y+b.y)/2+dx/L*bend;
+  e.el=mk('path',{d:`M${a.x},${a.y}Q${cx},${cy} ${b.x},${b.y}`,stroke:RS[e.f].c,'stroke-width':e.f==='sp'?4:2.6,'stroke-dasharray':RS[e.f].dash,'vector-effect':'non-scaling-stroke','data-e':i,style:'cursor:pointer'},gFam);
+  // cross-party links carry a ring at their midpoint
+  if(e.cross)e.xel=mk('circle',{cx:(a.x+2*cx+b.x)/4,cy:(a.y+2*cy+b.y)/4,r:5,fill:'var(--bg)',stroke:'var(--ink)','stroke-width':2,'vector-effect':'non-scaling-stroke','data-e':i,style:'cursor:pointer'},gX);});
+mps.forEach((m,i)=>{m.el=mk('circle',{cx:m.x,cy:m.y,r:m.r,'data-m':i,style:'cursor:pointer'},gMp);
+  // Rajya Sabha members: a dot with a hole
+  if(m.h==='RS')m.hole=mk('circle',{cx:m.x,cy:m.y,r:m.r*.42,fill:'var(--bg)','pointer-events':'none'},gMp);});
+formers.forEach((f,i)=>{f.rc=RS[(linksOf(f.id)[0]||{f:'fa'}).f].c;f.el=mk('rect',{x:f.x-4.5,y:f.y-4.5,width:9,height:9,rx:1.5,stroke:f.rc,'stroke-width':1.8,'data-f':i,style:'cursor:pointer'},gFormer);});
+allP.filter(c=>c.n>=3||c.ghost).forEach(c=>{const t=mk('text',{x:c.x,y:c.y-c.R-8,'text-anchor':'middle'},gLab);t.textContent=c.ghost?`${c.p} (no sitting MP)`:`${c.p} ${c.n}`;c.lab=t;});
+
+// pan & zoom (mouse, wheel, touch pinch, buttons)
+let T={k:1,x:0,y:0};
+const apply=()=>g.setAttribute('transform',`translate(${T.x},${T.y}) scale(${T.k})`);
+const bounds=(()=>{let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;allP.forEach(c=>{x0=Math.min(x0,c.x-c.R);x1=Math.max(x1,c.x+c.R);y0=Math.min(y0,c.y-c.R-30);y1=Math.max(y1,c.y+c.R);});return{x0,x1,y0,y1};})();
+const fit=()=>{const W=fig.clientWidth,H=fig.clientHeight,p=W<520?10:24,b=bounds;
+  const k=Math.min((W-2*p)/(b.x1-b.x0),(H-2*p)/(b.y1-b.y0));T={k,x:W/2-k*(b.x0+b.x1)/2,y:H/2-k*(b.y0+b.y1)/2};apply();};
+let fitted=true;
+const ro=new ResizeObserver(()=>{if(fitted)fit();});ro.observe(fig);
+const zoomAt=(f,cx,cy)=>{const k=Math.min(40,Math.max(.2,T.k*f));f=k/T.k;T={k,x:cx-(cx-T.x)*f,y:cy-(cy-T.y)*f};fitted=false;apply();};
+svg.addEventListener('wheel',e=>{e.preventDefault();const r=svg.getBoundingClientRect();zoomAt(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top);},{passive:false});
+const ptrs=new Map();let moved=0,pinch0=null,downT=null;
+svg.addEventListener('pointerdown',e=>{downT=e.target;svg.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=0;
+  if(ptrs.size===2){const[a,b]=[...ptrs.values()];pinch0=Math.hypot(a.x-b.x,a.y-b.y);}svg.classList.add('drag');});
+svg.addEventListener('pointermove',e=>{const p=ptrs.get(e.pointerId);if(!p){hover(e);return;}
+  if(ptrs.size===2){p.x=e.clientX;p.y=e.clientY;const[a,b]=[...ptrs.values()],d=Math.hypot(a.x-b.x,a.y-b.y),r=svg.getBoundingClientRect();
+    if(pinch0){zoomAt(d/pinch0,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);pinch0=d;}moved=99;return;}
+  const dx=e.clientX-p.x,dy=e.clientY-p.y;moved+=Math.abs(dx)+Math.abs(dy);p.x=e.clientX;p.y=e.clientY;
+  if(moved>4){T.x+=dx;T.y+=dy;fitted=false;apply();tip.style.opacity=0;}});
+const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch0=null;if(!ptrs.size)svg.classList.remove('drag');};
+svg.addEventListener('pointerup',e=>{const wasClick=moved<=4&&ptrs.size===1;up(e);if(wasClick)clickAt(downT);});
+svg.addEventListener('pointercancel',up);
+const mid=()=>[fig.clientWidth/2,fig.clientHeight/2];
+document.getElementById('zin').onclick=()=>zoomAt(1.6,...mid());
+document.getElementById('zout').onclick=()=>zoomAt(1/1.6,...mid());
+document.getElementById('zfit').onclick=()=>{fitted=true;fit();};
+
+// tooltip & clicks
+const tip=document.getElementById('tip');
+const initials=n=>String(n).replace(/^(dr|shri|smt)\.?\s+/i,'').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+function hcard(m,former){
+  const yrs=(String(m.dob||'').match(/\b(18|19|20)\d\d\b/)||[''])[0];
+  const lines=former?[`Former MP · ${fHouses(m)}`,m.s,m.st&&m.st!=='Former'?m.st:'',yrs?'Born '+yrs:'']
+    :[m.h==='RS'?`Rajya Sabha MP · ${m.s}`:`Lok Sabha MP · ${m.c}, ${m.s}`,
+      m.t?`${m.t} term${m.t>1?'s':''}${m.ls?' ('+(m.h==='RS'?m.ls:'Lok Sabha '+m.ls)+')':''}`:'',yrs?'Born '+yrs:'',m.pr||''];
+  const fam=famOf.has(m.id)?`${families[famOf.get(m.id)].ids.length}-person political family`:'';
+  return (m.ph?`<img src="data:image/jpeg;base64,${m.ph}" alt="">`:`<span class="noph">${esc(initials(m.n))}</span>`)+
+    `<b>${esc(m.n)}</b><span class="pc" style="background:${pcol(m.p)}">${esc(m.p)}</span>`+
+    [...lines,fam].filter(Boolean).map(x=>`<div>${esc(x)}</div>`).join('');}
+function placeTip(e,r){const w=fig.clientWidth,h=fig.clientHeight,x=e.clientX-r.left,y=e.clientY-r.top,tw=tip.offsetWidth,th=tip.offsetHeight;
+  tip.style.left=Math.max(4,Math.min(x+14,w-tw-4))+'px';tip.style.top=(y+14+th>h?Math.max(4,y-th-14):y+14)+'px';}
+function hover(e){const t=e.target,r=fig.getBoundingClientRect();let s='';
+  if(t.dataset.m||t.dataset.f){const m=t.dataset.m?mps[+t.dataset.m]:formers[+t.dataset.f];
+    tip.className='hc';tip.innerHTML=hcard(m,!!t.dataset.f);tip.style.opacity=1;placeTip(e,r);return;}
+  tip.className='';
+  if(t.dataset.r){const x=rels[+t.dataset.r];s=`${x.label} of ${x.mp.n}: ${x.name}`;}
+  else if(t.dataset.e){const e=edges[+t.dataset.e],m=byId.get(e.mp),o=byId.get(e.rel_id);s=`${m.n} (${m.p}) → ${e.label.toLowerCase()} ${o.n} (${o.p})${e.cross?' · cross-party':''}`;}
+  tip.textContent=s;tip.style.opacity=s?1:0;tip.style.left=(e.clientX-r.left)+'px';tip.style.top=(e.clientY-r.top)+'px';}
+svg.addEventListener('pointerleave',()=>{tip.style.opacity=0;});
+function clickAt(t){
+  if(t.dataset.m)select(mps[+t.dataset.m].id,false);
+  else if(t.dataset.f)select(formers[+t.dataset.f].id,false);
+  else if(t.dataset.r)select(rels[+t.dataset.r].mp.id,false);
+  else if(t.dataset.e)select(edges[+t.dataset.e].mp,false);
+  else if(sel||hiParty||selFam!=null){sel=null;selFam=null;hiParty=null;renderCard();renderFam();paint();}
+}
+
+// paint
+const key=document.getElementById('key');
+function paint(){
+  const near=new Set();if(selFam!=null)families[selFam].ids.forEach(id=>near.add(id));else if(sel)near.add(sel);
+  const lit=sel||selFam!=null;
+  const hasFam=new Set();edges.filter(visE).forEach(e=>{hasFam.add(e.mp);hasFam.add(e.rel_id);});
+  mps.forEach(m=>{const dim=(hiParty&&m.p!==hiParty)||(lit&&!near.has(m.id));
+    m.el.setAttribute('fill',mode==='party'?pcol(m.p):tcol(m.t));
+    const o=dim||!inHouse(m)?.12:1;m.el.setAttribute('opacity',o);if(m.hole)m.hole.setAttribute('opacity',o);
+    m.el.setAttribute('stroke',m.id===sel||hasFam.has(m.id)?'var(--ink)':'var(--bg)');
+    m.el.setAttribute('stroke-width',m.id===sel?3:hasFam.has(m.id)?1.4:.6);});
+  formers.forEach(f=>{const on=hasFam.has(f.id);f.el.style.display=on?'':'none';
+    f.el.setAttribute('fill',mode==='party'?pcol(f.p):'var(--bg)');
+    f.el.setAttribute('stroke',f.id===sel?'var(--ink)':f.rc);f.el.setAttribute('stroke-width',f.id===sel?2.6:1.8);
+    f.el.setAttribute('opacity',(hiParty&&!linksOf(f.id).some(e=>byId.get(e.mp).p===hiParty))||(lit&&!near.has(f.id))?.15:1);});
+  edges.forEach(e=>{const d=visE(e)?'':'none',o=(hiParty&&byId.get(e.mp).p!==hiParty&&byId.get(e.rel_id).p!==hiParty)||(lit&&!(near.has(e.mp)&&near.has(e.rel_id)))?.12:1;
+    e.el.style.display=d;e.el.setAttribute('opacity',o);if(e.xel){e.xel.style.display=d;e.xel.setAttribute('opacity',o);}});
+  gRel.style.display=gRelLine.style.display=showRel?'':'none';
+  rels.forEach(r=>r.el.setAttribute('opacity',(hiParty&&r.mp.p!==hiParty)||(lit&&!(sel?r.mp.id===sel:near.has(r.mp.id)))||!inHouse(r.mp)?.12:1));
+  allP.forEach((c,i)=>{const o=hiParty&&c.p!==hiParty?.3:1;discs[i].setAttribute('opacity',o);if(c.lab)c.lab.setAttribute('opacity',o);});
+  document.querySelectorAll('.prow').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.p===hiParty)));
+  const rel=f=>`<span><svg viewBox="-15 -7 30 14"><path d="M-14 0H-4" stroke="${RS[f].c}" stroke-width="${f==='sp'?3.2:2.4}" stroke-dasharray="${RS[f].dash==='none'?'none':f==='mo'?'4 2':'0.1 3.4'}" stroke-linecap="round"/><path d="${shape(f,7,0,4.2)}" fill="var(--bg)" stroke="${RS[f].c}" stroke-width="1.6" stroke-linejoin="round"/></svg><b>${RS[f].name}</b></span>`;
+  key.innerHTML=rel('fa')+rel('mo')+rel('sp')
+    +'<span><svg viewBox="-15 -7 30 14"><path d="M-14 3 Q0 -7 14 3" fill="none" stroke="var(--fa)" stroke-width="2.4"/><circle cx="0" cy="-2" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/></svg>Cross-party link</span>'
+    +(mode==='party'?'<span><svg viewBox="-15 -7 30 14"><circle r="6" fill="#f07d00" stroke="var(--ink)" stroke-width="1.4"/></svg>Lok Sabha MP</span><span><svg viewBox="-15 -7 30 14"><circle r="6" fill="#f07d00" stroke="var(--ink)" stroke-width="1.4"/><circle r="2.5" fill="var(--bg)"/></svg>Rajya Sabha MP (size = terms)</span>':`<span>1 term <i style="background:${tcol(1)}"></i><i style="background:${tcol(3)}"></i><i style="background:${tcol(5)}"></i><i style="background:${tcol(8)}"></i> 8 terms</span>`)
+    +'<span><svg viewBox="-15 -7 30 14"><rect x="-5" y="-5" width="10" height="10" rx="1.5" fill="#1565c0" stroke="var(--fa)" stroke-width="1.8"/></svg>Earlier MP (fill = party)</span>'
+    +(showRel?'<span>Hollow shape = relative not an MP; dashed outline = “Late”</span>':'');
+}
+const setMode=m=>{mode=m;document.getElementById('byParty').setAttribute('aria-pressed',m==='party');document.getElementById('byTerms').setAttribute('aria-pressed',m==='terms');paint();};
+document.getElementById('byParty').onclick=()=>setMode('party');
+document.getElementById('byTerms').onclick=()=>setMode('terms');
+document.getElementById('house').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;house=b.dataset.h;
+  document.querySelectorAll('#house button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderFam();paint();});
+document.getElementById('showRel').onchange=e=>{showRel=e.target.checked;paint();};
+
+// card with family tree
+const row=(k,v)=>v?`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`:'';
+function person(m,f,label){
+  const e=merged.get(m.id+'|'+f);
+  if(e){const o=byId.get(e.rel_id===m.id?e.mp:e.rel_id);return `<button class="pn mp" data-f="${f}" data-go="${esc(o.id)}"><small>${label} · ${isFormer(o.id)?'former':'sitting'} MP · ${esc(o.p)}${e.cross?' · cross-party':''}</small>${esc(m[f])}</button>`;}
+  if(!m[f])return `<span class="pn none"><small>${label}</small>Not listed</span>`;
+  return `<span class="pn${isLate(m[f])?' late':''}"><small>${label}</small>${esc(m[f])}</span>`;
+}
+const srcName=u=>{try{return new URL(u).hostname.replace(/^www\./,'');}catch(_){return 'source';}};
+const whyList=list=>list.map(e=>{const o=byId.get(e.mp===sel?e.rel_id:e.mp);
+  return `<p class="why">${esc(e.label)} link to ${esc(o.n)}: ${esc(e.note)}. ${e.src?`Source: <a href="${esc(e.src)}" target="_blank" rel="noopener">${esc(srcName(e.src))}</a>`:''}</p>`;}).join('');
+function famCard(i){
+  const F=families[i];
+  const line=e=>{const m=byId.get(e.mp),r=byId.get(e.rel_id);
+    return `<li data-f="${e.f}"><b>${esc(r.n)}</b> is ${e.f==='sp'?'spouse':e.label.toLowerCase()} of <b>${esc(m.n)}</b>${e.cross?'<span class="xp">Cross-party</span>':''}<small>${esc(e.note)}${e.src?` · Source: <a href="${esc(e.src)}" target="_blank" rel="noopener">${esc(srcName(e.src))}</a>`:''}</small></li>`;};
+  return `<div class="card"><h3>${esc(F.name)}</h3>${F.parties.map(p=>`<span class="chip" style="background:${pcol(p)}">${esc(p)}</span>`).join('')}<span class="chip out">${F.ids.length} people</span>
+  <div class="mlist">${F.ids.map(id=>{const o=byId.get(id);return `<button class="pn mp" data-go="${esc(id)}">${photo(o,'av')}<small>${who(o)} · ${esc(o.p)}${isFormer(id)?' · '+esc(fHouses(o)):o.h==='RS'?' · '+esc(o.s):' · '+esc(o.c)}</small>${esc(o.n)}</button>`;}).join('')}</div>
+  <ul class="rel">${F.edges.map(line).join('')}</ul></div>`;
+}
+function renderCard(){
+  const c=document.getElementById('card');const m=sel&&byId.get(sel);
+  if(!m&&selFam!=null){c.innerHTML=famCard(selFam);return;}
+  if(!m){c.innerHTML='<p class="empty">Click a dot, ring or square, or search, to see the family tree and official profile details.</p>';return;}
+  if(isFormer(m.id)){
+    const kin=linksOf(m.id).map(e=>`<button class="pn mp" data-f="${e.f}" data-go="${esc(e.mp)}"><small>${esc(e.label)} of · sitting MP · ${esc(byId.get(e.mp).p)}${e.cross?' · cross-party':''}</small>${esc(byId.get(e.mp).n)}</button>`).join('');
+    c.innerHTML=`<div class="card">${photo(m,'ph')}<h3>${esc(m.n)}</h3><span class="chip" style="background:${pcol(m.p)}">${esc(m.p)}</span><span class="chip out">Former MP</span>
+    <div class="tree"><span class="pn me"><small>Former MP</small>${esc(m.n)}</span><div class="stem"></div><div class="gen">${kin}</div></div>
+    <dl>${row('Party',m.pf)}${row('State',m.s)}${row('Provisional Parliament',m.pp)}${row('Lok Sabhas',m.ls)}${row('Rajya Sabha',m.rs)}${row('Status',m.st)}${row('Born',m.dob)}</dl>
+    ${whyList(linksOf(m.id))}<p style="margin:10px 0 0"><button class="pn mp" data-fam="${famOf.get(m.id)}">Whole family: ${esc(families[famOf.get(m.id)].name)} · ${families[famOf.get(m.id)].ids.length} people</button></p><p style="margin:10px 0 0"><a href="${esc(m.u)}" target="_blank" rel="noopener">Official profile on sansad.in</a></p></div>`;return;}
+  const so=+m.so||0,da=+m.da||0;
+  const kids=(so||da)?[so?`${so} son${so>1?'s':''}`:'',da?`${da} daughter${da>1?'s':''}`:''].filter(Boolean).join(', '):'No children listed';
+  const kidsMp=edges.filter(e=>e.rel_id===m.id).map(e=>`<button class="pn mp" data-f="${e.f}" data-go="${esc(e.mp)}"><small>${esc(e.label)} of · sitting MP · ${esc(byId.get(e.mp).p)}${e.cross?' · cross-party':''}</small>${esc(byId.get(e.mp).n)}</button>`).join('');
+  c.innerHTML=`<div class="card">${photo(m,'ph')}<h3>${esc(m.n)}</h3><span class="chip" style="background:${pcol(m.p)}">${esc(m.p)}</span><span class="chip" style="background:${tcol(m.t)};color:${m.t>3?'#fff':'#14201c'}">${m.t} term${m.t>1?'s':''}</span><span class="chip out">${HN[m.h]}</span>
+  <div class="tree"><div class="gen">${person(m,'fa','Father')}${person(m,'mo','Mother')}</div><div class="stem"></div>
+  <div class="gen"><span class="pn me"><small>MP</small>${esc(m.n)}</span>${person(m,'sp','Spouse')}</div><div class="stem"></div><div class="kids">${esc(kids)}</div>${kidsMp?`<div class="gen" style="margin-top:6px">${kidsMp}</div>`:''}</div>
+  <dl>${row('Party',m.pf)}${m.h==='RS'?row('House','Rajya Sabha, '+m.s)+row('Term',m.ls):row('Seat',m.c+', '+m.s)+row('Lok Sabhas',m.ls)}${row('Born',m.dob)}${row('Profession',m.pr)}</dl>
+  ${whyList(linksOf(m.id))}${famOf.has(m.id)?`<p style="margin:10px 0 0"><button class="pn mp" data-fam="${famOf.get(m.id)}">Whole family: ${esc(families[famOf.get(m.id)].name)} · ${families[famOf.get(m.id)].ids.length} people</button></p>`:''}
+  <p style="margin:10px 0 0"><a href="${esc(m.u)}" target="_blank" rel="noopener">Official profile on sansad.in</a></p></div>`;
+}
+document.getElementById('card').addEventListener('click',e=>{const f=e.target.closest('[data-fam]');if(f){selectFam(+f.dataset.fam);return;}const b=e.target.closest('[data-go]');if(b)select(b.dataset.go,true);});
+function frame(pts){
+  const xs=pts.map(p=>p.x),ys=pts.map(p=>p.y),W=fig.clientWidth,H=fig.clientHeight,pad=60;
+  const bx=Math.max(...xs)-Math.min(...xs),by=Math.max(...ys)-Math.min(...ys);
+  const k=Math.min(W<520?5:4,(W-2*pad)/Math.max(bx,1),(H-2*pad)/Math.max(by,1));
+  T={k,x:W/2-k*(Math.min(...xs)+Math.max(...xs))/2,y:H/2-k*(Math.min(...ys)+Math.max(...ys))/2};fitted=false;apply();
+}
+function selectFam(i){sel=null;selFam=i;hiParty=null;renderCard();renderFam();paint();frame(families[i].ids.map(id=>byId.get(id)));}
+function select(id,center){
+  // selecting a person lights up their whole family
+  sel=id;selFam=famOf.has(id)?famOf.get(id):null;hiParty=null;renderCard();renderFam();paint();
+  const m=byId.get(id);if(!m||!center)return;
+  // frame the person and every linked relative
+  const pts=[m,...linksOf(id).map(e=>byId.get(e.mp===id?e.rel_id:e.mp))];
+  const xs=pts.map(p=>p.x),ys=pts.map(p=>p.y),W=fig.clientWidth,H=fig.clientHeight,pad=60;
+  const bx=Math.max(...xs)-Math.min(...xs),by=Math.max(...ys)-Math.min(...ys);
+  const k=Math.min(W<520?5:4,(W-2*pad)/Math.max(bx,1),(H-2*pad)/Math.max(by,1));
+  T={k,x:W/2-k*(Math.min(...xs)+Math.max(...xs))/2,y:H/2-k*(Math.min(...ys)+Math.max(...ys))/2};fitted=false;apply();
+}
+
+// search: a list of names that start with what is typed
+const q=document.getElementById('q'),sugg=document.getElementById('sugg');
+const fold=x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const people=[...mps,...formers].map(o=>({o,k:fold(o.n)})).sort((a,b)=>a.k.localeCompare(b.k));
+let hits=[],act=-1;
+const subtitle=o=>isFormer(o.id)?`${o.p} · former MP · ${o.s}`:o.h==='RS'?`${o.p} · Rajya Sabha · ${o.s}`:`${o.p} · Lok Sabha · ${o.c}`;
+function showSugg(){const v=fold(q.value.trim());act=-1;
+  if(!v){sugg.hidden=true;q.setAttribute('aria-expanded','false');return;}
+  const all=people.filter(x=>x.k.startsWith(v)&&(view==='all'||!isFormer(x.o.id)||famVis(families[famOf.get(x.o.id)])));
+  hits=all.slice(0,40);
+  sugg.innerHTML=hits.map(({o},i)=>`<li role="option" id="sg${i}" data-i="${i}" aria-selected="false">${o.ph?`<img src="data:image/jpeg;base64,${o.ph}" alt="">`:`<span class="ini">${esc(initials(o.n))}</span>`}<span><b><mark>${esc(o.n.slice(0,v.length))}</mark>${esc(o.n.slice(v.length))}</b><small>${esc(subtitle(o))}</small></span></li>`).join('')
+    +(all.length>hits.length?`<li class="more" aria-disabled="true">${all.length-hits.length} more — keep typing</li>`:'')
+    +(all.length?'':'<li class="more" aria-disabled="true">No name starts with that.</li>');
+  sugg.hidden=false;q.setAttribute('aria-expanded','true');}
+function pick(i){const h=hits[i];if(!h)return;q.value=h.o.n;sugg.hidden=true;q.setAttribute('aria-expanded','false');select(h.o.id,true);}
+function mark(i){act=i;[...sugg.querySelectorAll('[role=option]')].forEach((li,j)=>li.setAttribute('aria-selected',String(j===i)));
+  const li=document.getElementById('sg'+i);if(li){li.scrollIntoView({block:'nearest'});q.setAttribute('aria-activedescendant','sg'+i);}}
+q.addEventListener('input',showSugg);
+q.addEventListener('focus',()=>{if(q.value.trim())showSugg();});
+q.addEventListener('keydown',e=>{if(sugg.hidden)return;
+  if(e.key==='ArrowDown'){e.preventDefault();mark(Math.min(act+1,hits.length-1));}
+  else if(e.key==='ArrowUp'){e.preventDefault();mark(Math.max(act-1,0));}
+  else if(e.key==='Enter'){e.preventDefault();pick(act<0?0:act);}
+  else if(e.key==='Escape'){sugg.hidden=true;q.setAttribute('aria-expanded','false');}});
+sugg.addEventListener('pointerdown',e=>{const li=e.target.closest('[data-i]');if(li){e.preventDefault();pick(+li.dataset.i);}});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.combo')){sugg.hidden=true;q.setAttribute('aria-expanded','false');}});
+
+// which families: those with a sitting MP, or every family since 1952
+document.getElementById('view').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;view=b.dataset.v;
+  document.querySelectorAll('#view button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  if(selFam!=null&&!famVis(families[selFam])){sel=null;selFam=null;renderCard();}
+  renderFam();paint();});
+
+renderFam();paint();fit();
+}).catch(() => { document.getElementById('fig').textContent = 'The family data could not be loaded.'; });
+if (parent !== window) new ResizeObserver(() => parent.postMessage({familiesHeight: document.documentElement.scrollHeight}, location.origin === 'null' ? '*' : location.origin)).observe(document.body);
+</script>
+</body>
+</html>

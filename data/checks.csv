@@ -1,4 +1,52 @@
 ﻿election_id,check,ours,eci,match
+AE2023-Chhattisgarh,seats in file,90,90,1
+AE2023-Chhattisgarh,seats where candidates + NOTA = TURN OUT total,90,90,1
+AE2023-Chhattisgarh,GRAND TOTAL = sum of seats,15634933,15634933,1
+AE2022-Goa,seats in file,40,40,1
+AE2022-Goa,seats where candidates + NOTA = TURN OUT total,40,40,1
+AE2022-Goa,GRAND TOTAL = sum of seats,950445,950445,1
+AE2022-Gujarat,seats in file,182,182,1
+AE2022-Gujarat,seats where candidates + NOTA = TURN OUT total,182,182,1
+AE2022-Gujarat,GRAND TOTAL = sum of seats,31827572,31827572,1
+AE2022-HimachalPradesh,seats in file,68,68,1
+AE2022-HimachalPradesh,seats where candidates + NOTA = TURN OUT total,68,68,1
+AE2022-HimachalPradesh,GRAND TOTAL = sum of seats,4219635,4219635,1
+AE2023-Karnataka,seats in file,224,224,1
+AE2023-Karnataka,seats where candidates + NOTA = TURN OUT total,224,224,1
+AE2023-Karnataka,GRAND TOTAL = sum of seats,39155182,39155182,1
+AE2023-MadhyaPradesh,seats in file,230,230,1
+AE2023-MadhyaPradesh,seats where candidates + NOTA = TURN OUT total,230,230,1
+AE2023-MadhyaPradesh,GRAND TOTAL = sum of seats,43493222,43493222,1
+AE2022-Manipur,seats in file,60,60,1
+AE2022-Manipur,seats where candidates + NOTA = TURN OUT total,60,60,1
+AE2022-Manipur,GRAND TOTAL = sum of seats,1857664,1857664,1
+AE2023-Meghalaya,seats in file,60,60,1
+AE2023-Meghalaya,seats where candidates + NOTA = TURN OUT total,60,60,1
+AE2023-Meghalaya,GRAND TOTAL = sum of seats,1872854,1887534,0
+AE2023-Mizoram,seats in file,40,40,1
+AE2023-Mizoram,seats where candidates + NOTA = TURN OUT total,40,40,1
+AE2023-Mizoram,GRAND TOTAL = sum of seats,702646,702646,1
+AE2023-Nagaland,seats in file,60,60,1
+AE2023-Nagaland,seats where candidates + NOTA = TURN OUT total,60,60,1
+AE2023-Nagaland,GRAND TOTAL = sum of seats,1144892,1144892,1
+AE2022-Punjab,seats in file,117,117,1
+AE2022-Punjab,seats where candidates + NOTA = TURN OUT total,117,117,1
+AE2022-Punjab,GRAND TOTAL = sum of seats,15563732,15563732,1
+AE2023-Rajasthan,seats in file,200,200,1
+AE2023-Rajasthan,seats where candidates + NOTA = TURN OUT total,200,200,1
+AE2023-Rajasthan,GRAND TOTAL = sum of seats,39830823,39830823,1
+AE2023-Telangana,seats in file,119,119,1
+AE2023-Telangana,seats where candidates + NOTA = TURN OUT total,119,119,1
+AE2023-Telangana,GRAND TOTAL = sum of seats,23439945,23439945,1
+AE2023-Tripura,seats in file,60,60,1
+AE2023-Tripura,seats where candidates + NOTA = TURN OUT total,60,60,1
+AE2023-Tripura,GRAND TOTAL = sum of seats,2529659,2529659,1
+AE2022-UttarPradesh,seats in file,403,403,1
+AE2022-UttarPradesh,seats where candidates + NOTA = TURN OUT total,403,403,1
+AE2022-UttarPradesh,GRAND TOTAL = sum of seats,92162897,92162897,1
+AE2022-Uttarakhand,seats in file,70,70,1
+AE2022-Uttarakhand,seats where candidates + NOTA = TURN OUT total,70,70,1
+AE2022-Uttarakhand,GRAND TOTAL = sum of seats,5377007,5377007,1
 LS2024,contested seats,542,542,1
 LS2024,candidates,8359,8359,1
 LS2024,women candidates,800,800,1
@@ -1081,368 +1129,6 @@ AE2024-ArunachalPradesh,winner+margin Arunachal Pradesh 57,"('BJP', 1452)","('BJ
 AE2024-ArunachalPradesh,winner+margin Arunachal Pradesh 58,"('BJP', 2059)","('BJP', 2059)",1
 AE2024-ArunachalPradesh,winner+margin Arunachal Pradesh 59,"('NPEP', 169)","('NPEP', 169)",1
 AE2024-ArunachalPradesh,winner+margin Arunachal Pradesh 60,"('BJP', 4662)","('BJP', 4662)",1
-AE2024-Odisha,contested seats,147,147,1
-AE2024-Odisha,candidates,1285,1285,1
-AE2024-Odisha,women candidates,178,178,1
-AE2024-Odisha,women elected,11,11,1
-AE2024-Odisha,electors,33716965,33716965,1
-AE2024-Odisha,voters at booths (male),12512522,12512522,1
-AE2024-Odisha,deposits lost,952,952,1
-AE2024-Odisha,valid votes,24858523,24858523,1
-AE2024-Odisha,NOTA votes,257351,257351,1
-AE2024-Odisha,party AAAP contested,41,41,1
-AE2024-Odisha,party AAAP won,0,0,1
-AE2024-Odisha,party AAAP votes,42281,42281,1
-AE2024-Odisha,party BJP contested,147,147,1
-AE2024-Odisha,party BJP won,78,78,1
-AE2024-Odisha,party BJP votes,10064827,10064827,1
-AE2024-Odisha,party BSP contested,88,88,1
-AE2024-Odisha,party BSP won,0,0,1
-AE2024-Odisha,party BSP votes,94392,94392,1
-AE2024-Odisha,party CPI(M) contested,7,7,1
-AE2024-Odisha,party CPI(M) won,1,1,1
-AE2024-Odisha,party CPI(M) votes,93295,93295,1
-AE2024-Odisha,party INC contested,145,145,1
-AE2024-Odisha,party INC won,14,14,1
-AE2024-Odisha,party INC votes,3331319,3331319,1
-AE2024-Odisha,party BJD contested,147,147,1
-AE2024-Odisha,party BJD won,51,51,1
-AE2024-Odisha,party BJD votes,10102454,10102454,1
-AE2024-Odisha,party AIFB contested,18,18,1
-AE2024-Odisha,party AIFB won,0,0,1
-AE2024-Odisha,party AIFB votes,10068,10068,1
-AE2024-Odisha,party AJSUP contested,10,10,1
-AE2024-Odisha,party AJSUP won,0,0,1
-AE2024-Odisha,party AJSUP votes,6749,6749,1
-AE2024-Odisha,party CPI contested,10,10,1
-AE2024-Odisha,party CPI won,0,0,1
-AE2024-Odisha,party CPI votes,19935,19935,1
-AE2024-Odisha,party CPI(ML)(L) contested,5,5,1
-AE2024-Odisha,party CPI(ML)(L) won,0,0,1
-AE2024-Odisha,party CPI(ML)(L) votes,6881,6881,1
-AE2024-Odisha,party JMM contested,5,5,1
-AE2024-Odisha,party JMM won,0,0,1
-AE2024-Odisha,party JMM votes,64013,64013,1
-AE2024-Odisha,party SP contested,12,12,1
-AE2024-Odisha,party SP won,0,0,1
-AE2024-Odisha,party SP votes,18811,18811,1
-AE2024-Odisha,party APoI contested,15,15,1
-AE2024-Odisha,party APoI won,0,0,1
-AE2024-Odisha,party APoI votes,11740,11740,1
-AE2024-Odisha,party BHRBKP contested,5,5,1
-AE2024-Odisha,party BHRBKP won,0,0,1
-AE2024-Odisha,party BHRBKP votes,1500,1500,1
-AE2024-Odisha,party BHRJWNKP contested,6,6,1
-AE2024-Odisha,party BHRJWNKP won,0,0,1
-AE2024-Odisha,party BHRJWNKP votes,1753,1753,1
-AE2024-Odisha,party BNARP contested,8,8,1
-AE2024-Odisha,party BNARP won,0,0,1
-AE2024-Odisha,party BNARP votes,3684,3684,1
-AE2024-Odisha,party BSKRP contested,2,2,1
-AE2024-Odisha,party BSKRP won,0,0,1
-AE2024-Odisha,party BSKRP votes,1044,1044,1
-AE2024-Odisha,party CPIM contested,4,4,1
-AE2024-Odisha,party CPIM won,0,0,1
-AE2024-Odisha,party CPIM votes,1998,1998,1
-AE2024-Odisha,party HMR contested,1,1,1
-AE2024-Odisha,party HMR won,0,0,1
-AE2024-Odisha,party HMR votes,441,441,1
-AE2024-Odisha,party ICPa contested,5,5,1
-AE2024-Odisha,party ICPa won,0,0,1
-AE2024-Odisha,party ICPa votes,1303,1303,1
-AE2024-Odisha,party JKP contested,1,1,1
-AE2024-Odisha,party JKP won,0,0,1
-AE2024-Odisha,party JKP votes,8871,8871,1
-AE2024-Odisha,party JKPP contested,2,2,1
-AE2024-Odisha,party JKPP won,0,0,1
-AE2024-Odisha,party JKPP votes,1152,1152,1
-AE2024-Odisha,party JMBP contested,3,3,1
-AE2024-Odisha,party JMBP won,0,0,1
-AE2024-Odisha,party JMBP votes,500,500,1
-AE2024-Odisha,party JNTADRBARP contested,6,6,1
-AE2024-Odisha,party JNTADRBARP won,0,0,1
-AE2024-Odisha,party JNTADRBARP votes,3406,3406,1
-AE2024-Odisha,party KJD contested,1,1,1
-AE2024-Odisha,party KJD won,0,0,1
-AE2024-Odisha,party KJD votes,148,148,1
-AE2024-Odisha,party KOMM contested,2,2,1
-AE2024-Odisha,party KOMM won,0,0,1
-AE2024-Odisha,party KOMM votes,3197,3197,1
-AE2024-Odisha,party KRUP contested,7,7,1
-AE2024-Odisha,party KRUP won,0,0,1
-AE2024-Odisha,party KRUP votes,1708,1708,1
-AE2024-Odisha,party KS contested,5,5,1
-AE2024-Odisha,party KS won,0,0,1
-AE2024-Odisha,party KS votes,2093,2093,1
-AE2024-Odisha,party MLD contested,27,27,1
-AE2024-Odisha,party MLD won,0,0,1
-AE2024-Odisha,party MLD votes,25685,25685,1
-AE2024-Odisha,party MODL contested,3,3,1
-AE2024-Odisha,party MODL won,0,0,1
-AE2024-Odisha,party MODL votes,822,822,1
-AE2024-Odisha,party MVD contested,1,1,1
-AE2024-Odisha,party MVD won,0,0,1
-AE2024-Odisha,party MVD votes,335,335,1
-AE2024-Odisha,party NAPt contested,26,26,1
-AE2024-Odisha,party NAPt won,0,0,1
-AE2024-Odisha,party NAPt votes,13434,13434,1
-AE2024-Odisha,party NBBHNRSVP contested,10,10,1
-AE2024-Odisha,party NBBHNRSVP won,0,0,1
-AE2024-Odisha,party NBBHNRSVP votes,5788,5788,1
-AE2024-Odisha,party ODSHJP contested,15,15,1
-AE2024-Odisha,party ODSHJP won,0,0,1
-AE2024-Odisha,party ODSHJP votes,7649,7649,1
-AE2024-Odisha,party OPD contested,3,3,1
-AE2024-Odisha,party OPD won,0,0,1
-AE2024-Odisha,party OPD votes,916,916,1
-AE2024-Odisha,party PBI contested,2,2,1
-AE2024-Odisha,party PBI won,0,0,1
-AE2024-Odisha,party PBI votes,1233,1233,1
-AE2024-Odisha,party PCHVP contested,1,1,1
-AE2024-Odisha,party PCHVP won,0,0,1
-AE2024-Odisha,party PCHVP votes,287,287,1
-AE2024-Odisha,party PEP contested,1,1,1
-AE2024-Odisha,party PEP won,0,0,1
-AE2024-Odisha,party PEP votes,191,191,1
-AE2024-Odisha,party RPI(A) contested,5,5,1
-AE2024-Odisha,party RPI(A) won,0,0,1
-AE2024-Odisha,party RPI(A) votes,10294,10294,1
-AE2024-Odisha,party RPPRINAT contested,1,1,1
-AE2024-Odisha,party RPPRINAT won,0,0,1
-AE2024-Odisha,party RPPRINAT votes,336,336,1
-AE2024-Odisha,party RSHTMNVP contested,2,2,1
-AE2024-Odisha,party RSHTMNVP won,0,0,1
-AE2024-Odisha,party RSHTMNVP votes,5361,5361,1
-AE2024-Odisha,party SAMO contested,17,17,1
-AE2024-Odisha,party SAMO won,0,0,1
-AE2024-Odisha,party SAMO votes,3481,3481,1
-AE2024-Odisha,party SBKP contested,1,1,1
-AE2024-Odisha,party SBKP won,0,0,1
-AE2024-Odisha,party SBKP votes,294,294,1
-AE2024-Odisha,party SUCI contested,28,28,1
-AE2024-Odisha,party SUCI won,0,0,1
-AE2024-Odisha,party SUCI votes,36547,36547,1
-AE2024-Odisha,party SZPB contested,2,2,1
-AE2024-Odisha,party SZPB won,0,0,1
-AE2024-Odisha,party SZPB votes,653,653,1
-AE2024-Odisha,party US contested,1,1,1
-AE2024-Odisha,party US won,0,0,1
-AE2024-Odisha,party US votes,88,88,1
-AE2024-Odisha,party UWF contested,6,6,1
-AE2024-Odisha,party UWF won,0,0,1
-AE2024-Odisha,party UWF votes,1864,1864,1
-AE2024-Odisha,party IND contested,425,425,1
-AE2024-Odisha,party IND won,3,3,1
-AE2024-Odisha,party IND votes,843702,843702,1
-AE2024-Odisha,winner+margin Odisha 1,"('BJD', 10993)","('BJD', 10993)",1
-AE2024-Odisha,winner+margin Odisha 2,"('BJP', 10066)","('BJP', 10066)",1
-AE2024-Odisha,winner+margin Odisha 3,"('BJP', 4772)","('BJP', 4772)",1
-AE2024-Odisha,winner+margin Odisha 4,"('BJP', 28910)","('BJP', 28910)",1
-AE2024-Odisha,winner+margin Odisha 5,"('BJP', 27892)","('BJP', 27892)",1
-AE2024-Odisha,winner+margin Odisha 6,"('BJP', 26789)","('BJP', 26789)",1
-AE2024-Odisha,winner+margin Odisha 7,"('BJP', 1333)","('BJP', 1333)",1
-AE2024-Odisha,winner+margin Odisha 8,"('BJP', 17189)","('BJP', 17189)",1
-AE2024-Odisha,winner+margin Odisha 9,"('BJD', 9122)","('BJD', 9122)",1
-AE2024-Odisha,winner+margin Odisha 10,"('BJD', 6884)","('BJD', 6884)",1
-AE2024-Odisha,winner+margin Odisha 11,"('BJP', 5774)","('BJP', 5774)",1
-AE2024-Odisha,winner+margin Odisha 12,"('BJD', 3552)","('BJD', 3552)",1
-AE2024-Odisha,winner+margin Odisha 13,"('INC', 10184)","('INC', 10184)",1
-AE2024-Odisha,winner+margin Odisha 14,"('CPI(M)', 23439)","('CPI(M)', 23439)",1
-AE2024-Odisha,winner+margin Odisha 15,"('BJP', 32220)","('BJP', 32220)",1
-AE2024-Odisha,winner+margin Odisha 16,"('BJD', 3212)","('BJD', 3212)",1
-AE2024-Odisha,winner+margin Odisha 17,"('BJP', 4105)","('BJP', 4105)",1
-AE2024-Odisha,winner+margin Odisha 18,"('BJD', 4960)","('BJD', 4960)",1
-AE2024-Odisha,winner+margin Odisha 19,"('BJD', 15792)","('BJD', 15792)",1
-AE2024-Odisha,winner+margin Odisha 20,"('BJP', 9439)","('BJP', 9439)",1
-AE2024-Odisha,winner+margin Odisha 21,"('BJD', 13811)","('BJD', 13811)",1
-AE2024-Odisha,winner+margin Odisha 22,"('BJD', 10966)","('BJD', 10966)",1
-AE2024-Odisha,winner+margin Odisha 23,"('BJP', 37979)","('BJP', 37979)",1
-AE2024-Odisha,winner+margin Odisha 24,"('BJP', 11577)","('BJP', 11577)",1
-AE2024-Odisha,winner+margin Odisha 25,"('BJD', 39994)","('BJD', 39994)",1
-AE2024-Odisha,winner+margin Odisha 26,"('BJP', 34667)","('BJP', 34667)",1
-AE2024-Odisha,winner+margin Odisha 27,"('BJP', 13652)","('BJP', 13652)",1
-AE2024-Odisha,winner+margin Odisha 28,"('BJP', 7693)","('BJP', 7693)",1
-AE2024-Odisha,winner+margin Odisha 29,"('BJP', 34476)","('BJP', 34476)",1
-AE2024-Odisha,winner+margin Odisha 30,"('BJP', 29499)","('BJP', 29499)",1
-AE2024-Odisha,winner+margin Odisha 31,"('BJP', 6517)","('BJP', 6517)",1
-AE2024-Odisha,winner+margin Odisha 32,"('BJP', 37387)","('BJP', 37387)",1
-AE2024-Odisha,winner+margin Odisha 33,"('BJP', 29385)","('BJP', 29385)",1
-AE2024-Odisha,winner+margin Odisha 34,"('BJP', 33270)","('BJP', 33270)",1
-AE2024-Odisha,winner+margin Odisha 35,"('BJD', 319)","('BJD', 319)",1
-AE2024-Odisha,winner+margin Odisha 36,"('BJD', 6564)","('BJD', 6564)",1
-AE2024-Odisha,winner+margin Odisha 37,"('BJD', 20377)","('BJD', 20377)",1
-AE2024-Odisha,winner+margin Odisha 38,"('BJP', 28626)","('BJP', 28626)",1
-AE2024-Odisha,winner+margin Odisha 39,"('BJP', 24168)","('BJP', 24168)",1
-AE2024-Odisha,winner+margin Odisha 40,"('BJP', 19839)","('BJP', 19839)",1
-AE2024-Odisha,winner+margin Odisha 41,"('BJD', 802)","('BJD', 802)",1
-AE2024-Odisha,winner+margin Odisha 42,"('BJP', 13183)","('BJP', 13183)",1
-AE2024-Odisha,winner+margin Odisha 43,"('BJD', 1551)","('BJD', 1551)",1
-AE2024-Odisha,winner+margin Odisha 44,"('BJP', 16068)","('BJP', 16068)",1
-AE2024-Odisha,winner+margin Odisha 45,"('INC', 631)","('INC', 631)",1
-AE2024-Odisha,winner+margin Odisha 46,"('BJP', 8095)","('BJP', 8095)",1
-AE2024-Odisha,winner+margin Odisha 47,"('BJD', 1916)","('BJD', 1916)",1
-AE2024-Odisha,winner+margin Odisha 48,"('BJD', 2856)","('BJD', 2856)",1
-AE2024-Odisha,winner+margin Odisha 49,"('BJD', 51465)","('BJD', 51465)",1
-AE2024-Odisha,winner+margin Odisha 50,"('BJP', 6310)","('BJP', 6310)",1
-AE2024-Odisha,winner+margin Odisha 51,"('IND', 4150)","('IND', 4150)",1
-AE2024-Odisha,winner+margin Odisha 52,"('BJD', 2564)","('BJD', 2564)",1
-AE2024-Odisha,winner+margin Odisha 53,"('BJP', 5646)","('BJP', 5646)",1
-AE2024-Odisha,winner+margin Odisha 54,"('BJP', 9577)","('BJP', 9577)",1
-AE2024-Odisha,winner+margin Odisha 55,"('BJP', 20439)","('BJP', 20439)",1
-AE2024-Odisha,winner+margin Odisha 56,"('BJP', 11827)","('BJP', 11827)",1
-AE2024-Odisha,winner+margin Odisha 57,"('BJP', 4662)","('BJP', 4662)",1
-AE2024-Odisha,winner+margin Odisha 58,"('BJP', 32162)","('BJP', 32162)",1
-AE2024-Odisha,winner+margin Odisha 59,"('BJP', 7563)","('BJP', 7563)",1
-AE2024-Odisha,winner+margin Odisha 60,"('BJD', 32122)","('BJD', 32122)",1
-AE2024-Odisha,winner+margin Odisha 61,"('BJP', 17433)","('BJP', 17433)",1
-AE2024-Odisha,winner+margin Odisha 62,"('BJP', 15063)","('BJP', 15063)",1
-AE2024-Odisha,winner+margin Odisha 63,"('BJD', 16153)","('BJD', 16153)",1
-AE2024-Odisha,winner+margin Odisha 64,"('BJP', 21946)","('BJP', 21946)",1
-AE2024-Odisha,winner+margin Odisha 65,"('BJD', 15239)","('BJD', 15239)",1
-AE2024-Odisha,winner+margin Odisha 66,"('BJP', 18190)","('BJP', 18190)",1
-AE2024-Odisha,winner+margin Odisha 67,"('BJP', 1357)","('BJP', 1357)",1
-AE2024-Odisha,winner+margin Odisha 68,"('BJD', 13409)","('BJD', 13409)",1
-AE2024-Odisha,winner+margin Odisha 69,"('BJP', 17399)","('BJP', 17399)",1
-AE2024-Odisha,winner+margin Odisha 70,"('BJP', 16344)","('BJP', 16344)",1
-AE2024-Odisha,winner+margin Odisha 71,"('BJD', 10881)","('BJD', 10881)",1
-AE2024-Odisha,winner+margin Odisha 72,"('BJD', 9618)","('BJD', 9618)",1
-AE2024-Odisha,winner+margin Odisha 73,"('BJP', 10373)","('BJP', 10373)",1
-AE2024-Odisha,winner+margin Odisha 74,"('BJP', 3278)","('BJP', 3278)",1
-AE2024-Odisha,winner+margin Odisha 75,"('BJP', 25094)","('BJP', 25094)",1
-AE2024-Odisha,winner+margin Odisha 76,"('BJD', 21455)","('BJD', 21455)",1
-AE2024-Odisha,winner+margin Odisha 77,"('BJD', 6501)","('BJD', 6501)",1
-AE2024-Odisha,winner+margin Odisha 78,"('BJD', 1338)","('BJD', 1338)",1
-AE2024-Odisha,winner+margin Odisha 79,"('BJP', 18927)","('BJP', 18927)",1
-AE2024-Odisha,winner+margin Odisha 80,"('INC', 13741)","('INC', 13741)",1
-AE2024-Odisha,winner+margin Odisha 81,"('BJD', 5205)","('BJD', 5205)",1
-AE2024-Odisha,winner+margin Odisha 82,"('BJD', 1671)","('BJD', 1671)",1
-AE2024-Odisha,winner+margin Odisha 83,"('INC', 7857)","('INC', 7857)",1
-AE2024-Odisha,winner+margin Odisha 84,"('BJP', 2858)","('BJP', 2858)",1
-AE2024-Odisha,winner+margin Odisha 85,"('BJP', 7149)","('BJP', 7149)",1
-AE2024-Odisha,winner+margin Odisha 86,"('BJP', 2765)","('BJP', 2765)",1
-AE2024-Odisha,winner+margin Odisha 87,"('IND', 23479)","('IND', 23479)",1
-AE2024-Odisha,winner+margin Odisha 88,"('BJD', 17026)","('BJD', 17026)",1
-AE2024-Odisha,winner+margin Odisha 89,"('BJD', 3584)","('BJD', 3584)",1
-AE2024-Odisha,winner+margin Odisha 90,"('INC', 8001)","('INC', 8001)",1
-AE2024-Odisha,winner+margin Odisha 91,"('BJD', 17816)","('BJD', 17816)",1
-AE2024-Odisha,winner+margin Odisha 92,"('BJP', 1452)","('BJP', 1452)",1
-AE2024-Odisha,winner+margin Odisha 93,"('BJP', 3809)","('BJP', 3809)",1
-AE2024-Odisha,winner+margin Odisha 94,"('BJD', 7594)","('BJD', 7594)",1
-AE2024-Odisha,winner+margin Odisha 95,"('IND', 7423)","('IND', 7423)",1
-AE2024-Odisha,winner+margin Odisha 96,"('BJD', 13822)","('BJD', 13822)",1
-AE2024-Odisha,winner+margin Odisha 97,"('BJD', 35418)","('BJD', 35418)",1
-AE2024-Odisha,winner+margin Odisha 98,"('BJD', 19628)","('BJD', 19628)",1
-AE2024-Odisha,winner+margin Odisha 99,"('BJD', 18241)","('BJD', 18241)",1
-AE2024-Odisha,winner+margin Odisha 100,"('BJP', 33526)","('BJP', 33526)",1
-AE2024-Odisha,winner+margin Odisha 101,"('BJP', 15787)","('BJP', 15787)",1
-AE2024-Odisha,winner+margin Odisha 102,"('BJD', 28495)","('BJD', 28495)",1
-AE2024-Odisha,winner+margin Odisha 103,"('BJD', 25959)","('BJD', 25959)",1
-AE2024-Odisha,winner+margin Odisha 104,"('BJP', 22138)","('BJP', 22138)",1
-AE2024-Odisha,winner+margin Odisha 105,"('BJD', 23151)","('BJD', 23151)",1
-AE2024-Odisha,winner+margin Odisha 106,"('BJP', 4588)","('BJP', 4588)",1
-AE2024-Odisha,winner+margin Odisha 107,"('BJD', 5178)","('BJD', 5178)",1
-AE2024-Odisha,winner+margin Odisha 108,"('BJP', 9830)","('BJP', 9830)",1
-AE2024-Odisha,winner+margin Odisha 109,"('BJP', 17708)","('BJP', 17708)",1
-AE2024-Odisha,winner+margin Odisha 110,"('BJP', 15162)","('BJP', 15162)",1
-AE2024-Odisha,winner+margin Odisha 111,"('BJD', 21473)","('BJD', 21473)",1
-AE2024-Odisha,winner+margin Odisha 112,"('BJD', 37)","('BJD', 37)",1
-AE2024-Odisha,winner+margin Odisha 113,"('BJD', 11343)","('BJD', 11343)",1
-AE2024-Odisha,winner+margin Odisha 114,"('BJP', 5023)","('BJP', 5023)",1
-AE2024-Odisha,winner+margin Odisha 115,"('BJD', 25221)","('BJD', 25221)",1
-AE2024-Odisha,winner+margin Odisha 116,"('BJD', 47814)","('BJD', 47814)",1
-AE2024-Odisha,winner+margin Odisha 117,"('BJP', 8598)","('BJP', 8598)",1
-AE2024-Odisha,winner+margin Odisha 118,"('BJP', 4566)","('BJP', 4566)",1
-AE2024-Odisha,winner+margin Odisha 119,"('BJP', 15544)","('BJP', 15544)",1
-AE2024-Odisha,winner+margin Odisha 120,"('BJP', 7343)","('BJP', 7343)",1
-AE2024-Odisha,winner+margin Odisha 121,"('BJD', 6296)","('BJD', 6296)",1
-AE2024-Odisha,winner+margin Odisha 122,"('BJD', 439)","('BJD', 439)",1
-AE2024-Odisha,winner+margin Odisha 123,"('BJP', 16324)","('BJP', 16324)",1
-AE2024-Odisha,winner+margin Odisha 124,"('BJP', 20946)","('BJP', 20946)",1
-AE2024-Odisha,winner+margin Odisha 125,"('BJP', 30173)","('BJP', 30173)",1
-AE2024-Odisha,winner+margin Odisha 126,"('BJP', 23057)","('BJP', 23057)",1
-AE2024-Odisha,winner+margin Odisha 127,"('BJP', 11438)","('BJP', 11438)",1
-AE2024-Odisha,winner+margin Odisha 128,"('BJP', 8059)","('BJP', 8059)",1
-AE2024-Odisha,winner+margin Odisha 129,"('BJP', 28224)","('BJP', 28224)",1
-AE2024-Odisha,winner+margin Odisha 130,"('INC', 10662)","('INC', 10662)",1
-AE2024-Odisha,winner+margin Odisha 131,"('BJD', 4636)","('BJD', 4636)",1
-AE2024-Odisha,winner+margin Odisha 132,"('BJP', 9062)","('BJP', 9062)",1
-AE2024-Odisha,winner+margin Odisha 133,"('BJP', 18709)","('BJP', 18709)",1
-AE2024-Odisha,winner+margin Odisha 134,"('BJP', 16847)","('BJP', 16847)",1
-AE2024-Odisha,winner+margin Odisha 135,"('BJP', 6522)","('BJP', 6522)",1
-AE2024-Odisha,winner+margin Odisha 136,"('INC', 4059)","('INC', 4059)",1
-AE2024-Odisha,winner+margin Odisha 137,"('BJD', 3998)","('BJD', 3998)",1
-AE2024-Odisha,winner+margin Odisha 138,"('INC', 29885)","('INC', 29885)",1
-AE2024-Odisha,winner+margin Odisha 139,"('INC', 9403)","('INC', 9403)",1
-AE2024-Odisha,winner+margin Odisha 140,"('INC', 29186)","('INC', 29186)",1
-AE2024-Odisha,winner+margin Odisha 141,"('INC', 21262)","('INC', 21262)",1
-AE2024-Odisha,winner+margin Odisha 142,"('BJP', 26264)","('BJP', 26264)",1
-AE2024-Odisha,winner+margin Odisha 143,"('INC', 13111)","('INC', 13111)",1
-AE2024-Odisha,winner+margin Odisha 144,"('BJP', 2524)","('BJP', 2524)",1
-AE2024-Odisha,winner+margin Odisha 145,"('INC', 1919)","('INC', 1919)",1
-AE2024-Odisha,winner+margin Odisha 146,"('BJP', 14890)","('BJP', 14890)",1
-AE2024-Odisha,winner+margin Odisha 147,"('INC', 9159)","('INC', 9159)",1
-AE2024-Sikkim,contested seats,32,32,1
-AE2024-Sikkim,candidates,146,146,1
-AE2024-Sikkim,women candidates,14,14,1
-AE2024-Sikkim,women elected,4,4,1
-AE2024-Sikkim,electors,466643,466643,1
-AE2024-Sikkim,voters at booths (male),185637,185637,1
-AE2024-Sikkim,deposits lost,82,82,1
-AE2024-Sikkim,valid votes,381694,381694,1
-AE2024-Sikkim,NOTA votes,3813,3813,1
-AE2024-Sikkim,party BJP contested,31,31,1
-AE2024-Sikkim,party BJP won,0,0,1
-AE2024-Sikkim,party BJP votes,19956,19956,1
-AE2024-Sikkim,party INC contested,12,12,1
-AE2024-Sikkim,party INC won,0,0,1
-AE2024-Sikkim,party INC votes,1228,1228,1
-AE2024-Sikkim,party SDF contested,32,32,1
-AE2024-Sikkim,party SDF won,1,1,1
-AE2024-Sikkim,party SDF votes,105503,105503,1
-AE2024-Sikkim,party SKM contested,32,32,1
-AE2024-Sikkim,party SKM won,31,31,1
-AE2024-Sikkim,party SKM votes,225068,225068,1
-AE2024-Sikkim,party CAPS contested,30,30,1
-AE2024-Sikkim,party CAPS won,0,0,1
-AE2024-Sikkim,party CAPS votes,23261,23261,1
-AE2024-Sikkim,party SRPP contested,1,1,1
-AE2024-Sikkim,party SRPP won,0,0,1
-AE2024-Sikkim,party SRPP votes,170,170,1
-AE2024-Sikkim,party IND contested,8,8,1
-AE2024-Sikkim,party IND won,0,0,1
-AE2024-Sikkim,party IND votes,6508,6508,1
-AE2024-Sikkim,winner+margin Sikkim 1,"('SKM', 4812)","('SKM', 4812)",1
-AE2024-Sikkim,winner+margin Sikkim 2,"('SKM', 2556)","('SKM', 2556)",1
-AE2024-Sikkim,winner+margin Sikkim 3,"('SKM', 6039)","('SKM', 6039)",1
-AE2024-Sikkim,winner+margin Sikkim 4,"('SKM', 963)","('SKM', 963)",1
-AE2024-Sikkim,winner+margin Sikkim 5,"('SKM', 6400)","('SKM', 6400)",1
-AE2024-Sikkim,winner+margin Sikkim 6,"('SKM', 5975)","('SKM', 5975)",1
-AE2024-Sikkim,winner+margin Sikkim 7,"('SKM', 7396)","('SKM', 7396)",1
-AE2024-Sikkim,winner+margin Sikkim 8,"('SKM', 2712)","('SKM', 2712)",1
-AE2024-Sikkim,winner+margin Sikkim 9,"('SKM', 4346)","('SKM', 4346)",1
-AE2024-Sikkim,winner+margin Sikkim 10,"('SKM', 3063)","('SKM', 3063)",1
-AE2024-Sikkim,winner+margin Sikkim 11,"('SKM', 5302)","('SKM', 5302)",1
-AE2024-Sikkim,winner+margin Sikkim 12,"('SKM', 4283)","('SKM', 4283)",1
-AE2024-Sikkim,winner+margin Sikkim 13,"('SKM', 5605)","('SKM', 5605)",1
-AE2024-Sikkim,winner+margin Sikkim 14,"('SKM', 3558)","('SKM', 3558)",1
-AE2024-Sikkim,winner+margin Sikkim 15,"('SKM', 1201)","('SKM', 1201)",1
-AE2024-Sikkim,winner+margin Sikkim 16,"('SKM', 4088)","('SKM', 4088)",1
-AE2024-Sikkim,winner+margin Sikkim 17,"('SKM', 1739)","('SKM', 1739)",1
-AE2024-Sikkim,winner+margin Sikkim 18,"('SKM', 1952)","('SKM', 1952)",1
-AE2024-Sikkim,winner+margin Sikkim 19,"('SKM', 7044)","('SKM', 7044)",1
-AE2024-Sikkim,winner+margin Sikkim 20,"('SKM', 3334)","('SKM', 3334)",1
-AE2024-Sikkim,winner+margin Sikkim 21,"('SKM', 3807)","('SKM', 3807)",1
-AE2024-Sikkim,winner+margin Sikkim 22,"('SKM', 2256)","('SKM', 2256)",1
-AE2024-Sikkim,winner+margin Sikkim 23,"('SDF', 1314)","('SDF', 1314)",1
-AE2024-Sikkim,winner+margin Sikkim 24,"('SKM', 2762)","('SKM', 2762)",1
-AE2024-Sikkim,winner+margin Sikkim 25,"('SKM', 4089)","('SKM', 4089)",1
-AE2024-Sikkim,winner+margin Sikkim 26,"('SKM', 2729)","('SKM', 2729)",1
-AE2024-Sikkim,winner+margin Sikkim 27,"('SKM', 2692)","('SKM', 2692)",1
-AE2024-Sikkim,winner+margin Sikkim 28,"('SKM', 2568)","('SKM', 2568)",1
-AE2024-Sikkim,winner+margin Sikkim 29,"('SKM', 1693)","('SKM', 1693)",1
-AE2024-Sikkim,winner+margin Sikkim 30,"('SKM', 5007)","('SKM', 5007)",1
-AE2024-Sikkim,winner+margin Sikkim 31,"('SKM', 851)","('SKM', 851)",1
-AE2024-Sikkim,winner+margin Sikkim 32,"('SKM', 865)","('SKM', 865)",1
 AE2024-Haryana,contested seats,90,90,1
 AE2024-Haryana,candidates,1031,1031,1
 AE2024-Haryana,women candidates,101,101,1
@@ -1962,6 +1648,312 @@ AE2024-JammuandKashmir,winner+margin Jammu & Kashmir 87,"('IND', 6179)","('IND',
 AE2024-JammuandKashmir,winner+margin Jammu & Kashmir 88,"('IND', 8851)","('IND', 8851)",1
 AE2024-JammuandKashmir,winner+margin Jammu & Kashmir 89,"('JKN', 20879)","('JKN', 20879)",1
 AE2024-JammuandKashmir,winner+margin Jammu & Kashmir 90,"('JKN', 14906)","('JKN', 14906)",1
+AE2024-Jharkhand,contested seats,81,81,1
+AE2024-Jharkhand,candidates,1211,1211,1
+AE2024-Jharkhand,women candidates,128,128,1
+AE2024-Jharkhand,women elected,12,12,1
+AE2024-Jharkhand,electors,26145399,26145399,1
+AE2024-Jharkhand,voters at booths (male),8564489,8564489,1
+AE2024-Jharkhand,deposits lost,1039,1039,1
+AE2024-Jharkhand,valid votes,17619956,17619956,1
+AE2024-Jharkhand,NOTA votes,226431,226431,1
+AE2024-Jharkhand,party BJP contested,68,68,1
+AE2024-Jharkhand,party BJP won,21,21,1
+AE2024-Jharkhand,party BJP votes,5921501,5921501,1
+AE2024-Jharkhand,party BSP contested,53,53,1
+AE2024-Jharkhand,party BSP won,0,0,1
+AE2024-Jharkhand,party BSP votes,139803,139803,1
+AE2024-Jharkhand,party CPI(M) contested,9,9,1
+AE2024-Jharkhand,party CPI(M) won,0,0,1
+AE2024-Jharkhand,party CPI(M) votes,33590,33590,1
+AE2024-Jharkhand,party INC contested,30,30,1
+AE2024-Jharkhand,party INC won,16,16,1
+AE2024-Jharkhand,party INC votes,2776805,2776805,1
+AE2024-Jharkhand,party AJSUP contested,10,10,1
+AE2024-Jharkhand,party AJSUP won,1,1,1
+AE2024-Jharkhand,party AJSUP votes,632186,632186,1
+AE2024-Jharkhand,party JMM contested,43,43,1
+AE2024-Jharkhand,party JMM won,34,34,1
+AE2024-Jharkhand,party JMM votes,4183344,4183344,1
+AE2024-Jharkhand,party RJD contested,7,7,1
+AE2024-Jharkhand,party RJD won,4,4,1
+AE2024-Jharkhand,party RJD votes,613880,613880,1
+AE2024-Jharkhand,party AIFB contested,7,7,1
+AE2024-Jharkhand,party AIFB won,0,0,1
+AE2024-Jharkhand,party AIFB votes,5842,5842,1
+AE2024-Jharkhand,party AIMIM contested,7,7,1
+AE2024-Jharkhand,party AIMIM won,0,0,1
+AE2024-Jharkhand,party AIMIM votes,18987,18987,1
+AE2024-Jharkhand,party CPI contested,11,11,1
+AE2024-Jharkhand,party CPI won,0,0,1
+AE2024-Jharkhand,party CPI votes,36057,36057,1
+AE2024-Jharkhand,party CPI(ML)(L) contested,4,4,1
+AE2024-Jharkhand,party CPI(ML)(L) won,2,2,1
+AE2024-Jharkhand,party CPI(ML)(L) votes,337062,337062,1
+AE2024-Jharkhand,party JD(U) contested,2,2,1
+AE2024-Jharkhand,party JD(U) won,1,1,1
+AE2024-Jharkhand,party JD(U) votes,145040,145040,1
+AE2024-Jharkhand,party LJPRV contested,1,1,1
+AE2024-Jharkhand,party LJPRV won,1,1,1
+AE2024-Jharkhand,party LJPRV votes,109019,109019,1
+AE2024-Jharkhand,party NCP contested,24,24,1
+AE2024-Jharkhand,party NCP won,0,0,1
+AE2024-Jharkhand,party NCP votes,18353,18353,1
+AE2024-Jharkhand,party SHS contested,1,1,1
+AE2024-Jharkhand,party SHS won,0,0,1
+AE2024-Jharkhand,party SHS votes,726,726,1
+AE2024-Jharkhand,party SP contested,20,20,1
+AE2024-Jharkhand,party SP won,0,0,1
+AE2024-Jharkhand,party SP votes,130432,130432,1
+AE2024-Jharkhand,party AAS contested,1,1,1
+AE2024-Jharkhand,party AAS won,0,0,1
+AE2024-Jharkhand,party AAS votes,601,601,1
+AE2024-Jharkhand,party ABASP contested,2,2,1
+AE2024-Jharkhand,party ABASP won,0,0,1
+AE2024-Jharkhand,party ABASP votes,958,958,1
+AE2024-Jharkhand,party ABHSLP contested,1,1,1
+AE2024-Jharkhand,party ABHSLP won,0,0,1
+AE2024-Jharkhand,party ABHSLP votes,264,264,1
+AE2024-Jharkhand,party ABUAJP contested,4,4,1
+AE2024-Jharkhand,party ABUAJP won,0,0,1
+AE2024-Jharkhand,party ABUAJP votes,2342,2342,1
+AE2024-Jharkhand,party AKBJHP contested,2,2,1
+AE2024-Jharkhand,party AKBJHP won,0,0,1
+AE2024-Jharkhand,party AKBJHP votes,969,969,1
+AE2024-Jharkhand,party ANC contested,1,1,1
+AE2024-Jharkhand,party ANC won,0,0,1
+AE2024-Jharkhand,party ANC votes,172,172,1
+AE2024-Jharkhand,party APKVKP contested,6,6,1
+AE2024-Jharkhand,party APKVKP won,0,0,1
+AE2024-Jharkhand,party APKVKP votes,2867,2867,1
+AE2024-Jharkhand,party APoI contested,15,15,1
+AE2024-Jharkhand,party APoI won,0,0,1
+AE2024-Jharkhand,party APoI votes,11726,11726,1
+AE2024-Jharkhand,party ASGP contested,1,1,1
+AE2024-Jharkhand,party ASGP won,0,0,1
+AE2024-Jharkhand,party ASGP votes,169,169,1
+AE2024-Jharkhand,party ASPKR contested,17,17,1
+AE2024-Jharkhand,party ASPKR won,0,0,1
+AE2024-Jharkhand,party ASPKR votes,72873,72873,1
+AE2024-Jharkhand,party BGDRPP contested,5,5,1
+AE2024-Jharkhand,party BGDRPP won,0,0,1
+AE2024-Jharkhand,party BGDRPP votes,2517,2517,1
+AE2024-Jharkhand,party BHAZS contested,4,4,1
+AE2024-Jharkhand,party BHAZS won,0,0,1
+AE2024-Jharkhand,party BHAZS votes,5856,5856,1
+AE2024-Jharkhand,party BHRTADVSIP contested,20,20,1
+AE2024-Jharkhand,party BHRTADVSIP won,0,0,1
+AE2024-Jharkhand,party BHRTADVSIP votes,29822,29822,1
+AE2024-Jharkhand,party BHRTRSHTJG contested,1,1,1
+AE2024-Jharkhand,party BHRTRSHTJG won,0,0,1
+AE2024-Jharkhand,party BHRTRSHTJG votes,2264,2264,1
+AE2024-Jharkhand,party BHSAVP contested,1,1,1
+AE2024-Jharkhand,party BHSAVP won,0,0,1
+AE2024-Jharkhand,party BHSAVP votes,453,453,1
+AE2024-Jharkhand,party BJJP contested,1,1,1
+AE2024-Jharkhand,party BJJP won,0,0,1
+AE2024-Jharkhand,party BJJP votes,547,547,1
+AE2024-Jharkhand,party BRFB contested,1,1,1
+AE2024-Jharkhand,party BRFB won,0,0,1
+AE2024-Jharkhand,party BRFB votes,198,198,1
+AE2024-Jharkhand,party BRJNJGGWP contested,1,1,1
+AE2024-Jharkhand,party BRJNJGGWP won,0,0,1
+AE2024-Jharkhand,party BRJNJGGWP votes,341,341,1
+AE2024-Jharkhand,party GGP contested,2,2,1
+AE2024-Jharkhand,party GGP won,0,0,1
+AE2024-Jharkhand,party GGP votes,1015,1015,1
+AE2024-Jharkhand,party HMR contested,1,1,1
+AE2024-Jharkhand,party HMR won,0,0,1
+AE2024-Jharkhand,party HMR votes,1181,1181,1
+AE2024-Jharkhand,party HNDPPD contested,1,1,1
+AE2024-Jharkhand,party HNDPPD won,0,0,1
+AE2024-Jharkhand,party HNDPPD votes,468,468,1
+AE2024-Jharkhand,party HNDUAWMMNC contested,4,4,1
+AE2024-Jharkhand,party HNDUAWMMNC won,0,0,1
+AE2024-Jharkhand,party HNDUAWMMNC votes,4869,4869,1
+AE2024-Jharkhand,party INSAF contested,4,4,1
+AE2024-Jharkhand,party INSAF won,0,0,1
+AE2024-Jharkhand,party INSAF votes,1769,1769,1
+AE2024-Jharkhand,party JJKM contested,1,1,1
+AE2024-Jharkhand,party JJKM won,0,0,1
+AE2024-Jharkhand,party JJKM votes,689,689,1
+AE2024-Jharkhand,party JKP contested,16,16,1
+AE2024-Jharkhand,party JKP won,0,0,1
+AE2024-Jharkhand,party JKP votes,48532,48532,1
+AE2024-Jharkhand,party JKPP contested,8,8,1
+AE2024-Jharkhand,party JKPP won,0,0,1
+AE2024-Jharkhand,party JKPP votes,6036,6036,1
+AE2024-Jharkhand,party JLKM contested,68,68,1
+AE2024-Jharkhand,party JLKM won,1,1,1
+AE2024-Jharkhand,party JLKM votes,1092178,1092178,1
+AE2024-Jharkhand,party JMBP contested,1,1,1
+AE2024-Jharkhand,party JMBP won,0,0,1
+AE2024-Jharkhand,party JMBP votes,1467,1467,1
+AE2024-Jharkhand,party JMM(U) contested,4,4,1
+AE2024-Jharkhand,party JMM(U) won,0,0,1
+AE2024-Jharkhand,party JMM(U) votes,2740,2740,1
+AE2024-Jharkhand,party JOHPR contested,2,2,1
+AE2024-Jharkhand,party JOHPR won,0,0,1
+AE2024-Jharkhand,party JOHPR votes,1322,1322,1
+AE2024-Jharkhand,party JRJP contested,4,4,1
+AE2024-Jharkhand,party JRJP won,0,0,1
+AE2024-Jharkhand,party JRJP votes,4198,4198,1
+AE2024-Jharkhand,party LJVM contested,1,1,1
+AE2024-Jharkhand,party LJVM won,0,0,1
+AE2024-Jharkhand,party LJVM votes,267,267,1
+AE2024-Jharkhand,party LKHAP contested,30,30,1
+AE2024-Jharkhand,party LKHAP won,0,0,1
+AE2024-Jharkhand,party LKHAP votes,32394,32394,1
+AE2024-Jharkhand,party MARD contested,2,2,1
+AE2024-Jharkhand,party MARD won,0,0,1
+AE2024-Jharkhand,party MARD votes,507,507,1
+AE2024-Jharkhand,party NDS contested,1,1,1
+AE2024-Jharkhand,party NDS won,0,0,1
+AE2024-Jharkhand,party NDS votes,612,612,1
+AE2024-Jharkhand,party NPM contested,2,2,1
+AE2024-Jharkhand,party NPM won,0,0,1
+AE2024-Jharkhand,party NPM votes,1933,1933,1
+AE2024-Jharkhand,party PMPT contested,1,1,1
+AE2024-Jharkhand,party PMPT won,0,0,1
+AE2024-Jharkhand,party PMPT votes,278,278,1
+AE2024-Jharkhand,party PPID contested,31,31,1
+AE2024-Jharkhand,party PPID won,0,0,1
+AE2024-Jharkhand,party PPID votes,17686,17686,1
+AE2024-Jharkhand,party RADP contested,2,2,1
+AE2024-Jharkhand,party RADP won,0,0,1
+AE2024-Jharkhand,party RADP votes,856,856,1
+AE2024-Jharkhand,party RJANSWP contested,1,1,1
+AE2024-Jharkhand,party RJANSWP won,0,0,1
+AE2024-Jharkhand,party RJANSWP votes,683,683,1
+AE2024-Jharkhand,party RJM contested,5,5,1
+AE2024-Jharkhand,party RJM won,0,0,1
+AE2024-Jharkhand,party RJM votes,3356,3356,1
+AE2024-Jharkhand,party RLD contested,1,1,1
+AE2024-Jharkhand,party RLD won,0,0,1
+AE2024-Jharkhand,party RLD votes,567,567,1
+AE2024-Jharkhand,party RPI(A) contested,2,2,1
+AE2024-Jharkhand,party RPI(A) won,0,0,1
+AE2024-Jharkhand,party RPI(A) votes,656,656,1
+AE2024-Jharkhand,party RSMD contested,6,6,1
+AE2024-Jharkhand,party RSMD won,0,0,1
+AE2024-Jharkhand,party RSMD votes,4342,4342,1
+AE2024-Jharkhand,party RSTRSURKP contested,1,1,1
+AE2024-Jharkhand,party RSTRSURKP won,0,0,1
+AE2024-Jharkhand,party RSTRSURKP votes,233,233,1
+AE2024-Jharkhand,party RTJHPR contested,2,2,1
+AE2024-Jharkhand,party RTJHPR won,0,0,1
+AE2024-Jharkhand,party RTJHPR votes,595,595,1
+AE2024-Jharkhand,party RTORP contested,9,9,1
+AE2024-Jharkhand,party RTORP won,0,0,1
+AE2024-Jharkhand,party RTORP votes,4182,4182,1
+AE2024-Jharkhand,party RTPP contested,1,1,1
+AE2024-Jharkhand,party RTPP won,0,0,1
+AE2024-Jharkhand,party RTPP votes,1070,1070,1
+AE2024-Jharkhand,party SAP contested,4,4,1
+AE2024-Jharkhand,party SAP won,0,0,1
+AE2024-Jharkhand,party SAP votes,2839,2839,1
+AE2024-Jharkhand,party SBKP contested,6,6,1
+AE2024-Jharkhand,party SBKP won,0,0,1
+AE2024-Jharkhand,party SBKP votes,4042,4042,1
+AE2024-Jharkhand,party SDPI contested,1,1,1
+AE2024-Jharkhand,party SDPI won,0,0,1
+AE2024-Jharkhand,party SDPI votes,1565,1565,1
+AE2024-Jharkhand,party SUCI contested,11,11,1
+AE2024-Jharkhand,party SUCI won,0,0,1
+AE2024-Jharkhand,party SUCI votes,9748,9748,1
+AE2024-Jharkhand,party SVKP contested,1,1,1
+AE2024-Jharkhand,party SVKP won,0,0,1
+AE2024-Jharkhand,party SVKP votes,218,218,1
+AE2024-Jharkhand,party SWAP contested,1,1,1
+AE2024-Jharkhand,party SWAP won,0,0,1
+AE2024-Jharkhand,party SWAP votes,187,187,1
+AE2024-Jharkhand,party SWRP contested,1,1,1
+AE2024-Jharkhand,party SWRP won,0,0,1
+AE2024-Jharkhand,party SWRP votes,357,357,1
+AE2024-Jharkhand,party IND contested,591,591,1
+AE2024-Jharkhand,party IND won,0,0,1
+AE2024-Jharkhand,party IND votes,1126753,1126753,1
+AE2024-Jharkhand,winner+margin Jharkhand 1,"('JMM', 43432)","('JMM', 43432)",1
+AE2024-Jharkhand,winner+margin Jharkhand 2,"('JMM', 19273)","('JMM', 19273)",1
+AE2024-Jharkhand,winner+margin Jharkhand 3,"('JMM', 39791)","('JMM', 39791)",1
+AE2024-Jharkhand,winner+margin Jharkhand 4,"('JMM', 26749)","('JMM', 26749)",1
+AE2024-Jharkhand,winner+margin Jharkhand 5,"('INC', 86029)","('INC', 86029)",1
+AE2024-Jharkhand,winner+margin Jharkhand 6,"('JMM', 61175)","('JMM', 61175)",1
+AE2024-Jharkhand,winner+margin Jharkhand 7,"('JMM', 41174)","('JMM', 41174)",1
+AE2024-Jharkhand,winner+margin Jharkhand 8,"('JMM', 10483)","('JMM', 10483)",1
+AE2024-Jharkhand,winner+margin Jharkhand 9,"('INC', 43676)","('INC', 43676)",1
+AE2024-Jharkhand,winner+margin Jharkhand 10,"('JMM', 14588)","('JMM', 14588)",1
+AE2024-Jharkhand,winner+margin Jharkhand 11,"('JMM', 5738)","('JMM', 5738)",1
+AE2024-Jharkhand,winner+margin Jharkhand 12,"('BJP', 17546)","('BJP', 17546)",1
+AE2024-Jharkhand,winner+margin Jharkhand 13,"('JMM', 20027)","('JMM', 20027)",1
+AE2024-Jharkhand,winner+margin Jharkhand 14,"('JMM', 37429)","('JMM', 37429)",1
+AE2024-Jharkhand,winner+margin Jharkhand 15,"('RJD', 39721)","('RJD', 39721)",1
+AE2024-Jharkhand,winner+margin Jharkhand 16,"('INC', 34130)","('INC', 34130)",1
+AE2024-Jharkhand,winner+margin Jharkhand 17,"('RJD', 21471)","('RJD', 21471)",1
+AE2024-Jharkhand,winner+margin Jharkhand 18,"('INC', 18645)","('INC', 18645)",1
+AE2024-Jharkhand,winner+margin Jharkhand 19,"('BJP', 5815)","('BJP', 5815)",1
+AE2024-Jharkhand,winner+margin Jharkhand 20,"('BJP', 3660)","('BJP', 3660)",1
+AE2024-Jharkhand,winner+margin Jharkhand 21,"('BJP', 49291)","('BJP', 49291)",1
+AE2024-Jharkhand,winner+margin Jharkhand 22,"('BJP', 31393)","('BJP', 31393)",1
+AE2024-Jharkhand,winner+margin Jharkhand 23,"('INC', 6790)","('INC', 6790)",1
+AE2024-Jharkhand,winner+margin Jharkhand 24,"('AJSUP', 231)","('AJSUP', 231)",1
+AE2024-Jharkhand,winner+margin Jharkhand 25,"('BJP', 43477)","('BJP', 43477)",1
+AE2024-Jharkhand,winner+margin Jharkhand 26,"('BJP', 4001)","('BJP', 4001)",1
+AE2024-Jharkhand,winner+margin Jharkhand 27,"('LJPRV', 18401)","('LJPRV', 18401)",1
+AE2024-Jharkhand,winner+margin Jharkhand 28,"('BJP', 35438)","('BJP', 35438)",1
+AE2024-Jharkhand,winner+margin Jharkhand 29,"('BJP', 32617)","('BJP', 32617)",1
+AE2024-Jharkhand,winner+margin Jharkhand 30,"('BJP', 32631)","('BJP', 32631)",1
+AE2024-Jharkhand,winner+margin Jharkhand 31,"('JMM', 17142)","('JMM', 17142)",1
+AE2024-Jharkhand,winner+margin Jharkhand 32,"('JMM', 3838)","('JMM', 3838)",1
+AE2024-Jharkhand,winner+margin Jharkhand 33,"('JLKM', 10945)","('JLKM', 10945)",1
+AE2024-Jharkhand,winner+margin Jharkhand 34,"('JMM', 36093)","('JMM', 36093)",1
+AE2024-Jharkhand,winner+margin Jharkhand 35,"('INC', 29375)","('INC', 29375)",1
+AE2024-Jharkhand,winner+margin Jharkhand 36,"('INC', 7207)","('INC', 7207)",1
+AE2024-Jharkhand,winner+margin Jharkhand 37,"('JMM', 33733)","('JMM', 33733)",1
+AE2024-Jharkhand,winner+margin Jharkhand 38,"('CPI(ML)(L)', 3448)","('CPI(ML)(L)', 3448)",1
+AE2024-Jharkhand,winner+margin Jharkhand 39,"('CPI(ML)(L)', 1808)","('CPI(ML)(L)', 1808)",1
+AE2024-Jharkhand,winner+margin Jharkhand 40,"('BJP', 48741)","('BJP', 48741)",1
+AE2024-Jharkhand,winner+margin Jharkhand 41,"('BJP', 14511)","('BJP', 14511)",1
+AE2024-Jharkhand,winner+margin Jharkhand 42,"('JMM', 25603)","('JMM', 25603)",1
+AE2024-Jharkhand,winner+margin Jharkhand 43,"('BJP', 18682)","('BJP', 18682)",1
+AE2024-Jharkhand,winner+margin Jharkhand 44,"('JMM', 18125)","('JMM', 18125)",1
+AE2024-Jharkhand,winner+margin Jharkhand 45,"('JMM', 22446)","('JMM', 22446)",1
+AE2024-Jharkhand,winner+margin Jharkhand 46,"('JMM', 27902)","('JMM', 27902)",1
+AE2024-Jharkhand,winner+margin Jharkhand 47,"('JMM', 43445)","('JMM', 43445)",1
+AE2024-Jharkhand,winner+margin Jharkhand 48,"('BJP', 42871)","('BJP', 42871)",1
+AE2024-Jharkhand,winner+margin Jharkhand 49,"('JD(U)', 7863)","('JD(U)', 7863)",1
+AE2024-Jharkhand,winner+margin Jharkhand 50,"('JMM', 26523)","('JMM', 26523)",1
+AE2024-Jharkhand,winner+margin Jharkhand 51,"('BJP', 20447)","('BJP', 20447)",1
+AE2024-Jharkhand,winner+margin Jharkhand 52,"('JMM', 64871)","('JMM', 64871)",1
+AE2024-Jharkhand,winner+margin Jharkhand 53,"('JMM', 59603)","('JMM', 59603)",1
+AE2024-Jharkhand,winner+margin Jharkhand 54,"('INC', 7383)","('INC', 7383)",1
+AE2024-Jharkhand,winner+margin Jharkhand 55,"('JMM', 31956)","('JMM', 31956)",1
+AE2024-Jharkhand,winner+margin Jharkhand 56,"('JMM', 9310)","('JMM', 9310)",1
+AE2024-Jharkhand,winner+margin Jharkhand 57,"('JMM', 32615)","('JMM', 32615)",1
+AE2024-Jharkhand,winner+margin Jharkhand 58,"('JMM', 24246)","('JMM', 24246)",1
+AE2024-Jharkhand,winner+margin Jharkhand 59,"('JMM', 40647)","('JMM', 40647)",1
+AE2024-Jharkhand,winner+margin Jharkhand 60,"('JMM', 42053)","('JMM', 42053)",1
+AE2024-Jharkhand,winner+margin Jharkhand 61,"('JMM', 23867)","('JMM', 23867)",1
+AE2024-Jharkhand,winner+margin Jharkhand 62,"('INC', 29065)","('INC', 29065)",1
+AE2024-Jharkhand,winner+margin Jharkhand 63,"('BJP', 21949)","('BJP', 21949)",1
+AE2024-Jharkhand,winner+margin Jharkhand 64,"('BJP', 14623)","('BJP', 14623)",1
+AE2024-Jharkhand,winner+margin Jharkhand 65,"('INC', 968)","('INC', 968)",1
+AE2024-Jharkhand,winner+margin Jharkhand 66,"('INC', 22803)","('INC', 22803)",1
+AE2024-Jharkhand,winner+margin Jharkhand 67,"('JMM', 38989)","('JMM', 38989)",1
+AE2024-Jharkhand,winner+margin Jharkhand 68,"('JMM', 26301)","('JMM', 26301)",1
+AE2024-Jharkhand,winner+margin Jharkhand 69,"('JMM', 32756)","('JMM', 32756)",1
+AE2024-Jharkhand,winner+margin Jharkhand 70,"('INC', 9228)","('INC', 9228)",1
+AE2024-Jharkhand,winner+margin Jharkhand 71,"('INC', 37031)","('INC', 37031)",1
+AE2024-Jharkhand,winner+margin Jharkhand 72,"('INC', 34670)","('INC', 34670)",1
+AE2024-Jharkhand,winner+margin Jharkhand 73,"('INC', 16854)","('INC', 16854)",1
+AE2024-Jharkhand,winner+margin Jharkhand 74,"('BJP', 434)","('BJP', 434)",1
+AE2024-Jharkhand,winner+margin Jharkhand 75,"('BJP', 9796)","('BJP', 9796)",1
+AE2024-Jharkhand,winner+margin Jharkhand 76,"('BJP', 890)","('BJP', 890)",1
+AE2024-Jharkhand,winner+margin Jharkhand 77,"('RJD', 14587)","('RJD', 14587)",1
+AE2024-Jharkhand,winner+margin Jharkhand 78,"('INC', 736)","('INC', 736)",1
+AE2024-Jharkhand,winner+margin Jharkhand 79,"('RJD', 34364)","('RJD', 34364)",1
+AE2024-Jharkhand,winner+margin Jharkhand 80,"('BJP', 16753)","('BJP', 16753)",1
+AE2024-Jharkhand,winner+margin Jharkhand 81,"('JMM', 21462)","('JMM', 21462)",1
 AE2024-Maharashtra,contested seats,288,288,1
 AE2024-Maharashtra,candidates,4136,4136,1
 AE2024-Maharashtra,women candidates,364,364,1
@@ -2739,709 +2731,368 @@ AE2024-Maharashtra,winner+margin Maharashtra 285,"('INC', 30064)","('INC', 30064
 AE2024-Maharashtra,winner+margin Maharashtra 286,"('SHS', 78181)","('SHS', 78181)",1
 AE2024-Maharashtra,winner+margin Maharashtra 287,"('NCPSP', 27644)","('NCPSP', 27644)",1
 AE2024-Maharashtra,winner+margin Maharashtra 288,"('BJP', 38240)","('BJP', 38240)",1
-AE2024-Jharkhand,contested seats,81,81,1
-AE2024-Jharkhand,candidates,1211,1211,1
-AE2024-Jharkhand,women candidates,128,128,1
-AE2024-Jharkhand,women elected,12,12,1
-AE2024-Jharkhand,electors,26145399,26145399,1
-AE2024-Jharkhand,voters at booths (male),8564489,8564489,1
-AE2024-Jharkhand,deposits lost,1039,1039,1
-AE2024-Jharkhand,valid votes,17619956,17619956,1
-AE2024-Jharkhand,NOTA votes,226431,226431,1
-AE2024-Jharkhand,party BJP contested,68,68,1
-AE2024-Jharkhand,party BJP won,21,21,1
-AE2024-Jharkhand,party BJP votes,5921501,5921501,1
-AE2024-Jharkhand,party BSP contested,53,53,1
-AE2024-Jharkhand,party BSP won,0,0,1
-AE2024-Jharkhand,party BSP votes,139803,139803,1
-AE2024-Jharkhand,party CPI(M) contested,9,9,1
-AE2024-Jharkhand,party CPI(M) won,0,0,1
-AE2024-Jharkhand,party CPI(M) votes,33590,33590,1
-AE2024-Jharkhand,party INC contested,30,30,1
-AE2024-Jharkhand,party INC won,16,16,1
-AE2024-Jharkhand,party INC votes,2776805,2776805,1
-AE2024-Jharkhand,party AJSUP contested,10,10,1
-AE2024-Jharkhand,party AJSUP won,1,1,1
-AE2024-Jharkhand,party AJSUP votes,632186,632186,1
-AE2024-Jharkhand,party JMM contested,43,43,1
-AE2024-Jharkhand,party JMM won,34,34,1
-AE2024-Jharkhand,party JMM votes,4183344,4183344,1
-AE2024-Jharkhand,party RJD contested,7,7,1
-AE2024-Jharkhand,party RJD won,4,4,1
-AE2024-Jharkhand,party RJD votes,613880,613880,1
-AE2024-Jharkhand,party AIFB contested,7,7,1
-AE2024-Jharkhand,party AIFB won,0,0,1
-AE2024-Jharkhand,party AIFB votes,5842,5842,1
-AE2024-Jharkhand,party AIMIM contested,7,7,1
-AE2024-Jharkhand,party AIMIM won,0,0,1
-AE2024-Jharkhand,party AIMIM votes,18987,18987,1
-AE2024-Jharkhand,party CPI contested,11,11,1
-AE2024-Jharkhand,party CPI won,0,0,1
-AE2024-Jharkhand,party CPI votes,36057,36057,1
-AE2024-Jharkhand,party CPI(ML)(L) contested,4,4,1
-AE2024-Jharkhand,party CPI(ML)(L) won,2,2,1
-AE2024-Jharkhand,party CPI(ML)(L) votes,337062,337062,1
-AE2024-Jharkhand,party JD(U) contested,2,2,1
-AE2024-Jharkhand,party JD(U) won,1,1,1
-AE2024-Jharkhand,party JD(U) votes,145040,145040,1
-AE2024-Jharkhand,party LJPRV contested,1,1,1
-AE2024-Jharkhand,party LJPRV won,1,1,1
-AE2024-Jharkhand,party LJPRV votes,109019,109019,1
-AE2024-Jharkhand,party NCP contested,24,24,1
-AE2024-Jharkhand,party NCP won,0,0,1
-AE2024-Jharkhand,party NCP votes,18353,18353,1
-AE2024-Jharkhand,party SHS contested,1,1,1
-AE2024-Jharkhand,party SHS won,0,0,1
-AE2024-Jharkhand,party SHS votes,726,726,1
-AE2024-Jharkhand,party SP contested,20,20,1
-AE2024-Jharkhand,party SP won,0,0,1
-AE2024-Jharkhand,party SP votes,130432,130432,1
-AE2024-Jharkhand,party AAS contested,1,1,1
-AE2024-Jharkhand,party AAS won,0,0,1
-AE2024-Jharkhand,party AAS votes,601,601,1
-AE2024-Jharkhand,party ABASP contested,2,2,1
-AE2024-Jharkhand,party ABASP won,0,0,1
-AE2024-Jharkhand,party ABASP votes,958,958,1
-AE2024-Jharkhand,party ABHSLP contested,1,1,1
-AE2024-Jharkhand,party ABHSLP won,0,0,1
-AE2024-Jharkhand,party ABHSLP votes,264,264,1
-AE2024-Jharkhand,party ABUAJP contested,4,4,1
-AE2024-Jharkhand,party ABUAJP won,0,0,1
-AE2024-Jharkhand,party ABUAJP votes,2342,2342,1
-AE2024-Jharkhand,party AKBJHP contested,2,2,1
-AE2024-Jharkhand,party AKBJHP won,0,0,1
-AE2024-Jharkhand,party AKBJHP votes,969,969,1
-AE2024-Jharkhand,party ANC contested,1,1,1
-AE2024-Jharkhand,party ANC won,0,0,1
-AE2024-Jharkhand,party ANC votes,172,172,1
-AE2024-Jharkhand,party APKVKP contested,6,6,1
-AE2024-Jharkhand,party APKVKP won,0,0,1
-AE2024-Jharkhand,party APKVKP votes,2867,2867,1
-AE2024-Jharkhand,party APoI contested,15,15,1
-AE2024-Jharkhand,party APoI won,0,0,1
-AE2024-Jharkhand,party APoI votes,11726,11726,1
-AE2024-Jharkhand,party ASGP contested,1,1,1
-AE2024-Jharkhand,party ASGP won,0,0,1
-AE2024-Jharkhand,party ASGP votes,169,169,1
-AE2024-Jharkhand,party ASPKR contested,17,17,1
-AE2024-Jharkhand,party ASPKR won,0,0,1
-AE2024-Jharkhand,party ASPKR votes,72873,72873,1
-AE2024-Jharkhand,party BGDRPP contested,5,5,1
-AE2024-Jharkhand,party BGDRPP won,0,0,1
-AE2024-Jharkhand,party BGDRPP votes,2517,2517,1
-AE2024-Jharkhand,party BHAZS contested,4,4,1
-AE2024-Jharkhand,party BHAZS won,0,0,1
-AE2024-Jharkhand,party BHAZS votes,5856,5856,1
-AE2024-Jharkhand,party BHRTADVSIP contested,20,20,1
-AE2024-Jharkhand,party BHRTADVSIP won,0,0,1
-AE2024-Jharkhand,party BHRTADVSIP votes,29822,29822,1
-AE2024-Jharkhand,party BHRTRSHTJG contested,1,1,1
-AE2024-Jharkhand,party BHRTRSHTJG won,0,0,1
-AE2024-Jharkhand,party BHRTRSHTJG votes,2264,2264,1
-AE2024-Jharkhand,party BHSAVP contested,1,1,1
-AE2024-Jharkhand,party BHSAVP won,0,0,1
-AE2024-Jharkhand,party BHSAVP votes,453,453,1
-AE2024-Jharkhand,party BJJP contested,1,1,1
-AE2024-Jharkhand,party BJJP won,0,0,1
-AE2024-Jharkhand,party BJJP votes,547,547,1
-AE2024-Jharkhand,party BRFB contested,1,1,1
-AE2024-Jharkhand,party BRFB won,0,0,1
-AE2024-Jharkhand,party BRFB votes,198,198,1
-AE2024-Jharkhand,party BRJNJGGWP contested,1,1,1
-AE2024-Jharkhand,party BRJNJGGWP won,0,0,1
-AE2024-Jharkhand,party BRJNJGGWP votes,341,341,1
-AE2024-Jharkhand,party GGP contested,2,2,1
-AE2024-Jharkhand,party GGP won,0,0,1
-AE2024-Jharkhand,party GGP votes,1015,1015,1
-AE2024-Jharkhand,party HMR contested,1,1,1
-AE2024-Jharkhand,party HMR won,0,0,1
-AE2024-Jharkhand,party HMR votes,1181,1181,1
-AE2024-Jharkhand,party HNDPPD contested,1,1,1
-AE2024-Jharkhand,party HNDPPD won,0,0,1
-AE2024-Jharkhand,party HNDPPD votes,468,468,1
-AE2024-Jharkhand,party HNDUAWMMNC contested,4,4,1
-AE2024-Jharkhand,party HNDUAWMMNC won,0,0,1
-AE2024-Jharkhand,party HNDUAWMMNC votes,4869,4869,1
-AE2024-Jharkhand,party INSAF contested,4,4,1
-AE2024-Jharkhand,party INSAF won,0,0,1
-AE2024-Jharkhand,party INSAF votes,1769,1769,1
-AE2024-Jharkhand,party JJKM contested,1,1,1
-AE2024-Jharkhand,party JJKM won,0,0,1
-AE2024-Jharkhand,party JJKM votes,689,689,1
-AE2024-Jharkhand,party JKP contested,16,16,1
-AE2024-Jharkhand,party JKP won,0,0,1
-AE2024-Jharkhand,party JKP votes,48532,48532,1
-AE2024-Jharkhand,party JKPP contested,8,8,1
-AE2024-Jharkhand,party JKPP won,0,0,1
-AE2024-Jharkhand,party JKPP votes,6036,6036,1
-AE2024-Jharkhand,party JLKM contested,68,68,1
-AE2024-Jharkhand,party JLKM won,1,1,1
-AE2024-Jharkhand,party JLKM votes,1092178,1092178,1
-AE2024-Jharkhand,party JMBP contested,1,1,1
-AE2024-Jharkhand,party JMBP won,0,0,1
-AE2024-Jharkhand,party JMBP votes,1467,1467,1
-AE2024-Jharkhand,party JMM(U) contested,4,4,1
-AE2024-Jharkhand,party JMM(U) won,0,0,1
-AE2024-Jharkhand,party JMM(U) votes,2740,2740,1
-AE2024-Jharkhand,party JOHPR contested,2,2,1
-AE2024-Jharkhand,party JOHPR won,0,0,1
-AE2024-Jharkhand,party JOHPR votes,1322,1322,1
-AE2024-Jharkhand,party JRJP contested,4,4,1
-AE2024-Jharkhand,party JRJP won,0,0,1
-AE2024-Jharkhand,party JRJP votes,4198,4198,1
-AE2024-Jharkhand,party LJVM contested,1,1,1
-AE2024-Jharkhand,party LJVM won,0,0,1
-AE2024-Jharkhand,party LJVM votes,267,267,1
-AE2024-Jharkhand,party LKHAP contested,30,30,1
-AE2024-Jharkhand,party LKHAP won,0,0,1
-AE2024-Jharkhand,party LKHAP votes,32394,32394,1
-AE2024-Jharkhand,party MARD contested,2,2,1
-AE2024-Jharkhand,party MARD won,0,0,1
-AE2024-Jharkhand,party MARD votes,507,507,1
-AE2024-Jharkhand,party NDS contested,1,1,1
-AE2024-Jharkhand,party NDS won,0,0,1
-AE2024-Jharkhand,party NDS votes,612,612,1
-AE2024-Jharkhand,party NPM contested,2,2,1
-AE2024-Jharkhand,party NPM won,0,0,1
-AE2024-Jharkhand,party NPM votes,1933,1933,1
-AE2024-Jharkhand,party PMPT contested,1,1,1
-AE2024-Jharkhand,party PMPT won,0,0,1
-AE2024-Jharkhand,party PMPT votes,278,278,1
-AE2024-Jharkhand,party PPID contested,31,31,1
-AE2024-Jharkhand,party PPID won,0,0,1
-AE2024-Jharkhand,party PPID votes,17686,17686,1
-AE2024-Jharkhand,party RADP contested,2,2,1
-AE2024-Jharkhand,party RADP won,0,0,1
-AE2024-Jharkhand,party RADP votes,856,856,1
-AE2024-Jharkhand,party RJANSWP contested,1,1,1
-AE2024-Jharkhand,party RJANSWP won,0,0,1
-AE2024-Jharkhand,party RJANSWP votes,683,683,1
-AE2024-Jharkhand,party RJM contested,5,5,1
-AE2024-Jharkhand,party RJM won,0,0,1
-AE2024-Jharkhand,party RJM votes,3356,3356,1
-AE2024-Jharkhand,party RLD contested,1,1,1
-AE2024-Jharkhand,party RLD won,0,0,1
-AE2024-Jharkhand,party RLD votes,567,567,1
-AE2024-Jharkhand,party RPI(A) contested,2,2,1
-AE2024-Jharkhand,party RPI(A) won,0,0,1
-AE2024-Jharkhand,party RPI(A) votes,656,656,1
-AE2024-Jharkhand,party RSMD contested,6,6,1
-AE2024-Jharkhand,party RSMD won,0,0,1
-AE2024-Jharkhand,party RSMD votes,4342,4342,1
-AE2024-Jharkhand,party RSTRSURKP contested,1,1,1
-AE2024-Jharkhand,party RSTRSURKP won,0,0,1
-AE2024-Jharkhand,party RSTRSURKP votes,233,233,1
-AE2024-Jharkhand,party RTJHPR contested,2,2,1
-AE2024-Jharkhand,party RTJHPR won,0,0,1
-AE2024-Jharkhand,party RTJHPR votes,595,595,1
-AE2024-Jharkhand,party RTORP contested,9,9,1
-AE2024-Jharkhand,party RTORP won,0,0,1
-AE2024-Jharkhand,party RTORP votes,4182,4182,1
-AE2024-Jharkhand,party RTPP contested,1,1,1
-AE2024-Jharkhand,party RTPP won,0,0,1
-AE2024-Jharkhand,party RTPP votes,1070,1070,1
-AE2024-Jharkhand,party SAP contested,4,4,1
-AE2024-Jharkhand,party SAP won,0,0,1
-AE2024-Jharkhand,party SAP votes,2839,2839,1
-AE2024-Jharkhand,party SBKP contested,6,6,1
-AE2024-Jharkhand,party SBKP won,0,0,1
-AE2024-Jharkhand,party SBKP votes,4042,4042,1
-AE2024-Jharkhand,party SDPI contested,1,1,1
-AE2024-Jharkhand,party SDPI won,0,0,1
-AE2024-Jharkhand,party SDPI votes,1565,1565,1
-AE2024-Jharkhand,party SUCI contested,11,11,1
-AE2024-Jharkhand,party SUCI won,0,0,1
-AE2024-Jharkhand,party SUCI votes,9748,9748,1
-AE2024-Jharkhand,party SVKP contested,1,1,1
-AE2024-Jharkhand,party SVKP won,0,0,1
-AE2024-Jharkhand,party SVKP votes,218,218,1
-AE2024-Jharkhand,party SWAP contested,1,1,1
-AE2024-Jharkhand,party SWAP won,0,0,1
-AE2024-Jharkhand,party SWAP votes,187,187,1
-AE2024-Jharkhand,party SWRP contested,1,1,1
-AE2024-Jharkhand,party SWRP won,0,0,1
-AE2024-Jharkhand,party SWRP votes,357,357,1
-AE2024-Jharkhand,party IND contested,591,591,1
-AE2024-Jharkhand,party IND won,0,0,1
-AE2024-Jharkhand,party IND votes,1126753,1126753,1
-AE2024-Jharkhand,winner+margin Jharkhand 1,"('JMM', 43432)","('JMM', 43432)",1
-AE2024-Jharkhand,winner+margin Jharkhand 2,"('JMM', 19273)","('JMM', 19273)",1
-AE2024-Jharkhand,winner+margin Jharkhand 3,"('JMM', 39791)","('JMM', 39791)",1
-AE2024-Jharkhand,winner+margin Jharkhand 4,"('JMM', 26749)","('JMM', 26749)",1
-AE2024-Jharkhand,winner+margin Jharkhand 5,"('INC', 86029)","('INC', 86029)",1
-AE2024-Jharkhand,winner+margin Jharkhand 6,"('JMM', 61175)","('JMM', 61175)",1
-AE2024-Jharkhand,winner+margin Jharkhand 7,"('JMM', 41174)","('JMM', 41174)",1
-AE2024-Jharkhand,winner+margin Jharkhand 8,"('JMM', 10483)","('JMM', 10483)",1
-AE2024-Jharkhand,winner+margin Jharkhand 9,"('INC', 43676)","('INC', 43676)",1
-AE2024-Jharkhand,winner+margin Jharkhand 10,"('JMM', 14588)","('JMM', 14588)",1
-AE2024-Jharkhand,winner+margin Jharkhand 11,"('JMM', 5738)","('JMM', 5738)",1
-AE2024-Jharkhand,winner+margin Jharkhand 12,"('BJP', 17546)","('BJP', 17546)",1
-AE2024-Jharkhand,winner+margin Jharkhand 13,"('JMM', 20027)","('JMM', 20027)",1
-AE2024-Jharkhand,winner+margin Jharkhand 14,"('JMM', 37429)","('JMM', 37429)",1
-AE2024-Jharkhand,winner+margin Jharkhand 15,"('RJD', 39721)","('RJD', 39721)",1
-AE2024-Jharkhand,winner+margin Jharkhand 16,"('INC', 34130)","('INC', 34130)",1
-AE2024-Jharkhand,winner+margin Jharkhand 17,"('RJD', 21471)","('RJD', 21471)",1
-AE2024-Jharkhand,winner+margin Jharkhand 18,"('INC', 18645)","('INC', 18645)",1
-AE2024-Jharkhand,winner+margin Jharkhand 19,"('BJP', 5815)","('BJP', 5815)",1
-AE2024-Jharkhand,winner+margin Jharkhand 20,"('BJP', 3660)","('BJP', 3660)",1
-AE2024-Jharkhand,winner+margin Jharkhand 21,"('BJP', 49291)","('BJP', 49291)",1
-AE2024-Jharkhand,winner+margin Jharkhand 22,"('BJP', 31393)","('BJP', 31393)",1
-AE2024-Jharkhand,winner+margin Jharkhand 23,"('INC', 6790)","('INC', 6790)",1
-AE2024-Jharkhand,winner+margin Jharkhand 24,"('AJSUP', 231)","('AJSUP', 231)",1
-AE2024-Jharkhand,winner+margin Jharkhand 25,"('BJP', 43477)","('BJP', 43477)",1
-AE2024-Jharkhand,winner+margin Jharkhand 26,"('BJP', 4001)","('BJP', 4001)",1
-AE2024-Jharkhand,winner+margin Jharkhand 27,"('LJPRV', 18401)","('LJPRV', 18401)",1
-AE2024-Jharkhand,winner+margin Jharkhand 28,"('BJP', 35438)","('BJP', 35438)",1
-AE2024-Jharkhand,winner+margin Jharkhand 29,"('BJP', 32617)","('BJP', 32617)",1
-AE2024-Jharkhand,winner+margin Jharkhand 30,"('BJP', 32631)","('BJP', 32631)",1
-AE2024-Jharkhand,winner+margin Jharkhand 31,"('JMM', 17142)","('JMM', 17142)",1
-AE2024-Jharkhand,winner+margin Jharkhand 32,"('JMM', 3838)","('JMM', 3838)",1
-AE2024-Jharkhand,winner+margin Jharkhand 33,"('JLKM', 10945)","('JLKM', 10945)",1
-AE2024-Jharkhand,winner+margin Jharkhand 34,"('JMM', 36093)","('JMM', 36093)",1
-AE2024-Jharkhand,winner+margin Jharkhand 35,"('INC', 29375)","('INC', 29375)",1
-AE2024-Jharkhand,winner+margin Jharkhand 36,"('INC', 7207)","('INC', 7207)",1
-AE2024-Jharkhand,winner+margin Jharkhand 37,"('JMM', 33733)","('JMM', 33733)",1
-AE2024-Jharkhand,winner+margin Jharkhand 38,"('CPI(ML)(L)', 3448)","('CPI(ML)(L)', 3448)",1
-AE2024-Jharkhand,winner+margin Jharkhand 39,"('CPI(ML)(L)', 1808)","('CPI(ML)(L)', 1808)",1
-AE2024-Jharkhand,winner+margin Jharkhand 40,"('BJP', 48741)","('BJP', 48741)",1
-AE2024-Jharkhand,winner+margin Jharkhand 41,"('BJP', 14511)","('BJP', 14511)",1
-AE2024-Jharkhand,winner+margin Jharkhand 42,"('JMM', 25603)","('JMM', 25603)",1
-AE2024-Jharkhand,winner+margin Jharkhand 43,"('BJP', 18682)","('BJP', 18682)",1
-AE2024-Jharkhand,winner+margin Jharkhand 44,"('JMM', 18125)","('JMM', 18125)",1
-AE2024-Jharkhand,winner+margin Jharkhand 45,"('JMM', 22446)","('JMM', 22446)",1
-AE2024-Jharkhand,winner+margin Jharkhand 46,"('JMM', 27902)","('JMM', 27902)",1
-AE2024-Jharkhand,winner+margin Jharkhand 47,"('JMM', 43445)","('JMM', 43445)",1
-AE2024-Jharkhand,winner+margin Jharkhand 48,"('BJP', 42871)","('BJP', 42871)",1
-AE2024-Jharkhand,winner+margin Jharkhand 49,"('JD(U)', 7863)","('JD(U)', 7863)",1
-AE2024-Jharkhand,winner+margin Jharkhand 50,"('JMM', 26523)","('JMM', 26523)",1
-AE2024-Jharkhand,winner+margin Jharkhand 51,"('BJP', 20447)","('BJP', 20447)",1
-AE2024-Jharkhand,winner+margin Jharkhand 52,"('JMM', 64871)","('JMM', 64871)",1
-AE2024-Jharkhand,winner+margin Jharkhand 53,"('JMM', 59603)","('JMM', 59603)",1
-AE2024-Jharkhand,winner+margin Jharkhand 54,"('INC', 7383)","('INC', 7383)",1
-AE2024-Jharkhand,winner+margin Jharkhand 55,"('JMM', 31956)","('JMM', 31956)",1
-AE2024-Jharkhand,winner+margin Jharkhand 56,"('JMM', 9310)","('JMM', 9310)",1
-AE2024-Jharkhand,winner+margin Jharkhand 57,"('JMM', 32615)","('JMM', 32615)",1
-AE2024-Jharkhand,winner+margin Jharkhand 58,"('JMM', 24246)","('JMM', 24246)",1
-AE2024-Jharkhand,winner+margin Jharkhand 59,"('JMM', 40647)","('JMM', 40647)",1
-AE2024-Jharkhand,winner+margin Jharkhand 60,"('JMM', 42053)","('JMM', 42053)",1
-AE2024-Jharkhand,winner+margin Jharkhand 61,"('JMM', 23867)","('JMM', 23867)",1
-AE2024-Jharkhand,winner+margin Jharkhand 62,"('INC', 29065)","('INC', 29065)",1
-AE2024-Jharkhand,winner+margin Jharkhand 63,"('BJP', 21949)","('BJP', 21949)",1
-AE2024-Jharkhand,winner+margin Jharkhand 64,"('BJP', 14623)","('BJP', 14623)",1
-AE2024-Jharkhand,winner+margin Jharkhand 65,"('INC', 968)","('INC', 968)",1
-AE2024-Jharkhand,winner+margin Jharkhand 66,"('INC', 22803)","('INC', 22803)",1
-AE2024-Jharkhand,winner+margin Jharkhand 67,"('JMM', 38989)","('JMM', 38989)",1
-AE2024-Jharkhand,winner+margin Jharkhand 68,"('JMM', 26301)","('JMM', 26301)",1
-AE2024-Jharkhand,winner+margin Jharkhand 69,"('JMM', 32756)","('JMM', 32756)",1
-AE2024-Jharkhand,winner+margin Jharkhand 70,"('INC', 9228)","('INC', 9228)",1
-AE2024-Jharkhand,winner+margin Jharkhand 71,"('INC', 37031)","('INC', 37031)",1
-AE2024-Jharkhand,winner+margin Jharkhand 72,"('INC', 34670)","('INC', 34670)",1
-AE2024-Jharkhand,winner+margin Jharkhand 73,"('INC', 16854)","('INC', 16854)",1
-AE2024-Jharkhand,winner+margin Jharkhand 74,"('BJP', 434)","('BJP', 434)",1
-AE2024-Jharkhand,winner+margin Jharkhand 75,"('BJP', 9796)","('BJP', 9796)",1
-AE2024-Jharkhand,winner+margin Jharkhand 76,"('BJP', 890)","('BJP', 890)",1
-AE2024-Jharkhand,winner+margin Jharkhand 77,"('RJD', 14587)","('RJD', 14587)",1
-AE2024-Jharkhand,winner+margin Jharkhand 78,"('INC', 736)","('INC', 736)",1
-AE2024-Jharkhand,winner+margin Jharkhand 79,"('RJD', 34364)","('RJD', 34364)",1
-AE2024-Jharkhand,winner+margin Jharkhand 80,"('BJP', 16753)","('BJP', 16753)",1
-AE2024-Jharkhand,winner+margin Jharkhand 81,"('JMM', 21462)","('JMM', 21462)",1
-AE2025-NCTofDelhi,contested seats,70,70,1
-AE2025-NCTofDelhi,candidates,699,699,1
-AE2025-NCTofDelhi,women candidates,96,96,1
-AE2025-NCTofDelhi,women elected,5,5,1
-AE2025-NCTofDelhi,electors,15626736,15626736,1
-AE2025-NCTofDelhi,voters at booths (male),5042944,5042944,1
-AE2025-NCTofDelhi,deposits lost,554,554,1
-AE2025-NCTofDelhi,valid votes,9434638,9434638,1
-AE2025-NCTofDelhi,NOTA votes,53738,53738,1
-AE2025-NCTofDelhi,party AAAP contested,70,70,1
-AE2025-NCTofDelhi,party AAAP won,22,22,1
-AE2025-NCTofDelhi,party AAAP votes,4133898,4133898,1
-AE2025-NCTofDelhi,party BJP contested,68,68,1
-AE2025-NCTofDelhi,party BJP won,48,48,1
-AE2025-NCTofDelhi,party BJP votes,4323110,4323110,1
-AE2025-NCTofDelhi,party BSP contested,68,68,1
-AE2025-NCTofDelhi,party BSP won,0,0,1
-AE2025-NCTofDelhi,party BSP votes,55066,55066,1
-AE2025-NCTofDelhi,party CPI(M) contested,2,2,1
-AE2025-NCTofDelhi,party CPI(M) won,0,0,1
-AE2025-NCTofDelhi,party CPI(M) votes,824,824,1
-AE2025-NCTofDelhi,party INC contested,70,70,1
-AE2025-NCTofDelhi,party INC won,0,0,1
-AE2025-NCTofDelhi,party INC votes,601922,601922,1
-AE2025-NCTofDelhi,party AIFB contested,1,1,1
-AE2025-NCTofDelhi,party AIFB won,0,0,1
-AE2025-NCTofDelhi,party AIFB votes,94,94,1
-AE2025-NCTofDelhi,party AIMIM contested,2,2,1
-AE2025-NCTofDelhi,party AIMIM won,0,0,1
-AE2025-NCTofDelhi,party AIMIM votes,73032,73032,1
-AE2025-NCTofDelhi,party CPI contested,5,5,1
-AE2025-NCTofDelhi,party CPI won,0,0,1
-AE2025-NCTofDelhi,party CPI votes,1595,1595,1
-AE2025-NCTofDelhi,party CPI(ML)(L) contested,2,2,1
-AE2025-NCTofDelhi,party CPI(ML)(L) won,0,0,1
-AE2025-NCTofDelhi,party CPI(ML)(L) votes,428,428,1
-AE2025-NCTofDelhi,party JD(U) contested,1,1,1
-AE2025-NCTofDelhi,party JD(U) won,0,0,1
-AE2025-NCTofDelhi,party JD(U) votes,100580,100580,1
-AE2025-NCTofDelhi,party LJPRV contested,1,1,1
-AE2025-NCTofDelhi,party LJPRV won,0,0,1
-AE2025-NCTofDelhi,party LJPRV votes,50209,50209,1
-AE2025-NCTofDelhi,party NCP contested,17,17,1
-AE2025-NCTofDelhi,party NCP won,0,0,1
-AE2025-NCTofDelhi,party NCP votes,5414,5414,1
-AE2025-NCTofDelhi,party RASLJP contested,2,2,1
-AE2025-NCTofDelhi,party RASLJP won,0,0,1
-AE2025-NCTofDelhi,party RASLJP votes,617,617,1
-AE2025-NCTofDelhi,party AACP contested,1,1,1
-AE2025-NCTofDelhi,party AACP won,0,0,1
-AE2025-NCTofDelhi,party AACP votes,43,43,1
-AE2025-NCTofDelhi,party AADMPRVTNP contested,4,4,1
-AE2025-NCTofDelhi,party AADMPRVTNP won,0,0,1
-AE2025-NCTofDelhi,party AADMPRVTNP votes,773,773,1
-AE2025-NCTofDelhi,party AAPP contested,5,5,1
-AE2025-NCTofDelhi,party AAPP won,0,0,1
-AE2025-NCTofDelhi,party AAPP votes,1252,1252,1
-AE2025-NCTofDelhi,party AAS contested,3,3,1
-AE2025-NCTofDelhi,party AAS won,0,0,1
-AE2025-NCTofDelhi,party AAS votes,655,655,1
-AE2025-NCTofDelhi,party AaSaP contested,1,1,1
-AE2025-NCTofDelhi,party AaSaP won,0,0,1
-AE2025-NCTofDelhi,party AaSaP votes,201,201,1
-AE2025-NCTofDelhi,party AASPS contested,1,1,1
-AE2025-NCTofDelhi,party AASPS won,0,0,1
-AE2025-NCTofDelhi,party AASPS votes,569,569,1
-AE2025-NCTofDelhi,party ABHNVBHRTP contested,2,2,1
-AE2025-NCTofDelhi,party ABHNVBHRTP won,0,0,1
-AE2025-NCTofDelhi,party ABHNVBHRTP votes,137,137,1
-AE2025-NCTofDelhi,party ABHSLP contested,4,4,1
-AE2025-NCTofDelhi,party ABHSLP won,0,0,1
-AE2025-NCTofDelhi,party ABHSLP votes,370,370,1
-AE2025-NCTofDelhi,party ABMVP contested,1,1,1
-AE2025-NCTofDelhi,party ABMVP won,0,0,1
-AE2025-NCTofDelhi,party ABMVP votes,134,134,1
-AE2025-NCTofDelhi,party AHNP contested,2,2,1
-AE2025-NCTofDelhi,party AHNP won,0,0,1
-AE2025-NCTofDelhi,party AHNP votes,183,183,1
-AE2025-NCTofDelhi,party AINRS contested,1,1,1
-AE2025-NCTofDelhi,party AINRS won,0,0,1
-AE2025-NCTofDelhi,party AINRS votes,20,20,1
-AE2025-NCTofDelhi,party AJPI contested,1,1,1
-AE2025-NCTofDelhi,party AJPI won,0,0,1
-AE2025-NCTofDelhi,party AJPI votes,85,85,1
-AE2025-NCTofDelhi,party AJPty contested,1,1,1
-AE2025-NCTofDelhi,party AJPty won,0,0,1
-AE2025-NCTofDelhi,party AJPty votes,70,70,1
-AE2025-NCTofDelhi,party AMJNMTP contested,2,2,1
-AE2025-NCTofDelhi,party AMJNMTP won,0,0,1
-AE2025-NCTofDelhi,party AMJNMTP votes,124,124,1
-AE2025-NCTofDelhi,party APSSHP contested,1,1,1
-AE2025-NCTofDelhi,party APSSHP won,0,0,1
-AE2025-NCTofDelhi,party APSSHP votes,135,135,1
-AE2025-NCTofDelhi,party ASPKR contested,14,14,1
-AE2025-NCTofDelhi,party ASPKR won,0,0,1
-AE2025-NCTofDelhi,party ASPKR votes,8727,8727,1
-AE2025-NCTofDelhi,party ASSP contested,5,5,1
-AE2025-NCTofDelhi,party ASSP won,0,0,1
-AE2025-NCTofDelhi,party ASSP votes,616,616,1
-AE2025-NCTofDelhi,party ATBP contested,1,1,1
-AE2025-NCTofDelhi,party ATBP won,0,0,1
-AE2025-NCTofDelhi,party ATBP votes,50,50,1
-AE2025-NCTofDelhi,party AZSP contested,1,1,1
-AE2025-NCTofDelhi,party AZSP won,0,0,1
-AE2025-NCTofDelhi,party AZSP votes,290,290,1
-AE2025-NCTofDelhi,party BDPty contested,1,1,1
-AE2025-NCTofDelhi,party BDPty won,0,0,1
-AE2025-NCTofDelhi,party BDPty votes,4,4,1
-AE2025-NCTofDelhi,party BHAIP contested,1,1,1
-AE2025-NCTofDelhi,party BHAIP won,0,0,1
-AE2025-NCTofDelhi,party BHAIP votes,148,148,1
-AE2025-NCTofDelhi,party BhaRP contested,6,6,1
-AE2025-NCTofDelhi,party BhaRP won,0,0,1
-AE2025-NCTofDelhi,party BhaRP votes,2782,2782,1
-AE2025-NCTofDelhi,party BHLBP contested,4,4,1
-AE2025-NCTofDelhi,party BHLBP won,0,0,1
-AE2025-NCTofDelhi,party BHLBP votes,421,421,1
-AE2025-NCTofDelhi,party BHMS contested,4,4,1
-AE2025-NCTofDelhi,party BHMS won,0,0,1
-AE2025-NCTofDelhi,party BHMS votes,461,461,1
-AE2025-NCTofDelhi,party BHRJWNKP contested,1,1,1
-AE2025-NCTofDelhi,party BHRJWNKP won,0,0,1
-AE2025-NCTofDelhi,party BHRJWNKP votes,83,83,1
-AE2025-NCTofDelhi,party BHRTAJAP contested,1,1,1
-AE2025-NCTofDelhi,party BHRTAJAP won,0,0,1
-AE2025-NCTofDelhi,party BHRTAJAP votes,49,49,1
-AE2025-NCTofDelhi,party BHRTPNCLP contested,1,1,1
-AE2025-NCTofDelhi,party BHRTPNCLP won,0,0,1
-AE2025-NCTofDelhi,party BHRTPNCLP votes,297,297,1
-AE2025-NCTofDelhi,party BHUDRP contested,1,1,1
-AE2025-NCTofDelhi,party BHUDRP won,0,0,1
-AE2025-NCTofDelhi,party BHUDRP votes,278,278,1
-AE2025-NCTofDelhi,party bjdi contested,1,1,1
-AE2025-NCTofDelhi,party bjdi won,0,0,1
-AE2025-NCTofDelhi,party bjdi votes,288,288,1
-AE2025-NCTofDelhi,party BKrD contested,1,1,1
-AE2025-NCTofDelhi,party BKrD won,0,0,1
-AE2025-NCTofDelhi,party BKrD votes,48,48,1
-AE2025-NCTofDelhi,party BLIP contested,1,1,1
-AE2025-NCTofDelhi,party BLIP won,0,0,1
-AE2025-NCTofDelhi,party BLIP votes,78,78,1
-AE2025-NCTofDelhi,party BLNDBHRTP contested,2,2,1
-AE2025-NCTofDelhi,party BLNDBHRTP won,0,0,1
-AE2025-NCTofDelhi,party BLNDBHRTP votes,89,89,1
-AE2025-NCTofDelhi,party BLokSP contested,1,1,1
-AE2025-NCTofDelhi,party BLokSP won,0,0,1
-AE2025-NCTofDelhi,party BLokSP votes,100,100,1
-AE2025-NCTofDelhi,party BRJ contested,2,2,1
-AE2025-NCTofDelhi,party BRJ won,0,0,1
-AE2025-NCTofDelhi,party BRJ votes,332,332,1
-AE2025-NCTofDelhi,party BRRTD contested,1,1,1
-AE2025-NCTofDelhi,party BRRTD won,0,0,1
-AE2025-NCTofDelhi,party BRRTD votes,48,48,1
-AE2025-NCTofDelhi,party BSKP contested,3,3,1
-AE2025-NCTofDelhi,party BSKP won,0,0,1
-AE2025-NCTofDelhi,party BSKP votes,587,587,1
-AE2025-NCTofDelhi,party BSKRP contested,6,6,1
-AE2025-NCTofDelhi,party BSKRP won,0,0,1
-AE2025-NCTofDelhi,party BSKRP votes,670,670,1
-AE2025-NCTofDelhi,party BSSSSP contested,1,1,1
-AE2025-NCTofDelhi,party BSSSSP won,0,0,1
-AE2025-NCTofDelhi,party BSSSSP votes,171,171,1
-AE2025-NCTofDelhi,party BTMSP contested,1,1,1
-AE2025-NCTofDelhi,party BTMSP won,0,0,1
-AE2025-NCTofDelhi,party BTMSP votes,25,25,1
-AE2025-NCTofDelhi,party DJP contested,3,3,1
-AE2025-NCTofDelhi,party DJP won,0,0,1
-AE2025-NCTofDelhi,party DJP votes,254,254,1
-AE2025-NCTofDelhi,party GaAP contested,1,1,1
-AE2025-NCTofDelhi,party GaAP won,0,0,1
-AE2025-NCTofDelhi,party GaAP votes,168,168,1
-AE2025-NCTofDelhi,party GEP contested,1,1,1
-AE2025-NCTofDelhi,party GEP won,0,0,1
-AE2025-NCTofDelhi,party GEP votes,63,63,1
-AE2025-NCTofDelhi,party HRJSP contested,3,3,1
-AE2025-NCTofDelhi,party HRJSP won,0,0,1
-AE2025-NCTofDelhi,party HRJSP votes,436,436,1
-AE2025-NCTofDelhi,party HSVP contested,2,2,1
-AE2025-NCTofDelhi,party HSVP won,0,0,1
-AE2025-NCTofDelhi,party HSVP votes,196,196,1
-AE2025-NCTofDelhi,party INSAF contested,3,3,1
-AE2025-NCTofDelhi,party INSAF won,0,0,1
-AE2025-NCTofDelhi,party INSAF votes,198,198,1
-AE2025-NCTofDelhi,party JHD contested,3,3,1
-AE2025-NCTofDelhi,party JHD won,0,0,1
-AE2025-NCTofDelhi,party JHD votes,1053,1053,1
-AE2025-NCTofDelhi,party JJSP contested,2,2,1
-AE2025-NCTofDelhi,party JJSP won,0,0,1
-AE2025-NCTofDelhi,party JJSP votes,229,229,1
-AE2025-NCTofDelhi,party JMBP contested,6,6,1
-AE2025-NCTofDelhi,party JMBP won,0,0,1
-AE2025-NCTofDelhi,party JMBP votes,1406,1406,1
-AE2025-NCTofDelhi,party JNSMHP contested,4,4,1
-AE2025-NCTofDelhi,party JNSMHP won,0,0,1
-AE2025-NCTofDelhi,party JNSMHP votes,306,306,1
-AE2025-NCTofDelhi,party JTSP contested,1,1,1
-AE2025-NCTofDelhi,party JTSP won,0,0,1
-AE2025-NCTofDelhi,party JTSP votes,100,100,1
-AE2025-NCTofDelhi,party MCI contested,1,1,1
-AE2025-NCTofDelhi,party MCI won,0,0,1
-AE2025-NCTofDelhi,party MCI votes,107,107,1
-AE2025-NCTofDelhi,party MTRBHMSWP contested,3,3,1
-AE2025-NCTofDelhi,party MTRBHMSWP won,0,0,1
-AE2025-NCTofDelhi,party MTRBHMSWP votes,1271,1271,1
-AE2025-NCTofDelhi,party NIUP contested,2,2,1
-AE2025-NCTofDelhi,party NIUP won,0,0,1
-AE2025-NCTofDelhi,party NIUP votes,135,135,1
-AE2025-NCTofDelhi,party NLP contested,1,1,1
-AE2025-NCTofDelhi,party NLP won,0,0,1
-AE2025-NCTofDelhi,party NLP votes,166,166,1
-AE2025-NCTofDelhi,party NRCP contested,1,1,1
-AE2025-NCTofDelhi,party NRCP won,0,0,1
-AE2025-NCTofDelhi,party NRCP votes,18,18,1
-AE2025-NCTofDelhi,party NYP contested,6,6,1
-AE2025-NCTofDelhi,party NYP won,0,0,1
-AE2025-NCTofDelhi,party NYP votes,553,553,1
-AE2025-NCTofDelhi,party OBCP contested,1,1,1
-AE2025-NCTofDelhi,party OBCP won,0,0,1
-AE2025-NCTofDelhi,party OBCP votes,162,162,1
-AE2025-NCTofDelhi,party PBI contested,1,1,1
-AE2025-NCTofDelhi,party PBI won,0,0,1
-AE2025-NCTofDelhi,party PBI votes,214,214,1
-AE2025-NCTofDelhi,party PECP contested,2,2,1
-AE2025-NCTofDelhi,party PECP won,0,0,1
-AE2025-NCTofDelhi,party PECP votes,435,435,1
-AE2025-NCTofDelhi,party PpGP contested,1,1,1
-AE2025-NCTofDelhi,party PpGP won,0,0,1
-AE2025-NCTofDelhi,party PpGP votes,58,58,1
-AE2025-NCTofDelhi,party PPID contested,18,18,1
-AE2025-NCTofDelhi,party PPID won,0,0,1
-AE2025-NCTofDelhi,party PPID votes,2312,2312,1
-AE2025-NCTofDelhi,party RAM contested,1,1,1
-AE2025-NCTofDelhi,party RAM won,0,0,1
-AE2025-NCTofDelhi,party RAM votes,116,116,1
-AE2025-NCTofDelhi,party RaNP contested,1,1,1
-AE2025-NCTofDelhi,party RaNP won,0,0,1
-AE2025-NCTofDelhi,party RaNP votes,41,41,1
-AE2025-NCTofDelhi,party RBCP contested,2,2,1
-AE2025-NCTofDelhi,party RBCP won,0,0,1
-AE2025-NCTofDelhi,party RBCP votes,318,318,1
-AE2025-NCTofDelhi,party RJ contested,1,1,1
-AE2025-NCTofDelhi,party RJ won,0,0,1
-AE2025-NCTofDelhi,party RJ votes,151,151,1
-AE2025-NCTofDelhi,party RJCTMJM contested,1,1,1
-AE2025-NCTofDelhi,party RJCTMJM won,0,0,1
-AE2025-NCTofDelhi,party RJCTMJM votes,589,589,1
-AE2025-NCTofDelhi,party RJSPS contested,5,5,1
-AE2025-NCTofDelhi,party RJSPS won,0,0,1
-AE2025-NCTofDelhi,party RJSPS votes,1163,1163,1
-AE2025-NCTofDelhi,party RLPI contested,1,1,1
-AE2025-NCTofDelhi,party RLPI won,0,0,1
-AE2025-NCTofDelhi,party RLPI votes,153,153,1
-AE2025-NCTofDelhi,party RLSP contested,2,2,1
-AE2025-NCTofDelhi,party RLSP won,0,0,1
-AE2025-NCTofDelhi,party RLSP votes,224,224,1
-AE2025-NCTofDelhi,party RPPRINAT contested,5,5,1
-AE2025-NCTofDelhi,party RPPRINAT won,0,0,1
-AE2025-NCTofDelhi,party RPPRINAT votes,543,543,1
-AE2025-NCTofDelhi,party rpsn contested,5,5,1
-AE2025-NCTofDelhi,party rpsn won,0,0,1
-AE2025-NCTofDelhi,party rpsn votes,482,482,1
-AE2025-NCTofDelhi,party RRP contested,3,3,1
-AE2025-NCTofDelhi,party RRP won,0,0,1
-AE2025-NCTofDelhi,party RRP votes,233,233,1
-AE2025-NCTofDelhi,party RSHTMNVP contested,7,7,1
-AE2025-NCTofDelhi,party RSHTMNVP won,0,0,1
-AE2025-NCTofDelhi,party RSHTMNVP votes,842,842,1
-AE2025-NCTofDelhi,party RSTJLKPS contested,2,2,1
-AE2025-NCTofDelhi,party RSTJLKPS won,0,0,1
-AE2025-NCTofDelhi,party RSTJLKPS votes,49,49,1
-AE2025-NCTofDelhi,party RTORP contested,20,20,1
-AE2025-NCTofDelhi,party RTORP won,0,0,1
-AE2025-NCTofDelhi,party RTORP votes,1779,1779,1
-AE2025-NCTofDelhi,party RTPP contested,2,2,1
-AE2025-NCTofDelhi,party RTPP won,0,0,1
-AE2025-NCTofDelhi,party RTPP votes,252,252,1
-AE2025-NCTofDelhi,party RVNP contested,1,1,1
-AE2025-NCTofDelhi,party RVNP won,0,0,1
-AE2025-NCTofDelhi,party RVNP votes,58,58,1
-AE2025-NCTofDelhi,party SAMBHP contested,1,1,1
-AE2025-NCTofDelhi,party SAMBHP won,0,0,1
-AE2025-NCTofDelhi,party SAMBHP votes,22,22,1
-AE2025-NCTofDelhi,party SAP contested,2,2,1
-AE2025-NCTofDelhi,party SAP won,0,0,1
-AE2025-NCTofDelhi,party SAP votes,789,789,1
-AE2025-NCTofDelhi,party SBNP contested,3,3,1
-AE2025-NCTofDelhi,party SBNP won,0,0,1
-AE2025-NCTofDelhi,party SBNP votes,657,657,1
-AE2025-NCTofDelhi,party SBSP contested,3,3,1
-AE2025-NCTofDelhi,party SBSP won,0,0,1
-AE2025-NCTofDelhi,party SBSP votes,349,349,1
-AE2025-NCTofDelhi,party SDPI contested,1,1,1
-AE2025-NCTofDelhi,party SDPI won,0,0,1
-AE2025-NCTofDelhi,party SDPI votes,491,491,1
-AE2025-NCTofDelhi,party SJVP contested,4,4,1
-AE2025-NCTofDelhi,party SJVP won,0,0,1
-AE2025-NCTofDelhi,party SJVP votes,238,238,1
-AE2025-NCTofDelhi,party SMBSP contested,1,1,1
-AE2025-NCTofDelhi,party SMBSP won,0,0,1
-AE2025-NCTofDelhi,party SMBSP votes,96,96,1
-AE2025-NCTofDelhi,party SMJVKP contested,1,1,1
-AE2025-NCTofDelhi,party SMJVKP won,0,0,1
-AE2025-NCTofDelhi,party SMJVKP votes,76,76,1
-AE2025-NCTofDelhi,party SPRP contested,4,4,1
-AE2025-NCTofDelhi,party SPRP won,0,0,1
-AE2025-NCTofDelhi,party SPRP votes,522,522,1
-AE2025-NCTofDelhi,party SUCI contested,4,4,1
-AE2025-NCTofDelhi,party SUCI won,0,0,1
-AE2025-NCTofDelhi,party SUCI votes,1075,1075,1
-AE2025-NCTofDelhi,party SWAJANPA contested,1,1,1
-AE2025-NCTofDelhi,party SWAJANPA won,0,0,1
-AE2025-NCTofDelhi,party SWAJANPA votes,163,163,1
-AE2025-NCTofDelhi,party VJSP contested,2,2,1
-AE2025-NCTofDelhi,party VJSP won,0,0,1
-AE2025-NCTofDelhi,party VJSP votes,240,240,1
-AE2025-NCTofDelhi,party VOAP contested,1,1,1
-AE2025-NCTofDelhi,party VOAP won,0,0,1
-AE2025-NCTofDelhi,party VOAP votes,32,32,1
-AE2025-NCTofDelhi,party VPI contested,1,1,1
-AE2025-NCTofDelhi,party VPI won,0,0,1
-AE2025-NCTofDelhi,party VPI votes,70,70,1
-AE2025-NCTofDelhi,party YBRP contested,7,7,1
-AE2025-NCTofDelhi,party YBRP won,0,0,1
-AE2025-NCTofDelhi,party YBRP votes,970,970,1
-AE2025-NCTofDelhi,party IND contested,138,138,1
-AE2025-NCTofDelhi,party IND won,0,0,1
-AE2025-NCTofDelhi,party IND votes,43833,43833,1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 1,"('BJP', 8596)","('BJP', 8596)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 2,"('AAAP', 20601)","('AAAP', 20601)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 3,"('BJP', 1168)","('BJP', 1168)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 4,"('BJP', 11482)","('BJP', 11482)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 5,"('BJP', 15163)","('BJP', 15163)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 6,"('BJP', 29616)","('BJP', 29616)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 7,"('BJP', 31475)","('BJP', 31475)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 8,"('BJP', 10550)","('BJP', 10550)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 9,"('AAAP', 21871)","('AAAP', 21871)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 10,"('AAAP', 17126)","('AAAP', 17126)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 11,"('BJP', 26251)","('BJP', 26251)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 12,"('BJP', 6255)","('BJP', 6255)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 13,"('BJP', 37816)","('BJP', 37816)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 14,"('BJP', 29595)","('BJP', 29595)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 15,"('BJP', 20998)","('BJP', 20998)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 16,"('BJP', 15896)","('BJP', 15896)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 17,"('BJP', 11425)","('BJP', 11425)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 18,"('BJP', 13415)","('BJP', 13415)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 19,"('AAAP', 6307)","('AAAP', 6307)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 20,"('AAAP', 16572)","('AAAP', 16572)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 21,"('AAAP', 42724)","('AAAP', 42724)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 22,"('AAAP', 29823)","('AAAP', 29823)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 23,"('AAAP', 7430)","('AAAP', 7430)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 24,"('AAAP', 4049)","('AAAP', 4049)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 25,"('BJP', 11657)","('BJP', 11657)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 26,"('BJP', 10899)","('BJP', 10899)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 27,"('BJP', 18190)","('BJP', 18190)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 28,"('BJP', 6632)","('BJP', 6632)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 29,"('AAAP', 11656)","('AAAP', 11656)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 30,"('BJP', 18766)","('BJP', 18766)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 31,"('BJP', 12876)","('BJP', 12876)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 32,"('BJP', 29740)","('BJP', 29740)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 33,"('BJP', 7829)","('BJP', 7829)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 34,"('BJP', 28723)","('BJP', 28723)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 35,"('BJP', 29009)","('BJP', 29009)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 36,"('BJP', 11276)","('BJP', 11276)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 37,"('BJP', 8952)","('BJP', 8952)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 38,"('AAAP', 2029)","('AAAP', 2029)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 39,"('BJP', 1231)","('BJP', 1231)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 40,"('BJP', 4089)","('BJP', 4089)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 41,"('BJP', 675)","('BJP', 675)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 42,"('BJP', 11048)","('BJP', 11048)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 43,"('BJP', 2131)","('BJP', 2131)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 44,"('BJP', 14453)","('BJP', 14453)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 45,"('BJP', 1782)","('BJP', 1782)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 46,"('BJP', 6239)","('BJP', 6239)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 47,"('AAAP', 36680)","('AAAP', 36680)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 48,"('AAAP', 4230)","('AAAP', 4230)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 49,"('BJP', 344)","('BJP', 344)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 50,"('BJP', 3188)","('BJP', 3188)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 51,"('AAAP', 3521)","('AAAP', 3521)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 52,"('AAAP', 14711)","('AAAP', 14711)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 53,"('AAAP', 25888)","('AAAP', 25888)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 54,"('AAAP', 23639)","('AAAP', 23639)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 55,"('BJP', 392)","('BJP', 392)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 56,"('AAAP', 6293)","('AAAP', 6293)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 57,"('BJP', 28072)","('BJP', 28072)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 58,"('BJP', 11542)","('BJP', 11542)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 59,"('BJP', 25042)","('BJP', 25042)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 60,"('BJP', 19498)","('BJP', 19498)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 61,"('BJP', 12748)","('BJP', 12748)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 62,"('BJP', 5178)","('BJP', 5178)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 63,"('AAAP', 10368)","('AAAP', 10368)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 64,"('BJP', 27902)","('BJP', 27902)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 65,"('AAAP', 42477)","('AAAP', 42477)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 66,"('BJP', 26058)","('BJP', 26058)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 67,"('AAAP', 18994)","('AAAP', 18994)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 68,"('AAAP', 8207)","('AAAP', 8207)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 69,"('BJP', 17578)","('BJP', 17578)",1
-AE2025-NCTofDelhi,winner+margin NCT of Delhi 70,"('BJP', 23355)","('BJP', 23355)",1
+AE2024-Odisha,contested seats,147,147,1
+AE2024-Odisha,candidates,1285,1285,1
+AE2024-Odisha,women candidates,178,178,1
+AE2024-Odisha,women elected,11,11,1
+AE2024-Odisha,electors,33716965,33716965,1
+AE2024-Odisha,voters at booths (male),12512522,12512522,1
+AE2024-Odisha,deposits lost,952,952,1
+AE2024-Odisha,valid votes,24858523,24858523,1
+AE2024-Odisha,NOTA votes,257351,257351,1
+AE2024-Odisha,party AAAP contested,41,41,1
+AE2024-Odisha,party AAAP won,0,0,1
+AE2024-Odisha,party AAAP votes,42281,42281,1
+AE2024-Odisha,party BJP contested,147,147,1
+AE2024-Odisha,party BJP won,78,78,1
+AE2024-Odisha,party BJP votes,10064827,10064827,1
+AE2024-Odisha,party BSP contested,88,88,1
+AE2024-Odisha,party BSP won,0,0,1
+AE2024-Odisha,party BSP votes,94392,94392,1
+AE2024-Odisha,party CPI(M) contested,7,7,1
+AE2024-Odisha,party CPI(M) won,1,1,1
+AE2024-Odisha,party CPI(M) votes,93295,93295,1
+AE2024-Odisha,party INC contested,145,145,1
+AE2024-Odisha,party INC won,14,14,1
+AE2024-Odisha,party INC votes,3331319,3331319,1
+AE2024-Odisha,party BJD contested,147,147,1
+AE2024-Odisha,party BJD won,51,51,1
+AE2024-Odisha,party BJD votes,10102454,10102454,1
+AE2024-Odisha,party AIFB contested,18,18,1
+AE2024-Odisha,party AIFB won,0,0,1
+AE2024-Odisha,party AIFB votes,10068,10068,1
+AE2024-Odisha,party AJSUP contested,10,10,1
+AE2024-Odisha,party AJSUP won,0,0,1
+AE2024-Odisha,party AJSUP votes,6749,6749,1
+AE2024-Odisha,party CPI contested,10,10,1
+AE2024-Odisha,party CPI won,0,0,1
+AE2024-Odisha,party CPI votes,19935,19935,1
+AE2024-Odisha,party CPI(ML)(L) contested,5,5,1
+AE2024-Odisha,party CPI(ML)(L) won,0,0,1
+AE2024-Odisha,party CPI(ML)(L) votes,6881,6881,1
+AE2024-Odisha,party JMM contested,5,5,1
+AE2024-Odisha,party JMM won,0,0,1
+AE2024-Odisha,party JMM votes,64013,64013,1
+AE2024-Odisha,party SP contested,12,12,1
+AE2024-Odisha,party SP won,0,0,1
+AE2024-Odisha,party SP votes,18811,18811,1
+AE2024-Odisha,party APoI contested,15,15,1
+AE2024-Odisha,party APoI won,0,0,1
+AE2024-Odisha,party APoI votes,11740,11740,1
+AE2024-Odisha,party BHRBKP contested,5,5,1
+AE2024-Odisha,party BHRBKP won,0,0,1
+AE2024-Odisha,party BHRBKP votes,1500,1500,1
+AE2024-Odisha,party BHRJWNKP contested,6,6,1
+AE2024-Odisha,party BHRJWNKP won,0,0,1
+AE2024-Odisha,party BHRJWNKP votes,1753,1753,1
+AE2024-Odisha,party BNARP contested,8,8,1
+AE2024-Odisha,party BNARP won,0,0,1
+AE2024-Odisha,party BNARP votes,3684,3684,1
+AE2024-Odisha,party BSKRP contested,2,2,1
+AE2024-Odisha,party BSKRP won,0,0,1
+AE2024-Odisha,party BSKRP votes,1044,1044,1
+AE2024-Odisha,party CPIM contested,4,4,1
+AE2024-Odisha,party CPIM won,0,0,1
+AE2024-Odisha,party CPIM votes,1998,1998,1
+AE2024-Odisha,party HMR contested,1,1,1
+AE2024-Odisha,party HMR won,0,0,1
+AE2024-Odisha,party HMR votes,441,441,1
+AE2024-Odisha,party ICPa contested,5,5,1
+AE2024-Odisha,party ICPa won,0,0,1
+AE2024-Odisha,party ICPa votes,1303,1303,1
+AE2024-Odisha,party JKP contested,1,1,1
+AE2024-Odisha,party JKP won,0,0,1
+AE2024-Odisha,party JKP votes,8871,8871,1
+AE2024-Odisha,party JKPP contested,2,2,1
+AE2024-Odisha,party JKPP won,0,0,1
+AE2024-Odisha,party JKPP votes,1152,1152,1
+AE2024-Odisha,party JMBP contested,3,3,1
+AE2024-Odisha,party JMBP won,0,0,1
+AE2024-Odisha,party JMBP votes,500,500,1
+AE2024-Odisha,party JNTADRBARP contested,6,6,1
+AE2024-Odisha,party JNTADRBARP won,0,0,1
+AE2024-Odisha,party JNTADRBARP votes,3406,3406,1
+AE2024-Odisha,party KJD contested,1,1,1
+AE2024-Odisha,party KJD won,0,0,1
+AE2024-Odisha,party KJD votes,148,148,1
+AE2024-Odisha,party KOMM contested,2,2,1
+AE2024-Odisha,party KOMM won,0,0,1
+AE2024-Odisha,party KOMM votes,3197,3197,1
+AE2024-Odisha,party KRUP contested,7,7,1
+AE2024-Odisha,party KRUP won,0,0,1
+AE2024-Odisha,party KRUP votes,1708,1708,1
+AE2024-Odisha,party KS contested,5,5,1
+AE2024-Odisha,party KS won,0,0,1
+AE2024-Odisha,party KS votes,2093,2093,1
+AE2024-Odisha,party MLD contested,27,27,1
+AE2024-Odisha,party MLD won,0,0,1
+AE2024-Odisha,party MLD votes,25685,25685,1
+AE2024-Odisha,party MODL contested,3,3,1
+AE2024-Odisha,party MODL won,0,0,1
+AE2024-Odisha,party MODL votes,822,822,1
+AE2024-Odisha,party MVD contested,1,1,1
+AE2024-Odisha,party MVD won,0,0,1
+AE2024-Odisha,party MVD votes,335,335,1
+AE2024-Odisha,party NAPt contested,26,26,1
+AE2024-Odisha,party NAPt won,0,0,1
+AE2024-Odisha,party NAPt votes,13434,13434,1
+AE2024-Odisha,party NBBHNRSVP contested,10,10,1
+AE2024-Odisha,party NBBHNRSVP won,0,0,1
+AE2024-Odisha,party NBBHNRSVP votes,5788,5788,1
+AE2024-Odisha,party ODSHJP contested,15,15,1
+AE2024-Odisha,party ODSHJP won,0,0,1
+AE2024-Odisha,party ODSHJP votes,7649,7649,1
+AE2024-Odisha,party OPD contested,3,3,1
+AE2024-Odisha,party OPD won,0,0,1
+AE2024-Odisha,party OPD votes,916,916,1
+AE2024-Odisha,party PBI contested,2,2,1
+AE2024-Odisha,party PBI won,0,0,1
+AE2024-Odisha,party PBI votes,1233,1233,1
+AE2024-Odisha,party PCHVP contested,1,1,1
+AE2024-Odisha,party PCHVP won,0,0,1
+AE2024-Odisha,party PCHVP votes,287,287,1
+AE2024-Odisha,party PEP contested,1,1,1
+AE2024-Odisha,party PEP won,0,0,1
+AE2024-Odisha,party PEP votes,191,191,1
+AE2024-Odisha,party RPI(A) contested,5,5,1
+AE2024-Odisha,party RPI(A) won,0,0,1
+AE2024-Odisha,party RPI(A) votes,10294,10294,1
+AE2024-Odisha,party RPPRINAT contested,1,1,1
+AE2024-Odisha,party RPPRINAT won,0,0,1
+AE2024-Odisha,party RPPRINAT votes,336,336,1
+AE2024-Odisha,party RSHTMNVP contested,2,2,1
+AE2024-Odisha,party RSHTMNVP won,0,0,1
+AE2024-Odisha,party RSHTMNVP votes,5361,5361,1
+AE2024-Odisha,party SAMO contested,17,17,1
+AE2024-Odisha,party SAMO won,0,0,1
+AE2024-Odisha,party SAMO votes,3481,3481,1
+AE2024-Odisha,party SBKP contested,1,1,1
+AE2024-Odisha,party SBKP won,0,0,1
+AE2024-Odisha,party SBKP votes,294,294,1
+AE2024-Odisha,party SUCI contested,28,28,1
+AE2024-Odisha,party SUCI won,0,0,1
+AE2024-Odisha,party SUCI votes,36547,36547,1
+AE2024-Odisha,party SZPB contested,2,2,1
+AE2024-Odisha,party SZPB won,0,0,1
+AE2024-Odisha,party SZPB votes,653,653,1
+AE2024-Odisha,party US contested,1,1,1
+AE2024-Odisha,party US won,0,0,1
+AE2024-Odisha,party US votes,88,88,1
+AE2024-Odisha,party UWF contested,6,6,1
+AE2024-Odisha,party UWF won,0,0,1
+AE2024-Odisha,party UWF votes,1864,1864,1
+AE2024-Odisha,party IND contested,425,425,1
+AE2024-Odisha,party IND won,3,3,1
+AE2024-Odisha,party IND votes,843702,843702,1
+AE2024-Odisha,winner+margin Odisha 1,"('BJD', 10993)","('BJD', 10993)",1
+AE2024-Odisha,winner+margin Odisha 2,"('BJP', 10066)","('BJP', 10066)",1
+AE2024-Odisha,winner+margin Odisha 3,"('BJP', 4772)","('BJP', 4772)",1
+AE2024-Odisha,winner+margin Odisha 4,"('BJP', 28910)","('BJP', 28910)",1
+AE2024-Odisha,winner+margin Odisha 5,"('BJP', 27892)","('BJP', 27892)",1
+AE2024-Odisha,winner+margin Odisha 6,"('BJP', 26789)","('BJP', 26789)",1
+AE2024-Odisha,winner+margin Odisha 7,"('BJP', 1333)","('BJP', 1333)",1
+AE2024-Odisha,winner+margin Odisha 8,"('BJP', 17189)","('BJP', 17189)",1
+AE2024-Odisha,winner+margin Odisha 9,"('BJD', 9122)","('BJD', 9122)",1
+AE2024-Odisha,winner+margin Odisha 10,"('BJD', 6884)","('BJD', 6884)",1
+AE2024-Odisha,winner+margin Odisha 11,"('BJP', 5774)","('BJP', 5774)",1
+AE2024-Odisha,winner+margin Odisha 12,"('BJD', 3552)","('BJD', 3552)",1
+AE2024-Odisha,winner+margin Odisha 13,"('INC', 10184)","('INC', 10184)",1
+AE2024-Odisha,winner+margin Odisha 14,"('CPI(M)', 23439)","('CPI(M)', 23439)",1
+AE2024-Odisha,winner+margin Odisha 15,"('BJP', 32220)","('BJP', 32220)",1
+AE2024-Odisha,winner+margin Odisha 16,"('BJD', 3212)","('BJD', 3212)",1
+AE2024-Odisha,winner+margin Odisha 17,"('BJP', 4105)","('BJP', 4105)",1
+AE2024-Odisha,winner+margin Odisha 18,"('BJD', 4960)","('BJD', 4960)",1
+AE2024-Odisha,winner+margin Odisha 19,"('BJD', 15792)","('BJD', 15792)",1
+AE2024-Odisha,winner+margin Odisha 20,"('BJP', 9439)","('BJP', 9439)",1
+AE2024-Odisha,winner+margin Odisha 21,"('BJD', 13811)","('BJD', 13811)",1
+AE2024-Odisha,winner+margin Odisha 22,"('BJD', 10966)","('BJD', 10966)",1
+AE2024-Odisha,winner+margin Odisha 23,"('BJP', 37979)","('BJP', 37979)",1
+AE2024-Odisha,winner+margin Odisha 24,"('BJP', 11577)","('BJP', 11577)",1
+AE2024-Odisha,winner+margin Odisha 25,"('BJD', 39994)","('BJD', 39994)",1
+AE2024-Odisha,winner+margin Odisha 26,"('BJP', 34667)","('BJP', 34667)",1
+AE2024-Odisha,winner+margin Odisha 27,"('BJP', 13652)","('BJP', 13652)",1
+AE2024-Odisha,winner+margin Odisha 28,"('BJP', 7693)","('BJP', 7693)",1
+AE2024-Odisha,winner+margin Odisha 29,"('BJP', 34476)","('BJP', 34476)",1
+AE2024-Odisha,winner+margin Odisha 30,"('BJP', 29499)","('BJP', 29499)",1
+AE2024-Odisha,winner+margin Odisha 31,"('BJP', 6517)","('BJP', 6517)",1
+AE2024-Odisha,winner+margin Odisha 32,"('BJP', 37387)","('BJP', 37387)",1
+AE2024-Odisha,winner+margin Odisha 33,"('BJP', 29385)","('BJP', 29385)",1
+AE2024-Odisha,winner+margin Odisha 34,"('BJP', 33270)","('BJP', 33270)",1
+AE2024-Odisha,winner+margin Odisha 35,"('BJD', 319)","('BJD', 319)",1
+AE2024-Odisha,winner+margin Odisha 36,"('BJD', 6564)","('BJD', 6564)",1
+AE2024-Odisha,winner+margin Odisha 37,"('BJD', 20377)","('BJD', 20377)",1
+AE2024-Odisha,winner+margin Odisha 38,"('BJP', 28626)","('BJP', 28626)",1
+AE2024-Odisha,winner+margin Odisha 39,"('BJP', 24168)","('BJP', 24168)",1
+AE2024-Odisha,winner+margin Odisha 40,"('BJP', 19839)","('BJP', 19839)",1
+AE2024-Odisha,winner+margin Odisha 41,"('BJD', 802)","('BJD', 802)",1
+AE2024-Odisha,winner+margin Odisha 42,"('BJP', 13183)","('BJP', 13183)",1
+AE2024-Odisha,winner+margin Odisha 43,"('BJD', 1551)","('BJD', 1551)",1
+AE2024-Odisha,winner+margin Odisha 44,"('BJP', 16068)","('BJP', 16068)",1
+AE2024-Odisha,winner+margin Odisha 45,"('INC', 631)","('INC', 631)",1
+AE2024-Odisha,winner+margin Odisha 46,"('BJP', 8095)","('BJP', 8095)",1
+AE2024-Odisha,winner+margin Odisha 47,"('BJD', 1916)","('BJD', 1916)",1
+AE2024-Odisha,winner+margin Odisha 48,"('BJD', 2856)","('BJD', 2856)",1
+AE2024-Odisha,winner+margin Odisha 49,"('BJD', 51465)","('BJD', 51465)",1
+AE2024-Odisha,winner+margin Odisha 50,"('BJP', 6310)","('BJP', 6310)",1
+AE2024-Odisha,winner+margin Odisha 51,"('IND', 4150)","('IND', 4150)",1
+AE2024-Odisha,winner+margin Odisha 52,"('BJD', 2564)","('BJD', 2564)",1
+AE2024-Odisha,winner+margin Odisha 53,"('BJP', 5646)","('BJP', 5646)",1
+AE2024-Odisha,winner+margin Odisha 54,"('BJP', 9577)","('BJP', 9577)",1
+AE2024-Odisha,winner+margin Odisha 55,"('BJP', 20439)","('BJP', 20439)",1
+AE2024-Odisha,winner+margin Odisha 56,"('BJP', 11827)","('BJP', 11827)",1
+AE2024-Odisha,winner+margin Odisha 57,"('BJP', 4662)","('BJP', 4662)",1
+AE2024-Odisha,winner+margin Odisha 58,"('BJP', 32162)","('BJP', 32162)",1
+AE2024-Odisha,winner+margin Odisha 59,"('BJP', 7563)","('BJP', 7563)",1
+AE2024-Odisha,winner+margin Odisha 60,"('BJD', 32122)","('BJD', 32122)",1
+AE2024-Odisha,winner+margin Odisha 61,"('BJP', 17433)","('BJP', 17433)",1
+AE2024-Odisha,winner+margin Odisha 62,"('BJP', 15063)","('BJP', 15063)",1
+AE2024-Odisha,winner+margin Odisha 63,"('BJD', 16153)","('BJD', 16153)",1
+AE2024-Odisha,winner+margin Odisha 64,"('BJP', 21946)","('BJP', 21946)",1
+AE2024-Odisha,winner+margin Odisha 65,"('BJD', 15239)","('BJD', 15239)",1
+AE2024-Odisha,winner+margin Odisha 66,"('BJP', 18190)","('BJP', 18190)",1
+AE2024-Odisha,winner+margin Odisha 67,"('BJP', 1357)","('BJP', 1357)",1
+AE2024-Odisha,winner+margin Odisha 68,"('BJD', 13409)","('BJD', 13409)",1
+AE2024-Odisha,winner+margin Odisha 69,"('BJP', 17399)","('BJP', 17399)",1
+AE2024-Odisha,winner+margin Odisha 70,"('BJP', 16344)","('BJP', 16344)",1
+AE2024-Odisha,winner+margin Odisha 71,"('BJD', 10881)","('BJD', 10881)",1
+AE2024-Odisha,winner+margin Odisha 72,"('BJD', 9618)","('BJD', 9618)",1
+AE2024-Odisha,winner+margin Odisha 73,"('BJP', 10373)","('BJP', 10373)",1
+AE2024-Odisha,winner+margin Odisha 74,"('BJP', 3278)","('BJP', 3278)",1
+AE2024-Odisha,winner+margin Odisha 75,"('BJP', 25094)","('BJP', 25094)",1
+AE2024-Odisha,winner+margin Odisha 76,"('BJD', 21455)","('BJD', 21455)",1
+AE2024-Odisha,winner+margin Odisha 77,"('BJD', 6501)","('BJD', 6501)",1
+AE2024-Odisha,winner+margin Odisha 78,"('BJD', 1338)","('BJD', 1338)",1
+AE2024-Odisha,winner+margin Odisha 79,"('BJP', 18927)","('BJP', 18927)",1
+AE2024-Odisha,winner+margin Odisha 80,"('INC', 13741)","('INC', 13741)",1
+AE2024-Odisha,winner+margin Odisha 81,"('BJD', 5205)","('BJD', 5205)",1
+AE2024-Odisha,winner+margin Odisha 82,"('BJD', 1671)","('BJD', 1671)",1
+AE2024-Odisha,winner+margin Odisha 83,"('INC', 7857)","('INC', 7857)",1
+AE2024-Odisha,winner+margin Odisha 84,"('BJP', 2858)","('BJP', 2858)",1
+AE2024-Odisha,winner+margin Odisha 85,"('BJP', 7149)","('BJP', 7149)",1
+AE2024-Odisha,winner+margin Odisha 86,"('BJP', 2765)","('BJP', 2765)",1
+AE2024-Odisha,winner+margin Odisha 87,"('IND', 23479)","('IND', 23479)",1
+AE2024-Odisha,winner+margin Odisha 88,"('BJD', 17026)","('BJD', 17026)",1
+AE2024-Odisha,winner+margin Odisha 89,"('BJD', 3584)","('BJD', 3584)",1
+AE2024-Odisha,winner+margin Odisha 90,"('INC', 8001)","('INC', 8001)",1
+AE2024-Odisha,winner+margin Odisha 91,"('BJD', 17816)","('BJD', 17816)",1
+AE2024-Odisha,winner+margin Odisha 92,"('BJP', 1452)","('BJP', 1452)",1
+AE2024-Odisha,winner+margin Odisha 93,"('BJP', 3809)","('BJP', 3809)",1
+AE2024-Odisha,winner+margin Odisha 94,"('BJD', 7594)","('BJD', 7594)",1
+AE2024-Odisha,winner+margin Odisha 95,"('IND', 7423)","('IND', 7423)",1
+AE2024-Odisha,winner+margin Odisha 96,"('BJD', 13822)","('BJD', 13822)",1
+AE2024-Odisha,winner+margin Odisha 97,"('BJD', 35418)","('BJD', 35418)",1
+AE2024-Odisha,winner+margin Odisha 98,"('BJD', 19628)","('BJD', 19628)",1
+AE2024-Odisha,winner+margin Odisha 99,"('BJD', 18241)","('BJD', 18241)",1
+AE2024-Odisha,winner+margin Odisha 100,"('BJP', 33526)","('BJP', 33526)",1
+AE2024-Odisha,winner+margin Odisha 101,"('BJP', 15787)","('BJP', 15787)",1
+AE2024-Odisha,winner+margin Odisha 102,"('BJD', 28495)","('BJD', 28495)",1
+AE2024-Odisha,winner+margin Odisha 103,"('BJD', 25959)","('BJD', 25959)",1
+AE2024-Odisha,winner+margin Odisha 104,"('BJP', 22138)","('BJP', 22138)",1
+AE2024-Odisha,winner+margin Odisha 105,"('BJD', 23151)","('BJD', 23151)",1
+AE2024-Odisha,winner+margin Odisha 106,"('BJP', 4588)","('BJP', 4588)",1
+AE2024-Odisha,winner+margin Odisha 107,"('BJD', 5178)","('BJD', 5178)",1
+AE2024-Odisha,winner+margin Odisha 108,"('BJP', 9830)","('BJP', 9830)",1
+AE2024-Odisha,winner+margin Odisha 109,"('BJP', 17708)","('BJP', 17708)",1
+AE2024-Odisha,winner+margin Odisha 110,"('BJP', 15162)","('BJP', 15162)",1
+AE2024-Odisha,winner+margin Odisha 111,"('BJD', 21473)","('BJD', 21473)",1
+AE2024-Odisha,winner+margin Odisha 112,"('BJD', 37)","('BJD', 37)",1
+AE2024-Odisha,winner+margin Odisha 113,"('BJD', 11343)","('BJD', 11343)",1
+AE2024-Odisha,winner+margin Odisha 114,"('BJP', 5023)","('BJP', 5023)",1
+AE2024-Odisha,winner+margin Odisha 115,"('BJD', 25221)","('BJD', 25221)",1
+AE2024-Odisha,winner+margin Odisha 116,"('BJD', 47814)","('BJD', 47814)",1
+AE2024-Odisha,winner+margin Odisha 117,"('BJP', 8598)","('BJP', 8598)",1
+AE2024-Odisha,winner+margin Odisha 118,"('BJP', 4566)","('BJP', 4566)",1
+AE2024-Odisha,winner+margin Odisha 119,"('BJP', 15544)","('BJP', 15544)",1
+AE2024-Odisha,winner+margin Odisha 120,"('BJP', 7343)","('BJP', 7343)",1
+AE2024-Odisha,winner+margin Odisha 121,"('BJD', 6296)","('BJD', 6296)",1
+AE2024-Odisha,winner+margin Odisha 122,"('BJD', 439)","('BJD', 439)",1
+AE2024-Odisha,winner+margin Odisha 123,"('BJP', 16324)","('BJP', 16324)",1
+AE2024-Odisha,winner+margin Odisha 124,"('BJP', 20946)","('BJP', 20946)",1
+AE2024-Odisha,winner+margin Odisha 125,"('BJP', 30173)","('BJP', 30173)",1
+AE2024-Odisha,winner+margin Odisha 126,"('BJP', 23057)","('BJP', 23057)",1
+AE2024-Odisha,winner+margin Odisha 127,"('BJP', 11438)","('BJP', 11438)",1
+AE2024-Odisha,winner+margin Odisha 128,"('BJP', 8059)","('BJP', 8059)",1
+AE2024-Odisha,winner+margin Odisha 129,"('BJP', 28224)","('BJP', 28224)",1
+AE2024-Odisha,winner+margin Odisha 130,"('INC', 10662)","('INC', 10662)",1
+AE2024-Odisha,winner+margin Odisha 131,"('BJD', 4636)","('BJD', 4636)",1
+AE2024-Odisha,winner+margin Odisha 132,"('BJP', 9062)","('BJP', 9062)",1
+AE2024-Odisha,winner+margin Odisha 133,"('BJP', 18709)","('BJP', 18709)",1
+AE2024-Odisha,winner+margin Odisha 134,"('BJP', 16847)","('BJP', 16847)",1
+AE2024-Odisha,winner+margin Odisha 135,"('BJP', 6522)","('BJP', 6522)",1
+AE2024-Odisha,winner+margin Odisha 136,"('INC', 4059)","('INC', 4059)",1
+AE2024-Odisha,winner+margin Odisha 137,"('BJD', 3998)","('BJD', 3998)",1
+AE2024-Odisha,winner+margin Odisha 138,"('INC', 29885)","('INC', 29885)",1
+AE2024-Odisha,winner+margin Odisha 139,"('INC', 9403)","('INC', 9403)",1
+AE2024-Odisha,winner+margin Odisha 140,"('INC', 29186)","('INC', 29186)",1
+AE2024-Odisha,winner+margin Odisha 141,"('INC', 21262)","('INC', 21262)",1
+AE2024-Odisha,winner+margin Odisha 142,"('BJP', 26264)","('BJP', 26264)",1
+AE2024-Odisha,winner+margin Odisha 143,"('INC', 13111)","('INC', 13111)",1
+AE2024-Odisha,winner+margin Odisha 144,"('BJP', 2524)","('BJP', 2524)",1
+AE2024-Odisha,winner+margin Odisha 145,"('INC', 1919)","('INC', 1919)",1
+AE2024-Odisha,winner+margin Odisha 146,"('BJP', 14890)","('BJP', 14890)",1
+AE2024-Odisha,winner+margin Odisha 147,"('INC', 9159)","('INC', 9159)",1
+AE2024-Sikkim,contested seats,32,32,1
+AE2024-Sikkim,candidates,146,146,1
+AE2024-Sikkim,women candidates,14,14,1
+AE2024-Sikkim,women elected,4,4,1
+AE2024-Sikkim,electors,466643,466643,1
+AE2024-Sikkim,voters at booths (male),185637,185637,1
+AE2024-Sikkim,deposits lost,82,82,1
+AE2024-Sikkim,valid votes,381694,381694,1
+AE2024-Sikkim,NOTA votes,3813,3813,1
+AE2024-Sikkim,party BJP contested,31,31,1
+AE2024-Sikkim,party BJP won,0,0,1
+AE2024-Sikkim,party BJP votes,19956,19956,1
+AE2024-Sikkim,party INC contested,12,12,1
+AE2024-Sikkim,party INC won,0,0,1
+AE2024-Sikkim,party INC votes,1228,1228,1
+AE2024-Sikkim,party SDF contested,32,32,1
+AE2024-Sikkim,party SDF won,1,1,1
+AE2024-Sikkim,party SDF votes,105503,105503,1
+AE2024-Sikkim,party SKM contested,32,32,1
+AE2024-Sikkim,party SKM won,31,31,1
+AE2024-Sikkim,party SKM votes,225068,225068,1
+AE2024-Sikkim,party CAPS contested,30,30,1
+AE2024-Sikkim,party CAPS won,0,0,1
+AE2024-Sikkim,party CAPS votes,23261,23261,1
+AE2024-Sikkim,party SRPP contested,1,1,1
+AE2024-Sikkim,party SRPP won,0,0,1
+AE2024-Sikkim,party SRPP votes,170,170,1
+AE2024-Sikkim,party IND contested,8,8,1
+AE2024-Sikkim,party IND won,0,0,1
+AE2024-Sikkim,party IND votes,6508,6508,1
+AE2024-Sikkim,winner+margin Sikkim 1,"('SKM', 4812)","('SKM', 4812)",1
+AE2024-Sikkim,winner+margin Sikkim 2,"('SKM', 2556)","('SKM', 2556)",1
+AE2024-Sikkim,winner+margin Sikkim 3,"('SKM', 6039)","('SKM', 6039)",1
+AE2024-Sikkim,winner+margin Sikkim 4,"('SKM', 963)","('SKM', 963)",1
+AE2024-Sikkim,winner+margin Sikkim 5,"('SKM', 6400)","('SKM', 6400)",1
+AE2024-Sikkim,winner+margin Sikkim 6,"('SKM', 5975)","('SKM', 5975)",1
+AE2024-Sikkim,winner+margin Sikkim 7,"('SKM', 7396)","('SKM', 7396)",1
+AE2024-Sikkim,winner+margin Sikkim 8,"('SKM', 2712)","('SKM', 2712)",1
+AE2024-Sikkim,winner+margin Sikkim 9,"('SKM', 4346)","('SKM', 4346)",1
+AE2024-Sikkim,winner+margin Sikkim 10,"('SKM', 3063)","('SKM', 3063)",1
+AE2024-Sikkim,winner+margin Sikkim 11,"('SKM', 5302)","('SKM', 5302)",1
+AE2024-Sikkim,winner+margin Sikkim 12,"('SKM', 4283)","('SKM', 4283)",1
+AE2024-Sikkim,winner+margin Sikkim 13,"('SKM', 5605)","('SKM', 5605)",1
+AE2024-Sikkim,winner+margin Sikkim 14,"('SKM', 3558)","('SKM', 3558)",1
+AE2024-Sikkim,winner+margin Sikkim 15,"('SKM', 1201)","('SKM', 1201)",1
+AE2024-Sikkim,winner+margin Sikkim 16,"('SKM', 4088)","('SKM', 4088)",1
+AE2024-Sikkim,winner+margin Sikkim 17,"('SKM', 1739)","('SKM', 1739)",1
+AE2024-Sikkim,winner+margin Sikkim 18,"('SKM', 1952)","('SKM', 1952)",1
+AE2024-Sikkim,winner+margin Sikkim 19,"('SKM', 7044)","('SKM', 7044)",1
+AE2024-Sikkim,winner+margin Sikkim 20,"('SKM', 3334)","('SKM', 3334)",1
+AE2024-Sikkim,winner+margin Sikkim 21,"('SKM', 3807)","('SKM', 3807)",1
+AE2024-Sikkim,winner+margin Sikkim 22,"('SKM', 2256)","('SKM', 2256)",1
+AE2024-Sikkim,winner+margin Sikkim 23,"('SDF', 1314)","('SDF', 1314)",1
+AE2024-Sikkim,winner+margin Sikkim 24,"('SKM', 2762)","('SKM', 2762)",1
+AE2024-Sikkim,winner+margin Sikkim 25,"('SKM', 4089)","('SKM', 4089)",1
+AE2024-Sikkim,winner+margin Sikkim 26,"('SKM', 2729)","('SKM', 2729)",1
+AE2024-Sikkim,winner+margin Sikkim 27,"('SKM', 2692)","('SKM', 2692)",1
+AE2024-Sikkim,winner+margin Sikkim 28,"('SKM', 2568)","('SKM', 2568)",1
+AE2024-Sikkim,winner+margin Sikkim 29,"('SKM', 1693)","('SKM', 1693)",1
+AE2024-Sikkim,winner+margin Sikkim 30,"('SKM', 5007)","('SKM', 5007)",1
+AE2024-Sikkim,winner+margin Sikkim 31,"('SKM', 851)","('SKM', 851)",1
+AE2024-Sikkim,winner+margin Sikkim 32,"('SKM', 865)","('SKM', 865)",1
 AE2025-Bihar,contested seats,243,243,1
 AE2025-Bihar,candidates,2616,2616,1
 AE2025-Bihar,women candidates,258,258,1
@@ -4180,6 +3831,403 @@ AE2025-Bihar,winner+margin Bihar 240,"('HAMS', 23907)","('HAMS', 23907)",1
 AE2025-Bihar,winner+margin Bihar 241,"('BJP', 54498)","('BJP', 54498)",1
 AE2025-Bihar,winner+margin Bihar 242,"('JD(U)', 4262)","('JD(U)', 4262)",1
 AE2025-Bihar,winner+margin Bihar 243,"('RJD', 12972)","('RJD', 12972)",1
+AE2025-NCTofDelhi,contested seats,70,70,1
+AE2025-NCTofDelhi,candidates,699,699,1
+AE2025-NCTofDelhi,women candidates,96,96,1
+AE2025-NCTofDelhi,women elected,5,5,1
+AE2025-NCTofDelhi,electors,15626736,15626736,1
+AE2025-NCTofDelhi,voters at booths (male),5042944,5042944,1
+AE2025-NCTofDelhi,deposits lost,554,554,1
+AE2025-NCTofDelhi,valid votes,9434638,9434638,1
+AE2025-NCTofDelhi,NOTA votes,53738,53738,1
+AE2025-NCTofDelhi,party AAAP contested,70,70,1
+AE2025-NCTofDelhi,party AAAP won,22,22,1
+AE2025-NCTofDelhi,party AAAP votes,4133898,4133898,1
+AE2025-NCTofDelhi,party BJP contested,68,68,1
+AE2025-NCTofDelhi,party BJP won,48,48,1
+AE2025-NCTofDelhi,party BJP votes,4323110,4323110,1
+AE2025-NCTofDelhi,party BSP contested,68,68,1
+AE2025-NCTofDelhi,party BSP won,0,0,1
+AE2025-NCTofDelhi,party BSP votes,55066,55066,1
+AE2025-NCTofDelhi,party CPI(M) contested,2,2,1
+AE2025-NCTofDelhi,party CPI(M) won,0,0,1
+AE2025-NCTofDelhi,party CPI(M) votes,824,824,1
+AE2025-NCTofDelhi,party INC contested,70,70,1
+AE2025-NCTofDelhi,party INC won,0,0,1
+AE2025-NCTofDelhi,party INC votes,601922,601922,1
+AE2025-NCTofDelhi,party AIFB contested,1,1,1
+AE2025-NCTofDelhi,party AIFB won,0,0,1
+AE2025-NCTofDelhi,party AIFB votes,94,94,1
+AE2025-NCTofDelhi,party AIMIM contested,2,2,1
+AE2025-NCTofDelhi,party AIMIM won,0,0,1
+AE2025-NCTofDelhi,party AIMIM votes,73032,73032,1
+AE2025-NCTofDelhi,party CPI contested,5,5,1
+AE2025-NCTofDelhi,party CPI won,0,0,1
+AE2025-NCTofDelhi,party CPI votes,1595,1595,1
+AE2025-NCTofDelhi,party CPI(ML)(L) contested,2,2,1
+AE2025-NCTofDelhi,party CPI(ML)(L) won,0,0,1
+AE2025-NCTofDelhi,party CPI(ML)(L) votes,428,428,1
+AE2025-NCTofDelhi,party JD(U) contested,1,1,1
+AE2025-NCTofDelhi,party JD(U) won,0,0,1
+AE2025-NCTofDelhi,party JD(U) votes,100580,100580,1
+AE2025-NCTofDelhi,party LJPRV contested,1,1,1
+AE2025-NCTofDelhi,party LJPRV won,0,0,1
+AE2025-NCTofDelhi,party LJPRV votes,50209,50209,1
+AE2025-NCTofDelhi,party NCP contested,17,17,1
+AE2025-NCTofDelhi,party NCP won,0,0,1
+AE2025-NCTofDelhi,party NCP votes,5414,5414,1
+AE2025-NCTofDelhi,party RASLJP contested,2,2,1
+AE2025-NCTofDelhi,party RASLJP won,0,0,1
+AE2025-NCTofDelhi,party RASLJP votes,617,617,1
+AE2025-NCTofDelhi,party AACP contested,1,1,1
+AE2025-NCTofDelhi,party AACP won,0,0,1
+AE2025-NCTofDelhi,party AACP votes,43,43,1
+AE2025-NCTofDelhi,party AADMPRVTNP contested,4,4,1
+AE2025-NCTofDelhi,party AADMPRVTNP won,0,0,1
+AE2025-NCTofDelhi,party AADMPRVTNP votes,773,773,1
+AE2025-NCTofDelhi,party AAPP contested,5,5,1
+AE2025-NCTofDelhi,party AAPP won,0,0,1
+AE2025-NCTofDelhi,party AAPP votes,1252,1252,1
+AE2025-NCTofDelhi,party AAS contested,3,3,1
+AE2025-NCTofDelhi,party AAS won,0,0,1
+AE2025-NCTofDelhi,party AAS votes,655,655,1
+AE2025-NCTofDelhi,party AaSaP contested,1,1,1
+AE2025-NCTofDelhi,party AaSaP won,0,0,1
+AE2025-NCTofDelhi,party AaSaP votes,201,201,1
+AE2025-NCTofDelhi,party AASPS contested,1,1,1
+AE2025-NCTofDelhi,party AASPS won,0,0,1
+AE2025-NCTofDelhi,party AASPS votes,569,569,1
+AE2025-NCTofDelhi,party ABHNVBHRTP contested,2,2,1
+AE2025-NCTofDelhi,party ABHNVBHRTP won,0,0,1
+AE2025-NCTofDelhi,party ABHNVBHRTP votes,137,137,1
+AE2025-NCTofDelhi,party ABHSLP contested,4,4,1
+AE2025-NCTofDelhi,party ABHSLP won,0,0,1
+AE2025-NCTofDelhi,party ABHSLP votes,370,370,1
+AE2025-NCTofDelhi,party ABMVP contested,1,1,1
+AE2025-NCTofDelhi,party ABMVP won,0,0,1
+AE2025-NCTofDelhi,party ABMVP votes,134,134,1
+AE2025-NCTofDelhi,party AHNP contested,2,2,1
+AE2025-NCTofDelhi,party AHNP won,0,0,1
+AE2025-NCTofDelhi,party AHNP votes,183,183,1
+AE2025-NCTofDelhi,party AINRS contested,1,1,1
+AE2025-NCTofDelhi,party AINRS won,0,0,1
+AE2025-NCTofDelhi,party AINRS votes,20,20,1
+AE2025-NCTofDelhi,party AJPI contested,1,1,1
+AE2025-NCTofDelhi,party AJPI won,0,0,1
+AE2025-NCTofDelhi,party AJPI votes,85,85,1
+AE2025-NCTofDelhi,party AJPty contested,1,1,1
+AE2025-NCTofDelhi,party AJPty won,0,0,1
+AE2025-NCTofDelhi,party AJPty votes,70,70,1
+AE2025-NCTofDelhi,party AMJNMTP contested,2,2,1
+AE2025-NCTofDelhi,party AMJNMTP won,0,0,1
+AE2025-NCTofDelhi,party AMJNMTP votes,124,124,1
+AE2025-NCTofDelhi,party APSSHP contested,1,1,1
+AE2025-NCTofDelhi,party APSSHP won,0,0,1
+AE2025-NCTofDelhi,party APSSHP votes,135,135,1
+AE2025-NCTofDelhi,party ASPKR contested,14,14,1
+AE2025-NCTofDelhi,party ASPKR won,0,0,1
+AE2025-NCTofDelhi,party ASPKR votes,8727,8727,1
+AE2025-NCTofDelhi,party ASSP contested,5,5,1
+AE2025-NCTofDelhi,party ASSP won,0,0,1
+AE2025-NCTofDelhi,party ASSP votes,616,616,1
+AE2025-NCTofDelhi,party ATBP contested,1,1,1
+AE2025-NCTofDelhi,party ATBP won,0,0,1
+AE2025-NCTofDelhi,party ATBP votes,50,50,1
+AE2025-NCTofDelhi,party AZSP contested,1,1,1
+AE2025-NCTofDelhi,party AZSP won,0,0,1
+AE2025-NCTofDelhi,party AZSP votes,290,290,1
+AE2025-NCTofDelhi,party BDPty contested,1,1,1
+AE2025-NCTofDelhi,party BDPty won,0,0,1
+AE2025-NCTofDelhi,party BDPty votes,4,4,1
+AE2025-NCTofDelhi,party BHAIP contested,1,1,1
+AE2025-NCTofDelhi,party BHAIP won,0,0,1
+AE2025-NCTofDelhi,party BHAIP votes,148,148,1
+AE2025-NCTofDelhi,party BhaRP contested,6,6,1
+AE2025-NCTofDelhi,party BhaRP won,0,0,1
+AE2025-NCTofDelhi,party BhaRP votes,2782,2782,1
+AE2025-NCTofDelhi,party BHLBP contested,4,4,1
+AE2025-NCTofDelhi,party BHLBP won,0,0,1
+AE2025-NCTofDelhi,party BHLBP votes,421,421,1
+AE2025-NCTofDelhi,party BHMS contested,4,4,1
+AE2025-NCTofDelhi,party BHMS won,0,0,1
+AE2025-NCTofDelhi,party BHMS votes,461,461,1
+AE2025-NCTofDelhi,party BHRJWNKP contested,1,1,1
+AE2025-NCTofDelhi,party BHRJWNKP won,0,0,1
+AE2025-NCTofDelhi,party BHRJWNKP votes,83,83,1
+AE2025-NCTofDelhi,party BHRTAJAP contested,1,1,1
+AE2025-NCTofDelhi,party BHRTAJAP won,0,0,1
+AE2025-NCTofDelhi,party BHRTAJAP votes,49,49,1
+AE2025-NCTofDelhi,party BHRTPNCLP contested,1,1,1
+AE2025-NCTofDelhi,party BHRTPNCLP won,0,0,1
+AE2025-NCTofDelhi,party BHRTPNCLP votes,297,297,1
+AE2025-NCTofDelhi,party BHUDRP contested,1,1,1
+AE2025-NCTofDelhi,party BHUDRP won,0,0,1
+AE2025-NCTofDelhi,party BHUDRP votes,278,278,1
+AE2025-NCTofDelhi,party bjdi contested,1,1,1
+AE2025-NCTofDelhi,party bjdi won,0,0,1
+AE2025-NCTofDelhi,party bjdi votes,288,288,1
+AE2025-NCTofDelhi,party BKrD contested,1,1,1
+AE2025-NCTofDelhi,party BKrD won,0,0,1
+AE2025-NCTofDelhi,party BKrD votes,48,48,1
+AE2025-NCTofDelhi,party BLIP contested,1,1,1
+AE2025-NCTofDelhi,party BLIP won,0,0,1
+AE2025-NCTofDelhi,party BLIP votes,78,78,1
+AE2025-NCTofDelhi,party BLNDBHRTP contested,2,2,1
+AE2025-NCTofDelhi,party BLNDBHRTP won,0,0,1
+AE2025-NCTofDelhi,party BLNDBHRTP votes,89,89,1
+AE2025-NCTofDelhi,party BLokSP contested,1,1,1
+AE2025-NCTofDelhi,party BLokSP won,0,0,1
+AE2025-NCTofDelhi,party BLokSP votes,100,100,1
+AE2025-NCTofDelhi,party BRJ contested,2,2,1
+AE2025-NCTofDelhi,party BRJ won,0,0,1
+AE2025-NCTofDelhi,party BRJ votes,332,332,1
+AE2025-NCTofDelhi,party BRRTD contested,1,1,1
+AE2025-NCTofDelhi,party BRRTD won,0,0,1
+AE2025-NCTofDelhi,party BRRTD votes,48,48,1
+AE2025-NCTofDelhi,party BSKP contested,3,3,1
+AE2025-NCTofDelhi,party BSKP won,0,0,1
+AE2025-NCTofDelhi,party BSKP votes,587,587,1
+AE2025-NCTofDelhi,party BSKRP contested,6,6,1
+AE2025-NCTofDelhi,party BSKRP won,0,0,1
+AE2025-NCTofDelhi,party BSKRP votes,670,670,1
+AE2025-NCTofDelhi,party BSSSSP contested,1,1,1
+AE2025-NCTofDelhi,party BSSSSP won,0,0,1
+AE2025-NCTofDelhi,party BSSSSP votes,171,171,1
+AE2025-NCTofDelhi,party BTMSP contested,1,1,1
+AE2025-NCTofDelhi,party BTMSP won,0,0,1
+AE2025-NCTofDelhi,party BTMSP votes,25,25,1
+AE2025-NCTofDelhi,party DJP contested,3,3,1
+AE2025-NCTofDelhi,party DJP won,0,0,1
+AE2025-NCTofDelhi,party DJP votes,254,254,1
+AE2025-NCTofDelhi,party GaAP contested,1,1,1
+AE2025-NCTofDelhi,party GaAP won,0,0,1
+AE2025-NCTofDelhi,party GaAP votes,168,168,1
+AE2025-NCTofDelhi,party GEP contested,1,1,1
+AE2025-NCTofDelhi,party GEP won,0,0,1
+AE2025-NCTofDelhi,party GEP votes,63,63,1
+AE2025-NCTofDelhi,party HRJSP contested,3,3,1
+AE2025-NCTofDelhi,party HRJSP won,0,0,1
+AE2025-NCTofDelhi,party HRJSP votes,436,436,1
+AE2025-NCTofDelhi,party HSVP contested,2,2,1
+AE2025-NCTofDelhi,party HSVP won,0,0,1
+AE2025-NCTofDelhi,party HSVP votes,196,196,1
+AE2025-NCTofDelhi,party INSAF contested,3,3,1
+AE2025-NCTofDelhi,party INSAF won,0,0,1
+AE2025-NCTofDelhi,party INSAF votes,198,198,1
+AE2025-NCTofDelhi,party JHD contested,3,3,1
+AE2025-NCTofDelhi,party JHD won,0,0,1
+AE2025-NCTofDelhi,party JHD votes,1053,1053,1
+AE2025-NCTofDelhi,party JJSP contested,2,2,1
+AE2025-NCTofDelhi,party JJSP won,0,0,1
+AE2025-NCTofDelhi,party JJSP votes,229,229,1
+AE2025-NCTofDelhi,party JMBP contested,6,6,1
+AE2025-NCTofDelhi,party JMBP won,0,0,1
+AE2025-NCTofDelhi,party JMBP votes,1406,1406,1
+AE2025-NCTofDelhi,party JNSMHP contested,4,4,1
+AE2025-NCTofDelhi,party JNSMHP won,0,0,1
+AE2025-NCTofDelhi,party JNSMHP votes,306,306,1
+AE2025-NCTofDelhi,party JTSP contested,1,1,1
+AE2025-NCTofDelhi,party JTSP won,0,0,1
+AE2025-NCTofDelhi,party JTSP votes,100,100,1
+AE2025-NCTofDelhi,party MCI contested,1,1,1
+AE2025-NCTofDelhi,party MCI won,0,0,1
+AE2025-NCTofDelhi,party MCI votes,107,107,1
+AE2025-NCTofDelhi,party MTRBHMSWP contested,3,3,1
+AE2025-NCTofDelhi,party MTRBHMSWP won,0,0,1
+AE2025-NCTofDelhi,party MTRBHMSWP votes,1271,1271,1
+AE2025-NCTofDelhi,party NIUP contested,2,2,1
+AE2025-NCTofDelhi,party NIUP won,0,0,1
+AE2025-NCTofDelhi,party NIUP votes,135,135,1
+AE2025-NCTofDelhi,party NLP contested,1,1,1
+AE2025-NCTofDelhi,party NLP won,0,0,1
+AE2025-NCTofDelhi,party NLP votes,166,166,1
+AE2025-NCTofDelhi,party NRCP contested,1,1,1
+AE2025-NCTofDelhi,party NRCP won,0,0,1
+AE2025-NCTofDelhi,party NRCP votes,18,18,1
+AE2025-NCTofDelhi,party NYP contested,6,6,1
+AE2025-NCTofDelhi,party NYP won,0,0,1
+AE2025-NCTofDelhi,party NYP votes,553,553,1
+AE2025-NCTofDelhi,party OBCP contested,1,1,1
+AE2025-NCTofDelhi,party OBCP won,0,0,1
+AE2025-NCTofDelhi,party OBCP votes,162,162,1
+AE2025-NCTofDelhi,party PBI contested,1,1,1
+AE2025-NCTofDelhi,party PBI won,0,0,1
+AE2025-NCTofDelhi,party PBI votes,214,214,1
+AE2025-NCTofDelhi,party PECP contested,2,2,1
+AE2025-NCTofDelhi,party PECP won,0,0,1
+AE2025-NCTofDelhi,party PECP votes,435,435,1
+AE2025-NCTofDelhi,party PpGP contested,1,1,1
+AE2025-NCTofDelhi,party PpGP won,0,0,1
+AE2025-NCTofDelhi,party PpGP votes,58,58,1
+AE2025-NCTofDelhi,party PPID contested,18,18,1
+AE2025-NCTofDelhi,party PPID won,0,0,1
+AE2025-NCTofDelhi,party PPID votes,2312,2312,1
+AE2025-NCTofDelhi,party RAM contested,1,1,1
+AE2025-NCTofDelhi,party RAM won,0,0,1
+AE2025-NCTofDelhi,party RAM votes,116,116,1
+AE2025-NCTofDelhi,party RaNP contested,1,1,1
+AE2025-NCTofDelhi,party RaNP won,0,0,1
+AE2025-NCTofDelhi,party RaNP votes,41,41,1
+AE2025-NCTofDelhi,party RBCP contested,2,2,1
+AE2025-NCTofDelhi,party RBCP won,0,0,1
+AE2025-NCTofDelhi,party RBCP votes,318,318,1
+AE2025-NCTofDelhi,party RJ contested,1,1,1
+AE2025-NCTofDelhi,party RJ won,0,0,1
+AE2025-NCTofDelhi,party RJ votes,151,151,1
+AE2025-NCTofDelhi,party RJCTMJM contested,1,1,1
+AE2025-NCTofDelhi,party RJCTMJM won,0,0,1
+AE2025-NCTofDelhi,party RJCTMJM votes,589,589,1
+AE2025-NCTofDelhi,party RJSPS contested,5,5,1
+AE2025-NCTofDelhi,party RJSPS won,0,0,1
+AE2025-NCTofDelhi,party RJSPS votes,1163,1163,1
+AE2025-NCTofDelhi,party RLPI contested,1,1,1
+AE2025-NCTofDelhi,party RLPI won,0,0,1
+AE2025-NCTofDelhi,party RLPI votes,153,153,1
+AE2025-NCTofDelhi,party RLSP contested,2,2,1
+AE2025-NCTofDelhi,party RLSP won,0,0,1
+AE2025-NCTofDelhi,party RLSP votes,224,224,1
+AE2025-NCTofDelhi,party RPPRINAT contested,5,5,1
+AE2025-NCTofDelhi,party RPPRINAT won,0,0,1
+AE2025-NCTofDelhi,party RPPRINAT votes,543,543,1
+AE2025-NCTofDelhi,party rpsn contested,5,5,1
+AE2025-NCTofDelhi,party rpsn won,0,0,1
+AE2025-NCTofDelhi,party rpsn votes,482,482,1
+AE2025-NCTofDelhi,party RRP contested,3,3,1
+AE2025-NCTofDelhi,party RRP won,0,0,1
+AE2025-NCTofDelhi,party RRP votes,233,233,1
+AE2025-NCTofDelhi,party RSHTMNVP contested,7,7,1
+AE2025-NCTofDelhi,party RSHTMNVP won,0,0,1
+AE2025-NCTofDelhi,party RSHTMNVP votes,842,842,1
+AE2025-NCTofDelhi,party RSTJLKPS contested,2,2,1
+AE2025-NCTofDelhi,party RSTJLKPS won,0,0,1
+AE2025-NCTofDelhi,party RSTJLKPS votes,49,49,1
+AE2025-NCTofDelhi,party RTORP contested,20,20,1
+AE2025-NCTofDelhi,party RTORP won,0,0,1
+AE2025-NCTofDelhi,party RTORP votes,1779,1779,1
+AE2025-NCTofDelhi,party RTPP contested,2,2,1
+AE2025-NCTofDelhi,party RTPP won,0,0,1
+AE2025-NCTofDelhi,party RTPP votes,252,252,1
+AE2025-NCTofDelhi,party RVNP contested,1,1,1
+AE2025-NCTofDelhi,party RVNP won,0,0,1
+AE2025-NCTofDelhi,party RVNP votes,58,58,1
+AE2025-NCTofDelhi,party SAMBHP contested,1,1,1
+AE2025-NCTofDelhi,party SAMBHP won,0,0,1
+AE2025-NCTofDelhi,party SAMBHP votes,22,22,1
+AE2025-NCTofDelhi,party SAP contested,2,2,1
+AE2025-NCTofDelhi,party SAP won,0,0,1
+AE2025-NCTofDelhi,party SAP votes,789,789,1
+AE2025-NCTofDelhi,party SBNP contested,3,3,1
+AE2025-NCTofDelhi,party SBNP won,0,0,1
+AE2025-NCTofDelhi,party SBNP votes,657,657,1
+AE2025-NCTofDelhi,party SBSP contested,3,3,1
+AE2025-NCTofDelhi,party SBSP won,0,0,1
+AE2025-NCTofDelhi,party SBSP votes,349,349,1
+AE2025-NCTofDelhi,party SDPI contested,1,1,1
+AE2025-NCTofDelhi,party SDPI won,0,0,1
+AE2025-NCTofDelhi,party SDPI votes,491,491,1
+AE2025-NCTofDelhi,party SJVP contested,4,4,1
+AE2025-NCTofDelhi,party SJVP won,0,0,1
+AE2025-NCTofDelhi,party SJVP votes,238,238,1
+AE2025-NCTofDelhi,party SMBSP contested,1,1,1
+AE2025-NCTofDelhi,party SMBSP won,0,0,1
+AE2025-NCTofDelhi,party SMBSP votes,96,96,1
+AE2025-NCTofDelhi,party SMJVKP contested,1,1,1
+AE2025-NCTofDelhi,party SMJVKP won,0,0,1
+AE2025-NCTofDelhi,party SMJVKP votes,76,76,1
+AE2025-NCTofDelhi,party SPRP contested,4,4,1
+AE2025-NCTofDelhi,party SPRP won,0,0,1
+AE2025-NCTofDelhi,party SPRP votes,522,522,1
+AE2025-NCTofDelhi,party SUCI contested,4,4,1
+AE2025-NCTofDelhi,party SUCI won,0,0,1
+AE2025-NCTofDelhi,party SUCI votes,1075,1075,1
+AE2025-NCTofDelhi,party SWAJANPA contested,1,1,1
+AE2025-NCTofDelhi,party SWAJANPA won,0,0,1
+AE2025-NCTofDelhi,party SWAJANPA votes,163,163,1
+AE2025-NCTofDelhi,party VJSP contested,2,2,1
+AE2025-NCTofDelhi,party VJSP won,0,0,1
+AE2025-NCTofDelhi,party VJSP votes,240,240,1
+AE2025-NCTofDelhi,party VOAP contested,1,1,1
+AE2025-NCTofDelhi,party VOAP won,0,0,1
+AE2025-NCTofDelhi,party VOAP votes,32,32,1
+AE2025-NCTofDelhi,party VPI contested,1,1,1
+AE2025-NCTofDelhi,party VPI won,0,0,1
+AE2025-NCTofDelhi,party VPI votes,70,70,1
+AE2025-NCTofDelhi,party YBRP contested,7,7,1
+AE2025-NCTofDelhi,party YBRP won,0,0,1
+AE2025-NCTofDelhi,party YBRP votes,970,970,1
+AE2025-NCTofDelhi,party IND contested,138,138,1
+AE2025-NCTofDelhi,party IND won,0,0,1
+AE2025-NCTofDelhi,party IND votes,43833,43833,1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 1,"('BJP', 8596)","('BJP', 8596)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 2,"('AAAP', 20601)","('AAAP', 20601)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 3,"('BJP', 1168)","('BJP', 1168)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 4,"('BJP', 11482)","('BJP', 11482)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 5,"('BJP', 15163)","('BJP', 15163)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 6,"('BJP', 29616)","('BJP', 29616)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 7,"('BJP', 31475)","('BJP', 31475)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 8,"('BJP', 10550)","('BJP', 10550)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 9,"('AAAP', 21871)","('AAAP', 21871)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 10,"('AAAP', 17126)","('AAAP', 17126)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 11,"('BJP', 26251)","('BJP', 26251)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 12,"('BJP', 6255)","('BJP', 6255)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 13,"('BJP', 37816)","('BJP', 37816)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 14,"('BJP', 29595)","('BJP', 29595)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 15,"('BJP', 20998)","('BJP', 20998)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 16,"('BJP', 15896)","('BJP', 15896)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 17,"('BJP', 11425)","('BJP', 11425)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 18,"('BJP', 13415)","('BJP', 13415)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 19,"('AAAP', 6307)","('AAAP', 6307)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 20,"('AAAP', 16572)","('AAAP', 16572)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 21,"('AAAP', 42724)","('AAAP', 42724)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 22,"('AAAP', 29823)","('AAAP', 29823)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 23,"('AAAP', 7430)","('AAAP', 7430)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 24,"('AAAP', 4049)","('AAAP', 4049)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 25,"('BJP', 11657)","('BJP', 11657)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 26,"('BJP', 10899)","('BJP', 10899)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 27,"('BJP', 18190)","('BJP', 18190)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 28,"('BJP', 6632)","('BJP', 6632)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 29,"('AAAP', 11656)","('AAAP', 11656)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 30,"('BJP', 18766)","('BJP', 18766)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 31,"('BJP', 12876)","('BJP', 12876)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 32,"('BJP', 29740)","('BJP', 29740)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 33,"('BJP', 7829)","('BJP', 7829)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 34,"('BJP', 28723)","('BJP', 28723)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 35,"('BJP', 29009)","('BJP', 29009)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 36,"('BJP', 11276)","('BJP', 11276)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 37,"('BJP', 8952)","('BJP', 8952)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 38,"('AAAP', 2029)","('AAAP', 2029)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 39,"('BJP', 1231)","('BJP', 1231)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 40,"('BJP', 4089)","('BJP', 4089)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 41,"('BJP', 675)","('BJP', 675)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 42,"('BJP', 11048)","('BJP', 11048)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 43,"('BJP', 2131)","('BJP', 2131)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 44,"('BJP', 14453)","('BJP', 14453)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 45,"('BJP', 1782)","('BJP', 1782)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 46,"('BJP', 6239)","('BJP', 6239)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 47,"('AAAP', 36680)","('AAAP', 36680)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 48,"('AAAP', 4230)","('AAAP', 4230)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 49,"('BJP', 344)","('BJP', 344)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 50,"('BJP', 3188)","('BJP', 3188)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 51,"('AAAP', 3521)","('AAAP', 3521)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 52,"('AAAP', 14711)","('AAAP', 14711)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 53,"('AAAP', 25888)","('AAAP', 25888)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 54,"('AAAP', 23639)","('AAAP', 23639)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 55,"('BJP', 392)","('BJP', 392)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 56,"('AAAP', 6293)","('AAAP', 6293)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 57,"('BJP', 28072)","('BJP', 28072)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 58,"('BJP', 11542)","('BJP', 11542)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 59,"('BJP', 25042)","('BJP', 25042)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 60,"('BJP', 19498)","('BJP', 19498)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 61,"('BJP', 12748)","('BJP', 12748)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 62,"('BJP', 5178)","('BJP', 5178)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 63,"('AAAP', 10368)","('AAAP', 10368)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 64,"('BJP', 27902)","('BJP', 27902)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 65,"('AAAP', 42477)","('AAAP', 42477)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 66,"('BJP', 26058)","('BJP', 26058)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 67,"('AAAP', 18994)","('AAAP', 18994)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 68,"('AAAP', 8207)","('AAAP', 8207)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 69,"('BJP', 17578)","('BJP', 17578)",1
+AE2025-NCTofDelhi,winner+margin NCT of Delhi 70,"('BJP', 23355)","('BJP', 23355)",1
 AE2026-Assam,contested seats,126,126,1
 AE2026-Assam,candidates,722,722,1
 AE2026-Assam,women candidates,59,59,1

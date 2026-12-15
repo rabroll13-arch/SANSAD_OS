@@ -171,6 +171,54 @@ for no in (3, 7, 13, 15, 17, 20, 23, 43, 45, 46):
     else:
         issues.append(f'Arunachal uncontested AC {no} {nm}: no winner found')
 
+# ---------- State assemblies saved by hand: ECI report 10 (Detailed Results) only, in raw/assembly ----------
+# These files have no voters/electors reports, so turnout comes from each seat's own "TURN OUT" row (valid votes + NOTA,
+# over electors), and there is no Highlights sheet to reconcile against: the checks below are the file's own totals.
+SIZE = {'Chhattisgarh': 90, 'Goa': 40, 'Gujarat': 182, 'Himachal Pradesh': 68, 'Karnataka': 224, 'Madhya Pradesh': 230,
+        'Manipur': 60, 'Meghalaya': 60, 'Mizoram': 40, 'Nagaland': 60, 'Punjab': 117, 'Rajasthan': 200, 'Telangana': 119,
+        'Tripura': 60, 'Uttar Pradesh': 403, 'Uttarakhand': 70}
+HAND = []
+for f in sorted((R / 'raw' / 'assembly').glob('*_Detailed_Results.xlsx')):
+    mm = re.match(r'(.+?)_(\d{4})_', f.name)
+    st, yr = mm[1].replace('_', ' '), int(mm[2])
+    eid = f"AE{yr}-{st.replace(' ', '')}"
+    add_el(eid, 'State Assembly', f'{st} {yr}', st, yr, -1)
+    rr = [list(r) for r in openpyxl.load_workbook(f, data_only=True).worksheets[0].iter_rows(values_only=True)]
+    seat, tot, grand = {}, {}, None
+    for r in rr:
+        if isinstance(r[1], int) and r[3]:
+            if clean(r[0]) != st:
+                issues.append(f'{eid}: row for {r[0]}')
+            no = r[1]
+            if no not in seat:
+                nm, res = split_res(r[2])
+                seat[no] = dict(election_id=eid, state=st, no=no, constituency=tc(nm), reservation=res, electors=iz(r[13]), uncontested=0)
+            if str(r[7]).upper() == 'NOTA':
+                K.append(dict(election_id=eid, state=st, no=no, constituency=seat[no]['constituency'], candidate='NOTA', party='NOTA',
+                              votes_general=iz(r[9]), votes_postal=iz(r[10]), votes=iz(r[11])))
+            else:
+                K.append(dict(election_id=eid, state=st, no=no, constituency=seat[no]['constituency'], candidate=re.sub(r'^\d+\s+', '', clean(r[3])),
+                              gender=G(r[4]), age=iz(r[5]), category=CATG(r[6]), party=clean(r[7]), symbol=clean(r[8]),
+                              votes_general=iz(r[9]), votes_postal=iz(r[10]), votes=iz(r[11])))
+        elif clean(r[0]) == 'TURN OUT':
+            v = [x for x in r if isinstance(x, (int, float))]
+            tot[no] = int(v[2])
+        elif clean(r[0]) == 'GRAND TOTAL:':
+            grand = int([x for x in r if isinstance(x, (int, float))][2])
+    if not any(c['reservation'] != 'GEN' for c in seat.values()):   # this file does not mark SC/ST seats: leave blank, don't guess
+        for c in seat.values():
+            c['reservation'] = None
+        issues.append(f'{eid}: file does not mark SC/ST seats; reservation left blank')
+    for no, c in seat.items():
+        n = [k for k in K if k['election_id'] == eid and k['no'] == no and k['party'] != 'NOTA']
+        if len(n) == 1 and not n[0]['votes']:      # one candidate, no poll: elected unopposed (Nagaland AC-31 Akuluto, 2023)
+            c['uncontested'] = 1
+            n[0].update(votes=None, votes_general=None, votes_postal=None)
+        else:
+            c['voters'] = tot.get(no)
+        C.append(c)
+    HAND.append((eid, st, len(seat), tot, grand))
+
 # ---------- Bye-elections ----------
 for m in man:
     if m['category_id'] not in (12, 13, 14, 17, 37, 38):
@@ -225,6 +273,8 @@ for m in man:
 
 # ---------- derived ----------
 con, ca, el = pd.DataFrame(C), pd.DataFrame(K), pd.DataFrame(E)
+# list order: Lok Sabha, then assemblies by year (A-Z within a year), then bye-elections
+el = el.assign(_k=el.type.map({'Lok Sabha': 0, 'State Assembly': 1, 'Bye-election': 2})).sort_values(['_k', 'year', 'state']).drop(columns='_k').reset_index(drop=True)
 ca.loc[ca.party == 'NOTA', 'candidate'] = 'NOTA'
 k3 = ['election_id', 'state', 'no']
 ca = ca.sort_values(k3 + ['votes'], ascending=[True] * 3 + [False]).reset_index(drop=True)
@@ -263,7 +313,21 @@ def chk(e, what, ours, eci):
     ck.append(dict(election_id=e, check=what, ours=str(ours), eci=str(eci), match=int(str(ours) == str(eci))))
 
 
-for e in el[el.type != 'Bye-election'].itertuples():
+for i, st, n, tot, grand in HAND:   # hand-saved assemblies: the file's own totals
+    chk(i, 'seats in file', n, SIZE[st])
+    cc = con[con.election_id == i]
+    aa = ca[(ca.election_id == i) & ca.votes.notna()]
+    seat_sum = aa.groupby('no').votes.sum()
+    bad = [int(no) for no, t in tot.items() if no in seat_sum.index and int(seat_sum[no]) != t]
+    has_nota = set(aa[aa.party == 'NOTA'].no)
+    chk(i, 'seats where candidates + NOTA = TURN OUT total', len(tot) - len(bad), len(tot))
+    if bad and set(bad) & has_nota:
+        issues.append(f'{i}: votes do not add up in seats {sorted(set(bad) & has_nota)}')
+    if len(has_nota) < len(cc) - int(cc.uncontested.sum()):
+        issues.append(f'{i}: no NOTA row in {len(cc) - int(cc.uncontested.sum()) - len(has_nota)} seats; NOTA left blank there, and the '
+                      f'GRAND TOTAL is {grand - int(aa.votes.sum()):,} votes more than the seats add up to (turnout there is valid votes only)')
+    chk(i, 'GRAND TOTAL = sum of seats', int(aa.votes.sum()) if not bad else 'n/a', grand if not bad else 'n/a')
+for e in el[(el.type != 'Bye-election') & (el.source_category >= 0)].itertuples():
     i = e.election_id
     cc = con[(con.election_id == i) & (con.uncontested == 0)]
     aa = ca[(ca.election_id == i) & ca.votes.notna() & (ca.party != 'NOTA')]

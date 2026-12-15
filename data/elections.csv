@@ -1,15 +1,31 @@
 ﻿election_id,type,name,state,year,source_category
 LS2024,Lok Sabha,Lok Sabha 2024,All India,2024,1
+AE2022-Goa,State Assembly,Goa 2022,Goa,2022,-1
+AE2022-Gujarat,State Assembly,Gujarat 2022,Gujarat,2022,-1
+AE2022-HimachalPradesh,State Assembly,Himachal Pradesh 2022,Himachal Pradesh,2022,-1
+AE2022-Manipur,State Assembly,Manipur 2022,Manipur,2022,-1
+AE2022-Punjab,State Assembly,Punjab 2022,Punjab,2022,-1
+AE2022-UttarPradesh,State Assembly,Uttar Pradesh 2022,Uttar Pradesh,2022,-1
+AE2022-Uttarakhand,State Assembly,Uttarakhand 2022,Uttarakhand,2022,-1
+AE2023-Chhattisgarh,State Assembly,Chhattisgarh 2023,Chhattisgarh,2023,-1
+AE2023-Karnataka,State Assembly,Karnataka 2023,Karnataka,2023,-1
+AE2023-MadhyaPradesh,State Assembly,Madhya Pradesh 2023,Madhya Pradesh,2023,-1
+AE2023-Meghalaya,State Assembly,Meghalaya 2023,Meghalaya,2023,-1
+AE2023-Mizoram,State Assembly,Mizoram 2023,Mizoram,2023,-1
+AE2023-Nagaland,State Assembly,Nagaland 2023,Nagaland,2023,-1
+AE2023-Rajasthan,State Assembly,Rajasthan 2023,Rajasthan,2023,-1
+AE2023-Telangana,State Assembly,Telangana 2023,Telangana,2023,-1
+AE2023-Tripura,State Assembly,Tripura 2023,Tripura,2023,-1
 AE2024-AndhraPradesh,State Assembly,Andhra Pradesh 2024,Andhra Pradesh,2024,2
 AE2024-ArunachalPradesh,State Assembly,Arunachal Pradesh 2024,Arunachal Pradesh,2024,3
-AE2024-Odisha,State Assembly,Odisha 2024,Odisha,2024,4
-AE2024-Sikkim,State Assembly,Sikkim 2024,Sikkim,2024,5
 AE2024-Haryana,State Assembly,Haryana 2024,Haryana,2024,6
 AE2024-JammuandKashmir,State Assembly,Jammu and Kashmir 2024,Jammu and Kashmir,2024,7
-AE2024-Maharashtra,State Assembly,Maharashtra 2024,Maharashtra,2024,8
 AE2024-Jharkhand,State Assembly,Jharkhand 2024,Jharkhand,2024,9
-AE2025-NCTofDelhi,State Assembly,NCT of Delhi 2025,NCT of Delhi,2025,10
+AE2024-Maharashtra,State Assembly,Maharashtra 2024,Maharashtra,2024,8
+AE2024-Odisha,State Assembly,Odisha 2024,Odisha,2024,4
+AE2024-Sikkim,State Assembly,Sikkim 2024,Sikkim,2024,5
 AE2025-Bihar,State Assembly,Bihar 2025,Bihar,2025,16
+AE2025-NCTofDelhi,State Assembly,NCT of Delhi 2025,NCT of Delhi,2025,10
 AE2026-Assam,State Assembly,Assam 2026,Assam,2026,23
 AE2026-Kerala,State Assembly,Kerala 2026,Kerala,2026,24
 AE2026-Puducherry,State Assembly,Puducherry 2026,Puducherry,2026,25

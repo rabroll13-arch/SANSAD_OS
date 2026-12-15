@@ -1,0 +1,145 @@
+table,state,cases_2024,rate_2024,page
+1A.1,Andhra Pradesh,116076,217.4,45
+1A.1,Arunachal Pradesh,2479,156.9,45
+1A.1,Assam,39816,110.1,45
+1A.1,Bihar,238753,184.8,45
+1A.1,Chhattisgarh,72410,236.3,45
+1A.1,Goa,2121,133.8,45
+1A.1,Gujarat,165419,227.7,45
+1A.1,Haryana,113101,368.5,45
+1A.1,Himachal Pradesh,12071,160.6,45
+1A.1,Jharkhand,47250,117.7,45
+1A.1,Karnataka,138784,203.3,45
+1A.1,Kerala,184528,513.0,45
+1A.1,Madhya Pradesh,282874,321.6,45
+1A.1,Maharashtra,383044,300.0,45
+1A.1,Manipur,4572,140.2,45
+1A.1,Meghalaya,3233,95.5,45
+1A.1,Mizoram,2701,215.7,45
+1A.1,Nagaland,802,35.5,45
+1A.1,Odisha,171193,366.9,45
+1A.1,Punjab,47677,153.8,45
+1A.1,Rajasthan,213352,259.6,45
+1A.1,Sikkim,507,72.7,45
+1A.1,Tamil Nadu,197149,255.5,45
+1A.1,Telangana,190704,497.7,45
+1A.1,Tripura,2994,71.4,45
+1A.1,Uttar Pradesh,430552,180.2,45
+1A.1,Uttarakhand,15853,134.4,45
+1A.1,West Bengal,157909,158.3,45
+1A.1,Andaman & Nicobar Islands,522,129.2,45
+1A.1,Chandigarh,3621,290.4,45
+1A.1,Dadra & Nagar Haveli and Daman & Diu,540,38.9,45
+1A.1,NCT of Delhi,275402,1258.5,45
+1A.1,Jammu & Kashmir,22577,164.4,45
+1A.1,Ladakh,460,152.3,45
+1A.1,Lakshadweep,47,68.1,45
+1A.1,Puducherry,3515,207.4,45
+1A.1,India,3544608,252.3,45
+1A.2,Andhra Pradesh,52712,98.7,46
+1A.2,Arunachal Pradesh,431,27.3,46
+1A.2,Assam,9736,26.9,46
+1A.2,Bihar,113402,87.8,46
+1A.2,Chhattisgarh,42248,137.9,46
+1A.2,Goa,1176,74.2,46
+1A.2,Gujarat,449988,619.4,46
+1A.2,Haryana,64494,210.1,46
+1A.2,Himachal Pradesh,5844,77.7,46
+1A.2,Jharkhand,13749,34.3,46
+1A.2,Karnataka,59547,87.2,46
+1A.2,Kerala,315039,875.9,46
+1A.2,Madhya Pradesh,152005,172.8,46
+1A.2,Maharashtra,226779,177.6,46
+1A.2,Manipur,712,21.8,46
+1A.2,Meghalaya,753,22.2,46
+1A.2,Mizoram,851,68.0,46
+1A.2,Nagaland,590,26.1,46
+1A.2,Odisha,42920,92.0,46
+1A.2,Punjab,21278,68.7,46
+1A.2,Rajasthan,84200,102.4,46
+1A.2,Sikkim,184,26.4,46
+1A.2,Tamil Nadu,308605,399.9,46
+1A.2,Telangana,27272,71.2,46
+1A.2,Tripura,1039,24.8,46
+1A.2,Uttar Pradesh,277847,116.3,46
+1A.2,Uttarakhand,15171,128.6,46
+1A.2,West Bengal,22862,22.9,46
+1A.2,Andaman & Nicobar Islands,1175,290.8,46
+1A.2,Chandigarh,448,35.9,46
+1A.2,Dadra & Nagar Haveli and Daman & Diu,52,3.7,46
+1A.2,NCT of Delhi,22264,101.7,46
+1A.2,Jammu & Kashmir,3785,27.6,46
+1A.2,Ladakh,81,26.8,46
+1A.2,Lakshadweep,37,53.6,46
+1A.2,Puducherry,1983,117.0,46
+1A.2,India,2341259,166.6,46
+3A.1,Andhra Pradesh,19952,74.7,329
+3A.1,Arunachal Pradesh,321,41.8,329
+3A.1,Assam,10546,59.3,329
+3A.1,Bihar,27359,44.1,329
+3A.1,Chhattisgarh,8601,56.3,329
+3A.1,Goa,356,45.2,329
+3A.1,Gujarat,7606,22.0,329
+3A.1,Haryana,13945,96.4,329
+3A.1,Himachal Pradesh,1605,43.3,329
+3A.1,Jharkhand,6367,32.5,329
+3A.1,Karnataka,19945,59.3,329
+3A.1,Kerala,15037,80.5,329
+3A.1,Madhya Pradesh,32832,77.0,329
+3A.1,Maharashtra,47954,78.3,329
+3A.1,Manipur,195,12.0,329
+3A.1,Meghalaya,658,38.9,329
+3A.1,Mizoram,259,41.7,329
+3A.1,Nagaland,56,5.1,329
+3A.1,Odisha,27449,118.3,329
+3A.1,Punjab,5348,36.3,329
+3A.1,Rajasthan,36563,91.3,329
+3A.1,Sikkim,131,39.7,329
+3A.1,Tamil Nadu,11363,29.4,329
+3A.1,Telangana,24495,128.6,329
+3A.1,Tripura,716,34.7,329
+3A.1,Uttar Pradesh,66398,58.0,329
+3A.1,Uttarakhand,3342,58.2,329
+3A.1,West Bengal,34360,70.3,329
+3A.1,Andaman & Nicobar Islands,156,81.7,329
+3A.1,Chandigarh,452,78.6,329
+3A.1,Dadra & Nagar Haveli and Daman & Diu,86,18.7,329
+3A.1,NCT of Delhi,13396,130.7,329
+3A.1,Jammu & Kashmir,3366,51.4,329
+3A.1,Ladakh,34,25.6,329
+3A.1,Lakshadweep,13,38.2,329
+3A.1,Puducherry,272,30.5,329
+3A.1,India,441534,64.6,329
+7A.1,Andhra Pradesh,1823,21.6,143
+7A.1,Assam,7,0.3,143
+7A.1,Bihar,7549,45.6,143
+7A.1,Chhattisgarh,268,8.2,143
+7A.1,Goa,1,3.9,143
+7A.1,Gujarat,1304,32.0,143
+7A.1,Haryana,1076,21.0,143
+7A.1,Himachal Pradesh,247,14.3,143
+7A.1,Jharkhand,566,14.2,143
+7A.1,Karnataka,2016,19.2,143
+7A.1,Kerala,1064,35.0,143
+7A.1,Madhya Pradesh,7765,68.5,143
+7A.1,Maharashtra,3219,24.2,143
+7A.1,Manipur,1,1.0,143
+7A.1,Meghalaya,0,0.0,143
+7A.1,Mizoram,2,164.2,143
+7A.1,Odisha,2704,37.6,143
+7A.1,Punjab,166,1.9,143
+7A.1,Rajasthan,7008,57.3,143
+7A.1,Sikkim,1,3.5,143
+7A.1,Tamil Nadu,1777,12.3,143
+7A.1,Telangana,2059,37.9,143
+7A.1,Tripura,0,0.0,143
+7A.1,Uttar Pradesh,14642,35.4,143
+7A.1,Uttarakhand,153,8.1,143
+7A.1,West Bengal,116,0.5,143
+7A.1,Chandigarh,5,2.5,143
+7A.1,Dadra & Nagar Haveli and Daman & Diu,2,16.2,143
+7A.1,NCT of Delhi,133,4.7,143
+7A.1,Jammu & Kashmir,19,2.1,143
+7A.1,Ladakh,0,0.0,143
+7A.1,Puducherry,4,2.0,143
+7A.1,India,55698,27.7,143

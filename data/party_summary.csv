@@ -1,4 +1,996 @@
 ﻿election_id,party,contested,won,votes,deposits_lost,women,vote_share,party_name
+AE2022-Goa,AAAP,39,2,64354.0,35,3,6.85,Aam Aadmi Party
+AE2022-Goa,AITC,26,0,49480.0,21,4,5.26,All India Trinamool Congress
+AE2022-Goa,BJP,40,20,316573.0,5,3,33.68,Bharatiya Janata Party
+AE2022-Goa,GFP,3,1,17477.0,1,0,1.86,GFP
+AE2022-Goa,GSB,4,0,985.0,4,1,0.1,GSB
+AE2022-Goa,INC,37,11,222948.0,9,2,23.72,Indian National Congress
+AE2022-Goa,IND,68,3,88902.0,58,6,9.46,Independent
+AE2022-Goa,JMBP,6,0,728.0,6,0,0.08,Jai Maha Bharath Party
+AE2022-Goa,MAG,13,2,72269.0,7,1,7.69,MAG
+AE2022-Goa,NCP,13,0,10846.0,13,0,1.15,Nationalist Congress Party
+AE2022-Goa,RVLTGONP,38,1,93255.0,32,2,9.92,Revolutionary Goans Party
+AE2022-Goa,SBBGP,3,0,273.0,3,2,0.03,Sambhaji Brigade Party
+AE2022-Goa,SHS,11,0,1726.0,11,2,0.18,Shiv Sena
+AE2022-Gujarat,AAAP,181,5,4112057.0,126,6,13.13,Aam Aadmi Party
+AE2022-Gujarat,ABHM,2,0,1274.0,2,0,0.0,Akhil Bharat Hindu Mahasabha
+AE2022-Gujarat,ABTP,4,0,1509.0,4,1,0.0,Aadi Bharat Party
+AE2022-Gujarat,AIMIM,13,0,93313.0,12,2,0.3,All India Majlis-E-Ittehadul Muslimeen
+AE2022-Gujarat,AINHCP,1,0,119.0,1,0,0.0,All India Hindustan Congress Party
+AE2022-Gujarat,APNJNTP,1,0,163.0,1,0,0.0,Apni Janta Party
+AE2022-Gujarat,BARESP,4,0,2565.0,4,0,0.01,Bahujan Republican Socialist Party
+AE2022-Gujarat,BBC,2,0,910.0,2,0,0.0,Bharatiya Bahujan Congress
+AE2022-Gujarat,BHHITP,1,0,1127.0,1,0,0.0,BHHITP
+AE2022-Gujarat,BHNGSRP,1,0,541.0,1,0,0.0,BHNGSRP
+AE2022-Gujarat,BHYUJEP,1,0,205.0,1,0,0.0,Bharatiya Yuva Jan Ekta Party
+AE2022-Gujarat,BJP,182,156,16707962.0,0,17,53.34,Bharatiya Janata Party
+AE2022-Gujarat,BNJD,5,0,3163.0,5,0,0.01,Bharatiya National Janata Dal
+AE2022-Gujarat,BRP,1,0,458.0,1,0,0.0,BRP
+AE2022-Gujarat,BRPP,1,0,335.0,1,0,0.0,BRPP
+AE2022-Gujarat,BSDL,1,0,82.0,1,0,0.0,BSDL
+AE2022-Gujarat,BSP,101,0,158123.0,100,13,0.5,Bahujan Samaj Party
+AE2022-Gujarat,BTJP,12,0,10304.0,12,1,0.03,Bhartiya Jan Parishad
+AE2022-Gujarat,BTP,26,0,41634.0,26,0,0.13,Bhartiya Tribal Party
+AE2022-Gujarat,CPI,3,0,2688.0,3,0,0.01,Communist Party of India
+AE2022-Gujarat,CPI(M),9,0,10655.0,9,1,0.03,Communist Party of India (Marxist)
+AE2022-Gujarat,CPI(ML)(L),3,0,3118.0,3,0,0.01,Communist Party of India (Marxist-Leninist) (Liberation)
+AE2022-Gujarat,DBSP,1,0,295.0,1,0,0.0,Democratic Bharatiya Samaj Party
+AE2022-Gujarat,DHBHP,1,0,142.0,1,0,0.0,Dhanwan Bharat Party
+AE2022-Gujarat,GAGUP,27,0,25073.0,27,3,0.08,GAGUP
+AE2022-Gujarat,GNASURKP,1,0,541.0,1,0,0.0,Gana Suraksha Party
+AE2022-Gujarat,GNNS,13,0,12831.0,13,0,0.04,GNNS
+AE2022-Gujarat,GSNJP,7,0,7168.0,7,0,0.02,Gunj Satya Ni Janata Party
+AE2022-Gujarat,GSSP,3,0,1656.0,3,0,0.01,Gujarat Sarva Samaj Party
+AE2022-Gujarat,INC,179,17,8683968.0,41,14,27.72,Indian National Congress
+AE2022-Gujarat,IND,623,3,1174108.0,612,55,3.75,Independent
+AE2022-Gujarat,ISP,2,0,1319.0,2,0,0.0,Insaniyat Party
+AE2022-Gujarat,JASP,1,0,636.0,1,0,0.0,Jan Sangh Party
+AE2022-Gujarat,JD(S),4,0,3142.0,4,2,0.01,Janata Dal (Secular)
+AE2022-Gujarat,JD(U),1,0,30.0,1,0,0.0,Janata Dal (United)
+AE2022-Gujarat,JNMNP,2,0,480.0,2,0,0.0,JNMNP
+AE2022-Gujarat,JSDP,16,0,5644.0,16,3,0.02,Jan Sewa Driver Party
+AE2022-Gujarat,JSVP,6,0,1017.0,6,0,0.0,JSVP
+AE2022-Gujarat,LGP,14,0,4598.0,14,2,0.01,Log Party
+AE2022-Gujarat,LJPRV,1,0,411.0,1,0,0.0,Lok Janshakti Party(Ram Vilas)
+AE2022-Gujarat,LSWP,1,0,74.0,1,0,0.0,Loktantrik Samajwadi Party
+AE2022-Gujarat,LoRP,2,0,814.0,2,0,0.0,LoRP
+AE2022-Gujarat,NCP,2,0,76949.0,1,0,0.25,Nationalist Congress Party
+AE2022-Gujarat,NIRBHP,1,0,426.0,1,0,0.0,NIRBHP
+AE2022-Gujarat,NIUP,1,0,487.0,1,1,0.0,New India United Party
+AE2022-Gujarat,NMSP,5,0,1701.0,5,0,0.01,National Maha Sabha Party
+AE2022-Gujarat,NYP,1,0,125.0,1,0,0.0,National Youth Party
+AE2022-Gujarat,PPSP,10,0,4089.0,10,2,0.01,Pachchasi Parivartan Samaj Party
+AE2022-Gujarat,PRJVJP,22,0,19855.0,22,1,0.06,PRJVJP
+AE2022-Gujarat,REALDP,2,0,2108.0,2,0,0.01,REALDP
+AE2022-Gujarat,RMNMP,1,0,193.0,1,0,0.0,RMNMP
+AE2022-Gujarat,RPWP,4,0,1563.0,4,0,0.0,Rashtriya Power Party
+AE2022-Gujarat,RSPS,10,0,5532.0,10,2,0.02,Rashtriya Samaj Paksha
+AE2022-Gujarat,RSTHNDEKD,15,0,11461.0,15,1,0.04,Rashtriya Hind Ekta Dal
+AE2022-Gujarat,RTORP,21,0,7656.0,21,1,0.02,Right to Recall Party
+AE2022-Gujarat,RTSMJD,2,0,895.0,2,0,0.0,Rashtriya Samaj Dal (R)
+AE2022-Gujarat,RWJD,1,0,516.0,1,0,0.0,RWJD
+AE2022-Gujarat,RaJPa,2,0,2321.0,2,0,0.01,Rashtriya Jankranti Party
+AE2022-Gujarat,RaNP,3,0,1196.0,3,1,0.0,Rashtra Nirman Party
+AE2022-Gujarat,SABHP,2,0,1649.0,2,0,0.01,SABHP
+AE2022-Gujarat,SANVP,1,0,285.0,1,1,0.0,SANVP
+AE2022-Gujarat,SDPI,5,0,3509.0,5,1,0.01,Social Democratic Party Of India
+AE2022-Gujarat,SP,17,1,92215.0,16,0,0.29,Samajwadi Party
+AE2022-Gujarat,SSJPS,1,0,140.0,1,0,0.0,SSJPS
+AE2022-Gujarat,STWDRKSKP,1,0,385.0,1,0,0.0,Satyawadi Rakshak Party
+AE2022-Gujarat,SUCI,3,0,833.0,3,2,0.0,Socialist Unity Centre Of India (COMMUNIST)
+AE2022-Gujarat,SVPP,6,0,1789.0,6,4,0.01,Sardar Vallabhbhai Patel Party
+AE2022-Gujarat,SWNTRABYKT,3,0,971.0,3,1,0.0,Swatantrata Abhivyakti Party
+AE2022-Gujarat,SaSP,1,0,163.0,1,0,0.0,Sainik Samaj Party
+AE2022-Gujarat,VINPA,1,0,200.0,1,0,0.0,Vikas India Party
+AE2022-Gujarat,VPP,17,0,10906.0,17,0,0.03,VPP
+AE2022-HimachalPradesh,AAAP,67,0,46270.0,67,5,1.1,Aam Aadmi Party
+AE2022-HimachalPradesh,BJP,68,25,1814530.0,0,6,43.26,Bharatiya Janata Party
+AE2022-HimachalPradesh,BSP,53,0,14613.0,53,2,0.35,Bahujan Samaj Party
+AE2022-HimachalPradesh,BVD,1,0,159.0,1,0,0.0,Bhartiya Veer Dal
+AE2022-HimachalPradesh,CPI,1,0,627.0,1,0,0.01,Communist Party of India
+AE2022-HimachalPradesh,CPI(M),11,0,27817.0,10,0,0.66,Communist Party of India (Marxist)
+AE2022-HimachalPradesh,HCHLJP,1,0,187.0,1,0,0.0,Himachal Janta Party
+AE2022-HimachalPradesh,HIMJKP,6,0,1148.0,6,1,0.03,HIMJKP
+AE2022-HimachalPradesh,HSP,3,0,848.0,3,1,0.02,Hindu Samaj Party
+AE2022-HimachalPradesh,INC,68,40,1852504.0,1,3,44.16,Indian National Congress
+AE2022-HimachalPradesh,IND,99,3,409273.0,84,5,9.76,Independent
+AE2022-HimachalPradesh,RSHTLKNTP,1,0,57.0,1,0,0.0,RSHTLKNTP
+AE2022-HimachalPradesh,RTRYDVBHMP,29,0,25861.0,29,1,0.62,Rashtriya Devbhumi Party
+AE2022-HimachalPradesh,SWAP,3,0,685.0,3,0,0.02,Swabhiman Party
+AE2022-HimachalPradesh,SaSP,1,0,195.0,1,0,0.0,Sainik Samaj Party
+AE2022-Manipur,BJP,60,32,702720.0,5,3,38.04,Bharatiya Janata Party
+AE2022-Manipur,CPI,2,0,1032.0,2,1,0.06,Communist Party of India
+AE2022-Manipur,INC,53,5,312705.0,25,4,16.93,Indian National Congress
+AE2022-Manipur,IND,30,3,94333.0,23,2,5.11,Independent
+AE2022-Manipur,JD(U),38,6,200103.0,19,1,10.83,Janata Dal (United)
+AE2022-Manipur,KNA,2,0,1085.0,2,0,0.06,KNA
+AE2022-Manipur,KPA,2,2,18808.0,0,1,1.02,KPA
+AE2022-Manipur,LJPRV,3,0,626.0,3,0,0.03,Lok Janshakti Party(Ram Vilas)
+AE2022-Manipur,NCP,8,0,12512.0,8,2,0.68,Nationalist Congress Party
+AE2022-Manipur,NPEP,38,7,321303.0,9,3,17.39,National People's Party
+AE2022-Manipur,NPF,10,5,150209.0,1,0,8.13,Naga Peoples Front
+AE2022-Manipur,RJSNP,1,0,86.0,1,0,0.0,Rashtriya Janhit Sangharsh Party
+AE2022-Manipur,RPPRINAT,9,0,25511.0,6,0,1.38,Republican Party of India (Athawale)
+AE2022-Manipur,SHS,9,0,6282.0,9,0,0.34,Shiv Sena
+AE2022-Punjab,AAAP,117,92,6538783.0,1,12,42.31,Aam Aadmi Party
+AE2022-Punjab,AADMPRVTNP,1,0,792.0,1,0,0.01,Aam Aadmi Parivartan Party
+AE2022-Punjab,ABHSLP,1,0,80.0,1,0,0.0,Akhil Bharatiya Socialist Party
+AE2022-Punjab,ABRS,1,0,676.0,1,0,0.0,ABRS
+AE2022-Punjab,ALPU,6,0,999.0,6,0,0.01,Aam Lok Party United
+AE2022-Punjab,APNEP,3,0,1296.0,3,0,0.01,Apni Ekta Party
+AE2022-Punjab,APNJBP,8,0,2218.0,8,1,0.01,Aas Punjab Party
+AE2022-Punjab,APNJNTP,1,0,620.0,1,0,0.0,Apni Janta Party
+AE2022-Punjab,ASKEP,1,0,183.0,1,0,0.0,ASKEP
+AE2022-Punjab,ASPKR,8,0,3478.0,8,0,0.02,Aazad Samaj Party (Kanshi Ram)
+AE2022-Punjab,BDPty,4,0,1824.0,4,0,0.01,Bharatrashtra Democratic Party
+AE2022-Punjab,BJJP,2,0,301.0,2,1,0.0,Bharatiya Jan Jagriti Party
+AE2022-Punjab,BJP,73,2,1027143.0,55,6,6.65,Bharatiya Janata Party
+AE2022-Punjab,BMUP,18,0,4689.0,18,4,0.03,Bahujan Mukti Party
+AE2022-Punjab,BSP,20,1,275232.0,15,1,1.78,Bahujan Samaj Party
+AE2022-Punjab,BSP(A),12,0,8018.0,12,0,0.05,Bahujan Samaj Party (Ambedkar)
+AE2022-Punjab,CPI,7,0,7440.0,7,0,0.05,Communist Party of India
+AE2022-Punjab,CPI(M),14,0,9503.0,14,0,0.06,Communist Party of India (Marxist)
+AE2022-Punjab,CPI(ML)(L),11,0,5147.0,11,0,0.03,Communist Party of India (Marxist-Leninist) (Liberation)
+AE2022-Punjab,CPIM,1,0,639.0,1,0,0.0,Communist Party Of India (marxist-leninist) Red Star
+AE2022-Punjab,DBSP,5,0,1661.0,5,1,0.01,Democratic Bharatiya Samaj Party
+AE2022-Punjab,ILVK,11,0,1658.0,11,1,0.01,ILVK
+AE2022-Punjab,INC,117,18,3576684.0,31,11,23.14,Indian National Congress
+AE2022-Punjab,IND,459,1,457410.0,456,29,2.96,Independent
+AE2022-Punjab,IPBP,1,0,313.0,1,0,0.0,India Praja Bandhu Party
+AE2022-Punjab,JD(U),2,0,578.0,2,0,0.0,Janata Dal (United)
+AE2022-Punjab,JJJKP,13,0,4963.0,13,2,0.03,JJJKP
+AE2022-Punjab,JNASRP,3,0,1870.0,3,1,0.01,JNASRP
+AE2022-Punjab,JNBRDP,1,0,182.0,1,1,0.0,JNBRDP
+AE2022-Punjab,KRSKBP,1,0,298.0,1,0,0.0,KRSKBP
+AE2022-Punjab,LIP,35,0,43229.0,35,1,0.28,LIP
+AE2022-Punjab,MLPOIRF,2,0,271.0,2,0,0.0,Marxist Leninist Party of India (Red Flag)
+AE2022-Punjab,NAPt,4,0,1582.0,4,0,0.01,National Apni Party
+AE2022-Punjab,NATJUP,17,0,4411.0,17,1,0.03,Nationalist Justice Party
+AE2022-Punjab,PKD,13,0,4511.0,13,1,0.03,PKD
+AE2022-Punjab,PLCP,28,0,84697.0,27,2,0.55,PLCP
+AE2022-Punjab,PLP,1,0,154.0,1,0,0.0,PLP
+AE2022-Punjab,PNJBNP,7,0,1396.0,7,3,0.01,Punjab National Party
+AE2022-Punjab,PPID,16,0,4007.0,16,0,0.03,Peoples Party of India (Democratic)
+AE2022-Punjab,RAPI,1,0,431.0,1,0,0.0,RAPI
+AE2022-Punjab,RJSNP,1,0,148.0,1,0,0.0,Rashtriya Janhit Sangharsh Party
+AE2022-Punjab,RPI(A),5,0,1170.0,5,1,0.01,Republican Party of India (A)
+AE2022-Punjab,RPIE,2,0,277.0,2,0,0.0,RPIE
+AE2022-Punjab,RPPRINAT,3,0,692.0,3,0,0.0,Republican Party of India (Athawale)
+AE2022-Punjab,RSP,6,0,1718.0,6,0,0.01,Revolutionary Socialist Party
+AE2022-Punjab,RTORP,3,0,373.0,3,0,0.0,Right to Recall Party
+AE2022-Punjab,SAD,97,3,2861286.0,27,5,18.52,Shiromani Akali Dal
+AE2022-Punjab,SAD(M),81,0,386176.0,79,3,2.5,Shiromani Akali Dal (Amritsar)(Simranjit Singh Mann)
+AE2022-Punjab,SADAHAQ,1,0,1949.0,1,0,0.01,SADAHAQ
+AE2022-Punjab,SADS,15,0,91995.0,14,1,0.6,SADS
+AE2022-Punjab,SAKAP,2,0,572.0,2,0,0.0,SAKAP
+AE2022-Punjab,SBM,1,0,230.0,1,0,0.0,Samaj Bhalai Morcha
+AE2022-Punjab,SJVP,4,0,1057.0,4,0,0.01,Sanjhi Virasat Party
+AE2022-Punjab,SMJSNGP,7,0,3564.0,7,3,0.02,Samajik Sangharsh Party
+AE2022-Punjab,SNYKSNGRHP,10,0,16904.0,10,0,0.11,Sanyukt Sangharsh Party
+AE2022-Punjab,SP,18,0,5212.0,18,1,0.03,Samajwadi Party
+AE2022-Punjab,SRVSNJP,1,0,545.0,1,0,0.0,SRVSNJP
+AE2022-Punjab,VIPIN,1,0,177.0,1,0,0.0,VIPIN
+AE2022-UttarPradesh,AAAP,349,0,347187.0,349,30,0.38,Aam Aadmi Party
+AE2022-UttarPradesh,AACP,1,0,236.0,1,0,0.0,Adarshwaadi Congress Party
+AE2022-UttarPradesh,AADMPRVTNP,1,0,646.0,1,0,0.0,Aam Aadmi Parivartan Party
+AE2022-UttarPradesh,AAMJP,1,0,406.0,1,0,0.0,AAMJP
+AE2022-UttarPradesh,AAPP,1,0,626.0,1,0,0.0,Aapki Apni Party (Peoples)
+AE2022-UttarPradesh,ABD,1,0,303.0,1,0,0.0,Adim Bhartiya Dal
+AE2022-UttarPradesh,ABHASP,2,0,1251.0,2,1,0.0,Abhay Samaj Party
+AE2022-UttarPradesh,ABHSLP,11,0,6529.0,11,2,0.01,Akhil Bharatiya Socialist Party
+AE2022-UttarPradesh,ABLP,1,0,235.0,1,0,0.0,ABLP
+AE2022-UttarPradesh,ABVP,1,0,398.0,1,0,0.0,Akhand Bharat Vikas Party
+AE2022-UttarPradesh,ADAL,17,12,1493181.0,0,3,1.63,Apna Dal (Soneylal)
+AE2022-UttarPradesh,ADBP,4,0,2202.0,4,1,0.0,ADBP
+AE2022-UttarPradesh,ADJP,1,0,210.0,1,0,0.0,"Adarsh Janta Party,"
+AE2022-UttarPradesh,ADPT,1,0,757.0,1,0,0.0,Apna Desh Party
+AE2022-UttarPradesh,ADRSP,2,0,260.0,2,0,0.0,Adarsh Samaj Party
+AE2022-UttarPradesh,ADUP,2,0,700.0,2,0,0.0,ADUP
+AE2022-UttarPradesh,AEP,2,0,409.0,2,0,0.0,AEP
+AE2022-UttarPradesh,AIFB,3,0,2697.0,3,0,0.0,All India Forward Bloc
+AE2022-UttarPradesh,AIMF,2,0,1114.0,2,0,0.0,AIMF
+AE2022-UttarPradesh,AIMIM,95,0,450929.0,95,5,0.49,All India Majlis-E-Ittehadul Muslimeen
+AE2022-UttarPradesh,AINHCP,1,0,804.0,1,0,0.0,All India Hindustan Congress Party
+AE2022-UttarPradesh,AIPF,2,0,1163.0,2,0,0.0,AIPF
+AE2022-UttarPradesh,AJPI,20,0,12326.0,20,3,0.01,Aam Janta Party (India)
+AE2022-UttarPradesh,AKBHAD,3,0,1947.0,3,1,0.0,Akhil Bhartiya Apna Dal
+AE2022-UttarPradesh,AKBJANP,1,0,190.0,1,0,0.0,AKBJANP
+AE2022-UttarPradesh,AKSJP,2,0,756.0,2,0,0.0,Anarakshit Samaj Party
+AE2022-UttarPradesh,ALHP,1,0,467.0,1,1,0.0,Al-Hind Party
+AE2022-UttarPradesh,ALJSP,4,0,3410.0,4,0,0.0,ALJSP
+AE2022-UttarPradesh,APNBHRTSNT,2,0,1886.0,2,0,0.0,APNBHRTSNT
+AE2022-UttarPradesh,APNDLK,6,0,258103.0,3,1,0.28,Apna Dal (Kamerawadi)
+AE2022-UttarPradesh,APNJNTP,2,0,689.0,2,0,0.0,Apni Janta Party
+AE2022-UttarPradesh,APoI,1,0,1056.0,1,0,0.0,Ambedkarite Party of India
+AE2022-UttarPradesh,ARADD,2,0,1866.0,2,0,0.0,ARADD
+AE2022-UttarPradesh,ASP,8,0,5574.0,8,1,0.01,ASP
+AE2022-UttarPradesh,ASPKR,110,0,119170.0,110,6,0.13,Aazad Samaj Party (Kanshi Ram)
+AE2022-UttarPradesh,ASSP,1,0,496.0,1,0,0.0,Asankhya Samaj Party
+AE2022-UttarPradesh,ASaP,1,0,543.0,1,0,0.0,Awami Samta Party
+AE2022-UttarPradesh,AYP,1,0,129.0,1,0,0.0,AYP
+AE2022-UttarPradesh,AZAD,1,0,675.0,1,0,0.0,AZAD
+AE2022-UttarPradesh,AcnP,1,0,1157.0,1,0,0.0,AcnP
+AE2022-UttarPradesh,AkBNP,1,0,746.0,1,0,0.0,AkBNP
+AE2022-UttarPradesh,AnAP,1,0,837.0,1,0,0.0,Anjaan Aadmi Party
+AE2022-UttarPradesh,BAHUMP,5,0,4466.0,5,0,0.0,Bahujan Maha Party
+AE2022-UttarPradesh,BAWPA,2,0,1102.0,2,1,0.0,Bahujan Awam Party
+AE2022-UttarPradesh,BDGP,1,0,318.0,1,1,0.0,BDGP
+AE2022-UttarPradesh,BDNP,4,0,1906.0,4,1,0.0,Bhartiya Dharmanirpeksha Party
+AE2022-UttarPradesh,BDPty,9,0,5001.0,9,2,0.01,Bharatrashtra Democratic Party
+AE2022-UttarPradesh,BEP,2,0,1111.0,2,0,0.0,BEP
+AE2022-UttarPradesh,BHAKAP,2,0,929.0,2,1,0.0,BHAKAP
+AE2022-UttarPradesh,BHATARSP,1,0,271.0,1,0,0.0,BHATARSP
+AE2022-UttarPradesh,BHJMP,1,0,130.0,1,0,0.0,Bharatiya Jan Morcha Party
+AE2022-UttarPradesh,BHLKSTP,1,0,715.0,1,0,0.0,BHLKSTP
+AE2022-UttarPradesh,BHMPP,1,0,1180.0,1,0,0.0,Bharat Mahaparivar Party
+AE2022-UttarPradesh,BHNKP,2,0,1267.0,2,0,0.0,BHNKP
+AE2022-UttarPradesh,BHRGDPS,1,0,457.0,1,0,0.0,BHRGDPS
+AE2022-UttarPradesh,BHRTAPNSMJ,5,0,1796.0,5,1,0.0,BHRTAPNSMJ
+AE2022-UttarPradesh,BHRTDMTJP,2,0,704.0,2,0,0.0,BHRTDMTJP
+AE2022-UttarPradesh,BHRTPNCLP,2,0,1517.0,2,0,0.0,Bhartiya Panchsheel Party
+AE2022-UttarPradesh,BHRTSRVDHN,1,0,247.0,1,0,0.0,Bhartiya Sarvdharm Party
+AE2022-UttarPradesh,BHSAVP,1,0,1543.0,1,0,0.0,Bharatiya Sarvjan Vikas Party
+AE2022-UttarPradesh,BHUANDP,1,0,144.0,1,0,0.0,BHUANDP
+AE2022-UttarPradesh,BJJP,3,0,1236.0,3,0,0.0,Bharatiya Jan Jagriti Party
+AE2022-UttarPradesh,BJKD,1,0,2222.0,1,0,0.0,Bharatiya Jan Kranti Dal (Democratic)
+AE2022-UttarPradesh,BJNP,2,0,459.0,2,0,0.0,Bhartiya Jan Nayak Party
+AE2022-UttarPradesh,BJP,376,255,38051721.0,3,45,41.57,Bharatiya Janata Party
+AE2022-UttarPradesh,BJSAP,2,0,998.0,2,1,0.0,Bhartiya Jan Samman Party
+AE2022-UttarPradesh,BKP,1,0,253.0,1,0,0.0,Bahujan Kranti Party (Marxwad-Ambedkarwad)
+AE2022-UttarPradesh,BKPP,3,0,1429.0,3,0,0.0,Bharatiya Kisan Parivartan Party
+AE2022-UttarPradesh,BKVD,1,0,1351.0,1,0,0.0,BKVD
+AE2022-UttarPradesh,BKrD,5,0,3196.0,5,0,0.0,Bhartiya Krishak Dal
+AE2022-UttarPradesh,BLokSP,1,0,171.0,1,0,0.0,Bharat Lok Sewak Party
+AE2022-UttarPradesh,BMJP,4,0,1117.0,4,1,0.0,Bharatiya Majdoor Janta Party
+AE2022-UttarPradesh,BMUP,92,0,61754.0,92,12,0.07,Bahujan Mukti Party
+AE2022-UttarPradesh,BMVSP,1,0,1623.0,1,0,0.0,BMVSP
+AE2022-UttarPradesh,BNRP,1,0,154.0,1,0,0.0,Bharatiya Nagrik Party
+AE2022-UttarPradesh,BPA,2,0,508.0,2,1,0.0,BPA
+AE2022-UttarPradesh,BRPI,1,0,893.0,1,0,0.0,BRPI
+AE2022-UttarPradesh,BRSBD,2,0,383.0,2,0,0.0,Bhartiya Sabka Dal
+AE2022-UttarPradesh,BSCP,31,0,22347.0,31,7,0.02,Bhartiya Shakti Chetna Party
+AE2022-UttarPradesh,BSHP,5,0,2428.0,5,0,0.0,BSHP
+AE2022-UttarPradesh,BSKP,1,0,595.0,1,0,0.0,Bharatiya Sarvodaya Kranti Party
+AE2022-UttarPradesh,BSNPty,1,0,158.0,1,0,0.0,BSNPty
+AE2022-UttarPradesh,BSP,403,1,11873137.0,287,37,12.97,Bahujan Samaj Party
+AE2022-UttarPradesh,BSRD,30,0,11965.0,30,2,0.01,BSRD
+AE2022-UttarPradesh,BSSPA,4,0,2754.0,4,1,0.0,BSSPA
+AE2022-UttarPradesh,BSUSP,1,0,635.0,1,0,0.0,BSUSP
+AE2022-UttarPradesh,BTSDJP,1,0,416.0,1,0,0.0,BTSDJP
+AE2022-UttarPradesh,BTSTP,2,0,556.0,2,0,0.0,BTSTP
+AE2022-UttarPradesh,BUNKD,2,0,2026.0,2,0,0.0,BUNKD
+AE2022-UttarPradesh,BVBHVP,3,0,1761.0,3,0,0.0,BVBHVP
+AE2022-UttarPradesh,BVD,2,0,649.0,2,1,0.0,Bhartiya Veer Dal
+AE2022-UttarPradesh,BaJD,3,0,477.0,3,0,0.0,BaJD
+AE2022-UttarPradesh,BaSaP,3,0,1448.0,3,0,0.0,BaSaP
+AE2022-UttarPradesh,BaVaP,2,0,681.0,2,1,0.0,BaVaP
+AE2022-UttarPradesh,BhaRP,1,0,541.0,1,1,0.0,Bhartiya Rashtrawadi Party
+AE2022-UttarPradesh,CPI,35,0,64011.0,35,1,0.07,Communist Party of India
+AE2022-UttarPradesh,CPI(M),3,0,5617.0,3,0,0.01,Communist Party of India (Marxist)
+AE2022-UttarPradesh,CPI(ML)(L),11,0,13579.0,11,2,0.01,Communist Party of India (Marxist-Leninist) (Liberation)
+AE2022-UttarPradesh,DESP,3,0,2670.0,3,0,0.0,DESP
+AE2022-UttarPradesh,DSBHP,1,0,905.0,1,0,0.0,DSBHP
+AE2022-UttarPradesh,GAPP,4,0,1316.0,4,1,0.0,GAPP
+AE2022-UttarPradesh,GASP,1,0,275.0,1,0,0.0,GASP
+AE2022-UttarPradesh,GBVP,1,0,1076.0,1,0,0.0,GBVP
+AE2022-UttarPradesh,GKP,1,0,435.0,1,0,0.0,GKP
+AE2022-UttarPradesh,HINDSMJP,1,0,216.0,1,0,0.0,Hindustan Samaj Party
+AE2022-UttarPradesh,HINUP,1,0,1237.0,1,0,0.0,HINUP
+AE2022-UttarPradesh,HND,1,0,1946.0,1,0,0.0,HND
+AE2022-UttarPradesh,HP,1,0,275.0,1,0,0.0,HP
+AE2022-UttarPradesh,HSP,1,0,213.0,1,0,0.0,Hindu Samaj Party
+AE2022-UttarPradesh,HuSP,1,0,1087.0,1,0,0.0,HuSP
+AE2022-UttarPradesh,INAPI,2,0,478.0,2,0,0.0,INAPI
+AE2022-UttarPradesh,INC,399,2,2151234.0,387,155,2.35,Indian National Congress
+AE2022-UttarPradesh,IND,1025,0,1024193.0,1022,98,1.12,Independent
+AE2022-UttarPradesh,INJSP,5,0,2203.0,5,1,0.0,INJSP
+AE2022-UttarPradesh,INL,2,0,1573.0,2,1,0.0,Indian National League
+AE2022-UttarPradesh,IPBP,2,0,663.0,2,0,0.0,India Praja Bandhu Party
+AE2022-UttarPradesh,IUML,1,0,130.0,1,0,0.0,Indian Union Muslim League
+AE2022-UttarPradesh,IVD,1,0,420.0,1,0,0.0,IVD
+AE2022-UttarPradesh,IWP,1,0,387.0,1,0,0.0,IWP
+AE2022-UttarPradesh,JAISMP,2,0,368.0,2,1,0.0,Jai Samta Party
+AE2022-UttarPradesh,JANADIP,137,0,277525.0,137,18,0.3,JANADIP
+AE2022-UttarPradesh,JANKP,1,0,1024.0,1,1,0.0,JANKP
+AE2022-UttarPradesh,JANKRPR,1,0,6576.0,1,0,0.01,Janta Kranti Party (Rashtravadi)
+AE2022-UttarPradesh,JAPL,2,0,2113.0,2,0,0.0,JAPL
+AE2022-UttarPradesh,JASP,1,0,178.0,1,0,0.0,Jan Sangh Party
+AE2022-UttarPradesh,JD(U),27,0,97738.0,26,1,0.11,Janata Dal (United)
+AE2022-UttarPradesh,JDL,16,2,191874.0,14,1,0.21,JDL
+AE2022-UttarPradesh,JJUI,1,0,302.0,1,1,0.0,JJUI
+AE2022-UttarPradesh,JKiP,1,0,445.0,1,0,0.0,Janhit Kisan Party
+AE2022-UttarPradesh,JMBP,1,0,267.0,1,0,0.0,Jai Maha Bharath Party
+AE2022-UttarPradesh,JNABHNP,5,0,1178.0,5,2,0.0,JNABHNP
+AE2022-UttarPradesh,JNBRDP,1,0,364.0,1,0,0.0,JNBRDP
+AE2022-UttarPradesh,JNDHRSKTP,1,0,550.0,1,0,0.0,JNDHRSKTP
+AE2022-UttarPradesh,JNLKVKSP,1,0,177.0,1,0,0.0,Janlok Vikas Party
+AE2022-UttarPradesh,JNTARKSHKP,2,0,725.0,2,0,0.0,JNTARKSHKP
+AE2022-UttarPradesh,JRJP,1,0,196.0,1,0,0.0,Jagrook Janta Party
+AE2022-UttarPradesh,JRPa,1,0,749.0,1,0,0.0,JRPa
+AE2022-UttarPradesh,JSEP,2,0,550.0,2,0,0.0,Jan Shakti Ekta Party
+AE2022-UttarPradesh,JSP,1,0,264.0,1,0,0.0,JSP
+AE2022-UttarPradesh,JaRaP,1,0,314.0,1,0,0.0,Jan Raajya Party
+AE2022-UttarPradesh,JaSSP,5,0,1374.0,5,0,0.0,JaSSP
+AE2022-UttarPradesh,KMBS,2,0,520.0,2,0,0.0,KMBS
+AE2022-UttarPradesh,KPL,2,0,1121.0,2,1,0.0,KPL
+AE2022-UttarPradesh,KSRSP,1,0,491.0,1,0,0.0,KSRSP
+AE2022-UttarPradesh,KiRP,1,0,321.0,1,0,0.0,KiRP
+AE2022-UttarPradesh,LD,19,0,8891.0,19,1,0.01,Lok Dal
+AE2022-UttarPradesh,LGP,12,0,5584.0,12,2,0.01,Log Party
+AE2022-UttarPradesh,LJD,1,0,930.0,1,0,0.0,Loktantrik Janta Dal
+AE2022-UttarPradesh,LJP,3,0,1252.0,3,0,0.0,LJP
+AE2022-UttarPradesh,LJPRV,21,0,12247.0,21,1,0.01,Lok Janshakti Party(Ram Vilas)
+AE2022-UttarPradesh,LKBNDHP,3,0,1648.0,3,0,0.0,LKBNDHP
+AE2022-UttarPradesh,LOKJANP,4,0,1299.0,4,1,0.0,Loktantrik Janshakti Party
+AE2022-UttarPradesh,LPOI,1,0,390.0,1,0,0.0,LPOI
+AE2022-UttarPradesh,LPRSTRP,1,0,471.0,1,0,0.0,Lokpriya Rashtrawadi Party
+AE2022-UttarPradesh,LPSP,1,0,655.0,1,0,0.0,LPSP
+AE2022-UttarPradesh,LS,2,0,2594.0,2,1,0.0,LS
+AE2022-UttarPradesh,LSMP,2,0,1214.0,2,0,0.0,Lok Samaj Party
+AE2022-UttarPradesh,LTJP,3,0,1156.0,3,1,0.0,LTJP
+AE2022-UttarPradesh,LTSP,2,0,2879.0,2,0,0.0,Loktanter Suraksha Party
+AE2022-UttarPradesh,MADP,27,0,24147.0,27,0,0.03,Moulik Adhikar Party
+AE2022-UttarPradesh,MANBP,1,0,320.0,1,0,0.0,Manviya Bharat Party
+AE2022-UttarPradesh,MARD,4,0,894.0,4,0,0.0,Mera Adhikaar Rashtriya Dal
+AE2022-UttarPradesh,MBCOI,1,0,1443.0,1,0,0.0,Most Backward Classes Of India
+AE2022-UttarPradesh,MCPI,2,0,1157.0,2,0,0.0,Marxist Communist Party of India (United)
+AE2022-UttarPradesh,MIHISE,2,0,779.0,2,0,0.0,MIHISE
+AE2022-UttarPradesh,MKUP,1,0,327.0,1,1,0.0,Majdoor Kisan Union Party
+AE2022-UttarPradesh,MNDP,1,0,596.0,1,0,0.0,Minorities Democratic Party
+AE2022-UttarPradesh,MNVP,1,0,682.0,1,0,0.0,MNVP
+AE2022-UttarPradesh,MOP,2,0,902.0,2,0,0.0,MOP
+AE2022-UttarPradesh,MOSP,1,0,166.0,1,0,0.0,Moolniwasi Samaj Party
+AE2022-UttarPradesh,MaKDL,1,0,327.0,1,0,0.0,MaKDL
+AE2022-UttarPradesh,MeyP,1,0,293.0,1,0,0.0,MeyP
+AE2022-UttarPradesh,NACP,1,0,185.0,1,0,0.0,NACP
+AE2022-UttarPradesh,NAP,4,0,1890.0,4,0,0.0,NAP
+AE2022-UttarPradesh,NBEP,3,0,1779.0,3,0,0.0,Naki Bharatiya Ekta Party
+AE2022-UttarPradesh,NCP,1,0,44180.0,0,0,0.05,Nationalist Congress Party
+AE2022-UttarPradesh,NDPF,2,0,599.0,2,0,0.0,NDPF
+AE2022-UttarPradesh,NEP,3,0,2242.0,3,0,0.0,NEP
+AE2022-UttarPradesh,NINSHAD,10,6,840584.0,0,0,0.92,NINSHAD
+AE2022-UttarPradesh,NJANP,1,0,1016.0,1,0,0.0,Nationalist Janshakti Party
+AE2022-UttarPradesh,NKP,1,0,1143.0,1,1,0.0,NKP
+AE2022-UttarPradesh,NYAYPR,2,0,1227.0,2,1,0.0,NYAYPR
+AE2022-UttarPradesh,PBI,1,0,261.0,1,0,0.0,"Proutist Bloc, India"
+AE2022-UttarPradesh,PECP,28,0,39528.0,28,4,0.04,Peace Party
+AE2022-UttarPradesh,PGSP,4,0,4426.0,4,1,0.0,Pragatisheel Samaj Party
+AE2022-UttarPradesh,PHSP,7,0,2896.0,7,0,0.0,PHSP
+AE2022-UttarPradesh,PMSP,5,0,38728.0,5,0,0.04,Pragatisheel Manav Samaj Party
+AE2022-UttarPradesh,PPID,22,0,21234.0,22,0,0.02,Peoples Party of India (Democratic)
+AE2022-UttarPradesh,PPSP,2,0,331.0,2,0,0.0,Pachchasi Parivartan Samaj Party
+AE2022-UttarPradesh,PSJP,3,0,1542.0,3,0,0.0,Parivartan Samaj Party
+AE2022-UttarPradesh,RAJUP,1,0,227.0,1,0,0.0,Rashtriya Janutthan Party
+AE2022-UttarPradesh,RAPI,7,0,4521.0,7,1,0.0,RAPI
+AE2022-UttarPradesh,RASJGP,2,0,1510.0,2,0,0.0,RASJGP
+AE2022-UttarPradesh,RBP,2,0,262.0,2,1,0.0,RBP
+AE2022-UttarPradesh,RBS,1,0,827.0,1,0,0.0,Republican Bahujan Sena
+AE2022-UttarPradesh,RDEMFR,1,0,361.0,1,0,0.0,RDEMFR
+AE2022-UttarPradesh,RJAVP,2,0,634.0,2,0,0.0,Rashtriya Jatigat Aarakshan Virodhi Party
+AE2022-UttarPradesh,RJBVP,4,0,2293.0,4,0,0.0,Rashtriya Jantantrik Bharat Vikas Party
+AE2022-UttarPradesh,RKKD,1,0,836.0,1,0,0.0,RKKD
+AE2022-UttarPradesh,RKRSKD,1,0,496.0,1,0,0.0,RKRSKD
+AE2022-UttarPradesh,RKSP,1,0,344.0,1,0,0.0,RKSP
+AE2022-UttarPradesh,RLD,33,8,2630168.0,3,2,2.87,Rashtriya Lok Dal
+AE2022-UttarPradesh,RMEP,1,0,436.0,1,1,0.0,Rashtriya Mazdoor Ekta Party
+AE2022-UttarPradesh,RMGP,4,0,958.0,4,1,0.0,RMGP
+AE2022-UttarPradesh,RPD,5,0,27542.0,5,0,0.03,RPD
+AE2022-UttarPradesh,RRP,6,0,1351.0,6,1,0.0,Rashtriya Rashtrawadi Party
+AE2022-UttarPradesh,RSMD,1,0,166.0,1,0,0.0,Rashtriya Samanta Dal
+AE2022-UttarPradesh,RSOSP,12,0,8285.0,12,1,0.01,Rashtriya Shoshit Samaj Party
+AE2022-UttarPradesh,RSPS,30,0,19630.0,30,2,0.02,Rashtriya Samaj Paksha
+AE2022-UttarPradesh,RSTHNDSMJP,1,0,245.0,1,0,0.0,RSTHNDSMJP
+AE2022-UttarPradesh,RSTJLKPS,6,0,4009.0,6,0,0.0,Rashtrawadi Janlok Party (Satya)
+AE2022-UttarPradesh,RSTJNMN,1,0,1091.0,1,0,0.0,RSTJNMN
+AE2022-UttarPradesh,RSTRVVP,6,0,2375.0,6,1,0.0,RSTRVVP
+AE2022-UttarPradesh,RSUP,8,0,10397.0,8,2,0.01,Rashtra Uday Party
+AE2022-UttarPradesh,RSUPRP,1,0,191.0,1,0,0.0,RSUPRP
+AE2022-UttarPradesh,RSVP,2,0,342.0,2,0,0.0,Rashtriya Samta Vikas Party
+AE2022-UttarPradesh,RTBGP,7,0,6127.0,7,0,0.01,RTBGP
+AE2022-UttarPradesh,RTJSP,1,0,308.0,1,0,0.0,RTJSP
+AE2022-UttarPradesh,RTLJP,1,0,505.0,1,0,0.0,RTLJP
+AE2022-UttarPradesh,RTORP,11,0,4264.0,11,1,0.0,Right to Recall Party
+AE2022-UttarPradesh,RTSMJD,6,0,3210.0,6,0,0.0,Rashtriya Samaj Dal (R)
+AE2022-UttarPradesh,RTVP,5,0,2439.0,5,0,0.0,RTVP
+AE2022-UttarPradesh,RTYVMRD,1,0,152.0,1,0,0.0,RTYVMRD
+AE2022-UttarPradesh,RUC,3,0,10430.0,3,1,0.01,Rashtriya Ulama Council
+AE2022-UttarPradesh,RVLP,6,0,3705.0,6,1,0.0,RVLP
+AE2022-UttarPradesh,RVMP,1,0,378.0,1,0,0.0,RVMP
+AE2022-UttarPradesh,RVyP,1,0,202.0,1,0,0.0,RVyP
+AE2022-UttarPradesh,RaLoPa,1,0,879.0,1,0,0.0,RaLoPa
+AE2022-UttarPradesh,RaNP,1,0,309.0,1,1,0.0,Rashtra Nirman Party
+AE2022-UttarPradesh,RasJM,1,0,651.0,1,0,0.0,RasJM
+AE2022-UttarPradesh,RrSP,1,0,640.0,1,0,0.0,RrSP
+AE2022-UttarPradesh,RshJP,1,0,323.0,1,0,0.0,RshJP
+AE2022-UttarPradesh,RtrJP,1,0,180.0,1,0,0.0,Rashtriya Janta Party
+AE2022-UttarPradesh,SABHP,2,0,705.0,2,0,0.0,SABHP
+AE2022-UttarPradesh,SABJANP,3,0,1165.0,3,0,0.0,Sabhi Jan Party
+AE2022-UttarPradesh,SACP,2,0,554.0,2,0,0.0,Sabse Achchhi Party
+AE2022-UttarPradesh,SAKP,1,0,693.0,1,0,0.0,SAKP
+AE2022-UttarPradesh,SAKSP,1,0,414.0,1,0,0.0,SAKSP
+AE2022-UttarPradesh,SANVP,2,0,656.0,2,0,0.0,SANVP
+AE2022-UttarPradesh,SASEPA,4,0,1704.0,4,1,0.0,SASEPA
+AE2022-UttarPradesh,SATKP,1,0,1194.0,1,1,0.0,SATKP
+AE2022-UttarPradesh,SBSP,19,6,1252925.0,5,1,1.37,Suheldev Bharatiya Samaj Party
+AE2022-UttarPradesh,SBSPSP,10,0,3044.0,10,0,0.0,Subhashwadi Bhartiya Samajwadi Party (Subhas Party)
+AE2022-UttarPradesh,SDHIP,2,0,235.0,2,0,0.0,SDHIP
+AE2022-UttarPradesh,SDJSWP,2,0,683.0,2,1,0.0,SDJSWP
+AE2022-UttarPradesh,SDPI,2,0,1691.0,2,0,0.0,Social Democratic Party Of India
+AE2022-UttarPradesh,SDSP,1,0,568.0,1,0,0.0,SDSP
+AE2022-UttarPradesh,SDU,20,0,18622.0,20,2,0.02,SDU
+AE2022-UttarPradesh,SECINQP,1,0,181.0,1,0,0.0,SECINQP
+AE2022-UttarPradesh,SGUP,1,0,831.0,1,0,0.0,SGUP
+AE2022-UttarPradesh,SHS,36,0,22564.0,36,7,0.02,Shiv Sena
+AE2022-UttarPradesh,SHtP,1,0,3282.0,1,0,0.0,SHtP
+AE2022-UttarPradesh,SILP,1,0,392.0,1,0,0.0,SILP
+AE2022-UttarPradesh,SJAP,2,0,1595.0,2,1,0.0,Sarvjan Awaz Party
+AE2022-UttarPradesh,SMJANDP,1,0,541.0,1,1,0.0,SMJANDP
+AE2022-UttarPradesh,SMJDRP,1,0,510.0,1,0,0.0,Samajhdar Party
+AE2022-UttarPradesh,SMKP,8,0,4219.0,8,0,0.0,Samyak Party
+AE2022-UttarPradesh,SP,347,111,29543934.0,6,42,32.28,Samajwadi Party
+AE2022-UttarPradesh,SP(I),3,0,1940.0,3,1,0.0,Socialist Party (India)
+AE2022-UttarPradesh,SRSMJNP,1,0,203.0,1,0,0.0,Sarva Samaj Janata Party
+AE2022-UttarPradesh,SRVRJYP,3,0,1144.0,3,0,0.0,SRVRJYP
+AE2022-UttarPradesh,SRVSNTP,2,0,1238.0,2,0,0.0,Sarvjan Sanatan Party
+AE2022-UttarPradesh,SSAD,1,0,765.0,1,0,0.0,SSAD
+AE2022-UttarPradesh,SSD,1,0,831.0,1,0,0.0,Shoshit Samaj Dal
+AE2022-UttarPradesh,SUCI,9,0,3456.0,9,0,0.0,Socialist Unity Centre Of India (COMMUNIST)
+AE2022-UttarPradesh,SURSAP,3,0,2445.0,3,0,0.0,SURSAP
+AE2022-UttarPradesh,SVSAP,3,0,1367.0,3,1,0.0,Sarv Samaj Party
+AE2022-UttarPradesh,SWAJANPA,3,0,1622.0,3,0,0.0,Swatantra Jantaraj Party
+AE2022-UttarPradesh,SaPP,1,0,137.0,1,0,0.0,Samaj Parivartan Party
+AE2022-UttarPradesh,SamAP,3,0,612.0,3,0,0.0,Saman Adhikar Party
+AE2022-UttarPradesh,SamVP,1,0,233.0,1,0,0.0,SamVP
+AE2022-UttarPradesh,SatBP,2,0,482.0,2,0,0.0,Satya Bahumat Party
+AE2022-UttarPradesh,SwaBP,2,0,936.0,2,0,0.0,SwaBP
+AE2022-UttarPradesh,UPRP,2,0,1143.0,2,0,0.0,Uttar Pradesh Republican Party
+AE2022-UttarPradesh,VIJAYBHA,2,0,420.0,2,0,0.0,VIJAYBHA
+AE2022-UttarPradesh,VINPA,1,0,707.0,1,0,0.0,Vikas India Party
+AE2022-UttarPradesh,VIP,7,0,3011.0,7,2,0.0,Vanchitsamaj Insaaf Party
+AE2022-UttarPradesh,VIPty,1,0,174.0,1,0,0.0,Vikas Insaf Party
+AE2022-UttarPradesh,VKSHELJNTP,1,0,373.0,1,0,0.0,VKSHELJNTP
+AE2022-UttarPradesh,VPI,17,0,9178.0,17,2,0.01,Voters Party International
+AE2022-UttarPradesh,VSIP,53,0,126744.0,53,6,0.14,Vikassheel Insaan Party
+AE2022-UttarPradesh,WJP,1,0,703.0,1,0,0.0,WJP
+AE2022-UttarPradesh,YVP,2,0,904.0,2,0,0.0,Yuva Vikas Party
+AE2022-UttarPradesh,pps,2,0,1726.0,2,0,0.0,Prajashakti Party Samdarshi
+AE2022-UttarPradesh,rpsn,3,0,1848.0,3,0,0.0,Republican Sena
+AE2022-UttarPradesh,ssrd,3,0,2113.0,3,0,0.0,Sanatan Sanskriti Raksha Dal
+AE2022-UttarPradesh,svjn,1,0,439.0,1,1,0.0,Sarvjan Lok Shakti Party
+AE2022-Uttarakhand,AAAP,70,0,178134.0,68,7,3.34,Aam Aadmi Party
+AE2022-Uttarakhand,ABVP,2,0,330.0,2,0,0.01,Akhand Bharat Vikas Party
+AE2022-Uttarakhand,AIMIM,4,0,1687.0,4,0,0.03,All India Majlis-E-Ittehadul Muslimeen
+AE2022-Uttarakhand,ASPKR,13,0,34109.0,13,0,0.64,Aazad Samaj Party (Kanshi Ram)
+AE2022-Uttarakhand,BJJP,3,0,412.0,3,0,0.01,Bharatiya Jan Jagriti Party
+AE2022-Uttarakhand,BJP,70,47,2383838.0,1,8,44.72,Bharatiya Janata Party
+AE2022-Uttarakhand,BMUP,3,0,1201.0,3,0,0.02,Bahujan Mukti Party
+AE2022-Uttarakhand,BSCP,1,0,135.0,1,0,0.0,Bhartiya Shakti Chetna Party
+AE2022-Uttarakhand,BSP,54,2,259371.0,49,3,4.87,Bahujan Samaj Party
+AE2022-Uttarakhand,BSRD,3,0,948.0,3,0,0.02,BSRD
+AE2022-Uttarakhand,CPI,4,0,2325.0,4,0,0.04,Communist Party of India
+AE2022-Uttarakhand,CPI(M),4,0,2378.0,4,0,0.04,Communist Party of India (Marxist)
+AE2022-Uttarakhand,CPI(ML)(L),2,0,914.0,2,0,0.02,Communist Party of India (Marxist-Leninist) (Liberation)
+AE2022-Uttarakhand,INC,70,19,2038509.0,3,5,38.24,Indian National Congress
+AE2022-Uttarakhand,IND,152,2,300059.0,143,18,5.63,Independent
+AE2022-Uttarakhand,JEP,1,0,245.0,1,0,0.0,JEP
+AE2022-Uttarakhand,JMBP,2,0,547.0,2,0,0.01,Jai Maha Bharath Party
+AE2022-Uttarakhand,JNBRDP,1,0,59.0,1,0,0.0,JNBRDP
+AE2022-Uttarakhand,LOKJANP,1,0,206.0,1,0,0.0,Loktantrik Janshakti Party
+AE2022-Uttarakhand,NBEP,1,0,318.0,1,0,0.01,Naki Bharatiya Ekta Party
+AE2022-Uttarakhand,NDS,12,0,2207.0,12,4,0.04,Nyaydharmsabha
+AE2022-Uttarakhand,PECP,1,0,181.0,1,0,0.0,Peace Party
+AE2022-Uttarakhand,PPID,9,0,2028.0,9,1,0.04,Peoples Party of India (Democratic)
+AE2022-Uttarakhand,RLD,4,0,613.0,4,1,0.01,Rashtriya Lok Dal
+AE2022-Uttarakhand,RPI(A),1,0,103.0,1,0,0.0,Republican Party of India (A)
+AE2022-Uttarakhand,RSHTLKNTP,1,0,495.0,1,0,0.01,RSHTLKNTP
+AE2022-Uttarakhand,RSTJLKPS,4,0,5468.0,4,1,0.1,Rashtrawadi Janlok Party (Satya)
+AE2022-Uttarakhand,RSTRVVP,2,0,282.0,2,0,0.01,RSTRVVP
+AE2022-Uttarakhand,RTORP,4,0,407.0,4,0,0.01,Right to Recall Party
+AE2022-Uttarakhand,RTSMJD,2,0,116.0,2,1,0.0,Rashtriya Samaj Dal (R)
+AE2022-Uttarakhand,RaAP,1,0,78.0,1,0,0.0,RaAP
+AE2022-Uttarakhand,SAD(M),1,0,231.0,1,0,0.0,Shiromani Akali Dal (Amritsar)(Simranjit Singh Mann)
+AE2022-Uttarakhand,SP,55,0,15521.0,55,6,0.29,Samajwadi Party
+AE2022-Uttarakhand,SUCI,1,0,463.0,1,0,0.01,Socialist Unity Centre Of India (COMMUNIST)
+AE2022-Uttarakhand,SaSP,2,0,240.0,2,0,0.0,Sainik Samaj Party
+AE2022-Uttarakhand,SatBP,1,0,218.0,1,0,0.0,Satya Bahumat Party
+AE2022-Uttarakhand,UJPA,6,0,33525.0,5,0,0.63,UJPA
+AE2022-Uttarakhand,UKDD,3,0,598.0,3,0,0.01,UKDD
+AE2022-Uttarakhand,UKDP,1,0,115.0,1,0,0.0,UKDP
+AE2022-Uttarakhand,UKKD,44,0,58218.0,42,6,1.09,Uttarakhand Kranti Dal
+AE2022-Uttarakhand,UPP,7,0,1814.0,7,1,0.03,Uttarakhand Parivartan Party
+AE2022-Uttarakhand,UTRKHJNTP,2,0,647.0,2,0,0.01,UTRKHJNTP
+AE2022-Uttarakhand,UtRM,4,0,406.0,4,1,0.01,UtRM
+AE2022-Uttarakhand,raup,3,0,490.0,3,0,0.01,Rashtriya Uttarakhand Party
+AE2023-Chhattisgarh,AAAP,54,0,144710.0,54,5,0.94,Aam Aadmi Party
+AE2023-Chhattisgarh,AASPP,1,0,270.0,1,0,0.0,Aap Sabki Apni Party
+AE2023-Chhattisgarh,AJP,12,0,5524.0,12,5,0.04,Azad Janata Party
+AE2023-Chhattisgarh,AKNDLP,1,0,339.0,1,0,0.0,AKNDLP
+AE2023-Chhattisgarh,APoI,19,0,13673.0,19,2,0.09,Ambedkarite Party of India
+AE2023-Chhattisgarh,ASSP,1,0,381.0,1,0,0.0,Asankhya Samaj Party
+AE2023-Chhattisgarh,BALP,5,0,2290.0,5,1,0.01,Baliraja Party
+AE2023-Chhattisgarh,BJP,90,54,7234968.0,0,15,46.87,Bharatiya Janata Party
+AE2023-Chhattisgarh,BMUP,7,0,5899.0,7,0,0.04,Bahujan Mukti Party
+AE2023-Chhattisgarh,BSCP,38,0,21467.0,38,2,0.14,Bhartiya Shakti Chetna Party
+AE2023-Chhattisgarh,BSHSP,5,0,1501.0,5,1,0.01,BSHSP
+AE2023-Chhattisgarh,BSP,59,0,319903.0,57,7,2.07,Bahujan Samaj Party
+AE2023-Chhattisgarh,CMP,6,0,1425.0,6,0,0.01,CMP
+AE2023-Chhattisgarh,CPI,12,0,60901.0,11,0,0.39,Communist Party of India
+AE2023-Chhattisgarh,CPI(M),3,0,6594.0,3,0,0.04,Communist Party of India (Marxist)
+AE2023-Chhattisgarh,CPIM,1,0,1052.0,1,0,0.01,Communist Party Of India (marxist-leninist) Red Star
+AE2023-Chhattisgarh,CSM,1,0,137.0,1,0,0.0,CSM
+AE2023-Chhattisgarh,CSP,2,0,417.0,2,0,0.0,CSP
+AE2023-Chhattisgarh,FDLP,3,0,3016.0,3,0,0.02,FDLP
+AE2023-Chhattisgarh,GGP,32,1,216942.0,29,3,1.41,Gondvana Gantantra Party
+AE2023-Chhattisgarh,GNASURKP,11,0,4516.0,11,2,0.03,Gana Suraksha Party
+AE2023-Chhattisgarh,HJP,1,0,356.0,1,1,0.0,Hindustan Janta Party
+AE2023-Chhattisgarh,HMR,40,0,80360.0,40,5,0.52,Hamar Raj Party
+AE2023-Chhattisgarh,INC,90,35,6602586.0,0,18,42.77,Indian National Congress
+AE2023-Chhattisgarh,IND,430,0,421430.0,429,47,2.73,Independent
+AE2023-Chhattisgarh,IPBP,3,0,480.0,3,1,0.0,India Praja Bandhu Party
+AE2023-Chhattisgarh,JAC,13,0,4719.0,13,4,0.03,Janata Congress
+AE2023-Chhattisgarh,JCCJ,77,0,192406.0,76,11,1.25,JCCJ
+AE2023-Chhattisgarh,JCGP,35,0,35312.0,35,3,0.23,JCGP
+AE2023-Chhattisgarh,LCPY,1,0,435.0,1,0,0.0,Loktantra Congress Party
+AE2023-Chhattisgarh,LJP,1,0,169.0,1,0,0.0,LJP
+AE2023-Chhattisgarh,LJPRV,3,0,1063.0,3,0,0.01,Lok Janshakti Party(Ram Vilas)
+AE2023-Chhattisgarh,LSMP,1,0,560.0,1,0,0.0,Lok Samaj Party
+AE2023-Chhattisgarh,NDS,3,0,408.0,3,1,0.0,Nyaydharmsabha
+AE2023-Chhattisgarh,NYP,11,0,3113.0,11,4,0.02,National Youth Party
+AE2023-Chhattisgarh,PGSP,2,0,359.0,2,0,0.0,Pragatisheel Samaj Party
+AE2023-Chhattisgarh,PPID,7,0,2144.0,7,3,0.01,Peoples Party of India (Democratic)
+AE2023-Chhattisgarh,PRCP,4,0,744.0,4,0,0.0,Prabuddha Republican Party
+AE2023-Chhattisgarh,PRVPOI,2,0,171.0,2,1,0.0,Parivartan Party of India
+AE2023-Chhattisgarh,PSPU,1,0,197.0,1,0,0.0,Pichhara Samaj Party United
+AE2023-Chhattisgarh,RGOP,5,0,1684.0,5,1,0.01,Rashtriya Gondvana Party
+AE2023-Chhattisgarh,RJsbhP,19,0,10412.0,19,1,0.07,Rashtriya Jansabha Party
+AE2023-Chhattisgarh,RMGP,1,0,288.0,1,0,0.0,RMGP
+AE2023-Chhattisgarh,RP(K),1,0,104.0,1,1,0.0,Republican Paksha (khoripa)
+AE2023-Chhattisgarh,RPI,2,0,887.0,2,0,0.01,Republican Party of India
+AE2023-Chhattisgarh,RSTHNDEKD,4,0,1263.0,4,1,0.01,Rashtriya Hind Ekta Dal
+AE2023-Chhattisgarh,RSTWDIBHRT,2,0,333.0,2,2,0.0,Rashtravadi Bharat Party
+AE2023-Chhattisgarh,RTORP,6,0,1059.0,6,2,0.01,Right to Recall Party
+AE2023-Chhattisgarh,SDP(MP),3,0,308.0,3,0,0.0,SDP(MP)
+AE2023-Chhattisgarh,SP,22,0,6892.0,22,2,0.04,Samajwadi Party
+AE2023-Chhattisgarh,SRVADID,10,0,13451.0,10,0,0.09,Sarv Adi Dal
+AE2023-Chhattisgarh,SSBD,7,0,1863.0,7,1,0.01,Shakti Sena (Bharat Desh)
+AE2023-Chhattisgarh,SUCI,2,0,1263.0,2,1,0.01,Socialist Unity Centre Of India (COMMUNIST)
+AE2023-Chhattisgarh,SWAP,1,0,297.0,1,0,0.0,Swabhiman Party
+AE2023-Chhattisgarh,bhmm,2,0,422.0,2,0,0.0,Bhrashtachar Mukti Morcha
+AE2023-Chhattisgarh,chp,6,0,3792.0,6,1,0.02,chp
+AE2023-Karnataka,AAAP,209,0,225869.0,209,17,0.58,Aam Aadmi Party
+AE2023-Karnataka,ABHM,6,0,710.0,6,1,0.0,Akhil Bharat Hindu Mahasabha
+AE2023-Karnataka,ABML(S),1,0,70.0,1,0,0.0,Akhil Bharatiya Muslim League (Secular)
+AE2023-Karnataka,AHNP,3,0,449.0,3,2,0.0,Aihra National Party
+AE2023-Karnataka,AIFB,3,0,741.0,3,0,0.0,All India Forward Bloc
+AE2023-Karnataka,AIMEIEM,2,0,401.0,2,0,0.0,All India Majlis-E-Inquilab-E-Millat
+AE2023-Karnataka,AIMEP,4,0,588.0,4,0,0.0,All India Mahila Empowerment Party
+AE2023-Karnataka,AIMIM,2,0,7119.0,2,0,0.02,All India Majlis-E-Ittehadul Muslimeen
+AE2023-Karnataka,AINHCP,1,0,244.0,1,0,0.0,All India Hindustan Congress Party
+AE2023-Karnataka,AIUC,1,0,564.0,1,1,0.0,All India Ulama Congress
+AE2023-Karnataka,AMKP,1,0,90.0,1,0,0.0,AMKP
+AE2023-Karnataka,BBKD,5,0,600.0,5,0,0.0,BhartiyaBahujanKranti Dal
+AE2023-Karnataka,BDBRAJP,1,0,188.0,1,0,0.0,BDBRAJP
+AE2023-Karnataka,BHRTPRJAIK,2,0,283.0,2,0,0.0,Bharatiya Praja Aikyata Party
+AE2023-Karnataka,BJP,224,66,14096604.0,31,12,36.25,Bharatiya Janata Party
+AE2023-Karnataka,BPKP,5,0,884.0,5,0,0.0,Bharatiya Prajagala Kalyana Paksha
+AE2023-Karnataka,BRP,2,0,581.0,2,0,0.0,BRP
+AE2023-Karnataka,BSP,133,0,120448.0,132,5,0.31,Bahujan Samaj Party
+AE2023-Karnataka,BTBP,5,0,1331.0,5,0,0.0,BTBP
+AE2023-Karnataka,BTJSP,1,0,65.0,1,1,0.0,Bhartiya Jan Samrat Party
+AE2023-Karnataka,BUJNBHRTP,3,0,616.0,3,0,0.0,Bahujan Bharat Party
+AE2023-Karnataka,CCP,4,0,473.0,4,1,0.0,Country Citizen Party
+AE2023-Karnataka,CPI,7,0,7715.0,7,0,0.02,Communist Party of India
+AE2023-Karnataka,CPI(M),4,0,22671.0,4,0,0.06,Communist Party of India (Marxist)
+AE2023-Karnataka,CPI(ML)(L),2,0,974.0,2,0,0.0,Communist Party of India (Marxist-Leninist) (Liberation)
+AE2023-Karnataka,CPIM,1,0,226.0,1,0,0.0,Communist Party Of India (marxist-leninist) Red Star
+AE2023-Karnataka,DPRMP,3,0,1010.0,3,0,0.0,Desh Prem Party
+AE2023-Karnataka,DrAPP,3,0,1198.0,3,0,0.0,Dr. Ambedkar People's Party
+AE2023-Karnataka,GaAP,1,0,98.0,1,0,0.0,Gareeb Aadmi Party
+AE2023-Karnataka,HJP,2,0,391.0,2,0,0.0,Hindustan Janta Party
+AE2023-Karnataka,HJPS,4,0,426.0,4,0,0.0,Hindustan Janta Party Secular
+AE2023-Karnataka,ICF,1,0,233.0,1,0,0.0,Indian Christian Front
+AE2023-Karnataka,ILP(AP),3,0,396.0,3,0,0.0,Indian Labour Party (Ambedkar Phule)
+AE2023-Karnataka,IMP,32,0,6135.0,32,6,0.02,Indian Movement Party
+AE2023-Karnataka,INC,223,135,16789305.0,11,11,43.18,Indian National Congress
+AE2023-Karnataka,INCP,1,0,123.0,1,0,0.0,INCP
+AE2023-Karnataka,IND,917,2,1593517.0,898,64,4.1,Independent
+AE2023-Karnataka,JD(S),209,19,5205690.0,139,13,13.39,Janata Dal (Secular)
+AE2023-Karnataka,JD(U),7,0,1069.0,7,2,0.0,Janata Dal (United)
+AE2023-Karnataka,JMBP,6,0,1137.0,6,1,0.0,Jai Maha Bharath Party
+AE2023-Karnataka,JNASPNDNAP,2,0,349.0,2,0,0.0,JNASPNDNAP
+AE2023-Karnataka,JaHP,4,0,558.0,4,0,0.0,Janahitha Paksha
+AE2023-Karnataka,KAP,2,0,909.0,2,0,0.0,Karunaadu Party
+AE2023-Karnataka,KCVP,1,0,658.0,1,0,0.0,Kannada Chalavali Vatal Paksha
+AE2023-Karnataka,KDP,2,0,840.0,2,0,0.0,KDP
+AE2023-Karnataka,KJP,7,0,1542.0,7,0,0.0,Karnataka Jantha Paksha
+AE2023-Karnataka,KJSP,4,0,1089.0,4,0,0.0,KJSP
+AE2023-Karnataka,KKMP,2,0,132.0,2,0,0.0,Karnataka Karmikara Paksha
+AE2023-Karnataka,KMP,3,0,788.0,3,0,0.0,KMP
+AE2023-Karnataka,KP,1,0,116.0,1,0,0.0,Kannada Paksha
+AE2023-Karnataka,KPJP,3,0,326.0,3,0,0.0,KPJP
+AE2023-Karnataka,KPPR,5,0,1081.0,5,0,0.0,Karnataka Praja Party (RaithaParva)
+AE2023-Karnataka,KRPP,46,1,248284.0,42,9,0.64,KRPP
+AE2023-Karnataka,KRRS,1,0,434.0,1,0,0.0,KRRS
+AE2023-Karnataka,KRS,195,0,62703.0,195,13,0.16,Karnataka Rashtra Samithi
+AE2023-Karnataka,KSRKP,1,0,93.0,1,0,0.0,KSRKP
+AE2023-Karnataka,LS,5,0,1658.0,5,0,0.0,LS
+AE2023-Karnataka,NBHS,3,0,824.0,3,0,0.0,Navabharath Sena
+AE2023-Karnataka,NCP,9,0,105273.0,7,2,0.27,Nationalist Congress Party
+AE2023-Karnataka,NPEP,2,0,489.0,2,0,0.0,National People's Party
+AE2023-Karnataka,NRCP,2,0,111.0,2,0,0.0,Navarang Congress Party
+AE2023-Karnataka,PBI,4,0,388.0,4,1,0.0,"Proutist Bloc, India"
+AE2023-Karnataka,PMPT,3,0,3273.0,3,0,0.01,Purvanchal Mahapanchayat
+AE2023-Karnataka,PRSRBNDHP,1,0,41.0,1,0,0.0,PRSRBNDHP
+AE2023-Karnataka,PSS,1,0,114.0,1,0,0.0,Proutist Sarva Samaj
+AE2023-Karnataka,RASMARP,1,0,637.0,1,0,0.0,Rashtriya Maratha Party
+AE2023-Karnataka,RCMP,7,0,1823.0,7,2,0.0,Rani Chennamma Party
+AE2023-Karnataka,RJBP,2,0,1046.0,2,0,0.0,Rashtriya Jansambhavna Party
+AE2023-Karnataka,RPI,7,0,32007.0,6,2,0.08,Republican Party of India
+AE2023-Karnataka,RPI(A),6,0,2160.0,6,1,0.01,Republican Party of India (A)
+AE2023-Karnataka,RPIB,6,0,1155.0,6,1,0.0,Republican Party of India Bharatha
+AE2023-Karnataka,RPIK,5,0,1209.0,5,0,0.0,Republican Party of India (Karnataka)
+AE2023-Karnataka,RPPRINAT,10,0,3528.0,10,0,0.01,Republican Party of India (Athawale)
+AE2023-Karnataka,RSPS,7,0,1927.0,7,0,0.0,Rashtriya Samaj Paksha
+AE2023-Karnataka,RSTJNHP,5,0,660.0,5,0,0.0,RSTJNHP
+AE2023-Karnataka,RTBHP,1,0,135.0,1,0,0.0,Raita Bharat Party
+AE2023-Karnataka,RTSMJD,6,0,990.0,6,1,0.0,Rashtriya Samaj Dal (R)
+AE2023-Karnataka,SAJP,6,0,1163.0,6,0,0.0,Samajwadi Janata Party(Karnataka)
+AE2023-Karnataka,SANVP,3,0,257.0,3,0,0.0,SANVP
+AE2023-Karnataka,SDPI,16,0,90482.0,15,0,0.23,Social Democratic Party Of India
+AE2023-Karnataka,SHS (UBT),2,0,275.0,2,0,0.0,Shiv Sena (uddhav Balasaheb Thackeray)
+AE2023-Karnataka,SHSUBT,1,0,983.0,1,0,0.0,Shiv Sena (Uddhav Balasaheb Thackrey)
+AE2023-Karnataka,SJAS,5,0,1285.0,5,1,0.0,SJAS
+AE2023-Karnataka,SKP,8,1,95978.0,7,0,0.25,SKP
+AE2023-Karnataka,SP,14,0,11013.0,14,1,0.03,Samajwadi Party
+AE2023-Karnataka,SP(I),2,0,250.0,2,0,0.0,Socialist Party (India)
+AE2023-Karnataka,SUCI,14,0,3479.0,14,6,0.01,Socialist Unity Centre Of India (COMMUNIST)
+AE2023-Karnataka,SWYMKP,8,0,2747.0,8,0,0.01,SWYMKP
+AE2023-Karnataka,TP,1,0,308.0,1,0,0.0,TP
+AE2023-Karnataka,TPSTP,2,0,147.0,2,0,0.0,Tipu Sultan Party
+AE2023-Karnataka,UPJP,110,0,105591.0,110,7,0.27,Uttama Prajaakeeya Party
+AE2023-Karnataka,VJYJNP,1,0,253.0,1,0,0.0,VJYJNP
+AE2023-Karnataka,WPOI,2,0,259.0,2,0,0.0,Welfare Party Of India
+AE2023-Karnataka,YSEP,4,0,366.0,4,1,0.0,Young Star Empowerment Party
+AE2023-MadhyaPradesh,AAAP,66,0,233458.0,66,11,0.54,Aam Aadmi Party
+AE2023-MadhyaPradesh,AACP,1,0,1063.0,1,1,0.0,Adarshwaadi Congress Party
+AE2023-MadhyaPradesh,AAPP,1,0,3029.0,1,0,0.01,Aapki Apni Party (Peoples)
+AE2023-MadhyaPradesh,ABASP,3,0,1597.0,3,0,0.0,Akhil Bhartiya Aarakshit Samaj Party
+AE2023-MadhyaPradesh,AHBCD,1,0,44.0,1,0,0.0,AHBCD
+AE2023-MadhyaPradesh,AIFB,7,0,2399.0,7,2,0.01,All India Forward Bloc
+AE2023-MadhyaPradesh,AIMIM,4,0,38616.0,4,0,0.09,All India Majlis-E-Ittehadul Muslimeen
+AE2023-MadhyaPradesh,AKBHAD,1,0,132.0,1,0,0.0,Akhil Bhartiya Apna Dal
+AE2023-MadhyaPradesh,AKNDBRTSMR,5,0,1284.0,5,1,0.0,Akhand Bharat Samrajya Party
+AE2023-MadhyaPradesh,AMBHRTP,5,0,2045.0,5,1,0.0,AMBHRTP
+AE2023-MadhyaPradesh,ANSP,1,0,867.0,1,0,0.0,Ahinsa Samaj Party
+AE2023-MadhyaPradesh,APKGNTRP,5,0,1646.0,5,2,0.0,Aapka Gantantra Party
+AE2023-MadhyaPradesh,APoI,2,0,491.0,2,0,0.0,Ambedkarite Party of India
+AE2023-MadhyaPradesh,ASPKR,86,0,142421.0,85,7,0.33,Aazad Samaj Party (Kanshi Ram)
+AE2023-MadhyaPradesh,AZSP,2,0,741.0,2,0,0.0,Azad Samaj Party
+AE2023-MadhyaPradesh,AaSamP,3,0,1476.0,3,1,0.0,Aadim Samaj Party
+AE2023-MadhyaPradesh,BGDRPP,3,0,619.0,3,0,0.0,Bhagidari Party(P)
+AE2023-MadhyaPradesh,BGVP,5,0,846.0,5,0,0.0,BGVP
+AE2023-MadhyaPradesh,BGWP,2,0,1439.0,2,0,0.0,BGWP
+AE2023-MadhyaPradesh,BHJMP,7,0,1949.0,7,0,0.0,Bharatiya Jan Morcha Party
+AE2023-MadhyaPradesh,BHRTADVSIP,8,1,106092.0,7,0,0.25,Bharat Adivasi Party
+AE2023-MadhyaPradesh,BHRTGNRJP,1,0,4109.0,1,0,0.01,BHRTGNRJP
+AE2023-MadhyaPradesh,BHRTSBHTP,4,0,866.0,4,0,0.0,BHRTSBHTP
+AE2023-MadhyaPradesh,BHUDRP,4,0,3811.0,4,0,0.01,Bahujan Dravida Party
+AE2023-MadhyaPradesh,BJP,230,163,21116197.0,0,27,49.03,Bharatiya Janata Party
+AE2023-MadhyaPradesh,BKSP,1,0,636.0,1,0,0.0,BKSP
+AE2023-MadhyaPradesh,BMJP,2,0,255.0,2,0,0.0,Bharatiya Majdoor Janta Party
+AE2023-MadhyaPradesh,BMUP,25,0,12533.0,25,1,0.03,Bahujan Mukti Party
+AE2023-MadhyaPradesh,BRAPMND,1,0,1161.0,1,1,0.0,BRAPMND
+AE2023-MadhyaPradesh,BRTSRNMYGP,2,0,790.0,2,0,0.0,BRTSRNMYGP
+AE2023-MadhyaPradesh,BSCP,52,0,56872.0,52,5,0.13,Bhartiya Shakti Chetna Party
+AE2023-MadhyaPradesh,BSKRP,3,0,551.0,3,0,0.0,Bharatiya Sampuran Krantikari Party
+AE2023-MadhyaPradesh,BSP,181,0,1477202.0,162,21,3.43,Bahujan Samaj Party
+AE2023-MadhyaPradesh,BSaP,1,0,3216.0,1,0,0.01,Bhartiya Samajik Party
+AE2023-MadhyaPradesh,BTP,2,0,1190.0,2,0,0.0,Bhartiya Tribal Party
+AE2023-MadhyaPradesh,BVD,2,0,1398.0,2,0,0.0,Bhartiya Veer Dal
+AE2023-MadhyaPradesh,CPI,9,0,14888.0,9,1,0.03,Communist Party of India
+AE2023-MadhyaPradesh,CPI(M),4,0,5880.0,4,0,0.01,Communist Party of India (Marxist)
+AE2023-MadhyaPradesh,GGP,37,0,400026.0,34,3,0.93,Gondvana Gantantra Party
+AE2023-MadhyaPradesh,GNASURKP,10,0,8016.0,10,2,0.02,Gana Suraksha Party
+AE2023-MadhyaPradesh,INC,230,66,17571582.0,2,30,40.8,Indian National Congress
+AE2023-MadhyaPradesh,IND,1166,0,1459850.0,1156,87,3.39,Independent
+AE2023-MadhyaPradesh,INDPPLSADH,13,0,2736.0,13,0,0.01,Indian Peoples Adhikar Party
+AE2023-MadhyaPradesh,JAC,5,0,1625.0,5,1,0.0,Janata Congress
+AE2023-MadhyaPradesh,JANADIP,35,0,17151.0,35,4,0.04,JANADIP
+AE2023-MadhyaPradesh,JASP,1,0,199.0,1,0,0.0,Jan Sangh Party
+AE2023-MadhyaPradesh,JD(U),10,0,7034.0,10,1,0.02,Janata Dal (United)
+AE2023-MadhyaPradesh,JKiP,1,0,1236.0,1,0,0.0,Janhit Kisan Party
+AE2023-MadhyaPradesh,JLokP,2,0,481.0,2,0,0.0,JLokP
+AE2023-MadhyaPradesh,JNSGNDWP,2,0,1656.0,2,0,0.0,Janseva Gondwana Party
+AE2023-MadhyaPradesh,JPJD,4,0,1390.0,4,0,0.0,Jai Prakash Janata Dal
+AE2023-MadhyaPradesh,JSDP,2,0,941.0,2,0,0.0,Jan Sewa Driver Party
+AE2023-MadhyaPradesh,KRJAP,4,0,5785.0,4,0,0.01,Kranti Janshakti Party
+AE2023-MadhyaPradesh,LJPRV,2,0,930.0,2,0,0.0,Lok Janshakti Party(Ram Vilas)
+AE2023-MadhyaPradesh,LSMP,2,0,1941.0,2,1,0.0,Lok Samaj Party
+AE2023-MadhyaPradesh,LSWP,2,0,598.0,2,0,0.0,Loktantrik Samajwadi Party
+AE2023-MadhyaPradesh,LTSP,1,0,882.0,1,0,0.0,Loktanter Suraksha Party
+AE2023-MadhyaPradesh,MKRP,3,0,2169.0,3,1,0.01,MKRP
+AE2023-MadhyaPradesh,MLCNG,1,0,511.0,1,0,0.0,Malwa Congress
+AE2023-MadhyaPradesh,MPJVP,2,0,290.0,2,0,0.0,Madhya Pradesh Jan Vikas Party
+AE2023-MadhyaPradesh,NDS,2,0,484.0,2,1,0.0,Nyaydharmsabha
+AE2023-MadhyaPradesh,NJP,2,0,218.0,2,0,0.0,NJP
+AE2023-MadhyaPradesh,NNS,1,0,673.0,1,1,0.0,NNS
+AE2023-MadhyaPradesh,NVDYJP,1,0,258.0,1,1,0.0,NVDYJP
+AE2023-MadhyaPradesh,NWLP,7,0,2008.0,7,0,0.0,National World Leader Party
+AE2023-MadhyaPradesh,NYP,2,0,493.0,2,1,0.0,National Youth Party
+AE2023-MadhyaPradesh,PBI,1,0,1218.0,1,0,0.0,"Proutist Bloc, India"
+AE2023-MadhyaPradesh,PHJSP,1,0,9603.0,1,0,0.02,Prahar Janshakti Party
+AE2023-MadhyaPradesh,PPID,33,0,18762.0,33,9,0.04,Peoples Party of India (Democratic)
+AE2023-MadhyaPradesh,PRVPOI,6,0,1727.0,6,0,0.0,Parivartan Party of India
+AE2023-MadhyaPradesh,PSJP,1,0,221.0,1,0,0.0,Parivartan Samaj Party
+AE2023-MadhyaPradesh,PSPU,5,0,1553.0,5,0,0.0,Pichhara Samaj Party United
+AE2023-MadhyaPradesh,PuPP,6,0,2447.0,6,0,0.01,Public Political Party
+AE2023-MadhyaPradesh,RGOP,8,0,8214.0,8,0,0.02,Rashtriya Gondvana Party
+AE2023-MadhyaPradesh,RKSP,1,0,234.0,1,0,0.0,RKSP
+AE2023-MadhyaPradesh,RMGP,2,0,964.0,2,0,0.0,RMGP
+AE2023-MadhyaPradesh,RPI(A),6,0,4489.0,6,1,0.01,Republican Party of India (A)
+AE2023-MadhyaPradesh,RRSM,1,0,942.0,1,0,0.0,RRSM
+AE2023-MadhyaPradesh,RSHTNP,2,0,1402.0,2,1,0.0,RSHTNP
+AE2023-MadhyaPradesh,RSHTPRTBAP,1,0,664.0,1,0,0.0,RSHTPRTBAP
+AE2023-MadhyaPradesh,RSMD,2,0,457.0,2,0,0.0,Rashtriya Samanta Dal
+AE2023-MadhyaPradesh,RSPS,2,0,794.0,2,1,0.0,Rashtriya Samaj Paksha
+AE2023-MadhyaPradesh,RSTWDIBHRT,6,0,3633.0,6,0,0.01,Rashtravadi Bharat Party
+AE2023-MadhyaPradesh,RTJAWP,2,0,576.0,2,0,0.0,Rashtriya Jan Awaz Party
+AE2023-MadhyaPradesh,RTJSD,1,0,278.0,1,0,0.0,Rashtriya Jansanchar Dal
+AE2023-MadhyaPradesh,RTORP,5,0,2177.0,5,0,0.01,Right to Recall Party
+AE2023-MadhyaPradesh,RaNP,2,0,373.0,2,0,0.0,Rashtra Nirman Party
+AE2023-MadhyaPradesh,SADSP,3,0,2273.0,3,0,0.01,SADSP
+AE2023-MadhyaPradesh,SAJD,1,0,627.0,1,0,0.0,SAJD
+AE2023-MadhyaPradesh,SDP(MP),2,0,474.0,2,1,0.0,SDP(MP)
+AE2023-MadhyaPradesh,SDPI,5,0,2534.0,5,0,0.01,Social Democratic Party Of India
+AE2023-MadhyaPradesh,SMARTIP,1,0,568.0,1,0,0.0,Smart Indians Party
+AE2023-MadhyaPradesh,SMTMLOKSMJ,6,0,1525.0,6,1,0.0,SMTMLOKSMJ
+AE2023-MadhyaPradesh,SNJSP,1,0,317.0,1,0,0.0,SNJSP
+AE2023-MadhyaPradesh,SP,71,0,197935.0,70,11,0.46,Samajwadi Party
+AE2023-MadhyaPradesh,SPAKP,9,0,6855.0,9,1,0.02,Sapaks Party
+AE2023-MadhyaPradesh,SUCI,8,0,2767.0,8,3,0.01,Socialist Unity Centre Of India (COMMUNIST)
+AE2023-MadhyaPradesh,SWAJANPA,1,0,362.0,1,0,0.0,Swatantra Jantaraj Party
+AE2023-MadhyaPradesh,SWJP,1,0,1392.0,1,0,0.0,Samajwadi Jan Parishad
+AE2023-MadhyaPradesh,SYKTKP,1,0,352.0,1,0,0.0,SYKTKP
+AE2023-MadhyaPradesh,SaSP,1,0,171.0,1,0,0.0,Sainik Samaj Party
+AE2023-MadhyaPradesh,SamSP,2,0,228.0,2,0,0.0,Samata Samadhan Party
+AE2023-MadhyaPradesh,UNP,2,0,393.0,2,1,0.0,UNP
+AE2023-MadhyaPradesh,VBA,3,0,2190.0,3,0,0.01,Vanchit Bahujan Aaghadi
+AE2023-MadhyaPradesh,VBP,9,0,7330.0,9,3,0.02,VBP
+AE2023-MadhyaPradesh,VINPA,1,0,315.0,1,0,0.0,Vikas India Party
+AE2023-MadhyaPradesh,VNDHYJNTP,20,0,41204.0,20,3,0.1,VNDHYJNTP
+AE2023-Meghalaya,AITC,56,5,255831.0,36,5,13.66,All India Trinamool Congress
+AE2023-Meghalaya,BJP,60,2,173083.0,43,6,9.24,Bharatiya Janata Party
+AE2023-Meghalaya,GNASURKP,1,0,1375.0,1,0,0.07,Gana Suraksha Party
+AE2023-Meghalaya,GNC,2,0,9348.0,1,0,0.5,GNC
+AE2023-Meghalaya,HSPDP,11,2,66051.0,6,1,3.53,HSPDP
+AE2023-Meghalaya,INC,60,5,245603.0,39,10,13.12,Indian National Congress
+AE2023-Meghalaya,IND,44,2,66704.0,39,2,3.56,Independent
+AE2023-Meghalaya,JD(U),3,0,1025.0,3,1,0.05,Janata Dal (United)
+AE2023-Meghalaya,NPEP,57,26,597595.0,6,6,31.91,National People's Party
+AE2023-Meghalaya,PDF,9,2,34974.0,6,0,1.87,PDF
+AE2023-Meghalaya,RPI,2,0,434.0,2,1,0.02,Republican Party of India
+AE2023-Meghalaya,RPI(A),6,0,1869.0,6,1,0.1,Republican Party of India (A)
+AE2023-Meghalaya,UDP,46,12,317426.0,22,1,16.95,United Democratic Party
+AE2023-Meghalaya,VOTPP,18,4,101264.0,11,2,5.41,Voice of the People Party
+AE2023-Mizoram,AAAP,4,0,615.0,4,0,0.09,Aam Aadmi Party
+AE2023-Mizoram,BJP,23,2,35524.0,20,3,5.08,Bharatiya Janata Party
+AE2023-Mizoram,INC,40,1,146172.0,12,2,20.89,Indian National Congress
+AE2023-Mizoram,IND,27,0,4753.0,27,9,0.68,Independent
+AE2023-Mizoram,MNF,40,10,246676.0,0,2,35.25,Mizo National Front
+AE2023-Mizoram,ZPM,40,27,266127.0,5,2,38.03,Zoram People’s Movement
+AE2023-Nagaland,BJP,20,12,215292.0,0,1,18.86,Bharatiya Janata Party
+AE2023-Nagaland,CPI,1,0,47.0,1,0,0.0,Communist Party of India
+AE2023-Nagaland,INC,23,0,40810.0,17,1,3.58,Indian National Congress
+AE2023-Nagaland,IND,19,4,71737.0,11,0,6.29,Independent
+AE2023-Nagaland,JD(U),7,1,37182.0,2,0,3.26,Janata Dal (United)
+AE2023-Nagaland,LJPRV,16,2,98972.0,5,0,8.67,Lok Janshakti Party(Ram Vilas)
+AE2023-Nagaland,NCP,12,7,109467.0,0,0,9.59,Nationalist Congress Party
+AE2023-Nagaland,NDPP,40,25,369143.0,0,2,32.34,Nationalist Democratic Progressive Party
+AE2023-Nagaland,NPEP,12,5,65920.0,5,0,5.78,National People's Party
+AE2023-Nagaland,NPF,22,2,81195.0,10,0,7.11,Naga Peoples Front
+AE2023-Nagaland,RJD,3,0,5706.0,2,0,0.5,Rashtriya Janata Dal
+AE2023-Nagaland,RPPRINAT,8,2,42191.0,2,0,3.7,Republican Party of India (Athawale)
+AE2023-Nagaland,RSNPLSP,1,0,3718.0,1,0,0.33,RSNPLSP
+AE2023-Rajasthan,AAAP,86,0,160649.0,86,5,0.41,Aam Aadmi Party
+AE2023-Rajasthan,AADMPRVTNP,4,0,1362.0,4,1,0.0,Aam Aadmi Parivartan Party
+AE2023-Rajasthan,ABCD(A),1,0,1060.0,1,0,0.0,Akhil Bharatiya Congress Dal (Ambedkar)
+AE2023-Rajasthan,AIMIM,10,0,4342.0,10,0,0.01,All India Majlis-E-Ittehadul Muslimeen
+AE2023-Rajasthan,AKBAP,1,0,172.0,1,1,0.0,Akhil Bhartiya Aamjan Party
+AE2023-Rajasthan,ALP,11,0,9772.0,11,3,0.02,ALP
+AE2023-Rajasthan,AMJNMTP,3,0,2196.0,3,0,0.01,"Aam Janmat Party,"
+AE2023-Rajasthan,APoI,5,0,2504.0,5,0,0.01,Ambedkarite Party of India
+AE2023-Rajasthan,ARJP,21,0,23503.0,21,0,0.06,Abhinav Rajasthan Party
+AE2023-Rajasthan,ASPKR,48,0,355259.0,45,4,0.9,Aazad Samaj Party (Kanshi Ram)
+AE2023-Rajasthan,ASSP,4,0,4584.0,4,0,0.01,Asankhya Samaj Party
+AE2023-Rajasthan,BHNKP,1,0,454.0,1,0,0.0,BHNKP
+AE2023-Rajasthan,BHRTADVSIP,27,3,929969.0,16,1,2.36,Bharat Adivasi Party
+AE2023-Rajasthan,BHTJP,1,0,185.0,1,0,0.0,Bhartiya Janraj Party
+AE2023-Rajasthan,BHYUJEP,4,0,2045.0,4,0,0.01,Bharatiya Yuva Jan Ekta Party
+AE2023-Rajasthan,BJP,200,115,16608741.0,7,20,42.1,Bharatiya Janata Party
+AE2023-Rajasthan,BJSTP,1,0,110.0,1,0,0.0,BJSTP
+AE2023-Rajasthan,BLokSP,1,0,594.0,1,0,0.0,Bharat Lok Sewak Party
+AE2023-Rajasthan,BMAP,1,0,1159.0,1,0,0.0,Bharatiya Mulnivasi Aazad Party
+AE2023-Rajasthan,BMUP,18,0,11995.0,18,2,0.03,Bahujan Mukti Party
+AE2023-Rajasthan,BPLP,1,0,888.0,1,0,0.0,BPLP
+AE2023-Rajasthan,BSP,185,2,721554.0,181,22,1.83,Bahujan Samaj Party
+AE2023-Rajasthan,BSSPA,1,0,1388.0,1,0,0.0,BSSPA
+AE2023-Rajasthan,BSSSSP,3,0,2593.0,3,3,0.01,Bahujan Shoshit Samaj Sangharsh Samta Party
+AE2023-Rajasthan,BTC,10,0,10908.0,10,2,0.03,Bheem Tribal Congress
+AE2023-Rajasthan,BTP,17,0,97426.0,16,1,0.25,Bhartiya Tribal Party
+AE2023-Rajasthan,BaJD,1,0,363.0,1,0,0.0,BaJD
+AE2023-Rajasthan,CPI,9,0,14954.0,9,1,0.04,Communist Party of India
+AE2023-Rajasthan,CPI(M),17,0,382378.0,13,0,0.97,Communist Party of India (Marxist)
+AE2023-Rajasthan,CPI(ML)(L),3,0,4065.0,3,0,0.01,Communist Party of India (Marxist-Leninist) (Liberation)
+AE2023-Rajasthan,GNASURKP,3,0,757.0,3,0,0.0,Gana Suraksha Party
+AE2023-Rajasthan,HJP,2,0,800.0,2,0,0.0,Hindustan Janta Party
+AE2023-Rajasthan,IICR,1,0,755.0,1,0,0.0,IICR
+AE2023-Rajasthan,INC,199,70,15763069.0,5,28,39.96,Indian National Congress
+AE2023-Rajasthan,IND,734,8,2950608.0,702,66,7.48,Independent
+AE2023-Rajasthan,IPGP,22,0,17528.0,22,4,0.04,Indian Peoples Green Party
+AE2023-Rajasthan,JAC,4,0,2187.0,4,1,0.01,Janata Congress
+AE2023-Rajasthan,JASP,1,0,170.0,1,0,0.0,Jan Sangh Party
+AE2023-Rajasthan,JHNDCGP,2,0,1352.0,2,0,0.0,Jai Hind Congress Party
+AE2023-Rajasthan,JMBP,1,0,237.0,1,0,0.0,Jai Maha Bharath Party
+AE2023-Rajasthan,JNJP,20,0,57288.0,20,2,0.15,Jannayak Janta Party
+AE2023-Rajasthan,JSR,1,0,47032.0,0,1,0.12,JSR
+AE2023-Rajasthan,JSVP,1,0,101.0,1,0,0.0,JSVP
+AE2023-Rajasthan,LJPRV,9,0,3181.0,9,1,0.01,Lok Janshakti Party(Ram Vilas)
+AE2023-Rajasthan,LOKJANP,1,0,81.0,1,0,0.0,Loktantrik Janshakti Party
+AE2023-Rajasthan,MCPI,1,0,290.0,1,0,0.0,Marxist Communist Party of India (United)
+AE2023-Rajasthan,MKAD,2,0,1559.0,2,0,0.0,MKAD
+AE2023-Rajasthan,NHP,2,0,157.0,2,0,0.0,NHP
+AE2023-Rajasthan,NJMP,6,0,4137.0,6,2,0.01,National Janmandal Party
+AE2023-Rajasthan,PHCPP,1,0,1426.0,1,0,0.0,Pehchan People’s Party
+AE2023-Rajasthan,PLBP,2,0,143.0,2,2,0.0,PLBP
+AE2023-Rajasthan,PPID,4,0,1415.0,4,0,0.0,Peoples Party of India (Democratic)
+AE2023-Rajasthan,PRVPOI,5,0,2439.0,5,1,0.01,Parivartan Party of India
+AE2023-Rajasthan,PuPP,2,0,1848.0,2,0,0.0,Public Political Party
+AE2023-Rajasthan,RBD,1,0,153.0,1,0,0.0,RBD
+AE2023-Rajasthan,RDF,2,0,874.0,2,0,0.0,RDF
+AE2023-Rajasthan,RJAVP,1,0,473.0,1,0,0.0,Rashtriya Jatigat Aarakshan Virodhi Party
+AE2023-Rajasthan,RJVP,3,0,1255.0,3,0,0.0,RJVP
+AE2023-Rajasthan,RLD,1,1,81878.0,0,0,0.21,Rashtriya Lok Dal
+AE2023-Rajasthan,RLTP,78,1,946209.0,70,5,2.4,Rashtriya Loktantrik Party
+AE2023-Rajasthan,RPI,1,0,155.0,1,1,0.0,Republican Party of India
+AE2023-Rajasthan,RPPRINAT,4,0,2129.0,4,0,0.01,Republican Party of India (Athawale)
+AE2023-Rajasthan,RRP,1,0,774.0,1,0,0.0,Rashtriya Rashtrawadi Party
+AE2023-Rajasthan,RSD,1,0,124.0,1,0,0.0,Rashtriya Sawarn Dal
+AE2023-Rajasthan,RSHTRJNTS,9,0,55731.0,8,0,0.14,RSHTRJNTS
+AE2023-Rajasthan,RSTJNSRYP,1,0,15975.0,1,0,0.04,RSTJNSRYP
+AE2023-Rajasthan,RSTWDIBHRT,3,0,1042.0,3,0,0.0,Rashtravadi Bharat Party
+AE2023-Rajasthan,RTORP,26,0,17264.0,26,1,0.04,Right to Recall Party
+AE2023-Rajasthan,RVyP,2,0,2782.0,2,0,0.01,RVyP
+AE2023-Rajasthan,RaJPa,1,0,90.0,1,0,0.0,Rashtriya Jankranti Party
+AE2023-Rajasthan,SAD(M),1,0,213.0,1,0,0.0,Shiromani Akali Dal (Amritsar)(Simranjit Singh Mann)
+AE2023-Rajasthan,SDPI,3,0,4444.0,3,0,0.01,Social Democratic Party Of India
+AE2023-Rajasthan,SHS,1,0,57823.0,0,0,0.15,Shiv Sena
+AE2023-Rajasthan,SMBSP,1,0,115.0,1,0,0.0,Samrat Mihir Bhoj Samaj Party
+AE2023-Rajasthan,SP,5,0,3952.0,5,2,0.01,Samajwadi Party
+AE2023-Rajasthan,SWNTRABYKT,1,0,682.0,1,0,0.0,Swatantrata Abhivyakti Party
+AE2023-Rajasthan,UMEDPI,2,0,2668.0,2,0,0.01,Ummeed Party of India
+AE2023-Rajasthan,VM,1,0,33781.0,1,0,0.09,VM
+AE2023-Rajasthan,WPOI,3,0,1190.0,3,0,0.0,Welfare Party Of India
+AE2023-Rajasthan,nafp,1,0,208.0,1,0,0.0,National Future Party
+AE2023-Telangana,ABDP,11,0,5689.0,11,2,0.02,ABDP
+AE2023-Telangana,AIBPSP,1,0,80.0,1,0,0.0,All India Backward People Sunami Party
+AE2023-Telangana,AIFB,41,0,146130.0,40,1,0.63,All India Forward Bloc
+AE2023-Telangana,AIMEIEM,7,0,929.0,7,0,0.0,All India Majlis-E-Inquilab-E-Millat
+AE2023-Telangana,AIMEP,5,0,1371.0,5,1,0.01,All India Mahila Empowerment Party
+AE2023-Telangana,AIMIM,9,7,519379.0,2,0,2.23,All India Majlis-E-Ittehadul Muslimeen
+AE2023-Telangana,AINHCP,5,0,788.0,5,0,0.0,All India Hindustan Congress Party
+AE2023-Telangana,AINSMP,2,0,394.0,2,0,0.0,AINSMP
+AE2023-Telangana,AODRP,43,0,61960.0,43,7,0.27,Alliance of Democratic Reforms Party
+AE2023-Telangana,ASPKR,4,0,1002.0,4,0,0.0,Aazad Samaj Party (Kanshi Ram)
+AE2023-Telangana,AYSRCP,2,0,135.0,2,0,0.0,Anna YSR Congress Party
+AE2023-Telangana,BAHUBP,1,0,152.0,1,0,0.0,BAHUBP
+AE2023-Telangana,BALP,4,0,692.0,4,0,0.0,Baliraja Party
+AE2023-Telangana,BARESP,10,0,1948.0,10,1,0.01,Bahujan Republican Socialist Party
+AE2023-Telangana,BCUF,1,0,198.0,1,0,0.0,BCUF
+AE2023-Telangana,BCYP,45,0,12793.0,45,3,0.05,Bharatha Chaitanya Yuvajana Party
+AE2023-Telangana,BHOP,1,0,217.0,1,1,0.0,Bharosa Party
+AE2023-Telangana,BHRS,119,39,8753956.0,6,8,37.62,Bharat Rashtra Samithi
+AE2023-Telangana,BHRTSMJDLP,1,0,179.0,1,0,0.0,BHRTSMJDLP
+AE2023-Telangana,BHRTSWDCNG,15,0,2241.0,15,0,0.01,BHRTSWDCNG
+AE2023-Telangana,BJP,111,8,3257528.0,66,13,14.0,Bharatiya Janata Party
+AE2023-Telangana,BKSP,2,0,602.0,2,0,0.0,BKSP
+AE2023-Telangana,BLFP,10,0,2625.0,10,2,0.01,Bahujana Left Party
+AE2023-Telangana,BLIP,5,0,620.0,5,0,0.0,Blue India Party
+AE2023-Telangana,BMUP,33,0,8342.0,33,4,0.04,Bahujan Mukti Party
+AE2023-Telangana,BRS,1,0,90.0,1,0,0.0,BRS
+AE2023-Telangana,BSP,107,0,321074.0,105,9,1.38,Bahujan Samaj Party
+AE2023-Telangana,BUJNBHRTP,1,0,151.0,1,0,0.0,Bahujan Bharat Party
+AE2023-Telangana,CPI,1,1,80336.0,0,0,0.35,Communist Party of India
+AE2023-Telangana,CPI(M),19,0,52364.0,19,2,0.23,Communist Party of India (Marxist)
+AE2023-Telangana,CPI(ML)(L),4,0,593.0,4,0,0.0,Communist Party of India (Marxist-Leninist) (Liberation)
+AE2023-Telangana,CPIM,3,0,681.0,3,1,0.0,Communist Party Of India (marxist-leninist) Red Star
+AE2023-Telangana,DABAP,5,0,716.0,5,0,0.0,Dalita Bahujana Party
+AE2023-Telangana,DHRMSMJP,101,0,38953.0,101,9,0.17,Dharma Samaj Party
+AE2023-Telangana,DJHP,5,0,1235.0,5,0,0.01,Desh Janhit Party
+AE2023-Telangana,DJMK,1,0,48.0,1,0,0.0,Dravida Jananayaga Makkal Katchi
+AE2023-Telangana,GGP,6,0,3071.0,6,0,0.01,Gondvana Gantantra Party
+AE2023-Telangana,GNASURKP,8,0,1729.0,8,3,0.01,Gana Suraksha Party
+AE2023-Telangana,GNDWDKP,7,0,2960.0,7,1,0.01,Gondwana Dandkaranya Party
+AE2023-Telangana,IBP,4,0,1158.0,4,1,0.0,Indian Believers Party (IBP)
+AE2023-Telangana,INC,118,64,9235833.0,13,12,39.69,Indian National Congress
+AE2023-Telangana,IND,991,0,513873.0,991,89,2.21,Independent
+AE2023-Telangana,INDPJC,7,0,1080.0,7,2,0.0,Indian Praja Congress
+AE2023-Telangana,INJSP,1,0,98.0,1,0,0.0,INJSP
+AE2023-Telangana,IPBP,33,0,6446.0,33,2,0.03,India Praja Bandhu Party
+AE2023-Telangana,JAC,4,0,808.0,4,0,0.0,Janata Congress
+AE2023-Telangana,JASWP,4,0,1366.0,4,0,0.01,Jai Swaraj Party
+AE2023-Telangana,JJSP,2,0,889.0,2,0,0.0,Jatiya Jana Sena Party
+AE2023-Telangana,JMBP,13,0,2179.0,13,13,0.01,Jai Maha Bharath Party
+AE2023-Telangana,JNRJP,3,0,431.0,3,0,0.0,JNRJP
+AE2023-Telangana,JSKHP,13,0,2557.0,13,1,0.01,Jana Shankhaaraavam Party
+AE2023-Telangana,JnP,8,0,59001.0,8,1,0.25,Janasena Party
+AE2023-Telangana,LJD,3,0,369.0,3,1,0.0,Loktantrik Janta Dal
+AE2023-Telangana,MBT,7,0,49423.0,6,0,0.21,MBT
+AE2023-Telangana,MCPI,26,0,15344.0,26,4,0.07,Marxist Communist Party of India (United)
+AE2023-Telangana,MTRSP,5,0,2045.0,5,0,0.01,Mana Telangana Rashtra Samaikya Party
+AE2023-Telangana,NIP,5,0,732.0,5,0,0.0,New India Party
+AE2023-Telangana,NJANP,1,0,38.0,1,0,0.0,Nationalist Janshakti Party
+AE2023-Telangana,NNKP,3,0,593.0,3,0,0.0,National Nava Kranthi Party
+AE2023-Telangana,NRCP,26,0,7276.0,26,6,0.03,Navarang Congress Party
+AE2023-Telangana,PEOPRTCP,2,0,1685.0,2,0,0.01,People Protection Party
+AE2023-Telangana,PEP,16,0,2353.0,16,1,0.01,Praja Ektha Party
+AE2023-Telangana,PGSP,1,0,81.0,1,0,0.0,Pragatisheel Samaj Party
+AE2023-Telangana,PPID,4,0,1464.0,4,0,0.01,Peoples Party of India (Democratic)
+AE2023-Telangana,PPOI,25,0,4394.0,25,5,0.02,Pyramid Party of India
+AE2023-Telangana,PRCP,5,0,1617.0,5,0,0.01,Prabuddha Republican Party
+AE2023-Telangana,PRJSNP,1,0,484.0,1,0,0.0,PRJSNP
+AE2023-Telangana,PRJVLGUP,7,0,3518.0,7,0,0.02,Praja Velugu Party
+AE2023-Telangana,PRJVNIP,4,0,910.0,4,0,0.0,Prajavani Party
+AE2023-Telangana,PRSHP,8,0,4303.0,8,0,0.02,Praja Shanthi Party
+AE2023-Telangana,PS,3,0,541.0,3,1,0.0,Prajarajya Samithi
+AE2023-Telangana,RCPI(R),2,0,787.0,2,0,0.0,Revolutionary Communist Party Of India (rasik Bhatt)
+AE2023-Telangana,RDHP,2,0,294.0,2,0,0.0,RDHP
+AE2023-Telangana,RJ,1,0,118.0,1,0,0.0,Rashtriya Janmorcha
+AE2023-Telangana,RPC(S),2,0,323.0,2,0,0.0,Rashtriya Praja Congress (Secular)
+AE2023-Telangana,RPI,9,0,3033.0,9,0,0.01,Republican Party of India
+AE2023-Telangana,RPI(A),3,0,1607.0,3,1,0.01,Republican Party of India (A)
+AE2023-Telangana,RPPRINAT,6,0,2027.0,6,1,0.01,Republican Party of India (Athawale)
+AE2023-Telangana,RSHTSMNYPP,4,0,601.0,4,0,0.0,Rashtra Samanya Praja Party
+AE2023-Telangana,RSPS,1,0,36.0,1,0,0.0,Rashtriya Samaj Paksha
+AE2023-Telangana,RaJPa,1,0,1391.0,1,0,0.01,Rashtriya Jankranti Party
+AE2023-Telangana,SHP,4,0,923.0,4,0,0.0,SHP
+AE2023-Telangana,SJPI,6,0,1360.0,6,2,0.01,Social Justice Party of India
+AE2023-Telangana,SKJLP,2,0,346.0,2,0,0.0,Sakala Janula Party
+AE2023-Telangana,SP(I),7,0,3634.0,7,2,0.02,Socialist Party (India)
+AE2023-Telangana,SUCI,3,0,1332.0,3,1,0.01,Socialist Unity Centre Of India (COMMUNIST)
+AE2023-Telangana,TDDP,5,0,1073.0,5,1,0.0,TDDP
+AE2023-Telangana,TECPI,4,0,1893.0,4,1,0.01,TECPI
+AE2023-Telangana,TJP,3,0,2031.0,3,0,0.01,Telangana Jaghir Party
+AE2023-Telangana,TLGNARJYS,10,0,1678.0,10,0,0.01,Telangana Rajya Samithi
+AE2023-Telangana,TPJRP,2,0,130.0,2,0,0.0,Telangana Prajaa Jeevana Rythu Party
+AE2023-Telangana,TPSP,2,0,2320.0,2,0,0.01,Telangana Praja Shakthi Party
+AE2023-Telangana,TRP,8,0,1461.0,8,0,0.01,Telangana Republican Party
+AE2023-Telangana,TRPS,2,0,360.0,2,0,0.0,Telangana Rashtra Punahnirmana Samithi
+AE2023-Telangana,TSP,2,0,598.0,2,0,0.0,Telangana Sakalajanula Party
+AE2023-Telangana,URTP,3,0,784.0,3,0,0.0,URTP
+AE2023-Telangana,VSWABHRTP,1,0,55.0,1,0,0.0,VSWABHRTP
+AE2023-Telangana,VTRP,40,0,11379.0,40,2,0.05,Vidhyarthula Rajakiya Party
+AE2023-Telangana,YGATLSIP,30,0,11992.0,30,3,0.05,Yuga Thulasi Party
+AE2023-Telangana,YVTRP,3,0,1005.0,3,0,0.0,Yuva Taram Party
+AE2023-Telangana,mmsp,3,0,302.0,3,1,0.0,mmsp
+AE2023-Telangana,rpsn,1,0,75.0,1,0,0.0,Republican Sena
+AE2023-Telangana,sps,6,0,5324.0,6,0,0.02,sps
+AE2023-Telangana,telp,2,0,880.0,2,0,0.0,telp
+AE2023-Tripura,AIFB,1,0,26138.0,0,0,1.05,All India Forward Bloc
+AE2023-Tripura,AITC,28,0,22316.0,28,3,0.89,All India Trinamool Congress
+AE2023-Tripura,BJP,55,32,985797.0,2,12,39.51,Bharatiya Janata Party
+AE2023-Tripura,CPI,1,0,12063.0,0,0,0.48,Communist Party of India
+AE2023-Tripura,CPI(M),43,11,622829.0,4,2,24.96,Communist Party of India (Marxist)
+AE2023-Tripura,CPI(ML)(L),1,0,1020.0,1,0,0.04,Communist Party of India (Marxist-Leninist) (Liberation)
+AE2023-Tripura,INC,13,3,216637.0,0,1,8.68,Indian National Congress
+AE2023-Tripura,IND,58,0,56867.0,56,5,2.28,Independent
+AE2023-Tripura,IPFT,6,1,31838.0,5,1,1.28,IPFT
+AE2023-Tripura,NCPN,2,0,822.0,2,0,0.03,NCPN
+AE2023-Tripura,RPI(A),3,0,622.0,3,0,0.02,Republican Party of India (A)
+AE2023-Tripura,RPPRINAT,2,0,991.0,2,0,0.04,Republican Party of India (Athawale)
+AE2023-Tripura,RSP,1,0,17007.0,0,0,0.68,Revolutionary Socialist Party
+AE2023-Tripura,TLSP,1,0,1454.0,1,0,0.06,TLSP
+AE2023-Tripura,TMP,42,13,498182.0,14,6,19.97,TMP
+AE2023-Tripura,TRIPP,2,0,627.0,2,0,0.03,TRIPP
 AE2024-AndhraPradesh,ABJS,10,0,1819.0,10,0,0.01,Akhil Bharatiya Jan Sangh
 AE2024-AndhraPradesh,AIFB,14,0,17224.0,14,1,0.05,All India Forward Bloc
 AE2024-AndhraPradesh,AIMEP,1,0,276.0,1,0,0.0,All India Mahila Empowerment Party
