@@ -1,7 +1,7 @@
 // ---- Home: both Houses as seat charts, party highlight, recorded votes ----
 // Reads only the members, benches, divisions and votes datasets, so new members, bills and votes need no code change.
 // colour follows the party, never its rank; validated for colour-blind separation on the dark surface. Other parties share grey.
-const PCOL = {BJP: '#d06a2a', INC: '#3987e5', SP: '#c2477d', AITC: '#a8892a', DMK: '#8b6fe0', TDP: '#2f9a5c', 'JD(U)': '#4a95c8'};
+const PCOL = {BJP: '#d95926', INC: '#3987e5', SP: '#199e70', AITC: '#e8c547', DMK: '#c9b3f0', TDP: '#e6e6e6', 'JD(U)': '#d46fae'};   // the same party colours as every other page; the rest chosen to stay apart for colour-blind readers
 const GOT = '#9be7b4';   // the 'votes got' line; the 'votes needed' line keeps its dashed gold
 const OTHER = '#77777a', VCOL ={Aye: '#3fae6a', No: '#e5484d', Abstain: '#f2b233'}, NONE = '#424242', DNV = '#e5484d';   // DNV: seats that did not vote, red, kept together between the Noes and the Ayes
 const HOUSE = {LS: 'Lok Sabha', RS: 'Rajya Sabha'};

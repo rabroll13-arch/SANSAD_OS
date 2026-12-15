@@ -68,11 +68,11 @@ background:#161616}
 
 #dash-root { --dash-gutter: 0; }
 /* dark sandstone: text on red-sandstone buttons is light; focus rings are buff so they show on every surface */
-.ei-nav button[aria-current="page"], .ei-seg button[aria-pressed="true"], .ei-ssort[aria-pressed="true"] { color: #fbf3e8 !important; }
+.ei-nav button[aria-current="page"], .ei-seg button[aria-pressed="true"] { color: #fbf3e8 !important; }
 .ei :focus-visible { outline-color: #e4cba2 !important; }
 .ei-qmark, .ei-qlab { color: #d98a6f !important; }
 .ei a:hover { color: #e4cba2; }
-.ei { --ei-gut: clamp(16px, 3vw, 48px); --color-fg: #ececea; --color-fg-muted: #adadaa; --color-bg: #161616; --color-panel: #1c1c1c; --color-border-line: #333333; --cds-text-secondary: #bcbcb8; --cds-chart-grid: #272727; --cds-chart-axis: #4c4c4c; --cds-chart-reference: #5e5e5e; --cds-chart-muted: #8c8c8a; --cds-surface-popover: #232323; --cds-border: #525252;
+.ei { --ei-gut: clamp(16px, 3vw, 48px); --color-fg: #ececea; --color-fg-muted: #adadaa; --color-bg: #161616; --color-panel: #1c1c1c; --color-border-line: #333333; --cds-text-secondary: #bcbcb8; --cds-chart-grid: #272727; --cds-chart-axis: #4c4c4c; --cds-chart-reference: #5e5e5e; --cds-chart-muted: #8c8c8a; --cds-surface-popover: #232323; --cds-border: #6b6b6b;
   color-scheme: dark; background: #161616; min-height: 100%; padding: 0 max(var(--ei-gut), env(safe-area-inset-right, 0px)) 48px max(var(--ei-gut), env(safe-area-inset-left, 0px)); gap: 20px; align-content: start; }
 .ei a { color: #b4c7cc; }
 .ei-mast { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; margin: 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-right, 0px))) 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-left, 0px))); padding: 14px max(var(--ei-gut), env(safe-area-inset-right, 0px)) 14px max(var(--ei-gut), env(safe-area-inset-left, 0px)); background: #101010; border-bottom: 2px solid #b9563d; }
@@ -81,7 +81,7 @@ background:#161616}
 .ei-nav { display: flex; flex-wrap: wrap; gap: 4px; }
 .ei-nav button { all: unset; cursor: pointer; padding: 8px 14px; border-radius: 6px; color: #bcbcb8; font-size: 14px; }
 .ei-nav button:hover { color: #f4f4f2; background: #212121; }
-.ei-nav button[aria-current="page"] { color: #161616; background: #b9563d; font-weight: 600; }
+.ei-nav button[aria-current="page"] { color: #fbf3e8; background: #9f452f; font-weight: 600; }
 .ei button:focus-visible, .ei select:focus-visible, .ei input:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 /* on wide screens the top bar stays in view while the page scrolls */
 @media (min-width: 761px) { .ei-mast { position: sticky; top: 0; z-index: 5; } }
@@ -89,11 +89,12 @@ background:#161616}
 .ei-page > * { min-width: 0; }
 .ei-v { color: #e4cba2; font-size: 30px; }
 .ei .ei-card, .ei .ei-btn, .ei .ei-input, .ei .dash-select { background-color: #1c1c1c; color: #ececea; border-color: #424242; }
+.ei .ei-btn, .ei .ei-input, .ei .dash-select { border-color: #6b6b6b; }
 .ei-hero { display: grid; gap: 12px; padding-top: 18px; }
 .ei-hero .ei-lead { font-size: 20px; max-width: 60ch; }
 .ei-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(30px, 5vw, 52px); line-height: 1.08; margin: 0; color: #f4f4f2; text-wrap: balance; }
 .ei-doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 12px; }
-.ei-doors button { all: unset; cursor: pointer; background: #1c1c1c; border: 1px solid #424242; border-radius: 10px; padding: 16px; display: grid; gap: 6px; }
+.ei-doors button { all: unset; cursor: pointer; background: #1c1c1c; border: 1px solid #6b6b6b; border-radius: 10px; padding: 16px; display: grid; gap: 6px; }
 .ei-doors button:hover { border-color: #b9563d; }
 .ei-doors b { color: #e4cba2; font-weight: 600; }
 .ei-link { all: unset; cursor: pointer; color: #e4cba2; text-decoration: underline; text-underline-offset: 2px; }
@@ -103,15 +104,15 @@ background:#161616}
 .ei-mapgrid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 16px; align-items: start; }
 @media (max-width: 820px) { .ei-mapgrid { grid-template-columns: minmax(0, 1fr); } }
 .ei-seg { display: flex; flex-wrap: wrap; gap: 6px; }
-.ei-seg button { all: unset; cursor: pointer; padding: 7px 12px; border: 1px solid #424242; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
-.ei-seg button[aria-pressed="true"] { background: #b9563d; color: #161616; border-color: #b9563d; font-weight: 600; }
+.ei-seg button { all: unset; cursor: pointer; padding: 7px 12px; border: 1px solid #6b6b6b; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
+.ei-seg button[aria-pressed="true"] { background: #9f452f; color: #fbf3e8; border-color: #9f452f; font-weight: 600; }
 #bands button[style] { background: var(--c); color: var(--t); border-color: transparent; font-weight: 600; }
 #bands button[style][aria-pressed="true"] { box-shadow: 0 0 0 2px #161616, 0 0 0 4px #b9563d; }
 .ei-map { position: relative; min-height: 520px; }
 .ei-map svg { display: block; width: 100%; touch-action: none; cursor: grab; }
 .ei-map svg:active { cursor: grabbing; }
 .ei-zoom { display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px; }
-.ei-zoom button { all: unset; cursor: pointer; min-width: 34px; height: 34px; padding: 0 10px; box-sizing: border-box; text-align: center; line-height: 34px; border: 1px solid #424242; border-radius: 6px; color: #ececea; background: #212121; font-size: 16px; }
+.ei-zoom button { all: unset; cursor: pointer; min-width: 34px; height: 34px; padding: 0 10px; box-sizing: border-box; text-align: center; line-height: 34px; border: 1px solid #6b6b6b; border-radius: 6px; color: #ececea; background: #212121; font-size: 16px; }
 .ei-zoom button:hover { border-color: #b9563d; }
 .ei-map path.s { stroke: #161616; stroke-width: .6; vector-effect: non-scaling-stroke; cursor: pointer; }
 .ei-map path.s:hover { stroke: #f4f4f2; stroke-width: 1.5; }
@@ -144,7 +145,7 @@ background:#161616}
 .ei-qby cite::before { content: "— "; }
 .ei-qby small { color: #a3a3a0; font-size: 12px; }
 .ei-qctl { display: flex; gap: 6px; align-self: center; }
-.ei-qbtn { all: unset; cursor: pointer; width: 34px; height: 34px; box-sizing: border-box; display: grid; place-items: center; border: 1px solid #424242; border-radius: 50%; color: #e4cba2; background: rgba(22, 22, 22, .6); font-size: 15px; }
+.ei-qbtn { all: unset; cursor: pointer; width: 34px; height: 34px; box-sizing: border-box; display: grid; place-items: center; border: 1px solid #6b6b6b; border-radius: 50%; color: #e4cba2; background: rgba(22, 22, 22, .6); font-size: 15px; }
 .ei-qbtn:hover { border-color: #b9563d; background: #212121; }
 .ei-qbtn:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 .ei-qbar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; display: flex; }
@@ -192,9 +193,9 @@ background:#161616}
 .ei-sortbtn:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 .ei-rsw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
 .ei-sortrow { align-items: center; gap: 6px; }
-.ei-ssort { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border: 1px solid #424242; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
+.ei-ssort { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border: 1px solid #6b6b6b; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
 .ei-ssort i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
-.ei-ssort[aria-pressed="true"] { background: var(--c, #b9563d); border-color: var(--c, #b9563d); color: #161616; font-weight: 600; }
+.ei-ssort[aria-pressed="true"] { background: var(--c, #9f452f); border-color: var(--c, #9f452f); color: var(--t, #fbf3e8); font-weight: 600; }
 .ei-ssort[aria-pressed="true"] i { box-shadow: 0 0 0 2px #161616; }
 .ei-ssort:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 .ei-sbar { display: flex; height: 22px; min-width: 260px; border-radius: 6px; overflow: hidden; gap: 2px; background: #161616; }
@@ -249,7 +250,7 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
 .ei-devtile b { font-size: 17px; padding: 0 14px; } .ei-devtile span { font-size: 13px; color: #adadaa; padding: 4px 14px 0; line-height: 1.4; }
 .ei-devbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 8px 0 14px; } .ei-devbar h2 { margin: 0; flex: 1; font-size: 30px; }
 .ei-devsteps { display: flex; gap: 8px; }
-.ei-devfilter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 14px; padding: 10px 12px; background: #1f1f1f; border: 1px solid #333333; border-radius: 12px; position: sticky; top: 56px; z-index: 5; }
+.ei-devfilter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 14px; padding: 10px 12px; background: #1f1f1f; border: 1px solid #333333; border-radius: 12px; position: sticky; top: var(--ei-masth, 64px); z-index: 4; }
 .ei-dfq { min-width: 180px; } .ei-dfcount { color: #adadaa; font-size: 13px; margin-left: auto; }
 #dev > section.ei-card > h3.ei-h2 { display: none; }
 @media (prefers-reduced-motion: reduce) { .ei-devtile { transition: none; } .ei-devtile:hover { transform: none; } }
@@ -262,7 +263,7 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
 .ei-gsize small, .ei-grk { display: block; color: #8c8c8a; font-size: 12px; }
 .ei-gsize i { position: absolute; left: 8px; bottom: 5px; height: 5px; border-radius: 3px; background: #5b9fd6; max-width: calc(100% - 16px); }
 .ei-gchip { display: inline-block; padding: 2px 9px; border-radius: 999px; font-weight: 600; font-size: 13px; white-space: nowrap; }
-.ei-gok { color: #3f9e78; font-size: 13px; }
+.ei-gok { color: #2f9e8f; font-size: 13px; }
 .ei-gfell { display: block; color: #e0705f; font-size: 13px; white-space: nowrap; }
 .ei-gel span { display: block; font-weight: 600; }
 .ei-gel small { color: #adadaa; font-size: 12px; display: inline-flex; align-items: center; gap: 5px; }
@@ -321,7 +322,7 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
 .ei-eside .ei-esq { margin-top: 4px; }
 .ei-etake { margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #ececea; max-width: 70ch; }
 .ei-efoot { margin-top: 12px; }
-#economy .dash-select, #states .dash-select { height: 34px; box-sizing: border-box; padding: 0 10px; border: 1px solid #424242; border-radius: 6px; font-size: 13px; margin-top: 4px; }
+#economy .dash-select, #states .dash-select { height: 34px; box-sizing: border-box; padding: 0 10px; border: 1px solid #6b6b6b; border-radius: 6px; font-size: 13px; margin-top: 4px; }
 #govts .ei-filters { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; justify-content: space-between; }
 #govts .ei-filters label { display: inline-grid; gap: 2px; font-size: 12px; color: #adadaa; }
 .ei-gdot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
@@ -604,7 +605,7 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
       <p class="ei-note">2011-12 base year only: RBI’s older series are on other base years and are not comparable, so they are not joined on. The latest years are early estimates.</p></section>
     <section class="ei-card" id="econ-grow"><h3 class="ei-h2">Which states have the biggest economies, and which are growing fastest</h3>
       <div data-draw="egrownote" data-source="state_economy">—</div>
-      <div class="ei-key"><span><i style="background:#3f9e78"></i>Fast: 7% a year or more</span><span><i style="background:#b88a2e"></i>Steady: 5% to 7%</span><span><i style="background:#d0473a"></i>Slow: under 5%</span><span><i style="background:#5b9fd6"></i>Bar: size of the economy, against the biggest</span></div>
+      <div class="ei-key"><span><i style="background:#2f9e8f"></i>Fast: 7% a year or more</span><span><i style="background:#e0b84a"></i>Steady: 5% to 7%</span><span><i style="background:#c8452f"></i>Slow: under 5%</span><span><i style="background:#5b9fd6"></i>Bar: size of the economy, against the biggest</span></div>
       <div class="ei-scroll"><table class="ei-table ei-egrow"><thead><tr data-draw="egrowhead" data-source="state_economy"></tr></thead><tbody data-draw="egrow" data-source="state_economy"></tbody></table></div>
       <p class="ei-note">The economy here is the state’s income (net state domestic product) from the Reserve Bank of India, with inflation taken out (constant 2011-12 prices), so growth is real growth. Click a column heading to sort, or a state to follow it on this page. Last state election: the year of the latest assembly election on this site and who formed the government after it. Every state also voted in the 2024 Lok Sabha election.</p></section>
     <section class="ei-card" id="econ-rank"><h3 class="ei-h2">Where each state’s income comes from</h3>
@@ -640,7 +641,7 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
     <section class="ei-card" id="dev-score"><h3 class="ei-h2">Scorecard: how each state does, section by section</h3>
       <div data-draw="dstory">—</div>
       <h4 class="ei-igrp">Every state, area by area</h4>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Strong: 67–100</span><span><i style="background:#b88a2e"></i>Middling: 34–66</span><span><i style="background:#d0473a"></i>Weak: 0–33</span><span><b style="color:#3f9e78">▲</b> better / <b style="color:#d0473a">▼</b> worse since the last assembly election</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Strong: 67–100</span><span><i style="background:#e0b84a"></i>Middling: 34–66</span><span><i style="background:#c8452f"></i>Weak: 0–33</span><span><b style="color:#2f9e8f">▲</b> better / <b style="color:#c8452f">▼</b> worse since the last assembly election</span></div>
       <div class="ei-filters"><label>Sort by <select class="dash-select" data-draw="dscoresort" aria-label="Sort the scorecard by"></select></label><button type="button" class="ei-btn" id="dscoredir"></button></div>
       <p class="ei-note">Each score is a position out of 100 among all states: 100 is the best, 0 the worst. Click a state for its full story in figures; click a heading to sort.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-dscore"><thead><tr data-draw="dscorehead"></tr></thead><tbody data-draw="dscore"></tbody></table></div>
@@ -668,41 +669,41 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
       <div data-draw="dparty"></div></section>
     <section class="ei-card" id="dev-infra"><h3 class="ei-h2">Electricity and roads</h3>
       <div data-draw="infranote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#b88a2e"></i>Near India</span><span><i style="background:#d0473a"></i>Below India: under 0.75 times</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#e0b84a"></i>Near India</span><span><i style="background:#c8452f"></i>Below India: under 0.75 times</span></div>
       <p class="ei-note">“2.8×” means 2.8 times the India figure. Growth groups: Fast is 6% a year or more, Steady 3–6%, Slow under 3%. Click a heading to sort; click a state to follow it on the Economy pages too.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="infrahead"></tr></thead><tbody data-draw="infra"></tbody></table></div>
       <p class="ei-note">Electricity per person is the power a state actually got in the year (kWh, also called units), divided by its people; “did supply meet demand” compares what it got with what it needed. Roads are all roads (national and state highways, district, rural, urban and project roads) at the end of March. Road density is km of road per 100 sq km of the state’s area (Census 2011). Telangana and Andhra Pradesh are split by their 2011 districts, so the 2014 move of seven mandals from Khammam to Andhra Pradesh is not reflected; Jammu &amp; Kashmir uses the area India administers. “Per lakh people” uses the population behind RBI’s own income figures for that year. Big jumps in a state’s road length can come from roads being counted differently, not only from new building.</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 134–137 (from the Central Electricity Authority) and Table 142 (from the Ministry of Road Transport and Highways); people from Tables 19 and 23. Area: Census of India 2011, Table A-01 (Office of the Registrar General &amp; Census Commissioner). Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-industry"><h3 class="ei-h2">Factories and manufacturing</h3>
       <div data-draw="indnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#b88a2e"></i>Near India</span><span><i style="background:#d0473a"></i>Below India: under 0.75 times</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#e0b84a"></i>Near India</span><span><i style="background:#c8452f"></i>Below India: under 0.75 times</span></div>
       <p class="ei-note">Growth in factory jobs: Fast is 5% a year or more, Steady 2–5%, Slow under 2% (or falling). Click a heading to sort.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="indhead"></tr></thead><tbody data-draw="ind"></tbody></table></div>
       <p class="ei-note">Factories, workers: registered factories covered by the Annual Survey of Industries, which counts units with 10 or more workers using power (20 or more without); small and household units are not included. Workers per lakh people uses the population behind RBI’s own income figures for the same year. Manufacturing’s share is manufacturing’s gross value added as a share of the state’s total, at current prices; the India figure adds up the states with figures.</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 116 and 122 (from the Annual Survey of Industries, MoSPI) and Tables 25 and 33 (state accounts); people from Tables 19 and 23. Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-health"><h3 class="ei-h2">Health</h3>
       <div data-draw="healthnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Better: better than India</span><span><i style="background:#b88a2e"></i>Near: close to India</span><span><i style="background:#d0473a"></i>Worse: worse than India</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: better than India</span><span><i style="background:#e0b84a"></i>Near: close to India</span><span><i style="background:#c8452f"></i>Worse: worse than India</span></div>
       <p class="ei-note">“0.5×” means half the India figure; for deaths, lower is better. Life expectancy: within 2 years of India counts as near. Click a heading to sort (first click puts the best first). “1st of 35” is the best place.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="healthhead"></tr></thead><tbody data-draw="health"></tbody></table></div>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 4, 5 and 7, from the Registrar General’s Sample Registration System (infant deaths 2024; maternal deaths 2022-24; life expectancy 2020-24, both sexes). The survey reports maternal deaths and life expectancy only for the larger states, and the small states’ and UTs’ infant-death figures come from small samples, so they can swing from year to year. Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-jobs"><h3 class="ei-h2">Jobs, poverty and school</h3>
       <div data-draw="jobsnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Better: better than India</span><span><i style="background:#b88a2e"></i>Near: close to India</span><span><i style="background:#d0473a"></i>Worse: worse than India</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: better than India</span><span><i style="background:#e0b84a"></i>Near: close to India</span><span><i style="background:#c8452f"></i>Worse: worse than India</span></div>
       <p class="ei-note">For unemployment and poverty, lower is better; for enrolment, higher is better. Click a heading to sort (first click puts the best first).</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="jobshead"></tr></thead><tbody data-draw="jobs"></tbody></table></div>
       <p class="ei-note">Unemployment: people aged 15 and over who want work and have none, per 1,000 in the labour force, usual status (Periodic Labour Force Survey, MoSPI, 2025). Multidimensional poverty: share of people deprived in a third or more of 12 measures of health, education and living standards (NITI Aayog, from NFHS-5, 2019-21). Enrolment: gross enrolment ratio for classes 9–12, which can pass 100% when older or younger pupils are enrolled (UDISE+, Ministry of Education, 2025-26).</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 8, 9, 10 and 1. Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-budget"><h3 class="ei-h2">State budgets: borrowing, debt and spending</h3>
       <div data-draw="budgetnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Better</span><span><i style="background:#b88a2e"></i>Near</span><span><i style="background:#d0473a"></i>Worse</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better</span><span><i style="background:#e0b84a"></i>Near</span><span><i style="background:#c8452f"></i>Worse</span></div>
       <p class="ei-note">Fiscal deficit: Better is within the 3% of GSDP limit most states set in their fiscal responsibility laws, Near is 3–4%, Worse is above 4%. Debt: Better is 25% of GSDP or less, Near 25–35%, Worse above 35% (this site’s grouping; the 2017 FRBM review committee suggested 20% for states). Spending columns are compared with all states together. Click a heading to sort (first click puts the best first).</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="budgethead"></tr></thead><tbody data-draw="budget"></tbody></table></div>
       <p class="ei-note">All figures are 2023-24 accounts, the latest audited year; GSDP is at current prices. Fiscal deficit is what a state borrowed to cover the gap between its spending and its income in the year. Debt is total outstanding liabilities at the end of March 2024. “Building assets” is capital outlay (roads, buildings, irrigation, power and so on), not loans or debt repayment. Social spending covers education, health, water and sanitation, housing, welfare of weaker sections, nutrition and other social services; per person uses the population behind RBI’s income figures. Union territories without their own legislature are not in RBI’s state budget tables.</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 160, 170, 171 and 172 (from RBI’s State Finances: A Study of Budgets) and Table 21 (GSDP). Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-crime"><h3 class="ei-h2">Crime</h3>
       <div data-draw="crimenote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Better: under 0.75 times India’s rate</span><span><i style="background:#b88a2e"></i>Near India</span><span><i style="background:#d0473a"></i>Worse: 1.25 times or more</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: under 0.75 times India’s rate</span><span><i style="background:#e0b84a"></i>Near India</span><span><i style="background:#c8452f"></i>Worse: 1.25 times or more</span></div>
       <p class="ei-note">Lower is better. Click a heading to sort (first click puts the lowest first).</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="crimehead"></tr></thead><tbody data-draw="crime"></tbody></table></div>
       <p class="ei-note">Rates are cases registered in 2024 per lakh people, using NCRB’s mid-year population projections; crimes against women are per lakh women, and crimes against Scheduled Castes per lakh SC people as counted in the 2011 Census, which is out of date. Where a state had fewer than 20 cases against Scheduled Castes the rate is not shown. NCRB itself cautions that states with online or easier registration of complaints can show higher figures, so rates are not a straight measure of how safe a state is.</p>
@@ -932,7 +933,7 @@ $$('#quotes').forEach((card) => {
 // ---- Home: both Houses as seat charts, party highlight, recorded votes ----
 // Reads only the members, benches, divisions and votes datasets, so new members, bills and votes need no code change.
 // colour follows the party, never its rank; validated for colour-blind separation on the dark surface. Other parties share grey.
-const PCOL = {BJP: '#d06a2a', INC: '#3987e5', SP: '#c2477d', AITC: '#a8892a', DMK: '#8b6fe0', TDP: '#2f9a5c', 'JD(U)': '#4a95c8'};
+const PCOL = {BJP: '#d95926', INC: '#3987e5', SP: '#199e70', AITC: '#e8c547', DMK: '#c9b3f0', TDP: '#e6e6e6', 'JD(U)': '#d46fae'};   // the same party colours as every other page; the rest chosen to stay apart for colour-blind readers
 const GOT = '#9be7b4';   // the 'votes got' line; the 'votes needed' line keeps its dashed gold
 const OTHER = '#77777a', VCOL ={Aye: '#3fae6a', No: '#e5484d', Abstain: '#f2b233'}, NONE = '#424242', DNV = '#e5484d';   // DNV: seats that did not vote, red, kept together between the Noes and the Ayes
 const HOUSE = {LS: 'Lok Sabha', RS: 'Rajya Sabha'};
@@ -1161,9 +1162,13 @@ dash.draw('pvsum', (el) => {
 // Reads state_economy (RBI Handbook), seats (Lok Sabha 2024 results) and shapes (the Map tab's seat outlines).
 // Income figures stay on the 2011-12 base year: older base years are not comparable and are not drawn.
 // Colours are the Map tab's: BJP, INC and SP have their own colour, every other party is grey and named on the map.
-const EPC = {BJP: '#d95926', INC: '#3987e5', SP: '#199e70'}, EGREY = '#77777a', ENODATA = '#333333';
+const EPC = {BJP: '#d95926', INC: '#3987e5', SP: '#199e70'}, EGREY = '#77777a', ENODATA = 'url(#enodata)';
+// no figure: a grey hatch, so a missing state never looks like empty background. One pattern for every map on the page; legends use the same stripes in CSS
+const ENOBG = 'repeating-linear-gradient(45deg, #4a4a4a 0 3px, #2a2a2a 3px 6px)', ebg = (c) => c === ENODATA ? ENOBG : c;
+(() => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('width', '0'); s.setAttribute('height', '0'); s.setAttribute('aria-hidden', 'true'); s.style.position = 'absolute';
+  s.innerHTML = '<defs><pattern id="enodata" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2a2a2a"/><rect width="3" height="6" fill="#4a4a4a"/></pattern></defs>'; document.body.append(s); })();
 // turnout: slate to white, so it never reads as a party colour (INC is blue)
-const ERAMP = ['#2f5aa0', '#3d7ccc', '#5f9fe6', '#94c2f4', '#d0e6fd'];
+const ERAMP = ['#3a3a3a', '#5e5a54', '#8a8172', '#b9a88a', '#e4cba2'];
 // income heat: blue (poorest) through teal and green to yellow (richest), checked for colour-blind separation and contrast on the dark card
 const EHEAT = ['#4650b0', '#1f88b8', '#1fb08a', '#86d35a', '#f4e55a'];
 const eramp = () => eColor === 'income' ? EHEAT : ERAMP;
@@ -1171,7 +1176,10 @@ const eramp = () => eColor === 'income' ? EHEAT : ERAMP;
 const EBINS = {income: [0.75, 1, 1.25, 1.75], turnout: [55, 62, 70, 78]};
 const ELAB = {income: ['Under 0.75× India', '0.75–1× India', '1–1.25× India', '1.25–1.75× India', '1.75× India and over'], turnout: ['Under 55%', '55–62%', '62–70%', '70–78%', '78% and over']};
 // four sector groups, fixed order. Soft, light tones kept clear of the party hues (BJP orange, INC blue, SP green), with dark labels on them
-const EGROUPS = [['Farming', '#33a862'], ['Industry', '#3a86d6'], ['Construction', '#d97a2c'], ['Services', '#9b70e6']];
+const EGROUPS = [['Farming', '#e8d9b0', '#161616'], ['Industry', '#a7bfe0', '#161616'], ['Construction', '#e0b0a0', '#161616'], ['Services', '#5e5a54', '#f4f4f2']];   // name, fill, text on it
+const etxt = (k) => (EGROUPS.find(([g]) => g === k) || [])[2] || '#161616';
+// Services is dark, so its map gets its own warm-grey scale; the others build theirs from their fill
+const ESRAMP = {Services: ['#3a3836', '#5e5a54', '#87827a', '#b3ada3', '#dedad2']};
 // party codes readers may not know, in the short form newspapers use; the full name comes from parties.csv
 const ESHORT = {SHSUBT: 'Shiv Sena (UBT)', NCPSP: 'NCP (SP)', SHS: 'Shiv Sena', LJPRV: 'LJP (RV)', AAAP: 'AAP', JKN: 'JKNC', IND: 'Independent', JnP: 'Janasena', 'CPI(ML)(L)': 'CPI(ML)L', BHRTADVSIP: 'BAP', ASPKR: 'ASP (KR)', AJSUP: 'AJSU', HAMS: 'HAM (S)', ADAL: 'Apna Dal (S)', VOTPP: 'VPP'};
 const epname = (p) => ESHORT[p] || p;
@@ -1419,7 +1427,7 @@ dash.draw('emap', (el) => {
 dash.draw('emapkey', (el) => {
   const items = eColor === 'party' ? [...Object.entries(EPC).map(([k, v]) => [v, k]), [EGREY, 'Other parties (named on the map)'], ['stripe', 'Tied for most seats']]
     : [...ELAB[eColor].map((l, i) => [eramp()[i], l]), [ENODATA, 'No figure']];
-  el.replaceChildren(...items.map(([c, l]) => { const s = document.createElement('span'), i = document.createElement('i'); if (c === 'stripe') i.style.background = `repeating-linear-gradient(45deg, ${EPC.BJP} 0 4px, ${EGREY} 4px 8px)`; else i.style.background = c; s.append(i, l); return s; }));
+  el.replaceChildren(...items.map(([c, l]) => { const s = document.createElement('span'), i = document.createElement('i'); if (c === 'stripe') i.style.background = `repeating-linear-gradient(45deg, ${EPC.BJP} 0 4px, ${EGREY} 4px 8px)`; else i.style.background = ebg(c); s.append(i, l); return s; }));
 });
 // ---- income and turnout: one dot per state, coloured by the party that won most seats, sized by seats ----
 const escatData = () => { const {y, S, india} = eranked(), SUM = esum(); return {y, india, D: S.map((s) => ({...s, m: SUM.get(s.state)})).filter((d) => d.m && d.m.turnout)}; };
@@ -1527,7 +1535,7 @@ function eindicators() {
   const MC = new Map(), mix = (st) => { if (!MC.has(st)) { const m = emix(st, want); MC.set(st, m && m.now.t ? m.now : null); } return MC.get(st); }, all = emixAll(want);
   return [
     {id: 'income', group: 'Economy', label: `Income per person, ${y}`, short: 'Income per person', ramp: EHEAT, fmt: rupee, get: (st) => V.get(st) ?? null, ref: india, refLabel: 'India'},
-    ...EGROUPS.map(([k, c]) => ({id: 'sh_' + k, group: 'Where the income comes from', label: `${k}: share of income, ${want}`, short: `${k} share of income`, color: c, fmt: ept,
+    ...EGROUPS.map(([k, c]) => ({id: 'sh_' + k, group: 'Where the income comes from', label: `${k}: share of income, ${want}`, short: `${k} share of income`, color: c, ramp: ESRAMP[k], fmt: ept,
       get: (st) => { const m = mix(st); return m ? 100 * m.g[k] / m.t : null; }, ref: all.t ? 100 * all.g[k] / all.t : null, refLabel: 'All states together',
       note: (st) => { const m = mix(st); return m && m.y !== want ? `${m.y} figure` : ''; }})),
     {id: 'turnout', group: 'Lok Sabha 2024', label: 'Turnout, Lok Sabha 2024', short: 'Turnout', ramp: ERAMP, fmt: ept, get: (st) => SUM.get(st)?.turnout ?? null, ref: eindiaTurnout(), refLabel: 'India'},
@@ -1563,7 +1571,7 @@ dash.draw('eindmap', (el) => {
   if (eZoom && !states.includes(eZoom)) eZoom = '';
   el.replaceChildren();
   const key = document.createElement('div'); key.className = 'ei-key';
-  [...sc.legend, [ENODATA, d.none || 'No figure']].forEach(([c, l]) => { const s = document.createElement('span'), i = document.createElement('i'); i.style.background = c; s.append(i, l); key.append(s); });
+  [...sc.legend, [ENODATA, d.none || 'No figure']].forEach(([c, l]) => { const s = document.createElement('span'), i = document.createElement('i'); i.style.background = ebg(c); s.append(i, l); key.append(s); });
   const grid = document.createElement('div'); grid.className = 'ei-mapgrid ei-emapgrid';
   const box = document.createElement('div'); box.className = 'ei-econ ei-emap';
   const side = document.createElement('aside'); side.className = 'ei-eside'; side.setAttribute('aria-live', 'polite');
@@ -1609,7 +1617,7 @@ dash.draw('eindmap', (el) => {
   const h = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; x.textContent = txt; side.append(x); return x; };
   const row = (dd, scl, st) => {
     const b = document.createElement('button'); b.type = 'button'; b.className = 'ei-irow'; b.setAttribute('aria-pressed', String(dd.id === d.id));
-    const i = document.createElement('i'); i.style.background = scl.color(st);
+    const i = document.createElement('i'); i.style.background = ebg(scl.color(st));
     const t = document.createElement('span'); t.textContent = dd.short;
     const v = document.createElement('b'); v.textContent = scl.text(st);
     const sub = document.createElement('small'); const r = scl.rank.get(st);
@@ -1731,7 +1739,7 @@ function erankRows() {
 dash.draw('erankhead', (el) => {
   const mk = (key, label, col) => {
     const b = document.createElement('button'); b.type = 'button'; b.className = 'ei-ssort'; b.setAttribute('aria-pressed', String(eRankBy === key));
-    if (col) { b.style.setProperty('--c', col); const i = document.createElement('i'); b.append(i); }
+    if (col) { b.style.setProperty('--c', col); b.style.setProperty('--t', etxt(key)); const i = document.createElement('i'); b.append(i); }
     b.append(label + (eRankBy === key && key !== 'state' ? (eRankDir < 0 ? ' — highest first' : ' — lowest first') : ''));
     b.onclick = () => { if (eRankBy === key) eRankDir = -eRankDir; else { eRankBy = key; eRankDir = key === 'state' ? 1 : -1; } dash.draw('erankhead'); dash.draw('erank'); };
     return b;
@@ -1749,12 +1757,12 @@ dash.draw('erank', (tb) => {
     // one bar, four coloured parts, each labelled with its share when there is room
     const c2 = tr.insertCell(), bar = document.createElement('div'); bar.className = 'ei-sbar';
     bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', `${d.state}: ` + EGROUPS.map(([k]) => `${k} ${Math.round(d.sh[k])}%`).join(', '));
-    EGROUPS.forEach(([k, col]) => { const seg = document.createElement('span'); seg.style.width = d.sh[k].toFixed(2) + '%'; seg.style.background = col; seg.title = `${k}: ${d.sh[k].toFixed(1)}%`;
+    EGROUPS.forEach(([k, col]) => { const seg = document.createElement('span'); seg.style.width = d.sh[k].toFixed(2) + '%'; seg.style.background = col; seg.style.color = etxt(k); seg.title = `${k}: ${d.sh[k].toFixed(1)}%`;
       if (d.sh[k] >= 9) seg.textContent = Math.round(d.sh[k]) + '%'; if (k === eRankBy) seg.className = 'on'; bar.append(seg); });
     c2.append(bar);
     // the biggest source, in words and its colour
     const [bk, bv] = EGROUPS.map(([k]) => [k, d.sh[k]]).sort((x, y) => y[1] - x[1])[0], bc = EGROUPS.find(([k]) => k === bk)[1];
-    const c3 = tr.insertCell(), chip = document.createElement('span'); chip.className = 'ei-gchip'; chip.style.background = bc; chip.style.color = '#161616'; chip.textContent = `${bk} ${Math.round(bv)}%`; c3.append(chip);
+    const c3 = tr.insertCell(), chip = document.createElement('span'); chip.className = 'ei-gchip'; chip.style.background = bc; chip.style.color = etxt(bk); chip.textContent = `${bk} ${Math.round(bv)}%`; c3.append(chip);
     const c4 = tr.insertCell(); c4.className = 'ei-srank';
     if (eRankBy !== 'state') { c4.textContent = `${ord(rank[eRankBy].get(d.state))} of ${n}`; }
     return tr;
@@ -1863,7 +1871,7 @@ function egrowRows() {
 }
 const elakhcr = (v) => '₹' + (v / 1e5).toFixed(v >= 1e6 ? 1 : 2) + ' lakh crore';
 // three growth groups, a word and a colour each: the colour never stands alone
-const EGB = [[7, 'Fast', '#3f9e78', '#161616'], [5, 'Steady', '#b88a2e', '#161616'], [-1e9, 'Slow', '#d0473a', '#161616']];
+const EGB = [[7, 'Fast', '#2f9e8f', '#161616'], [5, 'Steady', '#e0b84a', '#161616'], [-1e9, 'Slow', '#c8452f', '#161616']];
 const egband = (g) => EGB.find(([t]) => g >= t);
 const egchip = (g) => {
   const s = document.createElement('span'); if (g === null) { s.textContent = '—'; return s; }
@@ -1959,8 +1967,8 @@ const dfOn = () => !!(DF.q || DF.zone || DF.type || DF.ally);
 const DFTOPICS = new Set(['dev-score', 'dev-scat', 'dev-infra', 'dev-industry', 'dev-health', 'dev-jobs', 'dev-budget', 'dev-crime']);
 const DFDRAW = ['dstory', 'dscore', 'dscoremore', 'dscat', 'dscatnote', 'infra', 'ind', 'health', 'jobs', 'budget', 'crime'];
 // three groups, a word and a colour each: the colour never stands alone
-const IVS = [[1.25, 'Above India', '#3f9e78'], [0.75, 'Near India', '#b88a2e'], [-1, 'Below India', '#d0473a']];
-const IGR = [[6, 'Fast', '#3f9e78'], [3, 'Steady', '#b88a2e'], [-1e9, 'Slow', '#d0473a']];
+const IVS = [[1.25, 'Above India', '#2f9e8f'], [0.75, 'Near India', '#e0b84a'], [-1, 'Below India', '#c8452f']];
+const IGR = [[6, 'Fast', '#2f9e8f'], [3, 'Steady', '#e0b84a'], [-1e9, 'Slow', '#c8452f']];
 const ichip = (bands, x, text) => {
   const s = document.createElement('span'); if (x === null) { s.textContent = '—'; return s; }
   const [, w, c] = bands.find(([t]) => x >= t); s.className = 'ei-gchip'; s.style.background = c; s.style.color = '#161616'; s.textContent = text ? `${w} · ${text}` : w; return s;
@@ -2048,7 +2056,7 @@ dash.draw('infranote', (el) => {
   el.append(ul);
 });
 // ---- industry: factories, factory jobs, and manufacturing's share of the economy (same handbook; ASI and state accounts) ----
-const IJG = [[5, 'Fast', '#3f9e78'], [2, 'Steady', '#b88a2e'], [-1e9, 'Slow', '#d0473a']];
+const IJG = [[5, 'Fast', '#2f9e8f'], [2, 'Steady', '#e0b84a'], [-1e9, 'Slow', '#c8452f']];
 let jSortBy = 'wl', jSortDir = -1;
 function indRows() {
   const states = Object.keys(INFRA.factories || {}).filter((s) => s !== 'India' && s !== 'Lakshadweep');
@@ -2123,7 +2131,7 @@ dash.draw('indnote', (el) => {
 });
 // ---- reusable ranked table for the social measures: one column per measure, each compared with India ----
 // col: {k, m (measure), t (heading), lower (true when a lower figure is better), fmt, band(v, india) -> 0 good / 1 near / 2 bad, chip(v, india) -> text, sub(d)}
-const SBAND = [['#3f9e78', 'Better'], ['#b88a2e', 'Near'], ['#d0473a', 'Worse']];  // the key above each table says 'than India'
+const SBAND = [['#2f9e8f', 'Better'], ['#e0b84a', 'Near'], ['#c8452f', 'Worse']];  // the key above each table says 'than India'
 const ratioBand = (lower, lo = 0.8, hi = 1.2) => (v, ind) => { const r = v / ind; return lower ? (r <= lo ? 0 : r < hi ? 1 : 2) : (r >= hi ? 0 : r > lo ? 1 : 2); };
 const latestYear = (m) => { const cnt = {}; Object.entries(INFRA[m] || {}).forEach(([st, s]) => { if (st !== 'India') s.forEach((p) => { cnt[p[0]] = (cnt[p[0]] || 0) + 1; }); });
   const most = Math.max(0, ...Object.values(cnt)); return Object.keys(cnt).filter((y) => cnt[y] >= most * 0.8).sort().pop() || ''; };
@@ -2327,13 +2335,13 @@ function devScores() {
   return DCACHE;
 }
 // score colours: a word goes with every colour
-const DBAND = [[66.5, '#3f9e78', 'Strong'], [33.5, '#b88a2e', 'Middling'], [-1, '#d0473a', 'Weak']];
+const DBAND = [[66.5, '#2f9e8f', 'Strong'], [33.5, '#e0b84a', 'Middling'], [-1, '#c8452f', 'Weak']];
 const dband = (v) => DBAND.find(([t]) => v >= t);
 const dcell = (v, sub) => {
   const s = document.createElement('span'); if (v === null || v === undefined || !Number.isFinite(v)) { s.className = 'ei-dna'; s.textContent = '—'; return s; }
   const [, c, w] = dband(v); s.className = 'ei-dheat'; s.style.background = c + '33'; s.style.boxShadow = `inset 0 -2px 0 ${c}99`; s.textContent = Math.round(v); s.title = `${w}: ${Math.round(v)} out of 100${sub ? ' · ' + sub : ''}`; return s;
 };
-const dTW = {Improving: ['▲', '#3f9e78'], Worsening: ['▼', '#d0473a'], Flat: ['▶', '#8a97b0'], Better: ['▲', '#3f9e78'], Worse: ['▼', '#d0473a']};
+const dTW = {Improving: ['▲', '#2f9e8f'], Worsening: ['▼', '#c8452f'], Flat: ['▶', '#8a97b0'], Better: ['▲', '#2f9e8f'], Worse: ['▼', '#c8452f']};
 const dbadge = (word, text) => { const s = document.createElement('span'); s.className = 'ei-dbadge'; const [a, c] = dTW[word]; s.style.color = c; s.textContent = `${a} ${text || word}`; return s; };
 const dgov = (g) => { const t = document.createElement('small'), dot = document.createElement('i'); dot.className = 'ei-gdot'; dot.style.background = GPC[g.formed_party] || GOTH; t.append(dot, `${epname(g.formed_party)}, elected ${g.year}`); return t; };
 const dToCard = (st) => { epick(st); devShow('dev-card', true); };
@@ -2407,7 +2415,7 @@ function dLine(r) {
   return `Best in ${DSN[hi]}; weakest in ${DSN[lo]}`;
 }
 const dSquares = (r) => { const w = document.createElement('span'); w.className = 'ei-dsq'; DSEC.forEach(([k, t]) => { const i = document.createElement('i'), v = r.sec[k];
-  i.style.background = v === null ? '#333333' : dband(v)[1]; i.title = `${t}: ${v === null ? 'not enough figures' : `${dband(v)[2].toLowerCase()} (${Math.round(v)})`}`; w.append(i); }); return w; };
+  i.style.background = v === null ? 'repeating-linear-gradient(45deg, #4a4a4a 0 3px, #2a2a2a 3px 6px)' : dband(v)[1]; i.title = `${t}: ${v === null ? 'not enough figures' : `${dband(v)[2].toLowerCase()} (${Math.round(v)})`}`; w.append(i); }); return w; };
 const dPos = (st) => st + (/s$/.test(st) ? '’' : '’s');
 const dChange = (r, word) => r.items.filter((i) => i.since && !i.since.soon && i.since.word === word).sort((a, b) => Math.abs(b.since.rel) - Math.abs(a.since.rel))[0];
 dash.draw('dstory', (el) => {
@@ -2426,11 +2434,11 @@ dash.draw('dstory', (el) => {
   const card = (kicker, colour, r, head, body) => cards.push({kicker, colour, r, head, body});
   // leader
   { const strong = dSecs(top, (v) => v >= 66.5), best = dItems(top).sort((a, b) => b.pct - a.pct)[0], next = pool.slice(1, 3).map((r) => r.state);
-    card('Top of the table', '#3f9e78', top, `${top.state} leads${dfOn() ? ' this group' : ' the country'}`,
+    card('Top of the table', '#2f9e8f', top, `${top.state} leads${dfOn() ? ' this group' : ' the country'}`,
       [strong.length ? `Strong in ${dList(strong)}.` : `No single area stands out; it is steady across the board.`, best ? `Stand-out figure: ${dFig(best)}.` : '', next.length ? `${dList(next)} follow${next.length > 1 ? '' : 's'}.` : ''].join(' ')); }
   // the one furthest behind, with a bright spot
   { const weak = dSecs(bot, (v) => v < 33.5), worst = dItems(bot).sort((a, b) => a.pct - b.pct)[0], [hi] = dEnds(bot);
-    card('Most ground to make up', '#d0473a', bot, `${bot.state} trails, but not everywhere`,
+    card('Most ground to make up', '#c8452f', bot, `${bot.state} trails, but not everywhere`,
       [weak.length ? `Behind in ${dList(weak)}.` : '', worst ? `Widest gap: ${dFig(worst)}.` : '', hi ? `A bright spot: ${DSN[hi]}, where it is ${ord(bot.srank[hi])} of ${secN(hi)}.` : ''].join(' ')); }
   // rich but behind somewhere
   { const rich = pool.filter((r) => incI(r) && incI(r).rank && incI(r).rank <= Math.ceil(inc.n / 3) && !used.has(r.state)).map((r) => { const lo = dEnds(r)[1]; return {r, lo, gap: incI(r).pct - r.sec[lo]}; })
@@ -2447,7 +2455,7 @@ dash.draw('dstory', (el) => {
   const minN = dfOn() ? 5 : 8, imp = pool.filter((r) => r.nsince >= minN).map((r) => ({r, net: (r.better - r.worse) / r.nsince})).sort((a, b) => b.net - a.net);
   if (imp.length >= 2) {
     const up = imp[0].r, dn = imp[imp.length - 1].r, ex = (r, w) => { const i = dChange(r, w); return i ? `${i.m.short} went from ${i.m.fmt(i.since.a)} to ${i.m.fmt(i.since.b)} (${i.since.from} to ${i.since.to}).` : ''; };
-    if (imp[0].net > 0) card('Climbing', '#3f9e78', up, `${up.state} has improved most since its ${up.gov.year} election`, `Better on ${up.better} of ${up.nsince} measures, worse on ${up.worse}. ${ex(up, 'Better')}`);
+    if (imp[0].net > 0) card('Climbing', '#2f9e8f', up, `${up.state} has improved most since its ${up.gov.year} election`, `Better on ${up.better} of ${up.nsince} measures, worse on ${up.worse}. ${ex(up, 'Better')}`);
     if (imp[imp.length - 1].net < 0) card('Slipping', '#d97a2c', dn, `${dn.state} has slipped most since its ${dn.gov.year} election`, `Worse on ${dn.worse} of ${dn.nsince} measures, better on ${dn.better}. ${ex(dn, 'Worse')}`);
   }
   // plain paragraphs, like a short newspaper piece: a bold first sentence, then the detail
@@ -2820,6 +2828,9 @@ const TOBJ = {
   segb.forEach((b) => { b.onclick = () => { DF.type = b.dataset.v; apply(); }; });
   clear.onclick = () => { DF = {q: '', zone: '', type: '', ally: ''}; apply(); q.focus(); };
   window.EI_DFSYNC = sync; sync();
+  // stick just under the top bar, whose height changes when the page tabs wrap onto more lines
+  const mast = document.querySelector(".ei-mast");
+  if (mast && window.ResizeObserver) new ResizeObserver(() => document.documentElement.style.setProperty("--ei-masth", (mast.offsetHeight + 8) + "px")).observe(mast);
 })();
 // ---- sort choice on the scorecard, kept in step with its column headings ----
 dash.draw('dscoresort', (sel) => {

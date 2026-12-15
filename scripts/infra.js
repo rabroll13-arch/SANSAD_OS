@@ -33,8 +33,8 @@ const dfOn = () => !!(DF.q || DF.zone || DF.type || DF.ally);
 const DFTOPICS = new Set(['dev-score', 'dev-scat', 'dev-infra', 'dev-industry', 'dev-health', 'dev-jobs', 'dev-budget', 'dev-crime']);
 const DFDRAW = ['dstory', 'dscore', 'dscoremore', 'dscat', 'dscatnote', 'infra', 'ind', 'health', 'jobs', 'budget', 'crime'];
 // three groups, a word and a colour each: the colour never stands alone
-const IVS = [[1.25, 'Above India', '#3f9e78'], [0.75, 'Near India', '#b88a2e'], [-1, 'Below India', '#d0473a']];
-const IGR = [[6, 'Fast', '#3f9e78'], [3, 'Steady', '#b88a2e'], [-1e9, 'Slow', '#d0473a']];
+const IVS = [[1.25, 'Above India', '#2f9e8f'], [0.75, 'Near India', '#e0b84a'], [-1, 'Below India', '#c8452f']];
+const IGR = [[6, 'Fast', '#2f9e8f'], [3, 'Steady', '#e0b84a'], [-1e9, 'Slow', '#c8452f']];
 const ichip = (bands, x, text) => {
   const s = document.createElement('span'); if (x === null) { s.textContent = '—'; return s; }
   const [, w, c] = bands.find(([t]) => x >= t); s.className = 'ei-gchip'; s.style.background = c; s.style.color = '#161616'; s.textContent = text ? `${w} · ${text}` : w; return s;
@@ -122,7 +122,7 @@ dash.draw('infranote', (el) => {
   el.append(ul);
 });
 // ---- industry: factories, factory jobs, and manufacturing's share of the economy (same handbook; ASI and state accounts) ----
-const IJG = [[5, 'Fast', '#3f9e78'], [2, 'Steady', '#b88a2e'], [-1e9, 'Slow', '#d0473a']];
+const IJG = [[5, 'Fast', '#2f9e8f'], [2, 'Steady', '#e0b84a'], [-1e9, 'Slow', '#c8452f']];
 let jSortBy = 'wl', jSortDir = -1;
 function indRows() {
   const states = Object.keys(INFRA.factories || {}).filter((s) => s !== 'India' && s !== 'Lakshadweep');
@@ -197,7 +197,7 @@ dash.draw('indnote', (el) => {
 });
 // ---- reusable ranked table for the social measures: one column per measure, each compared with India ----
 // col: {k, m (measure), t (heading), lower (true when a lower figure is better), fmt, band(v, india) -> 0 good / 1 near / 2 bad, chip(v, india) -> text, sub(d)}
-const SBAND = [['#3f9e78', 'Better'], ['#b88a2e', 'Near'], ['#d0473a', 'Worse']];  // the key above each table says 'than India'
+const SBAND = [['#2f9e8f', 'Better'], ['#e0b84a', 'Near'], ['#c8452f', 'Worse']];  // the key above each table says 'than India'
 const ratioBand = (lower, lo = 0.8, hi = 1.2) => (v, ind) => { const r = v / ind; return lower ? (r <= lo ? 0 : r < hi ? 1 : 2) : (r >= hi ? 0 : r > lo ? 1 : 2); };
 const latestYear = (m) => { const cnt = {}; Object.entries(INFRA[m] || {}).forEach(([st, s]) => { if (st !== 'India') s.forEach((p) => { cnt[p[0]] = (cnt[p[0]] || 0) + 1; }); });
   const most = Math.max(0, ...Object.values(cnt)); return Object.keys(cnt).filter((y) => cnt[y] >= most * 0.8).sort().pop() || ''; };
@@ -401,13 +401,13 @@ function devScores() {
   return DCACHE;
 }
 // score colours: a word goes with every colour
-const DBAND = [[66.5, '#3f9e78', 'Strong'], [33.5, '#b88a2e', 'Middling'], [-1, '#d0473a', 'Weak']];
+const DBAND = [[66.5, '#2f9e8f', 'Strong'], [33.5, '#e0b84a', 'Middling'], [-1, '#c8452f', 'Weak']];
 const dband = (v) => DBAND.find(([t]) => v >= t);
 const dcell = (v, sub) => {
   const s = document.createElement('span'); if (v === null || v === undefined || !Number.isFinite(v)) { s.className = 'ei-dna'; s.textContent = '—'; return s; }
   const [, c, w] = dband(v); s.className = 'ei-dheat'; s.style.background = c + '33'; s.style.boxShadow = `inset 0 -2px 0 ${c}99`; s.textContent = Math.round(v); s.title = `${w}: ${Math.round(v)} out of 100${sub ? ' · ' + sub : ''}`; return s;
 };
-const dTW = {Improving: ['▲', '#3f9e78'], Worsening: ['▼', '#d0473a'], Flat: ['▶', '#8a97b0'], Better: ['▲', '#3f9e78'], Worse: ['▼', '#d0473a']};
+const dTW = {Improving: ['▲', '#2f9e8f'], Worsening: ['▼', '#c8452f'], Flat: ['▶', '#8a97b0'], Better: ['▲', '#2f9e8f'], Worse: ['▼', '#c8452f']};
 const dbadge = (word, text) => { const s = document.createElement('span'); s.className = 'ei-dbadge'; const [a, c] = dTW[word]; s.style.color = c; s.textContent = `${a} ${text || word}`; return s; };
 const dgov = (g) => { const t = document.createElement('small'), dot = document.createElement('i'); dot.className = 'ei-gdot'; dot.style.background = GPC[g.formed_party] || GOTH; t.append(dot, `${epname(g.formed_party)}, elected ${g.year}`); return t; };
 const dToCard = (st) => { epick(st); devShow('dev-card', true); };
@@ -481,7 +481,7 @@ function dLine(r) {
   return `Best in ${DSN[hi]}; weakest in ${DSN[lo]}`;
 }
 const dSquares = (r) => { const w = document.createElement('span'); w.className = 'ei-dsq'; DSEC.forEach(([k, t]) => { const i = document.createElement('i'), v = r.sec[k];
-  i.style.background = v === null ? '#333333' : dband(v)[1]; i.title = `${t}: ${v === null ? 'not enough figures' : `${dband(v)[2].toLowerCase()} (${Math.round(v)})`}`; w.append(i); }); return w; };
+  i.style.background = v === null ? 'repeating-linear-gradient(45deg, #4a4a4a 0 3px, #2a2a2a 3px 6px)' : dband(v)[1]; i.title = `${t}: ${v === null ? 'not enough figures' : `${dband(v)[2].toLowerCase()} (${Math.round(v)})`}`; w.append(i); }); return w; };
 const dPos = (st) => st + (/s$/.test(st) ? '’' : '’s');
 const dChange = (r, word) => r.items.filter((i) => i.since && !i.since.soon && i.since.word === word).sort((a, b) => Math.abs(b.since.rel) - Math.abs(a.since.rel))[0];
 dash.draw('dstory', (el) => {
@@ -500,11 +500,11 @@ dash.draw('dstory', (el) => {
   const card = (kicker, colour, r, head, body) => cards.push({kicker, colour, r, head, body});
   // leader
   { const strong = dSecs(top, (v) => v >= 66.5), best = dItems(top).sort((a, b) => b.pct - a.pct)[0], next = pool.slice(1, 3).map((r) => r.state);
-    card('Top of the table', '#3f9e78', top, `${top.state} leads${dfOn() ? ' this group' : ' the country'}`,
+    card('Top of the table', '#2f9e8f', top, `${top.state} leads${dfOn() ? ' this group' : ' the country'}`,
       [strong.length ? `Strong in ${dList(strong)}.` : `No single area stands out; it is steady across the board.`, best ? `Stand-out figure: ${dFig(best)}.` : '', next.length ? `${dList(next)} follow${next.length > 1 ? '' : 's'}.` : ''].join(' ')); }
   // the one furthest behind, with a bright spot
   { const weak = dSecs(bot, (v) => v < 33.5), worst = dItems(bot).sort((a, b) => a.pct - b.pct)[0], [hi] = dEnds(bot);
-    card('Most ground to make up', '#d0473a', bot, `${bot.state} trails, but not everywhere`,
+    card('Most ground to make up', '#c8452f', bot, `${bot.state} trails, but not everywhere`,
       [weak.length ? `Behind in ${dList(weak)}.` : '', worst ? `Widest gap: ${dFig(worst)}.` : '', hi ? `A bright spot: ${DSN[hi]}, where it is ${ord(bot.srank[hi])} of ${secN(hi)}.` : ''].join(' ')); }
   // rich but behind somewhere
   { const rich = pool.filter((r) => incI(r) && incI(r).rank && incI(r).rank <= Math.ceil(inc.n / 3) && !used.has(r.state)).map((r) => { const lo = dEnds(r)[1]; return {r, lo, gap: incI(r).pct - r.sec[lo]}; })
@@ -521,7 +521,7 @@ dash.draw('dstory', (el) => {
   const minN = dfOn() ? 5 : 8, imp = pool.filter((r) => r.nsince >= minN).map((r) => ({r, net: (r.better - r.worse) / r.nsince})).sort((a, b) => b.net - a.net);
   if (imp.length >= 2) {
     const up = imp[0].r, dn = imp[imp.length - 1].r, ex = (r, w) => { const i = dChange(r, w); return i ? `${i.m.short} went from ${i.m.fmt(i.since.a)} to ${i.m.fmt(i.since.b)} (${i.since.from} to ${i.since.to}).` : ''; };
-    if (imp[0].net > 0) card('Climbing', '#3f9e78', up, `${up.state} has improved most since its ${up.gov.year} election`, `Better on ${up.better} of ${up.nsince} measures, worse on ${up.worse}. ${ex(up, 'Better')}`);
+    if (imp[0].net > 0) card('Climbing', '#2f9e8f', up, `${up.state} has improved most since its ${up.gov.year} election`, `Better on ${up.better} of ${up.nsince} measures, worse on ${up.worse}. ${ex(up, 'Better')}`);
     if (imp[imp.length - 1].net < 0) card('Slipping', '#d97a2c', dn, `${dn.state} has slipped most since its ${dn.gov.year} election`, `Worse on ${dn.worse} of ${dn.nsince} measures, better on ${dn.better}. ${ex(dn, 'Worse')}`);
   }
   // plain paragraphs, like a short newspaper piece: a bold first sentence, then the detail
@@ -894,6 +894,9 @@ const TOBJ = {
   segb.forEach((b) => { b.onclick = () => { DF.type = b.dataset.v; apply(); }; });
   clear.onclick = () => { DF = {q: '', zone: '', type: '', ally: ''}; apply(); q.focus(); };
   window.EI_DFSYNC = sync; sync();
+  // stick just under the top bar, whose height changes when the page tabs wrap onto more lines
+  const mast = document.querySelector(".ei-mast");
+  if (mast && window.ResizeObserver) new ResizeObserver(() => document.documentElement.style.setProperty("--ei-masth", (mast.offsetHeight + 8) + "px")).observe(mast);
 })();
 // ---- sort choice on the scorecard, kept in step with its column headings ----
 dash.draw('dscoresort', (sel) => {

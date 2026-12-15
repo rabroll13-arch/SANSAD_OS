@@ -86,7 +86,7 @@ function egrowRows() {
 }
 const elakhcr = (v) => '₹' + (v / 1e5).toFixed(v >= 1e6 ? 1 : 2) + ' lakh crore';
 // three growth groups, a word and a colour each: the colour never stands alone
-const EGB = [[7, 'Fast', '#3f9e78', '#161616'], [5, 'Steady', '#b88a2e', '#161616'], [-1e9, 'Slow', '#d0473a', '#161616']];
+const EGB = [[7, 'Fast', '#2f9e8f', '#161616'], [5, 'Steady', '#e0b84a', '#161616'], [-1e9, 'Slow', '#c8452f', '#161616']];
 const egband = (g) => EGB.find(([t]) => g >= t);
 const egchip = (g) => {
   const s = document.createElement('span'); if (g === null) { s.textContent = '—'; return s; }

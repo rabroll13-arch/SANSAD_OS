@@ -22,11 +22,11 @@ js = re.search(r'<script>(.*)</script>', t, re.S)[1]
 CSS2 = '''
 #dash-root { --dash-gutter: 0; }
 /* dark sandstone: text on red-sandstone buttons is light; focus rings are buff so they show on every surface */
-.ei-nav button[aria-current="page"], .ei-seg button[aria-pressed="true"], .ei-ssort[aria-pressed="true"] { color: #fbf3e8 !important; }
+.ei-nav button[aria-current="page"], .ei-seg button[aria-pressed="true"] { color: #fbf3e8 !important; }
 .ei :focus-visible { outline-color: #e4cba2 !important; }
 .ei-qmark, .ei-qlab { color: #d98a6f !important; }
 .ei a:hover { color: #e4cba2; }
-.ei { --ei-gut: clamp(16px, 3vw, 48px); --color-fg: #ececea; --color-fg-muted: #adadaa; --color-bg: #161616; --color-panel: #1c1c1c; --color-border-line: #333333; --cds-text-secondary: #bcbcb8; --cds-chart-grid: #272727; --cds-chart-axis: #4c4c4c; --cds-chart-reference: #5e5e5e; --cds-chart-muted: #8c8c8a; --cds-surface-popover: #232323; --cds-border: #525252;
+.ei { --ei-gut: clamp(16px, 3vw, 48px); --color-fg: #ececea; --color-fg-muted: #adadaa; --color-bg: #161616; --color-panel: #1c1c1c; --color-border-line: #333333; --cds-text-secondary: #bcbcb8; --cds-chart-grid: #272727; --cds-chart-axis: #4c4c4c; --cds-chart-reference: #5e5e5e; --cds-chart-muted: #8c8c8a; --cds-surface-popover: #232323; --cds-border: #6b6b6b;
   color-scheme: dark; background: #161616; min-height: 100%; padding: 0 max(var(--ei-gut), env(safe-area-inset-right, 0px)) 48px max(var(--ei-gut), env(safe-area-inset-left, 0px)); gap: 20px; align-content: start; }
 .ei a { color: #b4c7cc; }
 .ei-mast { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; margin: 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-right, 0px))) 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-left, 0px))); padding: 14px max(var(--ei-gut), env(safe-area-inset-right, 0px)) 14px max(var(--ei-gut), env(safe-area-inset-left, 0px)); background: #101010; border-bottom: 2px solid #b9563d; }
@@ -35,7 +35,7 @@ CSS2 = '''
 .ei-nav { display: flex; flex-wrap: wrap; gap: 4px; }
 .ei-nav button { all: unset; cursor: pointer; padding: 8px 14px; border-radius: 6px; color: #bcbcb8; font-size: 14px; }
 .ei-nav button:hover { color: #f4f4f2; background: #212121; }
-.ei-nav button[aria-current="page"] { color: #161616; background: #b9563d; font-weight: 600; }
+.ei-nav button[aria-current="page"] { color: #fbf3e8; background: #9f452f; font-weight: 600; }
 .ei button:focus-visible, .ei select:focus-visible, .ei input:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 /* on wide screens the top bar stays in view while the page scrolls */
 @media (min-width: 761px) { .ei-mast { position: sticky; top: 0; z-index: 5; } }
@@ -43,11 +43,12 @@ CSS2 = '''
 .ei-page > * { min-width: 0; }
 .ei-v { color: #e4cba2; font-size: 30px; }
 .ei .ei-card, .ei .ei-btn, .ei .ei-input, .ei .dash-select { background-color: #1c1c1c; color: #ececea; border-color: #424242; }
+.ei .ei-btn, .ei .ei-input, .ei .dash-select { border-color: #6b6b6b; }
 .ei-hero { display: grid; gap: 12px; padding-top: 18px; }
 .ei-hero .ei-lead { font-size: 20px; max-width: 60ch; }
 .ei-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(30px, 5vw, 52px); line-height: 1.08; margin: 0; color: #f4f4f2; text-wrap: balance; }
 .ei-doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 12px; }
-.ei-doors button { all: unset; cursor: pointer; background: #1c1c1c; border: 1px solid #424242; border-radius: 10px; padding: 16px; display: grid; gap: 6px; }
+.ei-doors button { all: unset; cursor: pointer; background: #1c1c1c; border: 1px solid #6b6b6b; border-radius: 10px; padding: 16px; display: grid; gap: 6px; }
 .ei-doors button:hover { border-color: #b9563d; }
 .ei-doors b { color: #e4cba2; font-weight: 600; }
 .ei-link { all: unset; cursor: pointer; color: #e4cba2; text-decoration: underline; text-underline-offset: 2px; }
@@ -57,15 +58,15 @@ CSS2 = '''
 .ei-mapgrid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 16px; align-items: start; }
 @media (max-width: 820px) { .ei-mapgrid { grid-template-columns: minmax(0, 1fr); } }
 .ei-seg { display: flex; flex-wrap: wrap; gap: 6px; }
-.ei-seg button { all: unset; cursor: pointer; padding: 7px 12px; border: 1px solid #424242; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
-.ei-seg button[aria-pressed="true"] { background: #b9563d; color: #161616; border-color: #b9563d; font-weight: 600; }
+.ei-seg button { all: unset; cursor: pointer; padding: 7px 12px; border: 1px solid #6b6b6b; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
+.ei-seg button[aria-pressed="true"] { background: #9f452f; color: #fbf3e8; border-color: #9f452f; font-weight: 600; }
 #bands button[style] { background: var(--c); color: var(--t); border-color: transparent; font-weight: 600; }
 #bands button[style][aria-pressed="true"] { box-shadow: 0 0 0 2px #161616, 0 0 0 4px #b9563d; }
 .ei-map { position: relative; min-height: 520px; }
 .ei-map svg { display: block; width: 100%; touch-action: none; cursor: grab; }
 .ei-map svg:active { cursor: grabbing; }
 .ei-zoom { display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px; }
-.ei-zoom button { all: unset; cursor: pointer; min-width: 34px; height: 34px; padding: 0 10px; box-sizing: border-box; text-align: center; line-height: 34px; border: 1px solid #424242; border-radius: 6px; color: #ececea; background: #212121; font-size: 16px; }
+.ei-zoom button { all: unset; cursor: pointer; min-width: 34px; height: 34px; padding: 0 10px; box-sizing: border-box; text-align: center; line-height: 34px; border: 1px solid #6b6b6b; border-radius: 6px; color: #ececea; background: #212121; font-size: 16px; }
 .ei-zoom button:hover { border-color: #b9563d; }
 .ei-map path.s { stroke: #161616; stroke-width: .6; vector-effect: non-scaling-stroke; cursor: pointer; }
 .ei-map path.s:hover { stroke: #f4f4f2; stroke-width: 1.5; }
@@ -100,7 +101,7 @@ CSS2 += '''
 .ei-qby cite::before { content: "— "; }
 .ei-qby small { color: #a3a3a0; font-size: 12px; }
 .ei-qctl { display: flex; gap: 6px; align-self: center; }
-.ei-qbtn { all: unset; cursor: pointer; width: 34px; height: 34px; box-sizing: border-box; display: grid; place-items: center; border: 1px solid #424242; border-radius: 50%; color: #e4cba2; background: rgba(22, 22, 22, .6); font-size: 15px; }
+.ei-qbtn { all: unset; cursor: pointer; width: 34px; height: 34px; box-sizing: border-box; display: grid; place-items: center; border: 1px solid #6b6b6b; border-radius: 50%; color: #e4cba2; background: rgba(22, 22, 22, .6); font-size: 15px; }
 .ei-qbtn:hover { border-color: #b9563d; background: #212121; }
 .ei-qbtn:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 .ei-qbar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; display: flex; }
@@ -228,9 +229,9 @@ CSS2 += '''
 .ei-sortbtn:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 .ei-rsw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
 .ei-sortrow { align-items: center; gap: 6px; }
-.ei-ssort { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border: 1px solid #424242; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
+.ei-ssort { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border: 1px solid #6b6b6b; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
 .ei-ssort i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
-.ei-ssort[aria-pressed="true"] { background: var(--c, #b9563d); border-color: var(--c, #b9563d); color: #161616; font-weight: 600; }
+.ei-ssort[aria-pressed="true"] { background: var(--c, #9f452f); border-color: var(--c, #9f452f); color: var(--t, #fbf3e8); font-weight: 600; }
 .ei-ssort[aria-pressed="true"] i { box-shadow: 0 0 0 2px #161616; }
 .ei-ssort:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 .ei-sbar { display: flex; height: 22px; min-width: 260px; border-radius: 6px; overflow: hidden; gap: 2px; background: #161616; }
@@ -285,7 +286,7 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
 .ei-devtile b { font-size: 17px; padding: 0 14px; } .ei-devtile span { font-size: 13px; color: #adadaa; padding: 4px 14px 0; line-height: 1.4; }
 .ei-devbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 8px 0 14px; } .ei-devbar h2 { margin: 0; flex: 1; font-size: 30px; }
 .ei-devsteps { display: flex; gap: 8px; }
-.ei-devfilter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 14px; padding: 10px 12px; background: #1f1f1f; border: 1px solid #333333; border-radius: 12px; position: sticky; top: 56px; z-index: 5; }
+.ei-devfilter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 14px; padding: 10px 12px; background: #1f1f1f; border: 1px solid #333333; border-radius: 12px; position: sticky; top: var(--ei-masth, 64px); z-index: 4; }
 .ei-dfq { min-width: 180px; } .ei-dfcount { color: #adadaa; font-size: 13px; margin-left: auto; }
 #dev > section.ei-card > h3.ei-h2 { display: none; }
 @media (prefers-reduced-motion: reduce) { .ei-devtile { transition: none; } .ei-devtile:hover { transform: none; } }
@@ -298,7 +299,7 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
 .ei-gsize small, .ei-grk { display: block; color: #8c8c8a; font-size: 12px; }
 .ei-gsize i { position: absolute; left: 8px; bottom: 5px; height: 5px; border-radius: 3px; background: #5b9fd6; max-width: calc(100% - 16px); }
 .ei-gchip { display: inline-block; padding: 2px 9px; border-radius: 999px; font-weight: 600; font-size: 13px; white-space: nowrap; }
-.ei-gok { color: #3f9e78; font-size: 13px; }
+.ei-gok { color: #2f9e8f; font-size: 13px; }
 .ei-gfell { display: block; color: #e0705f; font-size: 13px; white-space: nowrap; }
 .ei-gel span { display: block; font-weight: 600; }
 .ei-gel small { color: #adadaa; font-size: 12px; display: inline-flex; align-items: center; gap: 5px; }
@@ -357,7 +358,7 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
 .ei-eside .ei-esq { margin-top: 4px; }
 .ei-etake { margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #ececea; max-width: 70ch; }
 .ei-efoot { margin-top: 12px; }
-#economy .dash-select, #states .dash-select { height: 34px; box-sizing: border-box; padding: 0 10px; border: 1px solid #424242; border-radius: 6px; font-size: 13px; margin-top: 4px; }
+#economy .dash-select, #states .dash-select { height: 34px; box-sizing: border-box; padding: 0 10px; border: 1px solid #6b6b6b; border-radius: 6px; font-size: 13px; margin-top: 4px; }
 #govts .ei-filters { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; justify-content: space-between; }
 #govts .ei-filters label { display: inline-grid; gap: 2px; font-size: 12px; color: #adadaa; }
 .ei-gdot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
@@ -552,7 +553,7 @@ HTML = f'''<meta name="dash-one-writer">
       <p class="ei-note">2011-12 base year only: RBI’s older series are on other base years and are not comparable, so they are not joined on. The latest years are early estimates.</p></section>
     <section class="ei-card" id="econ-grow"><h3 class="ei-h2">Which states have the biggest economies, and which are growing fastest</h3>
       <div data-draw="egrownote" data-source="state_economy">—</div>
-      <div class="ei-key"><span><i style="background:#3f9e78"></i>Fast: 7% a year or more</span><span><i style="background:#b88a2e"></i>Steady: 5% to 7%</span><span><i style="background:#d0473a"></i>Slow: under 5%</span><span><i style="background:#5b9fd6"></i>Bar: size of the economy, against the biggest</span></div>
+      <div class="ei-key"><span><i style="background:#2f9e8f"></i>Fast: 7% a year or more</span><span><i style="background:#e0b84a"></i>Steady: 5% to 7%</span><span><i style="background:#c8452f"></i>Slow: under 5%</span><span><i style="background:#5b9fd6"></i>Bar: size of the economy, against the biggest</span></div>
       <div class="ei-scroll"><table class="ei-table ei-egrow"><thead><tr data-draw="egrowhead" data-source="state_economy"></tr></thead><tbody data-draw="egrow" data-source="state_economy"></tbody></table></div>
       <p class="ei-note">The economy here is the state’s income (net state domestic product) from the Reserve Bank of India, with inflation taken out (constant 2011-12 prices), so growth is real growth. Click a column heading to sort, or a state to follow it on this page. Last state election: the year of the latest assembly election on this site and who formed the government after it. Every state also voted in the 2024 Lok Sabha election.</p></section>
     <section class="ei-card" id="econ-rank"><h3 class="ei-h2">Where each state’s income comes from</h3>
@@ -588,7 +589,7 @@ HTML = f'''<meta name="dash-one-writer">
     <section class="ei-card" id="dev-score"><h3 class="ei-h2">Scorecard: how each state does, section by section</h3>
       <div data-draw="dstory">—</div>
       <h4 class="ei-igrp">Every state, area by area</h4>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Strong: 67–100</span><span><i style="background:#b88a2e"></i>Middling: 34–66</span><span><i style="background:#d0473a"></i>Weak: 0–33</span><span><b style="color:#3f9e78">▲</b> better / <b style="color:#d0473a">▼</b> worse since the last assembly election</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Strong: 67–100</span><span><i style="background:#e0b84a"></i>Middling: 34–66</span><span><i style="background:#c8452f"></i>Weak: 0–33</span><span><b style="color:#2f9e8f">▲</b> better / <b style="color:#c8452f">▼</b> worse since the last assembly election</span></div>
       <div class="ei-filters"><label>Sort by <select class="dash-select" data-draw="dscoresort" aria-label="Sort the scorecard by"></select></label><button type="button" class="ei-btn" id="dscoredir"></button></div>
       <p class="ei-note">Each score is a position out of 100 among all states: 100 is the best, 0 the worst. Click a state for its full story in figures; click a heading to sort.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-dscore"><thead><tr data-draw="dscorehead"></tr></thead><tbody data-draw="dscore"></tbody></table></div>
@@ -616,41 +617,41 @@ HTML = f'''<meta name="dash-one-writer">
       <div data-draw="dparty"></div></section>
     <section class="ei-card" id="dev-infra"><h3 class="ei-h2">Electricity and roads</h3>
       <div data-draw="infranote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#b88a2e"></i>Near India</span><span><i style="background:#d0473a"></i>Below India: under 0.75 times</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#e0b84a"></i>Near India</span><span><i style="background:#c8452f"></i>Below India: under 0.75 times</span></div>
       <p class="ei-note">“2.8×” means 2.8 times the India figure. Growth groups: Fast is 6% a year or more, Steady 3–6%, Slow under 3%. Click a heading to sort; click a state to follow it on the Economy pages too.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="infrahead"></tr></thead><tbody data-draw="infra"></tbody></table></div>
       <p class="ei-note">Electricity per person is the power a state actually got in the year (kWh, also called units), divided by its people; “did supply meet demand” compares what it got with what it needed. Roads are all roads (national and state highways, district, rural, urban and project roads) at the end of March. Road density is km of road per 100 sq km of the state’s area (Census 2011). Telangana and Andhra Pradesh are split by their 2011 districts, so the 2014 move of seven mandals from Khammam to Andhra Pradesh is not reflected; Jammu &amp; Kashmir uses the area India administers. “Per lakh people” uses the population behind RBI’s own income figures for that year. Big jumps in a state’s road length can come from roads being counted differently, not only from new building.</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 134–137 (from the Central Electricity Authority) and Table 142 (from the Ministry of Road Transport and Highways); people from Tables 19 and 23. Area: Census of India 2011, Table A-01 (Office of the Registrar General &amp; Census Commissioner). Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-industry"><h3 class="ei-h2">Factories and manufacturing</h3>
       <div data-draw="indnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#b88a2e"></i>Near India</span><span><i style="background:#d0473a"></i>Below India: under 0.75 times</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#e0b84a"></i>Near India</span><span><i style="background:#c8452f"></i>Below India: under 0.75 times</span></div>
       <p class="ei-note">Growth in factory jobs: Fast is 5% a year or more, Steady 2–5%, Slow under 2% (or falling). Click a heading to sort.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="indhead"></tr></thead><tbody data-draw="ind"></tbody></table></div>
       <p class="ei-note">Factories, workers: registered factories covered by the Annual Survey of Industries, which counts units with 10 or more workers using power (20 or more without); small and household units are not included. Workers per lakh people uses the population behind RBI’s own income figures for the same year. Manufacturing’s share is manufacturing’s gross value added as a share of the state’s total, at current prices; the India figure adds up the states with figures.</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 116 and 122 (from the Annual Survey of Industries, MoSPI) and Tables 25 and 33 (state accounts); people from Tables 19 and 23. Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-health"><h3 class="ei-h2">Health</h3>
       <div data-draw="healthnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Better: better than India</span><span><i style="background:#b88a2e"></i>Near: close to India</span><span><i style="background:#d0473a"></i>Worse: worse than India</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: better than India</span><span><i style="background:#e0b84a"></i>Near: close to India</span><span><i style="background:#c8452f"></i>Worse: worse than India</span></div>
       <p class="ei-note">“0.5×” means half the India figure; for deaths, lower is better. Life expectancy: within 2 years of India counts as near. Click a heading to sort (first click puts the best first). “1st of 35” is the best place.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="healthhead"></tr></thead><tbody data-draw="health"></tbody></table></div>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 4, 5 and 7, from the Registrar General’s Sample Registration System (infant deaths 2024; maternal deaths 2022-24; life expectancy 2020-24, both sexes). The survey reports maternal deaths and life expectancy only for the larger states, and the small states’ and UTs’ infant-death figures come from small samples, so they can swing from year to year. Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-jobs"><h3 class="ei-h2">Jobs, poverty and school</h3>
       <div data-draw="jobsnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Better: better than India</span><span><i style="background:#b88a2e"></i>Near: close to India</span><span><i style="background:#d0473a"></i>Worse: worse than India</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: better than India</span><span><i style="background:#e0b84a"></i>Near: close to India</span><span><i style="background:#c8452f"></i>Worse: worse than India</span></div>
       <p class="ei-note">For unemployment and poverty, lower is better; for enrolment, higher is better. Click a heading to sort (first click puts the best first).</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="jobshead"></tr></thead><tbody data-draw="jobs"></tbody></table></div>
       <p class="ei-note">Unemployment: people aged 15 and over who want work and have none, per 1,000 in the labour force, usual status (Periodic Labour Force Survey, MoSPI, 2025). Multidimensional poverty: share of people deprived in a third or more of 12 measures of health, education and living standards (NITI Aayog, from NFHS-5, 2019-21). Enrolment: gross enrolment ratio for classes 9–12, which can pass 100% when older or younger pupils are enrolled (UDISE+, Ministry of Education, 2025-26).</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 8, 9, 10 and 1. Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-budget"><h3 class="ei-h2">State budgets: borrowing, debt and spending</h3>
       <div data-draw="budgetnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Better</span><span><i style="background:#b88a2e"></i>Near</span><span><i style="background:#d0473a"></i>Worse</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better</span><span><i style="background:#e0b84a"></i>Near</span><span><i style="background:#c8452f"></i>Worse</span></div>
       <p class="ei-note">Fiscal deficit: Better is within the 3% of GSDP limit most states set in their fiscal responsibility laws, Near is 3–4%, Worse is above 4%. Debt: Better is 25% of GSDP or less, Near 25–35%, Worse above 35% (this site’s grouping; the 2017 FRBM review committee suggested 20% for states). Spending columns are compared with all states together. Click a heading to sort (first click puts the best first).</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="budgethead"></tr></thead><tbody data-draw="budget"></tbody></table></div>
       <p class="ei-note">All figures are 2023-24 accounts, the latest audited year; GSDP is at current prices. Fiscal deficit is what a state borrowed to cover the gap between its spending and its income in the year. Debt is total outstanding liabilities at the end of March 2024. “Building assets” is capital outlay (roads, buildings, irrigation, power and so on), not loans or debt repayment. Social spending covers education, health, water and sanitation, housing, welfare of weaker sections, nutrition and other social services; per person uses the population behind RBI’s income figures. Union territories without their own legislature are not in RBI’s state budget tables.</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 160, 170, 171 and 172 (from RBI’s State Finances: A Study of Budgets) and Table 21 (GSDP). Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-crime"><h3 class="ei-h2">Crime</h3>
       <div data-draw="crimenote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#3f9e78"></i>Better: under 0.75 times India’s rate</span><span><i style="background:#b88a2e"></i>Near India</span><span><i style="background:#d0473a"></i>Worse: 1.25 times or more</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: under 0.75 times India’s rate</span><span><i style="background:#e0b84a"></i>Near India</span><span><i style="background:#c8452f"></i>Worse: 1.25 times or more</span></div>
       <p class="ei-note">Lower is better. Click a heading to sort (first click puts the lowest first).</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="crimehead"></tr></thead><tbody data-draw="crime"></tbody></table></div>
       <p class="ei-note">Rates are cases registered in 2024 per lakh people, using NCRB’s mid-year population projections; crimes against women are per lakh women, and crimes against Scheduled Castes per lakh SC people as counted in the 2011 Census, which is out of date. Where a state had fewer than 20 cases against Scheduled Castes the rate is not shown. NCRB itself cautions that states with online or easier registration of complaints can show higher figures, so rates are not a straight measure of how safe a state is.</p>

@@ -2,9 +2,13 @@
 // Reads state_economy (RBI Handbook), seats (Lok Sabha 2024 results) and shapes (the Map tab's seat outlines).
 // Income figures stay on the 2011-12 base year: older base years are not comparable and are not drawn.
 // Colours are the Map tab's: BJP, INC and SP have their own colour, every other party is grey and named on the map.
-const EPC = {BJP: '#d95926', INC: '#3987e5', SP: '#199e70'}, EGREY = '#77777a', ENODATA = '#333333';
+const EPC = {BJP: '#d95926', INC: '#3987e5', SP: '#199e70'}, EGREY = '#77777a', ENODATA = 'url(#enodata)';
+// no figure: a grey hatch, so a missing state never looks like empty background. One pattern for every map on the page; legends use the same stripes in CSS
+const ENOBG = 'repeating-linear-gradient(45deg, #4a4a4a 0 3px, #2a2a2a 3px 6px)', ebg = (c) => c === ENODATA ? ENOBG : c;
+(() => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('width', '0'); s.setAttribute('height', '0'); s.setAttribute('aria-hidden', 'true'); s.style.position = 'absolute';
+  s.innerHTML = '<defs><pattern id="enodata" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2a2a2a"/><rect width="3" height="6" fill="#4a4a4a"/></pattern></defs>'; document.body.append(s); })();
 // turnout: slate to white, so it never reads as a party colour (INC is blue)
-const ERAMP = ['#2f5aa0', '#3d7ccc', '#5f9fe6', '#94c2f4', '#d0e6fd'];
+const ERAMP = ['#3a3a3a', '#5e5a54', '#8a8172', '#b9a88a', '#e4cba2'];
 // income heat: blue (poorest) through teal and green to yellow (richest), checked for colour-blind separation and contrast on the dark card
 const EHEAT = ['#4650b0', '#1f88b8', '#1fb08a', '#86d35a', '#f4e55a'];
 const eramp = () => eColor === 'income' ? EHEAT : ERAMP;
@@ -12,7 +16,10 @@ const eramp = () => eColor === 'income' ? EHEAT : ERAMP;
 const EBINS = {income: [0.75, 1, 1.25, 1.75], turnout: [55, 62, 70, 78]};
 const ELAB = {income: ['Under 0.75× India', '0.75–1× India', '1–1.25× India', '1.25–1.75× India', '1.75× India and over'], turnout: ['Under 55%', '55–62%', '62–70%', '70–78%', '78% and over']};
 // four sector groups, fixed order. Soft, light tones kept clear of the party hues (BJP orange, INC blue, SP green), with dark labels on them
-const EGROUPS = [['Farming', '#33a862'], ['Industry', '#3a86d6'], ['Construction', '#d97a2c'], ['Services', '#9b70e6']];
+const EGROUPS = [['Farming', '#e8d9b0', '#161616'], ['Industry', '#a7bfe0', '#161616'], ['Construction', '#e0b0a0', '#161616'], ['Services', '#5e5a54', '#f4f4f2']];   // name, fill, text on it
+const etxt = (k) => (EGROUPS.find(([g]) => g === k) || [])[2] || '#161616';
+// Services is dark, so its map gets its own warm-grey scale; the others build theirs from their fill
+const ESRAMP = {Services: ['#3a3836', '#5e5a54', '#87827a', '#b3ada3', '#dedad2']};
 // party codes readers may not know, in the short form newspapers use; the full name comes from parties.csv
 const ESHORT = {SHSUBT: 'Shiv Sena (UBT)', NCPSP: 'NCP (SP)', SHS: 'Shiv Sena', LJPRV: 'LJP (RV)', AAAP: 'AAP', JKN: 'JKNC', IND: 'Independent', JnP: 'Janasena', 'CPI(ML)(L)': 'CPI(ML)L', BHRTADVSIP: 'BAP', ASPKR: 'ASP (KR)', AJSUP: 'AJSU', HAMS: 'HAM (S)', ADAL: 'Apna Dal (S)', VOTPP: 'VPP'};
 const epname = (p) => ESHORT[p] || p;
@@ -260,7 +267,7 @@ dash.draw('emap', (el) => {
 dash.draw('emapkey', (el) => {
   const items = eColor === 'party' ? [...Object.entries(EPC).map(([k, v]) => [v, k]), [EGREY, 'Other parties (named on the map)'], ['stripe', 'Tied for most seats']]
     : [...ELAB[eColor].map((l, i) => [eramp()[i], l]), [ENODATA, 'No figure']];
-  el.replaceChildren(...items.map(([c, l]) => { const s = document.createElement('span'), i = document.createElement('i'); if (c === 'stripe') i.style.background = `repeating-linear-gradient(45deg, ${EPC.BJP} 0 4px, ${EGREY} 4px 8px)`; else i.style.background = c; s.append(i, l); return s; }));
+  el.replaceChildren(...items.map(([c, l]) => { const s = document.createElement('span'), i = document.createElement('i'); if (c === 'stripe') i.style.background = `repeating-linear-gradient(45deg, ${EPC.BJP} 0 4px, ${EGREY} 4px 8px)`; else i.style.background = ebg(c); s.append(i, l); return s; }));
 });
 // ---- income and turnout: one dot per state, coloured by the party that won most seats, sized by seats ----
 const escatData = () => { const {y, S, india} = eranked(), SUM = esum(); return {y, india, D: S.map((s) => ({...s, m: SUM.get(s.state)})).filter((d) => d.m && d.m.turnout)}; };
@@ -368,7 +375,7 @@ function eindicators() {
   const MC = new Map(), mix = (st) => { if (!MC.has(st)) { const m = emix(st, want); MC.set(st, m && m.now.t ? m.now : null); } return MC.get(st); }, all = emixAll(want);
   return [
     {id: 'income', group: 'Economy', label: `Income per person, ${y}`, short: 'Income per person', ramp: EHEAT, fmt: rupee, get: (st) => V.get(st) ?? null, ref: india, refLabel: 'India'},
-    ...EGROUPS.map(([k, c]) => ({id: 'sh_' + k, group: 'Where the income comes from', label: `${k}: share of income, ${want}`, short: `${k} share of income`, color: c, fmt: ept,
+    ...EGROUPS.map(([k, c]) => ({id: 'sh_' + k, group: 'Where the income comes from', label: `${k}: share of income, ${want}`, short: `${k} share of income`, color: c, ramp: ESRAMP[k], fmt: ept,
       get: (st) => { const m = mix(st); return m ? 100 * m.g[k] / m.t : null; }, ref: all.t ? 100 * all.g[k] / all.t : null, refLabel: 'All states together',
       note: (st) => { const m = mix(st); return m && m.y !== want ? `${m.y} figure` : ''; }})),
     {id: 'turnout', group: 'Lok Sabha 2024', label: 'Turnout, Lok Sabha 2024', short: 'Turnout', ramp: ERAMP, fmt: ept, get: (st) => SUM.get(st)?.turnout ?? null, ref: eindiaTurnout(), refLabel: 'India'},
@@ -404,7 +411,7 @@ dash.draw('eindmap', (el) => {
   if (eZoom && !states.includes(eZoom)) eZoom = '';
   el.replaceChildren();
   const key = document.createElement('div'); key.className = 'ei-key';
-  [...sc.legend, [ENODATA, d.none || 'No figure']].forEach(([c, l]) => { const s = document.createElement('span'), i = document.createElement('i'); i.style.background = c; s.append(i, l); key.append(s); });
+  [...sc.legend, [ENODATA, d.none || 'No figure']].forEach(([c, l]) => { const s = document.createElement('span'), i = document.createElement('i'); i.style.background = ebg(c); s.append(i, l); key.append(s); });
   const grid = document.createElement('div'); grid.className = 'ei-mapgrid ei-emapgrid';
   const box = document.createElement('div'); box.className = 'ei-econ ei-emap';
   const side = document.createElement('aside'); side.className = 'ei-eside'; side.setAttribute('aria-live', 'polite');
@@ -450,7 +457,7 @@ dash.draw('eindmap', (el) => {
   const h = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; x.textContent = txt; side.append(x); return x; };
   const row = (dd, scl, st) => {
     const b = document.createElement('button'); b.type = 'button'; b.className = 'ei-irow'; b.setAttribute('aria-pressed', String(dd.id === d.id));
-    const i = document.createElement('i'); i.style.background = scl.color(st);
+    const i = document.createElement('i'); i.style.background = ebg(scl.color(st));
     const t = document.createElement('span'); t.textContent = dd.short;
     const v = document.createElement('b'); v.textContent = scl.text(st);
     const sub = document.createElement('small'); const r = scl.rank.get(st);
@@ -572,7 +579,7 @@ function erankRows() {
 dash.draw('erankhead', (el) => {
   const mk = (key, label, col) => {
     const b = document.createElement('button'); b.type = 'button'; b.className = 'ei-ssort'; b.setAttribute('aria-pressed', String(eRankBy === key));
-    if (col) { b.style.setProperty('--c', col); const i = document.createElement('i'); b.append(i); }
+    if (col) { b.style.setProperty('--c', col); b.style.setProperty('--t', etxt(key)); const i = document.createElement('i'); b.append(i); }
     b.append(label + (eRankBy === key && key !== 'state' ? (eRankDir < 0 ? ' — highest first' : ' — lowest first') : ''));
     b.onclick = () => { if (eRankBy === key) eRankDir = -eRankDir; else { eRankBy = key; eRankDir = key === 'state' ? 1 : -1; } dash.draw('erankhead'); dash.draw('erank'); };
     return b;
@@ -590,12 +597,12 @@ dash.draw('erank', (tb) => {
     // one bar, four coloured parts, each labelled with its share when there is room
     const c2 = tr.insertCell(), bar = document.createElement('div'); bar.className = 'ei-sbar';
     bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', `${d.state}: ` + EGROUPS.map(([k]) => `${k} ${Math.round(d.sh[k])}%`).join(', '));
-    EGROUPS.forEach(([k, col]) => { const seg = document.createElement('span'); seg.style.width = d.sh[k].toFixed(2) + '%'; seg.style.background = col; seg.title = `${k}: ${d.sh[k].toFixed(1)}%`;
+    EGROUPS.forEach(([k, col]) => { const seg = document.createElement('span'); seg.style.width = d.sh[k].toFixed(2) + '%'; seg.style.background = col; seg.style.color = etxt(k); seg.title = `${k}: ${d.sh[k].toFixed(1)}%`;
       if (d.sh[k] >= 9) seg.textContent = Math.round(d.sh[k]) + '%'; if (k === eRankBy) seg.className = 'on'; bar.append(seg); });
     c2.append(bar);
     // the biggest source, in words and its colour
     const [bk, bv] = EGROUPS.map(([k]) => [k, d.sh[k]]).sort((x, y) => y[1] - x[1])[0], bc = EGROUPS.find(([k]) => k === bk)[1];
-    const c3 = tr.insertCell(), chip = document.createElement('span'); chip.className = 'ei-gchip'; chip.style.background = bc; chip.style.color = '#161616'; chip.textContent = `${bk} ${Math.round(bv)}%`; c3.append(chip);
+    const c3 = tr.insertCell(), chip = document.createElement('span'); chip.className = 'ei-gchip'; chip.style.background = bc; chip.style.color = etxt(bk); chip.textContent = `${bk} ${Math.round(bv)}%`; c3.append(chip);
     const c4 = tr.insertCell(); c4.className = 'ei-srank';
     if (eRankBy !== 'state') { c4.textContent = `${ord(rank[eRankBy].get(d.state))} of ${n}`; }
     return tr;

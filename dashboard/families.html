@@ -199,7 +199,7 @@ footer.band{border-top:0;padding:16px 0 0}
 <script>
 fetch('families.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((D) => {
 const NS='http://www.w3.org/2000/svg';
-const COL={BJP:'#d06a2a',INC:'#3987e5',SP:'#c2477d',AITC:'#a8892a',DMK:'#8b6fe0',TDP:'#2f9a5c','JD(U)':'#4a95c8'};
+const COL={BJP:'#d95926',INC:'#3987e5',SP:'#199e70',AITC:'#e8c547',DMK:'#c9b3f0',TDP:'#e6e6e6','JD(U)':'#d46fae'};
 const OTHER='#77777a';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mps=D.mps, formers=D.formers, edges=D.edges;

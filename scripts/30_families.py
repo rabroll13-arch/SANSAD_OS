@@ -51,7 +51,7 @@ footer.band{border-top:0;padding:16px 0 0}
 # colour is for parties only, the same validated set as the home page's seat chart; every family link is one soft buff,
 # told apart by line style (father solid, mother dashed, spouse dotted), as the legend already shows
 t = sub(t, "const COL={BJP:'#f07d00',INC:'#1565c0',SP:'#d32f2f',AITC:'#2e9e5b',DMK:'#6d2a8c',TDP:'#e0b000',SHS:'#8d5524','JD(U)':'#00838f','NCP-SP':'#c2185b',IND:'#4a4a4a'};",
-        "const COL={BJP:'#d06a2a',INC:'#3987e5',SP:'#c2477d',AITC:'#a8892a',DMK:'#8b6fe0',TDP:'#2f9a5c','JD(U)':'#4a95c8'};")
+        "const COL={BJP:'#d95926',INC:'#3987e5',SP:'#199e70',AITC:'#e8c547',DMK:'#c9b3f0',TDP:'#e6e6e6','JD(U)':'#d46fae'};")
 t = sub(t, "const OTHER='#93a39c';", "const OTHER='#77777a';")
 t = sub(t, 'height="10" rx="1.5" fill="#1565c0"', 'height="10" rx="1.5" fill="#3987e5"')   # legend swatch, Congress blue as elsewhere
 t = sub(t, "const tcol=t=>mix('#cfe9dc','#08372a',(t-1)/7);", "const tcol=t=>mix('#4f4b45','#f2dcb0',(t-1)/7);   // more terms, brighter")
