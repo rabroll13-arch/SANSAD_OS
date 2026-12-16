@@ -1,9 +1,9 @@
 // ---- Home: both Houses as seat charts, party highlight, recorded votes ----
 // Reads only the members, benches, divisions and votes datasets, so new members, bills and votes need no code change.
 // colour follows the party, never its rank; validated for colour-blind separation on the dark surface. Other parties share grey.
-const PCOL = {BJP: '#d95926', INC: '#3987e5', SP: '#199e70', AITC: '#e8c547', DMK: '#c9b3f0', TDP: '#e6e6e6', 'JD(U)': '#d46fae'};   // the same party colours as every other page; the rest chosen to stay apart for colour-blind readers
-const GOT = '#9be7b4';   // the 'votes got' line; the 'votes needed' line keeps its dashed gold
-const OTHER = '#77777a', VCOL ={Aye: '#3fae6a', No: '#e5484d', Abstain: '#f2b233'}, NONE = '#424242', DNV = '#e5484d';   // DNV: seats that did not vote, red, kept together between the Noes and the Ayes
+const PCOL = {BJP: '#e8590c', INC: '#1c6dd0', SP: '#0f8a5f', AITC: '#c48a00', DMK: '#7048c8', TDP: '#a0522d', 'JD(U)': '#d1307e'};   // the same party colours as every other page; the rest chosen to stay apart for colour-blind readers
+const GOT = '#1f8a4c';   // the 'votes got' line; the 'votes needed' line keeps its dashed gold
+const OTHER = '#a39d93', VCOL ={Aye: '#3fae6a', No: '#e5484d', Abstain: '#c48a00'}, NONE = '#c9bca6', DNV = '#e5484d';   // DNV: seats that did not vote, red, kept together between the Noes and the Ayes
 const HOUSE = {LS: 'Lok Sabha', RS: 'Rajya Sabha'};
 const BTYPE = {ordinary: 'Ordinary Bill (Article 107)', money: 'Money Bill (Article 110)', financial: 'Financial Bill (Article 117)', constitution: 'Constitution Amendment Bill (Article 368)'};
 let hParty = '', hBill = '', hDiv = '';
@@ -37,7 +37,7 @@ dash.calc('parlstats', {inputs: ['members'], title: 'Seats in Parliament', descr
   }
   return [out];
 }});
-dash.draw('parlstat', (el) => { const d = dash.data('parlstats'); if (d.status !== 'ok' || !d.data || !d.data[0]) { el.textContent = '—'; return; } const v = d.data[0][el.dataset.field]; el.textContent = typeof v === 'number' ? v.toLocaleString('en-IN') : (v || '—'); });
+dash.draw('parlstat', (el) => { const d = dash.data('parlstats'); el.classList.remove('ei-skel'); if (d.status !== 'ok' || !d.data || !d.data[0]) { el.textContent = '—'; return; } const v = d.data[0][el.dataset.field]; el.textContent = typeof v === 'number' ? v.toLocaleString('en-IN') : (v || '—'); });
 // the division shown in House h for the chosen bill: the one picked, else that House's latest final vote, else its latest
 function divFor(h) {
   if (!hBill) return null;
@@ -167,7 +167,7 @@ dash.draw('hemi', (el) => {
   g.selectAll('rect').data(seats, (s) => s.member_id).join('rect')
     .attr('x', -L.dot).attr('y', -L.dot).attr('width', 2 * L.dot).attr('height', 2 * L.dot).attr('rx', (s) => s.pad ? 0 : isNo(s) ? L.dot * 0.3 : L.dot)
     .style('transform', (s) => `translate(${s.x.toFixed(2)}px, ${s.y.toFixed(2)}px)${s.pad ? ' rotate(45deg) scale(0.8)' : ''}`).style('transition-delay', (s) => `${Math.round(500 * s.i / N)}ms`)
-    .style('fill', fill).style('stroke', (s) => s.party === 'Vacant' ? '#8c8c8a' : d && s.v === 'Abstain' ? VCOL.Abstain : 'none').style('stroke-width', (s) => d && s.v === 'Abstain' ? '1.6px' : null).style('opacity', (s) => novote || hide ? 0.18 : lit(s) ? 1 : 0.14);
+    .style('fill', fill).style('stroke', (s) => s.party === 'Vacant' ? '#6e665a' : d && s.v === 'Abstain' ? VCOL.Abstain : 'none').style('stroke-width', (s) => d && s.v === 'Abstain' ? '1.6px' : null).style('opacity', (s) => novote || hide ? 0.18 : lit(s) ? 1 : 0.14);
   // the line: votes needed for this bill, or a majority of the full House when no bill is chosen
   const need = d ? t.need : Math.floor(N / 2) + 1, a = need === null || novote ? null : cutAngle(L.pts, need);
   S.cut.style('display', a === null ? 'none' : null); S.lab.style('display', a === null ? 'none' : null);
@@ -209,7 +209,7 @@ dash.draw('pvsum', (el) => {
   el.replaceChildren();
   const ds = ['LS', 'RS'].map(divFor).filter(Boolean); if (!ds.length) return;
   const k = document.createElement('div'); k.className = 'ei-key';
-  [['Aye: circle, right side', 'circle', '#c9d1e0'], ['No: square, left side', 'square', '#c9d1e0'], ['Abstain: yellow ring', 'ring', '#c9d1e0'], ['Absent: red diamond, in the middle', 'diamond', DNV]].forEach(([lab, sh, bg]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = bg; i.style.borderRadius = sh === 'square' ? '2px' : sh === 'diamond' ? '0' : '50%'; if (sh === 'diamond') i.style.transform = 'rotate(45deg) scale(0.8)'; if (sh === 'ring') i.style.boxShadow = `0 0 0 2px ${VCOL.Abstain}`; s.append(i, document.createTextNode(lab)); k.append(s); });
+  [['Aye: circle, right side', 'circle', '#5f574c'], ['No: square, left side', 'square', '#5f574c'], ['Abstain: yellow ring', 'ring', '#5f574c'], ['Absent: red diamond, in the middle', 'diamond', DNV]].forEach(([lab, sh, bg]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = bg; i.style.borderRadius = sh === 'square' ? '2px' : sh === 'diamond' ? '0' : '50%'; if (sh === 'diamond') i.style.transform = 'rotate(45deg) scale(0.8)'; if (sh === 'ring') i.style.boxShadow = `0 0 0 2px ${VCOL.Abstain}`; s.append(i, document.createTextNode(lab)); k.append(s); });
   k.append(Object.assign(document.createElement('span'), {textContent: 'Colour is the party.'}));
   const t = document.createElement('table'); t.className = 'ei-table'; const hd = t.createTHead().insertRow();
   ['House', 'Party now', 'Aye', 'No', 'Abstain', 'Voted'].forEach((c, i) => { const th = document.createElement('th'); th.textContent = c; if (i > 1) th.className = 'ei-n'; hd.append(th); });

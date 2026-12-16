@@ -33,11 +33,11 @@ const dfOn = () => !!(DF.q || DF.zone || DF.type || DF.ally);
 const DFTOPICS = new Set(['dev-score', 'dev-scat', 'dev-infra', 'dev-industry', 'dev-health', 'dev-jobs', 'dev-budget', 'dev-crime']);
 const DFDRAW = ['dstory', 'dscore', 'dscoremore', 'dscat', 'dscatnote', 'infra', 'ind', 'health', 'jobs', 'budget', 'crime'];
 // three groups, a word and a colour each: the colour never stands alone
-const IVS = [[1.25, 'Above India', '#2f9e8f'], [0.75, 'Near India', '#e0b84a'], [-1, 'Below India', '#c8452f']];
-const IGR = [[6, 'Fast', '#2f9e8f'], [3, 'Steady', '#e0b84a'], [-1e9, 'Slow', '#c8452f']];
+const IVS = [[1.25, 'Above India', '#2f9e8f'], [0.75, 'Near India', '#b07f00'], [-1, 'Below India', '#c8452f']];
+const IGR = [[6, 'Fast', '#2f9e8f'], [3, 'Steady', '#b07f00'], [-1e9, 'Slow', '#c8452f']];
 const ichip = (bands, x, text) => {
   const s = document.createElement('span'); if (x === null) { s.textContent = '—'; return s; }
-  const [, w, c] = bands.find(([t]) => x >= t); s.className = 'ei-gchip'; s.style.background = c; s.style.color = '#161616'; s.textContent = text ? `${w} · ${text}` : w; return s;
+  const [, w, c] = bands.find(([t]) => x >= t); s.className = 'ei-gchip'; s.style.background = c; s.style.color = '#1f1a14'; s.textContent = text ? `${w} · ${text}` : w; return s;
 };
 let iSortBy = 'pc', iSortDir = -1;
 function infraRows() {
@@ -122,7 +122,7 @@ dash.draw('infranote', (el) => {
   el.append(ul);
 });
 // ---- industry: factories, factory jobs, and manufacturing's share of the economy (same handbook; ASI and state accounts) ----
-const IJG = [[5, 'Fast', '#2f9e8f'], [2, 'Steady', '#e0b84a'], [-1e9, 'Slow', '#c8452f']];
+const IJG = [[5, 'Fast', '#2f9e8f'], [2, 'Steady', '#b07f00'], [-1e9, 'Slow', '#c8452f']];
 let jSortBy = 'wl', jSortDir = -1;
 function indRows() {
   const states = Object.keys(INFRA.factories || {}).filter((s) => s !== 'India' && s !== 'Lakshadweep');
@@ -197,7 +197,7 @@ dash.draw('indnote', (el) => {
 });
 // ---- reusable ranked table for the social measures: one column per measure, each compared with India ----
 // col: {k, m (measure), t (heading), lower (true when a lower figure is better), fmt, band(v, india) -> 0 good / 1 near / 2 bad, chip(v, india) -> text, sub(d)}
-const SBAND = [['#2f9e8f', 'Better'], ['#e0b84a', 'Near'], ['#c8452f', 'Worse']];  // the key above each table says 'than India'
+const SBAND = [['#2f9e8f', 'Better'], ['#b07f00', 'Near'], ['#c8452f', 'Worse']];  // the key above each table says 'than India'
 const ratioBand = (lower, lo = 0.8, hi = 1.2) => (v, ind) => { const r = v / ind; return lower ? (r <= lo ? 0 : r < hi ? 1 : 2) : (r >= hi ? 0 : r > lo ? 1 : 2); };
 const latestYear = (m) => { const cnt = {}; Object.entries(INFRA[m] || {}).forEach(([st, s]) => { if (st !== 'India') s.forEach((p) => { cnt[p[0]] = (cnt[p[0]] || 0) + 1; }); });
   const most = Math.max(0, ...Object.values(cnt)); return Object.keys(cnt).filter((y) => cnt[y] >= most * 0.8).sort().pop() || ''; };
@@ -237,7 +237,7 @@ function devTable(id, cols) {
         const a = document.createElement('span'); a.textContent = c.fmt(v) + ' '; td.append(a);
         if (I[c.k] !== null) {
           const [col, word] = SBAND[c.band(v, I[c.k])], s = document.createElement('span');
-          s.className = 'ei-gchip'; s.style.background = col; s.style.color = '#161616'; s.textContent = c.chip ? `${word} · ${c.chip(v, I[c.k])}` : word; td.append(s);
+          s.className = 'ei-gchip'; s.style.background = col; s.style.color = '#1f1a14'; s.textContent = c.chip ? `${word} · ${c.chip(v, I[c.k])}` : word; td.append(s);
         }
         const sm = document.createElement('small'); sm.className = 'ei-grk'; const rk = rank[c.k].get(d.state), n = rank[c.k].size; sm.textContent = (rk === 1 ? `Best of ${n}` : rk === n ? `Worst of ${n}` : `${ord(rk)} of ${n}`) + (c.sub ? c.sub(d) : ''); td.append(sm);
       });
@@ -401,7 +401,7 @@ function devScores() {
   return DCACHE;
 }
 // score colours: a word goes with every colour
-const DBAND = [[66.5, '#2f9e8f', 'Strong'], [33.5, '#e0b84a', 'Middling'], [-1, '#c8452f', 'Weak']];
+const DBAND = [[66.5, '#2f9e8f', 'Strong'], [33.5, '#b07f00', 'Middling'], [-1, '#c8452f', 'Weak']];
 const dband = (v) => DBAND.find(([t]) => v >= t);
 const dcell = (v, sub) => {
   const s = document.createElement('span'); if (v === null || v === undefined || !Number.isFinite(v)) { s.className = 'ei-dna'; s.textContent = '—'; return s; }
@@ -481,7 +481,7 @@ function dLine(r) {
   return `Best in ${DSN[hi]}; weakest in ${DSN[lo]}`;
 }
 const dSquares = (r) => { const w = document.createElement('span'); w.className = 'ei-dsq'; DSEC.forEach(([k, t]) => { const i = document.createElement('i'), v = r.sec[k];
-  i.style.background = v === null ? 'repeating-linear-gradient(45deg, #4a4a4a 0 3px, #2a2a2a 3px 6px)' : dband(v)[1]; i.title = `${t}: ${v === null ? 'not enough figures' : `${dband(v)[2].toLowerCase()} (${Math.round(v)})`}`; w.append(i); }); return w; };
+  i.style.background = v === null ? 'repeating-linear-gradient(45deg, #b9ad99 0 3px, #e7ddcb 3px 6px)' : dband(v)[1]; i.title = `${t}: ${v === null ? 'not enough figures' : `${dband(v)[2].toLowerCase()} (${Math.round(v)})`}`; w.append(i); }); return w; };
 const dPos = (st) => st + (/s$/.test(st) ? '’' : '’s');
 const dChange = (r, word) => r.items.filter((i) => i.since && !i.since.soon && i.since.word === word).sort((a, b) => Math.abs(b.since.rel) - Math.abs(a.since.rel))[0];
 dash.draw('dstory', (el) => {
@@ -575,7 +575,7 @@ function dspark(pts, w = 84, h = 24) {
   const x = d3.scaleLinear(d3.extent(pts, (p) => dT(p[0])), [3, w - 3]), y = d3.scaleLinear(d3.extent(pts, (p) => p[1]), [h - 4, 4]);
   if (y.domain()[0] === y.domain()[1]) y.domain([y.domain()[0] - 1, y.domain()[1] + 1]);
   svg.append('path').attr('d', d3.line((p) => x(dT(p[0])), (p) => y(p[1]))(pts)).attr('fill', 'none').attr('stroke', '#a7b8bd').attr('stroke-width', 1.5);
-  const l = pts[pts.length - 1]; svg.append('circle').attr('cx', x(dT(l[0]))).attr('cy', y(l[1])).attr('r', 2.5).attr('fill', '#ececea');
+  const l = pts[pts.length - 1]; svg.append('circle').attr('cx', x(dT(l[0]))).attr('cy', y(l[1])).attr('r', 2.5).attr('fill', '#221d17');
   return svg.node();
 }
 dash.draw('dcard', (el) => {
@@ -755,7 +755,7 @@ function devShow(id, scroll) {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'ei-devtile';
       const pic = document.createElement('div'); pic.className = 'ei-devpic';
       if (x.img) { pic.style.backgroundImage = `url("${x.img}")`; pic.classList.add('photo'); }
-      else { pic.style.background = `radial-gradient(circle at 78% 22%, ${x.c}cc 0, transparent 55%), linear-gradient(135deg, ${x.c} 0%, #161616 92%)`; pic.innerHTML = svg(DICON[x.icon]); }
+      else { pic.style.background = `radial-gradient(circle at 78% 22%, ${x.c}cc 0, transparent 55%), linear-gradient(135deg, ${x.c} 0%, #fbf6ec 92%)`; pic.innerHTML = svg(DICON[x.icon]); }
       const t = document.createElement('b'); t.textContent = x.t;
       const d = document.createElement('span'); d.textContent = x.d;
       b.append(pic, t, d); b.onclick = () => devShow(x.id, true); grid.append(b);
@@ -772,7 +772,7 @@ function devShow(id, scroll) {
 const TPICK = (a) => a[Math.floor(Math.random() * a.length)];
 const TSHUF = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 const TSKIN = ['#f1c38e', '#e3ad78', '#cf9461', '#b07444', '#8d5a33'];
-const THAIR = ['#211812', '#33261c', '#4a3a2c', '#8f8f8f', '#bdbdbd'];
+const THAIR = ['#211812', '#33261c', '#4a3a2c', '#7a7266', '#bdbdbd'];
 const TJACK = ['#5c6470', '#7d6e5d', '#4a525e', '#8b8378', '#6d5f69'];
 const TKURTA = ['#f3efe6', '#e9e4d8', '#dfe3e8'];
 const TSAREE = ['#7d5a6b', '#6a6f86', '#8a7258', '#5f6b73', '#866a7a'];

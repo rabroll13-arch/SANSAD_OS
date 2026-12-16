@@ -36,13 +36,13 @@ head = '''<!doctype html>
 --cds-font-weight-medium:500;--cds-ease-out:cubic-bezier(.2,.8,.2,1)}
 [hidden]{display:none!important}
 /* the dashboard fills the whole window: the top bar and the quote ribbon run edge to edge, the content uses the full width */
-html{color-scheme:dark;background:#161616}
-body{margin:0;min-height:100vh;font-family:var(--font-anthropic-sans);color:#ececea;-webkit-text-size-adjust:100%;
-background:#161616}
+html{color-scheme:light;background:#fbf6ec}
+body{margin:0;min-height:100vh;font-family:var(--font-anthropic-sans);color:#221d17;-webkit-text-size-adjust:100%;
+background:#fbf6ec}
 #dash-root{width:100%;box-sizing:border-box}
 #dash-root .ei{background:transparent;padding-top:8px}
 #dash-root svg{max-width:100%}
-#ei-loading{padding:48px 16px;text-align:center;font-size:15px;color:#adadaa}
+#ei-loading{padding:48px 16px;text-align:center;font-size:15px;color:#5f574c}
 </style>
 </head>
 <body>
@@ -68,7 +68,7 @@ runtime = '''</div>
       try { return {status: 'ok', data: C[n].fn(...C[n].inputs.map((x) => dash.data(x).data))}; }
       catch (e) { console.error(n, e); return {status: 'error', data: null}; }
     },
-    colors: ['#3987e5'],
+    colors: ['#1c6dd0'],
     setLink(p) { if (p && location.hash !== '#' + p) history.replaceState(null, '', '#' + p); }
   };
   function run(n) { document.querySelectorAll('[data-draw="' + n + '"]').forEach((e) => { if (!e.closest('[hidden]')) { try { DR[n](e); } catch (x) { console.error(n, x); } } }); }

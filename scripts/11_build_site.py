@@ -18,63 +18,80 @@ lead = cut('    <p class="ei-lead" id="lead">', '  </header>')
 filters = cut('  <div class="ei-filters" id="filters">', '  <div class="ei-kpis"')
 css = re.search(r'<style>(.*?)</style>', t, re.S)[1]
 js = re.search(r'<script>(.*)</script>', t, re.S)[1]
+# Results, seats by party: each party in its own colour, as on the home page (it was one blue, which read as Congress)
+_o = "style('fill', (r) => r[label] === 'Others' ? 'var(--cds-chart-muted)' : dash.colors[0])"
+assert js.count(_o) == 1
+js = js.replace(_o, "style('fill', (r) => r[label] === 'Others' ? 'var(--cds-chart-muted)' : (PCOL[r[label]] || '#a39d93'))")
+# single-series charts in a neutral brown on paper (the framework default blue reads as Congress)
+js = js.replace('dash.colors[0]', "'#8f6b3c'")
 
 CSS2 = '''
 #dash-root { --dash-gutter: 0; }
+/* a quiet grey bar where a number will appear, until the data arrives */
+.ei-skel { color: transparent; background: #ece3d3; border-radius: 3px; animation: ei-skel 1.6s ease-in-out infinite; }
+@keyframes ei-skel { 50% { background: #e4dac8; } }
+@media (prefers-reduced-motion: reduce) { .ei-skel { animation: none; } }
 /* dark sandstone: text on red-sandstone buttons is light; focus rings are buff so they show on every surface */
 .ei-nav button[aria-current="page"], .ei-seg button[aria-pressed="true"] { color: #fbf3e8 !important; }
-.ei :focus-visible { outline-color: #e4cba2 !important; }
-.ei-qmark, .ei-qlab { color: #d98a6f !important; }
-.ei a:hover { color: #e4cba2; }
-.ei { --ei-gut: clamp(16px, 3vw, 48px); --color-fg: #ececea; --color-fg-muted: #adadaa; --color-bg: #161616; --color-panel: #1c1c1c; --color-border-line: #333333; --cds-text-secondary: #bcbcb8; --cds-chart-grid: #272727; --cds-chart-axis: #4c4c4c; --cds-chart-reference: #5e5e5e; --cds-chart-muted: #8c8c8a; --cds-surface-popover: #232323; --cds-border: #6b6b6b;
-  color-scheme: dark; background: #161616; min-height: 100%; padding: 0 max(var(--ei-gut), env(safe-area-inset-right, 0px)) 48px max(var(--ei-gut), env(safe-area-inset-left, 0px)); gap: 20px; align-content: start; }
-.ei a { color: #b4c7cc; }
-.ei-mast { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; margin: 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-right, 0px))) 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-left, 0px))); padding: 14px max(var(--ei-gut), env(safe-area-inset-right, 0px)) 14px max(var(--ei-gut), env(safe-area-inset-left, 0px)); background: #101010; border-bottom: 2px solid #b9563d; }
-.ei-brand { font-family: var(--font-anthropic-serif); font-size: 20px; font-weight: 400; margin: 0; color: #f4f4f2; display: flex; gap: 12px; align-items: center; }
+.ei :focus-visible { outline-color: #8f3b26 !important; }
+.ei-qmark, .ei-qlab { color: #b9563d !important; }
+.ei a:hover { color: #8f3b26; }
+.ei { --ei-gut: clamp(16px, 3vw, 48px); --color-fg: #221d17; --color-fg-muted: #5f574c; --color-bg: #fbf6ec; --color-panel: #fffcf6; --color-border-line: #ddd2c0; --cds-text-secondary: #4f483f; --cds-chart-grid: #ece3d3; --cds-chart-axis: #b9ad99; --cds-chart-reference: #a39884; --cds-chart-muted: #6e665a; --cds-surface-popover: #f1e8d8; --cds-border: #8f846f;
+  color-scheme: light; background: #fbf6ec; min-height: 100%; padding: 0 max(var(--ei-gut), env(safe-area-inset-right, 0px)) 48px max(var(--ei-gut), env(safe-area-inset-left, 0px)); gap: 20px; align-content: start; }
+.ei a { color: #1c5fb8; }
+.ei-mast { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; margin: 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-right, 0px))) 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-left, 0px))); padding: 14px max(var(--ei-gut), env(safe-area-inset-right, 0px)) 14px max(var(--ei-gut), env(safe-area-inset-left, 0px)); background: #f3ead9; border-bottom: 2px solid #b9563d; }
+.ei-brand { font-family: var(--font-anthropic-serif); font-size: 20px; font-weight: 400; margin: 0; color: #1f1a14; display: flex; gap: 12px; align-items: center; }
 .ei-lamp { width: 10px; height: 10px; border-radius: 50%; background: #b9563d; box-shadow: 0 0 12px #b9563d; }
 .ei-nav { display: flex; flex-wrap: wrap; gap: 4px; }
-.ei-nav button { all: unset; cursor: pointer; padding: 8px 14px; border-radius: 6px; color: #bcbcb8; font-size: 14px; }
-.ei-nav button:hover { color: #f4f4f2; background: #212121; }
+.ei-nav button { all: unset; cursor: pointer; padding: 8px 14px; border-radius: 6px; color: #4f483f; font-size: 14px; }
+.ei-nav button:hover { color: #1f1a14; background: #f1e8d8; }
 .ei-nav button[aria-current="page"] { color: #fbf3e8; background: #9f452f; font-weight: 600; }
+/* phones: the page tabs sit in one row that scrolls sideways, fading at the edge to show there are more */
+@media (max-width: 640px) {
+  .ei-nav { flex-wrap: nowrap; overflow-x: auto; width: 100%; scrollbar-width: none; scroll-snap-type: x proximity; -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .ei-nav::-webkit-scrollbar { display: none; }
+  .ei-nav button { flex: 0 0 auto; scroll-snap-align: start; padding: 8px 12px; }
+  .ei-nav button:last-child { margin-right: 32px; }
+}
 .ei button:focus-visible, .ei select:focus-visible, .ei input:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 /* on wide screens the top bar stays in view while the page scrolls */
-@media (min-width: 761px) { .ei-mast { position: sticky; top: 0; z-index: 5; } }
+.ei-mast { position: sticky; top: 0; z-index: 5; }
 .ei-page { display: grid; gap: 20px; }
 .ei-page > * { min-width: 0; }
-.ei-v { color: #e4cba2; font-size: 30px; }
-.ei .ei-card, .ei .ei-btn, .ei .ei-input, .ei .dash-select { background-color: #1c1c1c; color: #ececea; border-color: #424242; }
-.ei .ei-btn, .ei .ei-input, .ei .dash-select { border-color: #6b6b6b; }
+.ei-v { color: #8f3b26; font-size: 30px; }
+.ei .ei-card, .ei .ei-btn, .ei .ei-input, .ei .dash-select { background-color: #fffcf6; color: #221d17; border-color: #c9bca6; }
+.ei .ei-btn, .ei .ei-input, .ei .dash-select { border-color: #8f846f; }
 .ei-hero { display: grid; gap: 12px; padding-top: 18px; }
 .ei-hero .ei-lead { font-size: 20px; max-width: 60ch; }
-.ei-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(30px, 5vw, 52px); line-height: 1.08; margin: 0; color: #f4f4f2; text-wrap: balance; }
+.ei-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(30px, 5vw, 52px); line-height: 1.08; margin: 0; color: #1f1a14; text-wrap: balance; }
 .ei-doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 12px; }
-.ei-doors button { all: unset; cursor: pointer; background: #1c1c1c; border: 1px solid #6b6b6b; border-radius: 10px; padding: 16px; display: grid; gap: 6px; }
+.ei-doors button { all: unset; cursor: pointer; background: #fffcf6; border: 1px solid #8f846f; border-radius: 10px; padding: 16px; display: grid; gap: 6px; }
 .ei-doors button:hover { border-color: #b9563d; }
-.ei-doors b { color: #e4cba2; font-weight: 600; }
-.ei-link { all: unset; cursor: pointer; color: #e4cba2; text-decoration: underline; text-underline-offset: 2px; }
+.ei-doors b { color: #8f3b26; font-weight: 600; }
+.ei-link { all: unset; cursor: pointer; color: #8f3b26; text-decoration: underline; text-underline-offset: 2px; }
 .ei-link:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
-.ei-doors span { color: #bcbcb8; font-size: 13px; }
-.ei-famframe { display: block; width: 100%; height: 1400px; border: 0; background: transparent; color-scheme: dark; }
+.ei-doors span { color: #4f483f; font-size: 13px; }
+.ei-famframe { display: block; width: 100%; height: 1400px; border: 1px solid #ddd2c0; border-radius: 12px; background: #fbf6ec; color-scheme: light; }
 .ei-mapgrid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 16px; align-items: start; }
 @media (max-width: 820px) { .ei-mapgrid { grid-template-columns: minmax(0, 1fr); } }
 .ei-seg { display: flex; flex-wrap: wrap; gap: 6px; }
-.ei-seg button { all: unset; cursor: pointer; padding: 7px 12px; border: 1px solid #6b6b6b; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
+.ei-seg button { all: unset; cursor: pointer; padding: 7px 12px; border: 1px solid #8f846f; border-radius: 999px; font-size: 13px; color: #3d362e; }
 .ei-seg button[aria-pressed="true"] { background: #9f452f; color: #fbf3e8; border-color: #9f452f; font-weight: 600; }
 #bands button[style] { background: var(--c); color: var(--t); border-color: transparent; font-weight: 600; }
-#bands button[style][aria-pressed="true"] { box-shadow: 0 0 0 2px #161616, 0 0 0 4px #b9563d; }
+#bands button[style][aria-pressed="true"] { box-shadow: 0 0 0 2px #fbf6ec, 0 0 0 4px #b9563d; }
 .ei-map { position: relative; min-height: 520px; }
 .ei-map svg { display: block; width: 100%; touch-action: none; cursor: grab; }
 .ei-map svg:active { cursor: grabbing; }
 .ei-zoom { display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 8px; }
-.ei-zoom button { all: unset; cursor: pointer; min-width: 34px; height: 34px; padding: 0 10px; box-sizing: border-box; text-align: center; line-height: 34px; border: 1px solid #6b6b6b; border-radius: 6px; color: #ececea; background: #212121; font-size: 16px; }
+.ei-zoom button { all: unset; cursor: pointer; min-width: 34px; height: 34px; padding: 0 10px; box-sizing: border-box; text-align: center; line-height: 34px; border: 1px solid #8f846f; border-radius: 6px; color: #221d17; background: #f1e8d8; font-size: 16px; }
 .ei-zoom button:hover { border-color: #b9563d; }
-.ei-map path.s { stroke: #161616; stroke-width: .6; vector-effect: non-scaling-stroke; cursor: pointer; }
-.ei-map path.s:hover { stroke: #f4f4f2; stroke-width: 1.5; }
-.ei-map path.on { stroke: #e4cba2; stroke-width: 2.4; }
-.ei-key { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 12px; color: #bcbcb8; margin-top: 8px; }
+.ei-map path.s { stroke: #fbf6ec; stroke-width: .6; vector-effect: non-scaling-stroke; cursor: pointer; }
+.ei-map path.s:hover { stroke: #1f1a14; stroke-width: 1.5; }
+.ei-map path.on { stroke: #8f3b26; stroke-width: 2.4; }
+.ei-key { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 12px; color: #4f483f; margin-top: 8px; }
 .ei-key i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 6px; vertical-align: -2px; }
 .ei-dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; font-size: 14px; margin: 10px 0 0; }
-.ei-dl dt { color: #adadaa; }
+.ei-dl dt { color: #5f574c; }
 .ei-dl dd { margin: 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .ei-table td.ei-wrap { white-space: normal; min-width: 180px; }
 .ei-table td.ei-wide { min-width: 300px; vertical-align: top; }
@@ -82,27 +99,46 @@ CSS2 = '''
 .ei-src p { margin: 0; }
 @media (prefers-reduced-motion: no-preference) { .ei-lamp { animation: eilamp 2.4s ease-in-out infinite; } @keyframes eilamp { 50% { opacity: .35; } } }
 @media print { .ei-page[hidden] { display: grid !important; } }
+
+/* contrast on paper: a dark ink top bar and a red-sandstone quote ribbon */
+.ei-mast { background: #1f1a14; border-bottom: 3px solid #b9563d; box-shadow: 0 2px 10px rgba(31, 26, 20, .18); }
+.ei-brand { color: #fbf3e8; }
+.ei-lamp { background: #e8703f; box-shadow: 0 0 12px #e8703f; }
+.ei-nav button { color: #d9cdb8; }
+.ei-nav button:hover { color: #ffffff; background: rgba(251, 243, 232, .1); }
+.ei-nav button[aria-current="page"] { color: #fbf3e8; background: #b9563d; }
+.ei-mast button:focus-visible { outline: 2px solid #e4cba2; outline-offset: 2px; }
+.ei-mast + .ei-qcard, .ei-qcard.ei-qcard { background: radial-gradient(120% 180% at 0% 0%, #a84a30 0%, transparent 55%), linear-gradient(110deg, #8f3b26 0%, #6b2817 100%) !important; border-bottom: 0; }
+.ei-qcard .ei-qmark, .ei-qcard .ei-qlab { color: #f2c28a !important; }
+.ei-qcard .ei-qmark { text-shadow: 0 0 24px rgba(242, 194, 138, .35); opacity: 1; }
+.ei-qcard .ei-qnum { color: #e9c9b6; }
+.ei-qcard .ei-qlist q { color: #fbf3e8; }
+.ei-qcard .ei-qby cite { color: #f2c28a; }
+.ei-qcard .ei-qby small { color: #e9c9b6; }
+.ei-qcard .ei-qbtn { border-color: rgba(251, 243, 232, .55); color: #fbf3e8; background: rgba(31, 26, 20, .22); }
+.ei-qcard .ei-qbtn:hover { border-color: #fbf3e8; background: rgba(251, 243, 232, .14); }
+.ei-qcard .ei-qbtn:focus-visible, .ei-qcard:focus-visible { outline-color: #fbf3e8; }
 '''
 
 CSS2 += '''
-.ei-qcard { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 18px; align-items: center; margin: 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-right, 0px))) 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-left, 0px))); padding: 16px max(var(--ei-gut), env(safe-area-inset-right, 0px)) 18px max(var(--ei-gut), env(safe-area-inset-left, 0px)); background: radial-gradient(120% 160% at 0% 0%, rgba(185, 86, 61, .22), transparent 45%), radial-gradient(120% 160% at 100% 100%, rgba(46, 160, 90, .16), transparent 45%), #141414; border-bottom: 1px solid #424242; overflow: hidden; }
+.ei-qcard { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 18px; align-items: center; margin: 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-right, 0px))) 0 calc(-1 * max(var(--ei-gut), env(safe-area-inset-left, 0px))); padding: 16px max(var(--ei-gut), env(safe-area-inset-right, 0px)) 18px max(var(--ei-gut), env(safe-area-inset-left, 0px)); background: radial-gradient(120% 160% at 0% 0%, rgba(185, 86, 61, .22), transparent 45%), radial-gradient(120% 160% at 100% 100%, rgba(46, 160, 90, .16), transparent 45%), #f6efe2; border-bottom: 1px solid #c9bca6; overflow: hidden; }
 .ei-qcard:focus-visible { outline: 2px solid #b9563d; outline-offset: -2px; }
 .ei-qmark { font-family: var(--font-anthropic-serif); font-size: 88px; line-height: .6; height: 44px; color: #b9563d; opacity: .9; align-self: start; padding-top: 8px; text-shadow: 0 0 24px rgba(185, 86, 61, .4); }
 .ei-qbody { min-width: 0; display: grid; gap: 6px; }
 .ei-qhead { display: flex; gap: 12px; align-items: baseline; }
 .ei-qlab { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #b9563d; }
-.ei-qnum { font-size: 12px; color: #8c8c8a; font-variant-numeric: tabular-nums; }
+.ei-qnum { font-size: 12px; color: #6e665a; font-variant-numeric: tabular-nums; }
 .ei-qlist { margin: 0; padding: 0; list-style: none; min-height: 3.6em; display: grid; }
 .ei-qlist li { display: none; gap: 6px; align-content: center; }
 .ei-qlist li.on { display: grid; }
-.ei-qlist q { font-family: var(--font-anthropic-serif); font-size: clamp(17px, 2.1vw, 22px); line-height: 1.35; color: #f4f4f2; quotes: none; text-wrap: balance; }
+.ei-qlist q { font-family: var(--font-anthropic-serif); font-size: clamp(17px, 2.1vw, 22px); line-height: 1.35; color: #1f1a14; quotes: none; text-wrap: balance; }
 .ei-qby { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
-.ei-qby cite { font-style: normal; font-weight: 600; color: #e4cba2; font-size: 13px; }
+.ei-qby cite { font-style: normal; font-weight: 600; color: #8f3b26; font-size: 13px; }
 .ei-qby cite::before { content: "— "; }
-.ei-qby small { color: #a3a3a0; font-size: 12px; }
+.ei-qby small { color: #5f574c; font-size: 12px; }
 .ei-qctl { display: flex; gap: 6px; align-self: center; }
-.ei-qbtn { all: unset; cursor: pointer; width: 34px; height: 34px; box-sizing: border-box; display: grid; place-items: center; border: 1px solid #6b6b6b; border-radius: 50%; color: #e4cba2; background: rgba(22, 22, 22, .6); font-size: 15px; }
-.ei-qbtn:hover { border-color: #b9563d; background: #212121; }
+.ei-qbtn { all: unset; cursor: pointer; width: 34px; height: 34px; box-sizing: border-box; display: grid; place-items: center; border: 1px solid #8f846f; border-radius: 50%; color: #8f3b26; background: rgba(255, 252, 246, .85); font-size: 15px; }
+.ei-qbtn:hover { border-color: #b9563d; background: #f1e8d8; }
 .ei-qbtn:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 .ei-qbar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; display: flex; }
 .ei-qbar i { flex: 1; transform-origin: left; transform: scaleX(0); background: linear-gradient(90deg, #f29a33, #fff 50%, #2ea05a); opacity: .85; }
@@ -194,7 +230,7 @@ INFRA_JS = INFRA_JS.replace('const INFRA = {};', 'const INFRA = ' + json.dumps(_
 CSS2 += '''
 .ei-parl { display: grid; gap: 12px; }
 .ei-parlbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
-.ei-parlbar label { display: grid; gap: 4px; font-size: 12px; color: #adadaa; min-width: min(100%, 420px); }
+.ei-parlbar label { display: grid; gap: 4px; font-size: 12px; color: #5f574c; min-width: min(100%, 420px); }
 .ei-parlbar select { width: 100%; }
 .ei-chips button { display: inline-flex; align-items: center; gap: 6px; }
 .ei-chips i { width: 10px; height: 10px; border-radius: 50%; }
@@ -202,43 +238,43 @@ CSS2 += '''
 .ei-houses { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: end; width: 100%; max-width: 1600px; margin: 0 auto; }
 @media (max-width: 760px) { .ei-houses { grid-template-columns: minmax(0, 1fr); } }
 .ei-house { margin: 0; display: grid; gap: 6px; }
-.ei-house figcaption { font-family: var(--font-anthropic-serif); font-size: 20px; color: #f4f4f2; text-align: center; }
-.ei-house figcaption span { display: block; font-family: var(--font-anthropic-sans); font-size: 12px; color: #8c8c8a; }
+.ei-house figcaption { font-family: var(--font-anthropic-serif); font-size: 20px; color: #1f1a14; text-align: center; }
+.ei-house figcaption span { display: block; font-family: var(--font-anthropic-sans); font-size: 12px; color: #6e665a; }
 .ei-hemi { position: relative; min-height: 120px; }
 .ei-econ { position: relative; min-height: 80px; }
 .ei-econ svg { display: block; width: 100%; height: auto; }
 .ei-econ .ei-key { margin-bottom: 8px; }
-.ei-elab { font-size: 12px; fill: #cfcfcb; }
-.ei-elab.on { fill: #e4cba2; font-weight: 600; }
-.ei-eseg { font-size: 12px; fill: #161616; font-weight: 600; pointer-events: none; }
-.ei-eaxis text { fill: #8c8c8a; font-size: 12px; }
-.ei-eaxis line { stroke: #333333; }
-.ei-egrid { stroke: #232323; }
-.ei-eindia { stroke: #e4cba2; stroke-width: 1.5; stroke-dasharray: 4 3; }
-.ei-etother { fill: none; stroke: #424242; stroke-width: 1; cursor: pointer; }
-.ei-etother:hover { stroke: #7a7a7a; stroke-width: 2; }
-.ei-ethover { fill: none; stroke: #b4c7cc; stroke-width: 2.5; }
-.ei-etindia { fill: none; stroke: #e4cba2; stroke-width: 2; stroke-dasharray: 5 3; }
-.ei-etme { fill: none; stroke: #f4f4f2; stroke-width: 2.5; }
-.ei-etmelab { fill: #f4f4f2; font-size: 12px; font-weight: 600; }
-.ei-etmedot { fill: #f4f4f2; stroke: #161616; stroke-width: 2; }
-.ei-etindiadot { fill: #e4cba2; stroke: #161616; stroke-width: 2; }
-.ei-etyear { stroke: #8c8c8a; stroke-width: 1; stroke-dasharray: 2 3; }
-.ei-etguide { stroke: #7a7a7a; stroke-width: 1; }
+.ei-elab { font-size: 12px; fill: #3d362e; }
+.ei-elab.on { fill: #8f3b26; font-weight: 600; }
+.ei-eseg { font-size: 12px; fill: #fbf6ec; font-weight: 600; pointer-events: none; }
+.ei-eaxis text { fill: #6e665a; font-size: 12px; }
+.ei-eaxis line { stroke: #ddd2c0; }
+.ei-egrid { stroke: #f1e8d8; }
+.ei-eindia { stroke: #8f3b26; stroke-width: 1.5; stroke-dasharray: 4 3; }
+.ei-etother { fill: none; stroke: #c9bca6; stroke-width: 1; cursor: pointer; }
+.ei-etother:hover { stroke: #8a8174; stroke-width: 2; }
+.ei-ethover { fill: none; stroke: #1c5fb8; stroke-width: 2.5; }
+.ei-etindia { fill: none; stroke: #8f3b26; stroke-width: 2; stroke-dasharray: 5 3; }
+.ei-etme { fill: none; stroke: #1f1a14; stroke-width: 2.5; }
+.ei-etmelab { fill: #1f1a14; font-size: 12px; font-weight: 600; }
+.ei-etmedot { fill: #1f1a14; stroke: #fbf6ec; stroke-width: 2; }
+.ei-etindiadot { fill: #8f3b26; stroke: #fbf6ec; stroke-width: 2; }
+.ei-etyear { stroke: #6e665a; stroke-width: 1; stroke-dasharray: 2 3; }
+.ei-etguide { stroke: #8a8174; stroke-width: 1; }
 .ei-sortbtn { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
 .ei-sortbtn:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
 .ei-rsw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
 .ei-sortrow { align-items: center; gap: 6px; }
-.ei-ssort { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border: 1px solid #6b6b6b; border-radius: 999px; font-size: 13px; color: #cfcfcb; }
+.ei-ssort { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border: 1px solid #8f846f; border-radius: 999px; font-size: 13px; color: #3d362e; }
 .ei-ssort i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
 .ei-ssort[aria-pressed="true"] { background: var(--c, #9f452f); border-color: var(--c, #9f452f); color: var(--t, #fbf3e8); font-weight: 600; }
-.ei-ssort[aria-pressed="true"] i { box-shadow: 0 0 0 2px #161616; }
+.ei-ssort[aria-pressed="true"] i { box-shadow: 0 0 0 2px #fbf6ec; }
 .ei-ssort:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; }
-.ei-sbar { display: flex; height: 22px; min-width: 260px; border-radius: 6px; overflow: hidden; gap: 2px; background: #161616; }
+.ei-sbar { display: flex; height: 22px; min-width: 260px; border-radius: 6px; overflow: hidden; gap: 2px; background: #fbf6ec; }
 .ei-sbar span { display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: #161616; white-space: nowrap; overflow: hidden; }
-.ei-sbar span.on { box-shadow: inset 0 0 0 2px #f4f4f2; }
-.ei-srank { color: #cfcfcb; white-space: nowrap; }
-.ei-erank tr.on td { background: #232323; }
+.ei-sbar span.on { box-shadow: inset 0 0 0 2px #1f1a14; }
+.ei-srank { color: #3d362e; white-space: nowrap; }
+.ei-erank tr.on td { background: #f1e8d8; }
 .ei-egrow th { white-space: normal; vertical-align: bottom; max-width: 140px; }
 .ei-egrow th .ei-sortbtn { display: inline; }
 .ei-egrow td { vertical-align: middle; }
@@ -246,31 +282,31 @@ CSS2 += '''
 .ei-infra .ei-gsize { min-width: 120px; }
 .ei-gkey { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .ei-dscore td, .ei-dscore th { padding-left: 7px; padding-right: 7px; }
-.ei-dheat { display: inline-block; min-width: 34px; text-align: center; padding: 2px 6px; border-radius: 6px; font-weight: 600; color: #ececea; font-variant-numeric: tabular-nums; }
-.ei-dna { color: #8c8c8a; font-size: 13px; }
-.ei-dov { min-width: 150px; } .ei-dov b { font-size: 17px; margin-right: 6px; } .ei-dov small { color: #adadaa; } .ei-dov i { display: block; height: 3px; border-radius: 3px; margin-top: 4px; }
+.ei-dheat { display: inline-block; min-width: 34px; text-align: center; padding: 2px 6px; border-radius: 6px; font-weight: 600; color: #221d17; font-variant-numeric: tabular-nums; }
+.ei-dna { color: #6e665a; font-size: 13px; }
+.ei-dov { min-width: 150px; } .ei-dov b { font-size: 17px; margin-right: 6px; } .ei-dov small { color: #5f574c; } .ei-dov i { display: block; height: 3px; border-radius: 3px; margin-top: 4px; }
 .ei-dsc { text-align: center; }
 .ei-dbadge { font-weight: 500; white-space: nowrap; font-size: 13px; opacity: .9; }
-td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
+td small, .ei-dswbox small { display: block; color: #5f574c; font-size: 12px; }
 .ei-dtiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 4px 0 10px; }
-.ei-dtile { background: #1f1f1f; border: 1px solid #333333; border-radius: 10px; padding: 10px 12px; }
-.ei-dtile .ei-dtl { display: block; color: #adadaa; font-size: 13px; } .ei-dtile b { display: block; font-size: 20px; margin: 2px 0; } .ei-dtile small { color: #adadaa; font-size: 13px; }
+.ei-dtile { background: #fffcf6; border: 1px solid #ddd2c0; border-radius: 10px; padding: 10px 12px; }
+.ei-dtile .ei-dtl { display: block; color: #5f574c; font-size: 13px; } .ei-dtile b { display: block; font-size: 20px; margin: 2px 0; } .ei-dtile small { color: #5f574c; font-size: 13px; }
 .ei-dsecbars { display: grid; gap: 6px; margin: 10px 0; }
 .ei-dsecbar { display: grid; grid-template-columns: 190px 1fr 210px; align-items: center; gap: 10px; font-size: 14px; }
-.ei-dtrack { height: 10px; background: #272727; border-radius: 6px; overflow: hidden; } .ei-dtrack i { display: block; height: 100%; border-radius: 6px; }
+.ei-dtrack { height: 10px; background: #ece3d3; border-radius: 6px; overflow: hidden; } .ei-dtrack i { display: block; height: 100%; border-radius: 6px; }
 .ei-dsw { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0; } .ei-dswbox p { margin: 4px 0; }
-.ei-dcardtable td { vertical-align: top; } .ei-dgrp { font-weight: 700; color: #ececea; background: #212121; }
-.ei-dmuted { color: #adadaa; } .ei-dtrend .ei-dspark { vertical-align: middle; margin-right: 6px; }
-.ei-dlab text { fill: #d8d8d4; font-size: 12px; } .ei-dlab text.on { fill: #f4f4f2; font-weight: 700; font-size: 13px; }
+.ei-dcardtable td { vertical-align: top; } .ei-dgrp { font-weight: 700; color: #221d17; background: #f1e8d8; }
+.ei-dmuted { color: #5f574c; } .ei-dtrend .ei-dspark { vertical-align: middle; margin-right: 6px; }
+.ei-dlab text { fill: #3d362e; font-size: 12px; } .ei-dlab text.on { fill: #1f1a14; font-weight: 700; font-size: 13px; }
 .ei-dcardtable td, .ei-dptable td { white-space: normal; } .ei-dcardtable td:first-child { min-width: 200px; } .ei-dtrend { min-width: 230px; } .ei-dptable td:first-child { max-width: 300px; }
 .ei-dpblock { margin: 8px 0 14px; } .ei-dptable td, .ei-dptable th { padding: 4px 8px; }
-.ei-devgh { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #adadaa; margin: 22px 0 10px; font-weight: 700; }
+.ei-devgh { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #5f574c; margin: 22px 0 10px; font-weight: 700; }
 .ei-devgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
-.ei-devtile { display: flex; flex-direction: column; text-align: left; padding: 0 0 14px; background: #1f1f1f; border: 1px solid #333333; border-radius: 12px; overflow: hidden; color: #ececea; cursor: pointer; font: inherit; transition: transform .15s, border-color .15s, box-shadow .15s; }
-.ei-devtile:hover { transform: translateY(-3px); border-color: #525252; box-shadow: 0 10px 24px #0007; }
-.ei-devtile:focus-visible { outline: 3px solid #e4cba2; outline-offset: 2px; }
+.ei-devtile { display: flex; flex-direction: column; text-align: left; padding: 0 0 14px; background: #fffcf6; border: 1px solid #ddd2c0; border-radius: 12px; overflow: hidden; color: #221d17; cursor: pointer; font: inherit; transition: transform .15s, border-color .15s, box-shadow .15s; }
+.ei-devtile:hover { transform: translateY(-3px); border-color: #a39884; box-shadow: 0 10px 24px #0007; }
+.ei-devtile:focus-visible { outline: 3px solid #8f3b26; outline-offset: 2px; }
 .ei-devpic { height: 128px; display: grid; place-items: center; background-size: cover; background-position: center; margin-bottom: 12px; }
-.ei-devpic svg:not(.ei-toon) { width: 54px; height: 54px; fill: none; stroke: #f4f4f2; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .92; filter: drop-shadow(0 2px 6px #0006); }
+.ei-devpic svg:not(.ei-toon) { width: 54px; height: 54px; fill: none; stroke: #1f1a14; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .92; filter: drop-shadow(0 2px 6px #0006); }
 .ei-devpic { position: relative; overflow: hidden; }
 .ei-curtoon { position: fixed; left: 0; top: 0; width: 72px; height: 73px; pointer-events: none; z-index: 9999; filter: drop-shadow(0 4px 8px #0008); will-change: transform; }
 .ei-toonon .ei-devtile, .ei-toonon .ei-devtile * { cursor: none !important; }
@@ -283,56 +319,56 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
 @keyframes eibob { 50% { transform: translateY(-7px); } }
 @keyframes eidrop { 0% { transform: translateY(-14px); opacity: 0; } 30% { opacity: 1; } 80% { transform: translateY(26px); opacity: 1; } 100% { transform: translateY(30px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .ei-curtoon *, .ei-curtoon svg { animation: none !important; } }
-.ei-devtile b { font-size: 17px; padding: 0 14px; } .ei-devtile span { font-size: 13px; color: #adadaa; padding: 4px 14px 0; line-height: 1.4; }
+.ei-devtile b { font-size: 17px; padding: 0 14px; } .ei-devtile span { font-size: 13px; color: #5f574c; padding: 4px 14px 0; line-height: 1.4; }
 .ei-devbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 8px 0 14px; } .ei-devbar h2 { margin: 0; flex: 1; font-size: 30px; }
 .ei-devsteps { display: flex; gap: 8px; }
-.ei-devfilter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 14px; padding: 10px 12px; background: #1f1f1f; border: 1px solid #333333; border-radius: 12px; position: sticky; top: var(--ei-masth, 64px); z-index: 4; }
-.ei-dfq { min-width: 180px; } .ei-dfcount { color: #adadaa; font-size: 13px; margin-left: auto; }
+.ei-devfilter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 14px; padding: 10px 12px; background: #fffcf6; border: 1px solid #ddd2c0; border-radius: 12px; position: sticky; top: var(--ei-masth, 64px); z-index: 4; }
+.ei-dfq { min-width: 180px; } .ei-dfcount { color: #5f574c; font-size: 13px; margin-left: auto; }
 #dev > section.ei-card > h3.ei-h2 { display: none; }
 @media (prefers-reduced-motion: reduce) { .ei-devtile { transition: none; } .ei-devtile:hover { transform: none; } }
 @media (max-width: 640px) { .ei-devgrid { grid-template-columns: 1fr 1fr; gap: 10px; } .ei-devpic { height: 92px; } .ei-devsteps { display: none; } }
-.ei-dhow summary { cursor: pointer; color: #b4c7cc; margin: 6px 0; }
+.ei-dhow summary { cursor: pointer; color: #1c5fb8; margin: 6px 0; }
 @media (max-width: 640px) { .ei-dsecbar { grid-template-columns: 1fr; gap: 2px; } .ei-dsw { grid-template-columns: 1fr; } }
-.ei-gsum { margin: 4px 0 10px; padding-left: 18px; color: #cfcfcb; font-size: 14px; line-height: 1.6; }
+.ei-gsum { margin: 4px 0 10px; padding-left: 18px; color: #3d362e; font-size: 14px; line-height: 1.6; }
 .ei-gsize { position: relative; min-width: 140px; padding-bottom: 12px !important; }
-.ei-gsize span { font-weight: 600; color: #f4f4f2; }
-.ei-gsize small, .ei-grk { display: block; color: #8c8c8a; font-size: 12px; }
+.ei-gsize span { font-weight: 600; color: #1f1a14; }
+.ei-gsize small, .ei-grk { display: block; color: #6e665a; font-size: 12px; }
 .ei-gsize i { position: absolute; left: 8px; bottom: 5px; height: 5px; border-radius: 3px; background: #5b9fd6; max-width: calc(100% - 16px); }
 .ei-gchip { display: inline-block; padding: 2px 9px; border-radius: 999px; font-weight: 600; font-size: 13px; white-space: nowrap; }
 .ei-gok { color: #2f9e8f; font-size: 13px; }
 .ei-gfell { display: block; color: #e0705f; font-size: 13px; white-space: nowrap; }
 .ei-gel span { display: block; font-weight: 600; }
-.ei-gel small { color: #adadaa; font-size: 12px; display: inline-flex; align-items: center; gap: 5px; }
+.ei-gel small { color: #5f574c; font-size: 12px; display: inline-flex; align-items: center; gap: 5px; }
 .ei-gdot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
-.ei-eindialab { fill: #e4cba2; font-size: 12px; }
+.ei-eindialab { fill: #8f3b26; font-size: 12px; }
 .ei-emap svg { overflow: visible; }
-.ei-etop { stroke: #161616; stroke-width: 0.6; stroke-linejoin: round; }
-.ei-etop:hover { stroke: #ececea; stroke-width: 1.2; }
-.ei-etop.on { stroke: #e4cba2; stroke-width: 2; }
-.ei-itop { stroke: #161616; stroke-width: 0.6; stroke-linejoin: round; vector-effect: non-scaling-stroke; cursor: pointer; transition: opacity .4s; }
-.ei-itop:hover { stroke: #ececea; stroke-width: 1.2; }
-.ei-itop.on { stroke: #e4cba2; stroke-width: 2.2; }
-.ei-ilab { font-size: 14px; font-weight: 600; fill: #f4f4f2; paint-order: stroke; stroke: #161616; stroke-width: 4px; stroke-linejoin: round; }
-.ei-ilab2 { fill: #e4cba2; font-size: 13px; }
-.ei-ihead { font-family: var(--font-anthropic-serif); font-size: 20px; font-weight: 400; color: #e4cba2; margin: 0; }
-.ei-igrp { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #8c8c8a; margin: 12px 0 2px; }
-.ei-irow { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 2px 8px; align-items: center; padding: 6px; border-radius: 6px; font-size: 13px; color: #ececea; }
-.ei-irow:hover, .ei-irow[aria-pressed="true"] { background: #212121; }
+.ei-etop { stroke: #fbf6ec; stroke-width: 0.6; stroke-linejoin: round; }
+.ei-etop:hover { stroke: #221d17; stroke-width: 1.2; }
+.ei-etop.on { stroke: #8f3b26; stroke-width: 2; }
+.ei-itop { stroke: #fbf6ec; stroke-width: 0.6; stroke-linejoin: round; vector-effect: non-scaling-stroke; cursor: pointer; transition: opacity .4s; }
+.ei-itop:hover { stroke: #221d17; stroke-width: 1.2; }
+.ei-itop.on { stroke: #8f3b26; stroke-width: 2.2; }
+.ei-ilab { font-size: 14px; font-weight: 600; fill: #1f1a14; paint-order: stroke; stroke: #fbf6ec; stroke-width: 4px; stroke-linejoin: round; }
+.ei-ilab2 { fill: #8f3b26; font-size: 13px; }
+.ei-ihead { font-family: var(--font-anthropic-serif); font-size: 20px; font-weight: 400; color: #8f3b26; margin: 0; }
+.ei-igrp { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #6e665a; margin: 12px 0 2px; }
+.ei-irow { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 2px 8px; align-items: center; padding: 6px; border-radius: 6px; font-size: 13px; color: #221d17; }
+.ei-irow:hover, .ei-irow[aria-pressed="true"] { background: #f1e8d8; }
 .ei-irow:focus-visible { outline: 2px solid #b9563d; outline-offset: 1px; }
 .ei-irow i { width: 12px; height: 12px; border-radius: 3px; }
 .ei-irow b { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
-.ei-irow small { grid-column: 2 / 4; color: #a3a3a0; font-size: 12px; }
+.ei-irow small { grid-column: 2 / 4; color: #5f574c; font-size: 12px; }
 .ei-emap .ei-iback { position: absolute; top: 8px; left: 8px; }
 .ei-eside .ei-iback { margin-top: 12px; }
-.ei-emaplab text { font-size: 12px; font-weight: 600; fill: #f4f4f2; paint-order: stroke; stroke: #161616; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
-.ei-emaplab text.on { fill: #e4cba2; font-size: 12px; }
-.ei-eaxlab { fill: #adadaa; font-size: 12px; }
-.ei-edot { stroke: #1c1c1c; stroke-width: 2; fill-opacity: 0.92; }
-.ei-edot.on { stroke: #e4cba2; stroke-width: 2.5; }
+.ei-emaplab text { font-size: 12px; font-weight: 600; fill: #1f1a14; paint-order: stroke; stroke: #fbf6ec; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.ei-emaplab text.on { fill: #8f3b26; font-size: 12px; }
+.ei-eaxlab { fill: #5f574c; font-size: 12px; }
+.ei-edot { stroke: #fffcf6; stroke-width: 2; fill-opacity: 0.92; }
+.ei-edot.on { stroke: #8f3b26; stroke-width: 2.5; }
 .ei-evote tbody tr { cursor: pointer; }
-.ei-evote tbody tr:hover { background: #1f1f1f; }
-.ei-evote tbody tr.on { background: #2b2b2b; }
-.ei-evote tbody tr.on td:first-child { color: #e4cba2; font-weight: 600; }
+.ei-evote tbody tr:hover { background: #fffcf6; }
+.ei-evote tbody tr.on { background: #e7ddcb; }
+.ei-evote tbody tr.on td:first-child { color: #8f3b26; font-weight: 600; }
 .ei-evbar { min-width: 220px; }
 .ei-evb { display: flex; align-items: center; gap: 8px; }
 .ei-evb span { flex: 0 0 120px; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -340,82 +376,90 @@ td small, .ei-dswbox small { display: block; color: #adadaa; font-size: 12px; }
 .ei-eseats { min-width: 180px; }
 .ei-esq { display: flex; flex-wrap: wrap; gap: 2px; max-width: 260px; margin-bottom: 3px; }
 .ei-esq i { width: 8px; height: 8px; border-radius: 1px; }
-.ei-eseats span { font-size: 12px; color: #bcbcb8; }
+.ei-eseats span { font-size: 12px; color: #4f483f; }
 /* Economy: the chosen state beside the map, controls the same height as the chips, the table as cards on phones */
 .ei-emapgrid { grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr); }
 @media (max-width: 820px) { .ei-emapgrid { grid-template-columns: minmax(0, 1fr); } }
 .ei-emapgrid { margin-top: 12px; }
-@media (min-width: 821px) { .ei-eside { position: sticky; top: 84px; } }
+@media (min-width: 821px) { .ei-eside { position: sticky; top: calc(var(--ei-masth, 76px) + 8px); } }
 .ei-emapgrid .ei-key { margin: 0 0 10px; }
-.ei-evote tr.ei-egap td { text-align: center; font-size: 12px; color: #8c8c8a; padding: 4px; cursor: default; }
+.ei-evote tr.ei-egap td { text-align: center; font-size: 12px; color: #6e665a; padding: 4px; cursor: default; }
 .ei-evote tbody tr.ei-egap:hover { background: none; }
-.ei-eside { background: #161616; border: 1px solid #333333; border-radius: 10px; padding: 16px; display: grid; gap: 4px; align-content: start; }
-.ei-eside h4 { margin: 0; font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 24px; color: #e4cba2; }
+.ei-eside { background: #fbf6ec; border: 1px solid #ddd2c0; border-radius: 10px; padding: 16px; display: grid; gap: 4px; align-content: start; }
+.ei-eside h4 { margin: 0; font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 24px; color: #8f3b26; }
 .ei-eside .ei-dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 .ei-eside .ei-dl dt { font-size: 12px; margin-top: 10px; }
-.ei-eside .ei-dl dd { font-size: 17px; color: #f4f4f2; }
-.ei-esub { display: block; font-size: 12px; color: #bcbcb8; margin-top: 2px; }
+.ei-eside .ei-dl dd { font-size: 17px; color: #1f1a14; }
+.ei-esub { display: block; font-size: 12px; color: #4f483f; margin-top: 2px; }
 .ei-eside .ei-esq { margin-top: 4px; }
-.ei-etake { margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #ececea; max-width: 70ch; }
+.ei-etake { margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #221d17; max-width: 70ch; }
 .ei-efoot { margin-top: 12px; }
-#economy .dash-select, #states .dash-select { height: 34px; box-sizing: border-box; padding: 0 10px; border: 1px solid #6b6b6b; border-radius: 6px; font-size: 13px; margin-top: 4px; }
+#economy .dash-select, #states .dash-select { height: 34px; box-sizing: border-box; padding: 0 10px; border: 1px solid #8f846f; border-radius: 6px; font-size: 13px; margin-top: 4px; }
 #govts .ei-filters { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; justify-content: space-between; }
-#govts .ei-filters label { display: inline-grid; gap: 2px; font-size: 12px; color: #adadaa; }
+#govts .ei-filters label { display: inline-grid; gap: 2px; font-size: 12px; color: #5f574c; }
 .ei-gdot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
 .ei-glist { list-style: none; margin: 12px 0 0; padding: 0; display: grid; }
-.ei-grow { display: grid; grid-template-columns: minmax(130px, 0.8fr) minmax(180px, 1.4fr) minmax(170px, 1fr) minmax(190px, 1.1fr); gap: 8px 20px; align-items: start; padding: 14px 4px; border-top: 1px solid #333333; }
+.ei-grow { display: grid; grid-template-columns: minmax(130px, 0.8fr) minmax(180px, 1.4fr) minmax(170px, 1fr) minmax(190px, 1.1fr); gap: 8px 20px; align-items: start; padding: 14px 4px; border-top: 1px solid #ddd2c0; }
 .ei-grow p { margin: 0; }
-.ei-gst { display: grid; gap: 2px; } .ei-gst b { font-size: 15px; color: #f4f4f2; }
-.ei-gsub { font-size: 12px; color: #adadaa; }
-.ei-gk { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #8c8c8a; }
-.ei-gline { font-size: 14px; color: #ececea; }
-.ei-gnote { font-size: 12px; color: #cfcfcb; margin-top: 4px !important; }
-.ei-dstorylead { font-family: var(--font-anthropic-serif); font-size: 20px; line-height: 1.45; color: #ececea; margin: 6px 0 18px; max-width: 58ch; text-wrap: pretty; }
+.ei-gst { display: grid; gap: 2px; } .ei-gst b { font-size: 15px; color: #1f1a14; }
+.ei-gsub { font-size: 12px; color: #5f574c; }
+.ei-gk { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6e665a; }
+.ei-gline { font-size: 14px; color: #221d17; }
+.ei-gnote { font-size: 12px; color: #3d362e; margin-top: 4px !important; }
+.ei-dstorylead { font-family: var(--font-anthropic-serif); font-size: 20px; line-height: 1.45; color: #221d17; margin: 6px 0 18px; max-width: 58ch; text-wrap: pretty; }
 .ei-dstories { columns: 2 340px; column-gap: 44px; margin-bottom: 6px; }
-.ei-dstory { break-inside: avoid; margin: 0 0 16px; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, .07); font-size: 15px; line-height: 1.65; color: #bcbcb8; max-width: 62ch; }
-.ei-dstory b { color: #f0f0ee; font-weight: 600; }
-.ei-dmore { all: unset; cursor: pointer; color: #e4cba2; font-size: 13px; white-space: nowrap; }
+.ei-dstory { break-inside: avoid; margin: 0 0 16px; padding-top: 12px; border-top: 1px solid rgba(60, 40, 20, .12); font-size: 15px; line-height: 1.65; color: #4f483f; max-width: 62ch; }
+.ei-dstory b { color: #1f1a14; font-weight: 600; }
+.ei-dmore { all: unset; cursor: pointer; color: #8f3b26; font-size: 13px; white-space: nowrap; }
 .ei-dmore::after { content: ' →'; } .ei-dmore:hover { text-decoration: underline; text-underline-offset: 3px; }
 .ei-dmore:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; border-radius: 3px; }
 #dev-score .ei-gkey i { opacity: .55; } #dev-score > h4.ei-igrp { margin-top: 26px; }
-.ei-dline { display: block; color: #adadaa; font-size: 12px; margin-top: 2px; white-space: normal; max-width: 220px; }
+.ei-dline { display: block; color: #5f574c; font-size: 12px; margin-top: 2px; white-space: normal; max-width: 220px; }
 .ei-gchip { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; } .ei-gchip i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
 .ei-gseat { display: grid; gap: 6px; } .ei-gbar { width: 100%; height: 14px; display: block; }
 .ei-ggov, .ei-gnow { display: grid; gap: 3px; }
 @media (max-width: 760px) { .ei-grow { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 14px 0; } }
-#economy .ei-filters label, #states .ei-filters label { display: inline-grid; gap: 2px; font-size: 12px; color: #adadaa; }
+#economy .ei-filters label, #states .ei-filters label { display: inline-grid; gap: 2px; font-size: 12px; color: #5f574c; }
 .ei-erow { all: unset; cursor: pointer; color: inherit; }
 .ei-erow:focus-visible { outline: 2px solid #b9563d; outline-offset: 2px; border-radius: 3px; }
-.ei-evote tbody tr.on .ei-erow { color: #e4cba2; font-weight: 600; }
+.ei-evote tbody tr.on .ei-erow { color: #8f3b26; font-weight: 600; }
 @media (max-width: 640px) {
   .ei-evote thead { display: none; }
   .ei-evote, .ei-evote tbody { display: block; width: 100%; }
-  .ei-evote tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "n t" "i i" "s s"; gap: 6px 12px; padding: 12px 8px; border-bottom: 1px solid #333333; }
+  .ei-evote tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "n t" "i i" "s s"; gap: 6px 12px; padding: 12px 8px; border-bottom: 1px solid #ddd2c0; }
   .ei-evote td { display: block; padding: 0; border: 0; min-width: 0; white-space: normal; }
   .ei-evote td:nth-child(1) { grid-area: n; font-size: 15px; }
   .ei-evote td:nth-child(2) { grid-area: i; }
   .ei-evote td:nth-child(3) { grid-area: s; }
-  .ei-evote td.ei-eturn { grid-area: t; font-size: 13px; color: #cfcfcb; }
-  .ei-evote td.ei-eturn::before { content: "Turnout "; color: #8c8c8a; }
+  .ei-evote td.ei-eturn { grid-area: t; font-size: 13px; color: #3d362e; }
+  .ei-evote td.ei-eturn::before { content: "Turnout "; color: #6e665a; }
   .ei-evbar, .ei-eseats { min-width: 0; }
   .ei-evb span { flex: 0 0 auto; text-align: left; }
   .ei-esq { max-width: none; }
 }
 .ei-hemi svg { display: block; width: 100%; height: auto; cursor: pointer; }
-.ei-hemibig { font-family: var(--font-anthropic-serif); font-size: 30px; fill: #e4cba2; }
-.ei-hemismall { font-size: 12px; fill: #bcbcb8; }
+.ei-hemibig { font-family: var(--font-anthropic-serif); font-size: 30px; fill: #8f3b26; }
+.ei-hemismall { font-size: 12px; fill: #4f483f; }
 .ei-pvsum:empty { display: none; }
 .ei-pvsum .ei-key i { width: 12px; height: 12px; }
 .ei-hemi rect { transition: transform .9s cubic-bezier(.2, .7, .2, 1), fill .5s ease, opacity .3s ease; }
-.ei-cut line { stroke: #e4cba2; stroke-width: 1.5; stroke-dasharray: 4 3; transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
-.ei-cutlab { font-size: 12px; fill: #e4cba2; transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
-.ei-ring { fill: none; stroke: #f4f4f2; stroke-width: 1.5; pointer-events: none; }
+.ei-cut line { stroke: #8f3b26; stroke-width: 1.5; stroke-dasharray: 4 3; transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
+.ei-cutlab { font-size: 12px; fill: #8f3b26; transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
+.ei-ring { fill: none; stroke: #1f1a14; stroke-width: 1.5; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .ei-hemi rect, .ei-cut line, .ei-cutlab { transition: none !important; } }
-.ei-rules { font-size: 13px; color: #cfcfcb; }
-.ei-rules summary { cursor: pointer; color: #adadaa; }
+.ei-rules { font-size: 13px; color: #3d362e; }
+.ei-rules summary { cursor: pointer; color: #5f574c; }
 .ei-rules dl { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 10px 0 0; }
-.ei-rules dt { color: #f4f4f2; font-weight: 600; }
+.ei-rules dt { color: #1f1a14; font-weight: 600; }
 .ei-rules dd { margin: 2px 0 0; }
+.ei-srow { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 6px 28px; padding: 18px 0; border-top: 1px solid #ddd2c0; }
+.ei-srow:first-child { border-top: 0; padding-top: 4px; }
+.ei-card.ei-src { max-width: 1040px; gap: 0; }
+.ei-srow h3 { margin: 0; font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 20px; color: #8f3b26; }
+.ei-srow p { margin: 0 0 10px; max-width: 78ch; line-height: 1.55; }
+.ei-srow p:last-child { margin-bottom: 0; }
+@media (max-width: 640px) { .ei-srow { grid-template-columns: minmax(0, 1fr); } }
+.ei-pnotes { margin-top: 12px; max-width: 72ch; }
 '''
 
 NAV = [('home', 'Home'), ('map', 'Map'), ('results', 'Results'), ('people', 'People'), ('families', 'Families'), ('booths', 'Booths'), ('economy', 'Economy'), ('states', 'States'), ('dev', 'Development'), ('govts', 'Governments'), ('sources', 'Sources')]
@@ -431,7 +475,7 @@ HTML = f'''<meta name="dash-one-writer">
 {filters.replace('class="ei-filters" id="filters"', 'class="ei-filters" id="filters" data-for="results"')}
   <section class="ei-page" id="home">
     <div class="ei-hero"><h2 class="ei-big" id="parl-h">Parliament today</h2>
-    <p class="ei-lead" id="parl-lead">The Lok Sabha has <b data-draw="parlstat" data-source="parlstats" data-field="ls_seats" data-row="0">—</b> seats and the Rajya Sabha <b data-draw="parlstat" data-source="parlstats" data-field="rs_seats" data-row="0">—</b>. The largest party is <b data-draw="parlstat" data-source="parlstats" data-field="ls_top" data-row="0">—</b> in the Lok Sabha, with <b data-draw="parlstat" data-source="parlstats" data-field="ls_top_n" data-row="0">—</b> seats, and <b data-draw="parlstat" data-source="parlstats" data-field="rs_top" data-row="0">—</b> in the Rajya Sabha, with <b data-draw="parlstat" data-source="parlstats" data-field="rs_top_n" data-row="0">—</b>.</p></div>
+    <p class="ei-lead" id="parl-lead">The Lok Sabha has <b data-draw="parlstat" data-source="parlstats" data-field="ls_seats" data-row="0" class="ei-skel">&#8199;&#8199;&#8199;</b> seats and the Rajya Sabha <b data-draw="parlstat" data-source="parlstats" data-field="rs_seats" data-row="0" class="ei-skel">&#8199;&#8199;&#8199;</b>. The largest party is <b data-draw="parlstat" data-source="parlstats" data-field="ls_top" data-row="0" class="ei-skel">&#8199;&#8199;&#8199;</b> in the Lok Sabha, with <b data-draw="parlstat" data-source="parlstats" data-field="ls_top_n" data-row="0" class="ei-skel">&#8199;&#8199;&#8199;</b> seats, and <b data-draw="parlstat" data-source="parlstats" data-field="rs_top" data-row="0" class="ei-skel">&#8199;&#8199;&#8199;</b> in the Rajya Sabha, with <b data-draw="parlstat" data-source="parlstats" data-field="rs_top_n" data-row="0" class="ei-skel">&#8199;&#8199;&#8199;</b>.</p></div>
     <section class="ei-card ei-parl" id="parliament">
       <div class="ei-parlbar"><label>Bill <select class="dash-select" data-draw="pbill" aria-label="Bill with a recorded vote" data-source="divisions"></select></label><label hidden>Vote <select class="dash-select" data-draw="pq" aria-label="Which recorded vote on this bill" data-source="divisions"></select></label></div>
       <div class="ei-seg ei-chips" role="group" aria-label="Highlight a party" data-draw="pchips" data-source="members"></div>
@@ -499,7 +543,15 @@ HTML = f'''<meta name="dash-one-writer">
 
   <section class="ei-page" id="people" hidden>
     <div class="ei-hero"><h2 class="ei-big" id="people-h">Winners and runners-up, Lok Sabha 2024</h2>
-    <p class="ei-lead">Declared figures come from the candidate’s own sworn affidavit on ECI’s portal. An amount is shown only when the same figure was read in two places in the document. <b data-draw="pstat" data-source="pstats" data-field="read" data-row="0">—</b> of <b data-draw="pstat" data-source="pstats" data-field="total" data-row="0">—</b> people have a confirmed asset figure, and <b data-draw="pstat" data-source="pstats" data-field="cases" data-row="0">—</b> have a case count read from the affidavit, of whom <b data-draw="pstat" data-source="pstats" data-field="with_cases" data-row="0">—</b> declare at least one pending criminal case. Pending cases are charges or complaints not yet decided, not findings of guilt. Convictions are as the candidate declared them and can include small fines or cases under appeal. A blank means it could not be read, never that it is zero; about half the affidavits are handwritten or in a regional language. Posts and activities come from winners’ own profiles on Parliament’s site. The web search has covered mainly winners whose profile lists a business, and only outlets open to the search tool. A blank report is not a finding of no links.</p></div>
+    <p class="ei-lead">Assets and criminal cases as each candidate declared them in their sworn affidavit to ECI. <b data-draw="pstat" data-source="pstats" data-field="read" data-row="0">—</b> of <b data-draw="pstat" data-source="pstats" data-field="total" data-row="0">—</b> people have a confirmed asset figure; <b data-draw="pstat" data-source="pstats" data-field="cases" data-row="0">—</b> have a case count, and <b data-draw="pstat" data-source="pstats" data-field="with_cases" data-row="0">—</b> of them declare at least one pending criminal case.</p>
+    <details class="ei-rules ei-pnotes"><summary>How to read these figures</summary><dl>
+      <dt>Assets</dt><dd>An amount is shown only when the same figure was read in two places in the affidavit.</dd>
+      <dt>Pending cases</dt><dd>Charges or complaints not yet decided, not findings of guilt.</dd>
+      <dt>Convictions</dt><dd>As the candidate declared them; they can include small fines or cases under appeal.</dd>
+      <dt>Blanks</dt><dd>A blank means the figure could not be read, never that it is zero. About half the affidavits are handwritten or in a regional language.</dd>
+      <dt>Posts and activities</dt><dd>From winners’ own profiles on Parliament’s site.</dd>
+      <dt>Web search</dt><dd>It has covered mainly winners whose profile lists a business, and only outlets open to the search tool. A blank report is not a finding of no links.</dd>
+    </dl></details></div>
     <div class="ei-filters"><label>State or UT <select class="dash-select" data-draw="pstate" aria-label="State or UT for people" data-source="people"></select></label>
       <label>Result <select class="dash-select" id="presult" aria-label="Result"><option value="">Both</option><option>Won</option><option>Runner-up</option></select></label>
       <label>Search <input class="ei-input" id="psearch" type="search" placeholder="Name, seat or party"></label>
@@ -548,12 +600,12 @@ HTML = f'''<meta name="dash-one-writer">
       <div class="ei-econ" data-draw="escatter" data-source="state_economy seats"></div></section>
     <section class="ei-card" id="econ-trend"><h3 class="ei-h2">How income per person has grown since 2011-12</h3><div data-draw="etrendnote" data-source="state_economy">—</div>
       <div class="ei-filters"><label>State <select class="dash-select" data-draw="etrendpick" aria-label="State to follow" data-source="state_economy"></select></label><button type="button" class="ei-btn" data-draw="etrendall" data-source="state_economy"></button></div>
-      <div class="ei-key"><span><i style="background:#f4f4f2"></i>White line: the state you chose</span><span><i style="background:#e4cba2"></i>Gold dashed line: India average</span><span><i style="background:#8c8c8a"></i>Dotted line: the year chosen at the top</span></div>
+      <div class="ei-key"><span><i style="background:#1f1a14"></i>Dark line: the state you chose</span><span><i style="background:#8f3b26"></i>Red dashed line: India average</span><span><i style="background:#6e665a"></i>Dotted line: the year chosen at the top</span></div>
       <div class="ei-econ" data-draw="etrend" data-source="state_economy"></div>
       <p class="ei-note">2011-12 base year only: RBI’s older series are on other base years and are not comparable, so they are not joined on. The latest years are early estimates.</p></section>
     <section class="ei-card" id="econ-grow"><h3 class="ei-h2">Which states have the biggest economies, and which are growing fastest</h3>
       <div data-draw="egrownote" data-source="state_economy">—</div>
-      <div class="ei-key"><span><i style="background:#2f9e8f"></i>Fast: 7% a year or more</span><span><i style="background:#e0b84a"></i>Steady: 5% to 7%</span><span><i style="background:#c8452f"></i>Slow: under 5%</span><span><i style="background:#5b9fd6"></i>Bar: size of the economy, against the biggest</span></div>
+      <div class="ei-key"><span><i style="background:#2f9e8f"></i>Fast: 7% a year or more</span><span><i style="background:#b07f00"></i>Steady: 5% to 7%</span><span><i style="background:#c8452f"></i>Slow: under 5%</span><span><i style="background:#5b9fd6"></i>Bar: size of the economy, against the biggest</span></div>
       <div class="ei-scroll"><table class="ei-table ei-egrow"><thead><tr data-draw="egrowhead" data-source="state_economy"></tr></thead><tbody data-draw="egrow" data-source="state_economy"></tbody></table></div>
       <p class="ei-note">The economy here is the state’s income (net state domestic product) from the Reserve Bank of India, with inflation taken out (constant 2011-12 prices), so growth is real growth. Click a column heading to sort, or a state to follow it on this page. Last state election: the year of the latest assembly election on this site and who formed the government after it. Every state also voted in the 2024 Lok Sabha election.</p></section>
     <section class="ei-card" id="econ-rank"><h3 class="ei-h2">Where each state’s income comes from</h3>
@@ -589,7 +641,7 @@ HTML = f'''<meta name="dash-one-writer">
     <section class="ei-card" id="dev-score"><h3 class="ei-h2">Scorecard: how each state does, section by section</h3>
       <div data-draw="dstory">—</div>
       <h4 class="ei-igrp">Every state, area by area</h4>
-      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Strong: 67–100</span><span><i style="background:#e0b84a"></i>Middling: 34–66</span><span><i style="background:#c8452f"></i>Weak: 0–33</span><span><b style="color:#2f9e8f">▲</b> better / <b style="color:#c8452f">▼</b> worse since the last assembly election</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Strong: 67–100</span><span><i style="background:#b07f00"></i>Middling: 34–66</span><span><i style="background:#c8452f"></i>Weak: 0–33</span><span><b style="color:#2f9e8f">▲</b> better / <b style="color:#c8452f">▼</b> worse since the last assembly election</span></div>
       <div class="ei-filters"><label>Sort by <select class="dash-select" data-draw="dscoresort" aria-label="Sort the scorecard by"></select></label><button type="button" class="ei-btn" id="dscoredir"></button></div>
       <p class="ei-note">Each score is a position out of 100 among all states: 100 is the best, 0 the worst. Click a state for its full story in figures; click a heading to sort.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-dscore"><thead><tr data-draw="dscorehead"></tr></thead><tbody data-draw="dscore"></tbody></table></div>
@@ -617,41 +669,41 @@ HTML = f'''<meta name="dash-one-writer">
       <div data-draw="dparty"></div></section>
     <section class="ei-card" id="dev-infra"><h3 class="ei-h2">Electricity and roads</h3>
       <div data-draw="infranote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#e0b84a"></i>Near India</span><span><i style="background:#c8452f"></i>Below India: under 0.75 times</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#b07f00"></i>Near India</span><span><i style="background:#c8452f"></i>Below India: under 0.75 times</span></div>
       <p class="ei-note">“2.8×” means 2.8 times the India figure. Growth groups: Fast is 6% a year or more, Steady 3–6%, Slow under 3%. Click a heading to sort; click a state to follow it on the Economy pages too.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="infrahead"></tr></thead><tbody data-draw="infra"></tbody></table></div>
       <p class="ei-note">Electricity per person is the power a state actually got in the year (kWh, also called units), divided by its people; “did supply meet demand” compares what it got with what it needed. Roads are all roads (national and state highways, district, rural, urban and project roads) at the end of March. Road density is km of road per 100 sq km of the state’s area (Census 2011). Telangana and Andhra Pradesh are split by their 2011 districts, so the 2014 move of seven mandals from Khammam to Andhra Pradesh is not reflected; Jammu &amp; Kashmir uses the area India administers. “Per lakh people” uses the population behind RBI’s own income figures for that year. Big jumps in a state’s road length can come from roads being counted differently, not only from new building.</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 134–137 (from the Central Electricity Authority) and Table 142 (from the Ministry of Road Transport and Highways); people from Tables 19 and 23. Area: Census of India 2011, Table A-01 (Office of the Registrar General &amp; Census Commissioner). Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-industry"><h3 class="ei-h2">Factories and manufacturing</h3>
       <div data-draw="indnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#e0b84a"></i>Near India</span><span><i style="background:#c8452f"></i>Below India: under 0.75 times</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Above India: 1.25 times India’s figure or more</span><span><i style="background:#b07f00"></i>Near India</span><span><i style="background:#c8452f"></i>Below India: under 0.75 times</span></div>
       <p class="ei-note">Growth in factory jobs: Fast is 5% a year or more, Steady 2–5%, Slow under 2% (or falling). Click a heading to sort.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="indhead"></tr></thead><tbody data-draw="ind"></tbody></table></div>
       <p class="ei-note">Factories, workers: registered factories covered by the Annual Survey of Industries, which counts units with 10 or more workers using power (20 or more without); small and household units are not included. Workers per lakh people uses the population behind RBI’s own income figures for the same year. Manufacturing’s share is manufacturing’s gross value added as a share of the state’s total, at current prices; the India figure adds up the states with figures.</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 116 and 122 (from the Annual Survey of Industries, MoSPI) and Tables 25 and 33 (state accounts); people from Tables 19 and 23. Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-health"><h3 class="ei-h2">Health</h3>
       <div data-draw="healthnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: better than India</span><span><i style="background:#e0b84a"></i>Near: close to India</span><span><i style="background:#c8452f"></i>Worse: worse than India</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: better than India</span><span><i style="background:#b07f00"></i>Near: close to India</span><span><i style="background:#c8452f"></i>Worse: worse than India</span></div>
       <p class="ei-note">“0.5×” means half the India figure; for deaths, lower is better. Life expectancy: within 2 years of India counts as near. Click a heading to sort (first click puts the best first). “1st of 35” is the best place.</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="healthhead"></tr></thead><tbody data-draw="health"></tbody></table></div>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 4, 5 and 7, from the Registrar General’s Sample Registration System (infant deaths 2024; maternal deaths 2022-24; life expectancy 2020-24, both sexes). The survey reports maternal deaths and life expectancy only for the larger states, and the small states’ and UTs’ infant-death figures come from small samples, so they can swing from year to year. Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-jobs"><h3 class="ei-h2">Jobs, poverty and school</h3>
       <div data-draw="jobsnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: better than India</span><span><i style="background:#e0b84a"></i>Near: close to India</span><span><i style="background:#c8452f"></i>Worse: worse than India</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: better than India</span><span><i style="background:#b07f00"></i>Near: close to India</span><span><i style="background:#c8452f"></i>Worse: worse than India</span></div>
       <p class="ei-note">For unemployment and poverty, lower is better; for enrolment, higher is better. Click a heading to sort (first click puts the best first).</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="jobshead"></tr></thead><tbody data-draw="jobs"></tbody></table></div>
       <p class="ei-note">Unemployment: people aged 15 and over who want work and have none, per 1,000 in the labour force, usual status (Periodic Labour Force Survey, MoSPI, 2025). Multidimensional poverty: share of people deprived in a third or more of 12 measures of health, education and living standards (NITI Aayog, from NFHS-5, 2019-21). Enrolment: gross enrolment ratio for classes 9–12, which can pass 100% when older or younger pupils are enrolled (UDISE+, Ministry of Education, 2025-26).</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 8, 9, 10 and 1. Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-budget"><h3 class="ei-h2">State budgets: borrowing, debt and spending</h3>
       <div data-draw="budgetnote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better</span><span><i style="background:#e0b84a"></i>Near</span><span><i style="background:#c8452f"></i>Worse</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better</span><span><i style="background:#b07f00"></i>Near</span><span><i style="background:#c8452f"></i>Worse</span></div>
       <p class="ei-note">Fiscal deficit: Better is within the 3% of GSDP limit most states set in their fiscal responsibility laws, Near is 3–4%, Worse is above 4%. Debt: Better is 25% of GSDP or less, Near 25–35%, Worse above 35% (this site’s grouping; the 2017 FRBM review committee suggested 20% for states). Spending columns are compared with all states together. Click a heading to sort (first click puts the best first).</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="budgethead"></tr></thead><tbody data-draw="budget"></tbody></table></div>
       <p class="ei-note">All figures are 2023-24 accounts, the latest audited year; GSDP is at current prices. Fiscal deficit is what a state borrowed to cover the gap between its spending and its income in the year. Debt is total outstanding liabilities at the end of March 2024. “Building assets” is capital outlay (roads, buildings, irrigation, power and so on), not loans or debt repayment. Social spending covers education, health, water and sanitation, housing, welfare of weaker sections, nutrition and other social services; per person uses the population behind RBI’s income figures. Union territories without their own legislature are not in RBI’s state budget tables.</p>
       <p class="ei-note">Source: RBI, Handbook of Statistics on Indian States 2025-26, Tables 160, 170, 171 and 172 (from RBI’s State Finances: A Study of Budgets) and Table 21 (GSDP). Election years: this site’s ECI data.</p></section>
     <section class="ei-card" id="dev-crime"><h3 class="ei-h2">Crime</h3>
       <div data-draw="crimenote">—</div>
-      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: under 0.75 times India’s rate</span><span><i style="background:#e0b84a"></i>Near India</span><span><i style="background:#c8452f"></i>Worse: 1.25 times or more</span></div>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better: under 0.75 times India’s rate</span><span><i style="background:#b07f00"></i>Near India</span><span><i style="background:#c8452f"></i>Worse: 1.25 times or more</span></div>
       <p class="ei-note">Lower is better. Click a heading to sort (first click puts the lowest first).</p>
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="crimehead"></tr></thead><tbody data-draw="crime"></tbody></table></div>
       <p class="ei-note">Rates are cases registered in 2024 per lakh people, using NCRB’s mid-year population projections; crimes against women are per lakh women, and crimes against Scheduled Castes per lakh SC people as counted in the 2011 Census, which is out of date. Where a state had fewer than 20 cases against Scheduled Castes the rate is not shown. NCRB itself cautions that states with online or easier registration of complaints can show higher figures, so rates are not a straight measure of how safe a state is.</p>
@@ -664,23 +716,23 @@ HTML = f'''<meta name="dash-one-writer">
     <section class="ei-card" id="govts-sum"><div data-draw="govhead"></div></section>
     <section class="ei-card" id="govts-list"><h3 class="ei-h2">State by state</h3>
       <div class="ei-filters"><div data-draw="govally"></div><label>Order <select class="dash-select" data-draw="govsort" aria-label="Order the states"></select></label></div>
-      <p class="ei-note">Each bar is every seat in the assembly: the largest party first, then the governing party where that is a different one. The gold line is the majority mark, more than half of the elected seats.</p>
+      <p class="ei-note">Each bar is every seat in the assembly: the largest party first, then the governing party where that is a different one. The red line is the majority mark, more than half of the elected seats.</p>
       <ol class="ei-glist" data-draw="govlist"></ol>
       <p class="ei-note">Seats: this site’s ECI results. Governments and Chief Ministers: Anantam IAS, “Chief Ministers of India”, as of July 2026 (page updated 3 Sep 2026). The date is the start of the Chief Minister’s continuous time in office, so a re-swearing after a new election does not reset it. A Chief Minister’s party is shown, not the whole coalition. Alliances follow the same page.</p></section>
   </section>
 
   <section class="ei-page" id="sources" hidden>
-    <div class="ei-hero"><h2 class="ei-big" id="sources-h">Where the numbers come from</h2></div>
+    <div class="ei-hero"><h2 class="ei-big" id="sources-h">Where the numbers come from</h2>
+    <p class="ei-lead">Each block names the official source behind a page, with a link, and what to keep in mind when reading its figures.</p></div>
     <section class="ei-card ei-src" id="method">
-      <p><b>Results.</b> <a href="https://www.eci.gov.in/statistical-reports">ECI statistical reports</a>, prepared by ECI for academic and research purposes from Index Card data. The statutory forms held by Returning Officers are final. For the 16 assembly elections of 2022 and 2023 only ECI’s “Detailed Results” report is used: turnout there is valid votes plus NOTA over electors, with no split by gender, and five of those files (Goa, Manipur, Punjab, Uttar Pradesh, Uttarakhand) do not mark SC and ST seats, so reservation is left blank. Meghalaya 2023 lists NOTA votes for one seat only; its state total is 14,680 votes higher than its seats add up to.</p>
-      <p>Vote share excludes NOTA. Seats won unopposed (Surat in 2024 and ten in Arunachal Pradesh in 2024) count as seats, but not in turnout, margins, NOTA or deposits. A deposit is lost at one-sixth of valid votes or less, unless the candidate won. Parties are counted singly, not as alliances. Two Maharashtra parties share the abbreviation BTJSP. West Bengal 2026 includes AC 144 (Falta). Bye-elections are grouped by year.</p>
-      <p><b>Booths.</b> Form 20 result sheets for the Delhi Assembly election of 2025, from the <a href="https://www.ceodelhi.gov.in/PSWiseVotersAss2025.aspx">Chief Electoral Officer, Delhi</a>. Most sheets are scans and were read by software. A row is kept only if its votes fit its printed total, and a seat only if its party shares agree with ECI’s within 1.5 points. Booths where a main party had fewer than ten votes are often missing from scanned seats. Independents are not shown separately.</p>
-      <p><b>People.</b> Affidavits on <a href="https://affidavit.eci.gov.in/">ECI’s affidavit portal</a>. Figures are self-declared and have not been audited. Net worth is the candidate’s own movable plus immovable assets, shown only when the same amount appears twice in the affidavit; liabilities are shown separately. Criminal case counts are read from the affidavit’s summary (items 5 and 6 of Part B). Handwritten and regional-language affidavits often cannot be read by software and are left blank. Home addresses, PAN numbers and relatives’ names are not kept.</p>
-      <p><b>Posts and organisations.</b> Member profiles on <a href="https://sansad.in/ls/members">Digital Sansad</a>. Current posts are those Parliament lists with no end date. Wayanad is blank because Parliament now lists the by-election winner.</p>
-      <p><b>Parliament.</b> Current members of both Houses from the member lists on <a href="https://sansad.in/ls/members">Digital Sansad (Lok Sabha)</a> and <a href="https://sansad.in/rs/members">Digital Sansad (Rajya Sabha)</a>, with vacancies counted against 543 and 245 seats. Party names follow Parliament’s lists, with one spelling per party across both Houses. Recorded votes are divisions only: most bills pass by voice vote, which records no names. Each division is read from the House’s own printed debate, linked beside it, and its names are shown only when they add up to the printed Ayes and Noes (or to the count printed at the head of each list, where the Chair’s count was later corrected or was read out in Hindi). Where they do not, the vote is shown with the Chair’s totals only, marked “totals only”, and no names. So far these are Rajya Sabha divisions from 2000 to 2025 and 159 Lok Sabha divisions on 34 bills from 2009 to 2025, mostly Constitution (Amendment) Bills, which always go to a division, along with the Lok Sabha’s votes on other bills that the Rajya Sabha also divided on. For the Lok Sabha, a member’s party comes from the member list of that Lok Sabha. The chart shows the members who voted that day, former members included; seats left over did not vote. Party is each member’s party now, as listed on Digital Sansad, which keeps no party history: a member who has since changed party appears under the new party. A few printed names are not yet matched to a member and are shown as Unknown. The ruling party is drawn on the right, from a short list of party sides kept with the data. The line on each chart is the votes needed: a simple majority of members present and voting, or for a Constitution amendment the larger of a majority of the full House and two-thirds of those present and voting.</p>
-      <p><b>Economy.</b> State figures from the Reserve Bank of India’s <a href="https://rbi.org.in/Scripts/AnnualPublications.aspx?head=Handbook%20of%20Statistics%20on%20Indian%20Economy">Handbook of Statistics on Indian Economy</a>, 2025-26 edition (Tables 6 to 10), which takes them from the National Statistics Office. Income per person is net state domestic product per person; India’s figure is net national income per person. Only the 2011-12 base year is shown: figures on older base years are measured differently and are not comparable. Blank cells in RBI’s tables are left blank, never counted as zero. Jammu &amp; Kashmir from 2019-20 is the Union Territory only, without Ladakh.</p>
-      <p><b>Governments.</b> Who is Chief Minister, their party, the date they took office, the mid-term changes in Bihar, Karnataka and Manipur, and the alliance grouping (NDA 22, Congress-led bloc 6, neither 3) come from <a href="https://anantamias.com/chief-ministers-of-india-list/">Anantam IAS, “Chief Ministers of India”</a>, which lists them as they stood in July 2026 (updated 3 September 2026; read 9 December 2026). This is a secondary source, not an official record. The party that formed each government was checked against this site’s ECI results: in 30 of 31 it is the party with the most seats; in Bihar 2025 it is the JD(U), with the second most. Majorities are counted on elected seats only.</p>
-      <p><b>Map.</b> <a href="https://github.com/shijithpk/2024_maps_supplement">2024 maps supplement</a> (public domain), based on <a href="https://github.com/datameet/maps">DataMeet</a>, simplified.</p>
+      <div class="ei-srow"><h3>Results</h3><div><p><a href="https://www.eci.gov.in/statistical-reports">ECI statistical reports</a>, prepared by ECI for academic and research purposes from Index Card data. The statutory forms held by Returning Officers are final. For the 16 assembly elections of 2022 and 2023 only ECI’s “Detailed Results” report is used: turnout there is valid votes plus NOTA over electors, with no split by gender, and five of those files (Goa, Manipur, Punjab, Uttar Pradesh, Uttarakhand) do not mark SC and ST seats, so reservation is left blank. Meghalaya 2023 lists NOTA votes for one seat only; its state total is 14,680 votes higher than its seats add up to.</p><p>Vote share excludes NOTA. Seats won unopposed (Surat in 2024 and ten in Arunachal Pradesh in 2024) count as seats, but not in turnout, margins, NOTA or deposits. A deposit is lost at one-sixth of valid votes or less, unless the candidate won. Parties are counted singly, not as alliances. Two Maharashtra parties share the abbreviation BTJSP. West Bengal 2026 includes AC 144 (Falta). Bye-elections are grouped by year.</p></div></div>
+      <div class="ei-srow"><h3>Booths</h3><div><p>Form 20 result sheets for the Delhi Assembly election of 2025, from the <a href="https://www.ceodelhi.gov.in/PSWiseVotersAss2025.aspx">Chief Electoral Officer, Delhi</a>. Most sheets are scans and were read by software. A row is kept only if its votes fit its printed total, and a seat only if its party shares agree with ECI’s within 1.5 points. Booths where a main party had fewer than ten votes are often missing from scanned seats. Independents are not shown separately.</p></div></div>
+      <div class="ei-srow"><h3>People</h3><div><p>Affidavits on <a href="https://affidavit.eci.gov.in/">ECI’s affidavit portal</a>. Figures are self-declared and have not been audited. Net worth is the candidate’s own movable plus immovable assets, shown only when the same amount appears twice in the affidavit; liabilities are shown separately. Criminal case counts are read from the affidavit’s summary (items 5 and 6 of Part B). Handwritten and regional-language affidavits often cannot be read by software and are left blank. Home addresses, PAN numbers and relatives’ names are not kept.</p></div></div>
+      <div class="ei-srow"><h3>Posts and organisations</h3><div><p>Member profiles on <a href="https://sansad.in/ls/members">Digital Sansad</a>. Current posts are those Parliament lists with no end date. Wayanad is blank because Parliament now lists the by-election winner.</p></div></div>
+      <div class="ei-srow"><h3>Parliament</h3><div><p>Current members of both Houses from the member lists on <a href="https://sansad.in/ls/members">Digital Sansad (Lok Sabha)</a> and <a href="https://sansad.in/rs/members">Digital Sansad (Rajya Sabha)</a>, with vacancies counted against 543 and 245 seats. Party names follow Parliament’s lists, with one spelling per party across both Houses. Recorded votes are divisions only: most bills pass by voice vote, which records no names. Each division is read from the House’s own printed debate, linked beside it, and its names are shown only when they add up to the printed Ayes and Noes (or to the count printed at the head of each list, where the Chair’s count was later corrected or was read out in Hindi). Where they do not, the vote is shown with the Chair’s totals only, marked “totals only”, and no names. So far these are Rajya Sabha divisions from 2000 to 2025 and 159 Lok Sabha divisions on 34 bills from 2009 to 2025, mostly Constitution (Amendment) Bills, which always go to a division, along with the Lok Sabha’s votes on other bills that the Rajya Sabha also divided on. For the Lok Sabha, a member’s party comes from the member list of that Lok Sabha. The chart shows the members who voted that day, former members included; seats left over did not vote. Party is each member’s party now, as listed on Digital Sansad, which keeps no party history: a member who has since changed party appears under the new party. A few printed names are not yet matched to a member and are shown as Unknown. The ruling party is drawn on the right, from a short list of party sides kept with the data. The line on each chart is the votes needed: a simple majority of members present and voting, or for a Constitution amendment the larger of a majority of the full House and two-thirds of those present and voting.</p></div></div>
+      <div class="ei-srow"><h3>Economy</h3><div><p>State figures from the Reserve Bank of India’s <a href="https://rbi.org.in/Scripts/AnnualPublications.aspx?head=Handbook%20of%20Statistics%20on%20Indian%20Economy">Handbook of Statistics on Indian Economy</a>, 2025-26 edition (Tables 6 to 10), which takes them from the National Statistics Office. Income per person is net state domestic product per person; India’s figure is net national income per person. Only the 2011-12 base year is shown: figures on older base years are measured differently and are not comparable. Blank cells in RBI’s tables are left blank, never counted as zero. Jammu &amp; Kashmir from 2019-20 is the Union Territory only, without Ladakh.</p></div></div>
+      <div class="ei-srow"><h3>Governments</h3><div><p>Who is Chief Minister, their party, the date they took office, the mid-term changes in Bihar, Karnataka and Manipur, and the alliance grouping (NDA 22, Congress-led bloc 6, neither 3) come from <a href="https://anantamias.com/chief-ministers-of-india-list/">Anantam IAS, “Chief Ministers of India”</a>, which lists them as they stood in July 2026 (updated 3 September 2026; read 9 December 2026). This is a secondary source, not an official record. The party that formed each government was checked against this site’s ECI results: in 30 of 31 it is the party with the most seats; in Bihar 2025 it is the JD(U), with the second most. Majorities are counted on elected seats only.</p></div></div>
+      <div class="ei-srow"><h3>Map</h3><div><p><a href="https://github.com/shijithpk/2024_maps_supplement">2024 maps supplement</a> (public domain), based on <a href="https://github.com/datameet/maps">DataMeet</a>, simplified.</p></div></div>
     </section>
   </section>
 </div>
@@ -693,6 +745,8 @@ function go(p, quiet) {{
   $$('.ei-page').forEach((s) => {{ s.hidden = s.id !== p; }});
   $$('#filters').forEach((f) => {{ f.hidden = !(f.dataset.for || '').split(' ').includes(p); }});
   $$('.ei-nav button').forEach((b) => {{ if (b.dataset.go === p) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }});
+  {{ const n = document.querySelector('.ei-nav'), cur = n && n.querySelector('[aria-current]');   // on phones, bring the current tab into view in the sideways row
+     if (cur && n.scrollWidth > n.clientWidth) n.scrollLeft = cur.offsetLeft - n.offsetLeft - (n.clientWidth - cur.offsetWidth) / 2; }}
   if (p === 'economy') {{ dash.draw('emap'); dash.draw('escatter'); }}
   if (p === 'families') {{   // about 4 MB with photographs: fetched only the first time the page is opened
     const f = document.getElementById('families-frame');
@@ -700,7 +754,9 @@ function go(p, quiet) {{
   }}
   if (p === 'states') dash.draw('eindmap');   // drawn while hidden they have no width
   if (p === 'dev') {{ if (!quiet) devShow(''); dash.draw('eindmap'); dash.draw('dscat'); }}
-  if (!quiet) {{ dash.setLink(p); document.querySelectorAll('#title').forEach((h) => h.scrollIntoView({{block: 'start'}})); }}
+  if (!quiet) dash.setLink(p);
+  if (p !== window.EI_PAGE) window.scrollTo(0, 0);   // a new page starts at its title, not where the last one was scrolled to
+  window.EI_PAGE = p;
 }}
 $$('[data-go]').forEach((b) => b.addEventListener('click', () => go(b.dataset.go)));
 // the family page reports its height so the frame shows all of it without a second scroll bar
@@ -726,15 +782,20 @@ $$('#quotes').forEach((card) => {{
 {ECON_JS}
 {GOV_JS}
 {INFRA_JS}
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 go((location.hash || '').slice(1), true);
+{{ let touched = false; ['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach((t) => window.addEventListener(t, () => {{ touched = true; }}, {{once: true, passive: true}}));
+   window.addEventListener('load', () => {{ if (!touched) window.scrollTo(0, 0); }}); }}
 window.addEventListener('hashchange', () => {{ const h = location.hash.slice(1); if (PAGES.includes(h)) go(h, true); }});
 
+// ECI writes candidate names in capitals; show them in normal case ("AJAY RAI" -> "Ajay Rai", "N. CHANDRABABU NAIDU" -> "N. Chandrababu Naidu")
+const PNAME = (n) => !n || n !== n.toUpperCase() ? n : n.toLowerCase().replace(/(^|[\s.\-'(])([a-z])/g, (m, a, b) => a + b.toUpperCase());
 dash.calc('mapseats', {{inputs: ['seats'], title: 'Lok Sabha seats for the map', description: 'One row per Lok Sabha 2024 seat.', fn: (seats) => seats.filter((s) => s.election === 'LS2024').map((s) => ({{id: s.id, name: s.constituency, state: s.state, party: s.party, winner: s.winner, runner_up: s.runner_up, runner_up_party: s.runner_up_party,
   margin: s.margin ? Number(s.margin) : null, margin_pct: s.margin_pct ? Number(s.margin_pct) : null, turnout: s.turnout_pct ? Number(s.turnout_pct) : null, electors: Number(s.electors)}}))}});
 dash.calc('mapseat', {{inputs: ['mapseats', 'people'], title: 'Chosen seat', description: 'The seat chosen on the map.', fn: (mapseats, people) => {{
   const p = dash.params(), M = mapseats || [], s = M.find((x) => x.id === p.mapseat) || M.find((x) => x.name === 'Varanasi') || M[0]; if (!s) return [];
   const a = people.find((x) => x.seat === s.id && x.result === 'Won');
-  return [{{id: s.id, name: s.name + ', ' + s.state, winner: s.winner + ' (' + s.party + ')', runner: s.runner_up ? s.runner_up + ' (' + s.runner_up_party + ')' : 'Unopposed', margin: s.margin, margin_pct: s.margin_pct, turnout: s.turnout, electors: s.electors, assets: a && a.assets ? Number(a.assets) : null, cases: a && a.cases_pending !== null && a.cases_pending !== '' ? Number(a.cases_pending) : null}}];
+  return [{{id: s.id, name: s.name + ', ' + s.state, winner: PNAME(s.winner) + ' (' + s.party + ')', runner: s.runner_up ? PNAME(s.runner_up) + ' (' + s.runner_up_party + ')' : 'Unopposed', margin: s.margin, margin_pct: s.margin_pct, turnout: s.turnout, electors: s.electors, assets: a && a.assets ? Number(a.assets) : null, cases: a && a.cases_pending !== null && a.cases_pending !== '' ? Number(a.cases_pending) : null}}];
 }}}});
 dash.calc('pstats', {{inputs: ['people'], title: 'Affidavit coverage', description: 'People with a confirmed asset figure.', fn: (people) => [{{total: people.length, read: people.filter((p) => p.assets !== null && p.assets !== '').length, cases: people.filter((p) => p.cases_pending !== null && p.cases_pending !== '').length, with_cases: people.filter((p) => Number(p.cases_pending) > 0).length}}]}});
 dash.calc('boothview', {{inputs: ['booths'], title: 'Booths in this seat', description: 'Booths of the chosen Delhi seat.', fn: (booths) => {{ const p = dash.params(), n = String(p.boothseat || '50'); return booths.filter((b) => b.no === n).map((b) => ({{...b, valid: Number(b.valid), lead_votes: Number(b.lead_votes), second_votes: Number(b.second_votes), lead_share: Number(b.lead_share), AAAP: b.AAAP === null || b.AAAP === '' ? null : Number(b.AAAP), BJP: b.BJP === null || b.BJP === '' ? null : Number(b.BJP)}})); }}}});
@@ -748,12 +809,12 @@ dash.draw('pstat', (el) => one('pstats')(el, {{total: d3.format(','), read: d3.f
 dash.draw('bstat', (el) => one('bstats')(el, {{booths: d3.format(','), match: pct1}}));
 
 let metric = 'party', spot = '', mstate = '';
-const PC = {{BJP: '#d95926', INC: '#3987e5', SP: '#199e70'}}, GREY = '#77777a', NODATA = '#333333';
-const RAMP = ['#17304f', '#1f4f7f', '#2b74b0', '#5b9fd6', '#a9d2f5'], AMB = ['#3a2c12', '#6b4d14', '#a07119', '#d69a2a', '#e4cba2'];
-const MARG = ['#ff6b5e', '#c4544f', '#7d7d7d', '#3566a8', '#1f3d6b'];
+const PC = {{BJP: '#e8590c', INC: '#1c6dd0', SP: '#0f8a5f'}}, GREY = '#a39d93', NODATA = '#ddd2c0';
+const RAMP = ['#d8e6f5', '#a9c8ea', '#6fa3d9', '#3a78c2', '#1d4f8f'], AMB = ['#f3e6c8', '#e0c27f', '#c99a2e', '#9a6f12', '#634507'];
+const MARG = ['#d0473a', '#e8998a', '#d6cdbd', '#86a9d6', '#2a5f9e'];
 const BINS = {{margin: [2, 5, 10, 20], turnout: [55, 62, 70, 78], assets: [1e7, 5e7, 1e8, 5e8], cases: [1, 2, 5, 10]}};
 const LAB = {{margin: ['Under 2% (very close)', '2–5% (close)', '5–10%', '10–20%', '20% and over (safe)'], turnout: ['Under 55%', '55–62%', '62–70%', '70–78%', '78% and over'], assets: ['Under ₹1 crore', '₹1–5 crore', '₹5–10 crore', '₹10–50 crore', '₹50 crore and over'], cases: ['None', '1', '2–4', '5–9', '10 or more']}};
-const RED = ['#2e2a2a', '#5a2c3c', '#8f3446', '#c8464f', '#ff7a6b'];
+const RED = ['#f1e4dc', '#e9b3a3', '#d9725c', '#b6402c', '#7a2416'];
 const ramp = (m) => m === 'assets' ? AMB : m === 'cases' ? RED : m === 'margin' ? MARG : RAMP;
 const BANDS = {{all: [-1, 1e9], u2: [0, 2], u5: [0, 5], b510: [5, 10], b1020: [10, 20], o20: [20, 1e9]}};
 let band = 'all';
@@ -762,7 +823,7 @@ function assetsMap() {{ const d = dash.data('people'); return new Map((d.status 
 function casesMap() {{ const d = dash.data('people'); return new Map((d.status === 'ok' ? d.data : []).filter((p) => p.result === 'Won' && p.cases_pending !== null && p.cases_pending !== '').map((p) => [p.seat, Number(p.cases_pending)])); }}
 let CM = new Map();
 function fillOf(s, A) {{
-  if (spot) return s.party === spot ? '#e4cba2' : NODATA;
+  if (spot) return s.party === spot ? '#8f3b26' : NODATA;
   if (metric === 'margin' && band !== 'all' && !inBand(s)) return NODATA;
   if (metric === 'party') return PC[s.party] || GREY;
   const v = metric === 'margin' ? s.margin_pct : metric === 'turnout' ? s.turnout : metric === 'cases' ? CM.get(s.id) : A.get(s.id);
@@ -773,11 +834,11 @@ $$('[data-metric]').forEach((b) => b.addEventListener('click', () => {{ metric =
 dash.draw('mapstate', (sel) => {{ const d = dash.data('mapseats'), st = [...new Set((d.status === 'ok' ? d.data || [] : []).map((s) => s.state))].sort(); sel.replaceChildren(new Option('All India', ''), ...st.map((s) => new Option(s))); sel.value = mstate; sel.onchange = () => {{ mstate = sel.value; dash.draw('map'); }}; }});
 dash.draw('mapparty', (sel) => {{ const d = dash.data('mapseats'), c = d3.rollups(d.status === 'ok' ? d.data || [] : [], (v) => v.length, (s) => s.party).sort((a, b) => b[1] - a[1]); sel.replaceChildren(new Option('None', ''), ...c.map(([p, n]) => new Option(p + ' (' + n + ')', p))); sel.value = spot; sel.onchange = () => {{ spot = sel.value; dash.draw('map'); dash.draw('mapkey'); }}; }});
 dash.draw('mapkey', (el) => {{
-  const items = spot ? [['#e4cba2', spot], [NODATA, 'Other parties']] : metric === 'party' ? [...Object.entries(PC).map(([k, v]) => [v, k]), [GREY, 'Other parties']] : [...LAB[metric].map((l, i) => [ramp(metric)[i], l]), [NODATA, metric === 'assets' || metric === 'cases' ? 'Not read' : 'Unopposed']];
+  const items = spot ? [['#8f3b26', spot], [NODATA, 'Other parties']] : metric === 'party' ? [...Object.entries(PC).map(([k, v]) => [v, k]), [GREY, 'Other parties']] : [...LAB[metric].map((l, i) => [ramp(metric)[i], l]), [NODATA, metric === 'assets' || metric === 'cases' ? 'Not read' : 'Unopposed']];
   el.replaceChildren(...items.map(([c, l]) => {{ const s = document.createElement('span'), i = document.createElement('i'); i.style.background = c; s.append(i, l); return s; }}));
   if (metric === 'margin' && band !== 'all') {{
     const d = dash.data('mapseats'), n = (d.status === 'ok' ? d.data || [] : []).filter((s) => (!mstate || s.state === mstate) && inBand(s)).length;
-    const b = document.createElement('b'); b.style.color = '#e4cba2'; b.textContent = n + ' seats highlighted' + (mstate ? ' in ' + mstate : ''); el.append(b);
+    const b = document.createElement('b'); b.style.color = '#8f3b26'; b.textContent = n + ' seats highlighted' + (mstate ? ' in ' + mstate : ''); el.append(b);
   }}
 }});
 let SH = null, ZOOM = {{key: null, t: d3.zoomIdentity}};
@@ -831,7 +892,7 @@ dash.draw('pbody', (tb) => {{
 }});
 
 const NM = (p) => p === 'AAAP' ? 'AAP' : p;
-const COL = {{BJP: '#d95926', AAAP: '#9085e9', INC: '#3987e5'}}, col = (p) => COL[p] || '#8c8c8a';
+const COL = {{BJP: '#e8590c', AAAP: '#9085e9', INC: '#1c6dd0'}}, col = (p) => COL[p] || '#6e665a';
 dash.calc('boothgaps', {{inputs: ['boothview', 'boothseats'], title: 'Booth leads and near misses', description: 'For each booth in the chosen seat: the gap between the seat winner and runner-up, and whether it is within the near-miss threshold.', fn: (boothview, boothseats) => {{
   const p = dash.params(), seat = boothseats.find((s) => s.no === String(p.boothseat || '50')); if (!seat) return [];
   const Wp = seat.winner, Up = seat.runner_up, T = Number(p.near || 5);
@@ -862,11 +923,11 @@ dash.draw('bgrid', (el) => {{
   const sq = svg.selectAll('g').data(rows).join('g').attr('transform', (b, i) => `translate(${{(i % per) * cs + 1}},${{Math.floor(i / per) * cs + 1}})`);
   sq.append('rect').attr('width', cs - 3).attr('height', cs - 3).attr('rx', 3)
     .style('fill', (b) => b.other ? col(b.lead) : col(b.gap >= 0 ? Wp : Up)).style('fill-opacity', (b) => b.other ? 0.6 : strength(b))
-    .style('stroke', (b) => b.near ? '#e4cba2' : 'none').style('stroke-width', 2);
+    .style('stroke', (b) => b.near ? '#8f3b26' : 'none').style('stroke-width', 2);
   sq.append('rect').attr('width', cs).attr('height', cs).style('fill', 'transparent')
     .on('pointermove', (ev, b) => tip.show(ev, `Booth ${{b.booth}}${{b.near ? ' · CLOSE' : ''}}\\nLed by ${{NM(b.lead)}} (${{b.lead_share.toFixed(1)}}%)\\n${{NM(Wp)}} ${{b.w_votes}} · ${{NM(Up)}} ${{b.u_votes}}\\nGap ${{b.margin_votes}} votes · ${{b.flip}} would flip it`)).on('pointerleave', () => tip.hide());
   const key = document.createElement('div'); key.className = 'ei-key';
-  const chip = (c, op, border, label) => {{ const s = document.createElement('span'), i = document.createElement('i'); i.style.background = c; i.style.opacity = op; if (border) i.style.outline = '2px solid #e4cba2'; s.append(i, label); return s; }};
+  const chip = (c, op, border, label) => {{ const s = document.createElement('span'), i = document.createElement('i'); i.style.background = c; i.style.opacity = op; if (border) i.style.outline = '2px solid #8f3b26'; s.append(i, label); return s; }};
   key.append(chip(col(Wp), 1, false, `${{NM(Wp)}} big lead`), chip(col(Wp), 0.35, false, `${{NM(Wp)}} small lead`), chip(col(Up), 1, false, `${{NM(Up)}} big lead`), chip(col(Up), 0.35, false, `${{NM(Up)}} small lead`), chip('transparent', 1, true, `Close (within ${{NT}} points)`));
   el.insertBefore(key, el.querySelector('.ei-tip'));
 }});
@@ -898,8 +959,8 @@ dash.draw('bdots', (el) => {{
     const x0 = sx(acc), w = sx(acc + n) - x0; acc += n;
     s1.append('rect').attr('x', x0).attr('y', 4).attr('width', Math.max(1, w - 2)).attr('height', 34).attr('rx', 4).style('fill', col(p)).style('opacity', op)
       .on('pointermove', (ev) => tip.show(ev, `${{NM(p)}}: ${{n}} booths with a ${{kind}}`)).on('pointerleave', () => tip.hide());
-    if (op < 1) s1.append('rect').attr('x', x0).attr('y', 4).attr('width', Math.max(1, w - 2)).attr('height', 34).attr('rx', 4).style('fill', 'none').style('stroke', '#e4cba2').style('stroke-width', 2).style('stroke-dasharray', '4 3').style('pointer-events', 'none');
-    if (w > 18) s1.append('text').attr('class', 'ei-strong').attr('x', x0 + w / 2).attr('y', 26).attr('text-anchor', 'middle').style('fill', '#f4f4f2').style('font-weight', 600).text(n);
+    if (op < 1) s1.append('rect').attr('x', x0).attr('y', 4).attr('width', Math.max(1, w - 2)).attr('height', 34).attr('rx', 4).style('fill', 'none').style('stroke', '#8f3b26').style('stroke-width', 2).style('stroke-dasharray', '4 3').style('pointer-events', 'none');
+    if (w > 18) s1.append('text').attr('class', 'ei-strong').attr('x', x0 + w / 2).attr('y', 26).attr('text-anchor', 'middle').style('fill', '#1f1a14').style('font-weight', 600).text(n);
   }});
   s1.append('text').attr('x', 0).attr('y', 56).text(`${{NM(Wp)}} (won the seat): ${{wins.length}} booths`);
   s1.append('text').attr('x', W).attr('y', 56).attr('text-anchor', 'end').text(`${{NM(Up)}}: ${{loss.length}} booths`);

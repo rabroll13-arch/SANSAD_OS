@@ -1,8 +1,8 @@
 // ---- Governments: who won the most seats at each latest assembly election, who formed the government, and who governs now ----
 // GOV is put in by the build: seats from this site's ECI results, governments from dashboard/state_government.csv (Anantam IAS).
 const GOV = [];
-const GPC = {BJP: '#d95926', INC: '#3987e5'}, GOTH = '#8f8f8f', GDIM = '#333333';
-const GALC = {NDA: '#d95926', 'Congress-led bloc': '#3987e5', Neither: '#8f8f8f'};
+const GPC = {BJP: '#e8590c', INC: '#1c6dd0'}, GOTH = '#7a7266', GDIM = '#ddd2c0';
+const GALC = {NDA: '#e8590c', 'Congress-led bloc': '#1c6dd0', Neither: '#7a7266'};
 const gcol = (p) => GPC[p] || GOTH;
 const gdate = (d) => { const [y, m, dd] = d.split('-').map(Number); return new Date(Date.UTC(y, m - 1, dd)).toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'}); };
 let gSort = 'state', gAl = '';
@@ -39,7 +39,7 @@ const gbar = (r) => {
   let x = 0;
   parts.forEach(([p, s]) => { const w = W * s / r.seats; svg.append('rect').attr('x', x).attr('y', 1).attr('width', Math.max(0, w - 0.4)).attr('height', 12).attr('rx', 1).style('fill', gcol(p)); x += w; });
   svg.append('rect').attr('x', x).attr('y', 1).attr('width', W - x).attr('height', 12).attr('rx', 1).style('fill', GDIM);
-  svg.append('line').attr('x1', W * (r.majority - 0.5) / r.seats).attr('x2', W * (r.majority - 0.5) / r.seats).attr('y1', 0).attr('y2', 14).attr('vector-effect', 'non-scaling-stroke').style('stroke', '#e4cba2').style('stroke-width', 2);
+  svg.append('line').attr('x1', W * (r.majority - 0.5) / r.seats).attr('x2', W * (r.majority - 0.5) / r.seats).attr('y1', 0).attr('y2', 14).attr('vector-effect', 'non-scaling-stroke').style('stroke', '#8f3b26').style('stroke-width', 2);
   return svg.node();
 };
 dash.draw('govlist', (el) => {
@@ -86,7 +86,7 @@ function egrowRows() {
 }
 const elakhcr = (v) => '₹' + (v / 1e5).toFixed(v >= 1e6 ? 1 : 2) + ' lakh crore';
 // three growth groups, a word and a colour each: the colour never stands alone
-const EGB = [[7, 'Fast', '#2f9e8f', '#161616'], [5, 'Steady', '#e0b84a', '#161616'], [-1e9, 'Slow', '#c8452f', '#161616']];
+const EGB = [[7, 'Fast', '#2f9e8f', '#1f1a14'], [5, 'Steady', '#b07f00', '#1f1a14'], [-1e9, 'Slow', '#c8452f', '#1f1a14']];
 const egband = (g) => EGB.find(([t]) => g >= t);
 const egchip = (g) => {
   const s = document.createElement('span'); if (g === null) { s.textContent = '—'; return s; }

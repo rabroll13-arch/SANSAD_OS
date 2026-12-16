@@ -2,24 +2,24 @@
 // Reads state_economy (RBI Handbook), seats (Lok Sabha 2024 results) and shapes (the Map tab's seat outlines).
 // Income figures stay on the 2011-12 base year: older base years are not comparable and are not drawn.
 // Colours are the Map tab's: BJP, INC and SP have their own colour, every other party is grey and named on the map.
-const EPC = {BJP: '#d95926', INC: '#3987e5', SP: '#199e70'}, EGREY = '#77777a', ENODATA = 'url(#enodata)';
+const EPC = {BJP: '#e8590c', INC: '#1c6dd0', SP: '#0f8a5f'}, EGREY = '#a39d93', ENODATA = 'url(#enodata)';
 // no figure: a grey hatch, so a missing state never looks like empty background. One pattern for every map on the page; legends use the same stripes in CSS
-const ENOBG = 'repeating-linear-gradient(45deg, #4a4a4a 0 3px, #2a2a2a 3px 6px)', ebg = (c) => c === ENODATA ? ENOBG : c;
+const ENOBG = 'repeating-linear-gradient(45deg, #b9ad99 0 3px, #e7ddcb 3px 6px)', ebg = (c) => c === ENODATA ? ENOBG : c;
 (() => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('width', '0'); s.setAttribute('height', '0'); s.setAttribute('aria-hidden', 'true'); s.style.position = 'absolute';
-  s.innerHTML = '<defs><pattern id="enodata" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2a2a2a"/><rect width="3" height="6" fill="#4a4a4a"/></pattern></defs>'; document.body.append(s); })();
+  s.innerHTML = '<defs><pattern id="enodata" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" fill="#e7ddcb"/><rect width="3" height="6" fill="#b9ad99"/></pattern></defs>'; document.body.append(s); })();
 // turnout: slate to white, so it never reads as a party colour (INC is blue)
-const ERAMP = ['#3a3a3a', '#5e5a54', '#8a8172', '#b9a88a', '#e4cba2'];
+const ERAMP = ['#efe6d4', '#d8c6a3', '#b89a6c', '#8f6b3c', '#5e4120'];
 // income heat: blue (poorest) through teal and green to yellow (richest), checked for colour-blind separation and contrast on the dark card
-const EHEAT = ['#4650b0', '#1f88b8', '#1fb08a', '#86d35a', '#f4e55a'];
+const EHEAT = ['#eef3c2', '#a8d58f', '#3fae8e', '#2a7fb0', '#3d4a9e'];
 const eramp = () => eColor === 'income' ? EHEAT : ERAMP;
 // income bins are multiples of India's own figure, so they hold for any year and either price basis
 const EBINS = {income: [0.75, 1, 1.25, 1.75], turnout: [55, 62, 70, 78]};
 const ELAB = {income: ['Under 0.75× India', '0.75–1× India', '1–1.25× India', '1.25–1.75× India', '1.75× India and over'], turnout: ['Under 55%', '55–62%', '62–70%', '70–78%', '78% and over']};
 // four sector groups, fixed order. Soft, light tones kept clear of the party hues (BJP orange, INC blue, SP green), with dark labels on them
-const EGROUPS = [['Farming', '#e8d9b0', '#161616'], ['Industry', '#a7bfe0', '#161616'], ['Construction', '#e0b0a0', '#161616'], ['Services', '#5e5a54', '#f4f4f2']];   // name, fill, text on it
-const etxt = (k) => (EGROUPS.find(([g]) => g === k) || [])[2] || '#161616';
+const EGROUPS = [['Farming', '#e8d9b0', '#1f1a14'], ['Industry', '#a7bfe0', '#1f1a14'], ['Construction', '#e0b0a0', '#1f1a14'], ['Services', '#5e5a54', '#fbf6ec']];   // name, fill, text on it
+const etxt = (k) => (EGROUPS.find(([g]) => g === k) || [])[2] || '#1f1a14';
 // Services is dark, so its map gets its own warm-grey scale; the others build theirs from their fill
-const ESRAMP = {Services: ['#3a3836', '#5e5a54', '#87827a', '#b3ada3', '#dedad2']};
+const ESRAMP = {Services: ['#efe9df', '#d2c9bb', '#a89e8f', '#7d7366', '#544c42']};
 // party codes readers may not know, in the short form newspapers use; the full name comes from parties.csv
 const ESHORT = {SHSUBT: 'Shiv Sena (UBT)', NCPSP: 'NCP (SP)', SHS: 'Shiv Sena', LJPRV: 'LJP (RV)', AAAP: 'AAP', JKN: 'JKNC', IND: 'Independent', JnP: 'Janasena', 'CPI(ML)(L)': 'CPI(ML)L', BHRTADVSIP: 'BAP', ASPKR: 'ASP (KR)', AJSUP: 'AJSU', HAMS: 'HAM (S)', ADAL: 'Apna Dal (S)', VOTPP: 'VPP'};
 const epname = (p) => ESHORT[p] || p;
@@ -369,7 +369,7 @@ dash.draw('evmore', (more) => {
 let eInd = 'sh_Farming', eZoom = '', eZT = {k: 1, x: 0, y: 0};
 const ept = (v) => v.toFixed(1) + '%';
 // five steps of one hue, dark to bright, for measures that bring a colour rather than a full ramp
-const eramp5 = (c) => [0.42, 0.6, 0.78, 1].map((t) => d3.interpolateLab('#232323', c)(t)).concat(d3.interpolateLab(c, '#ffffff')(0.45));
+const eramp5 = (c) => { const deep = d3.lab(c).darker(1.8).formatHex(); return [0.12, 0.32, 0.54, 0.76, 1].map((t) => d3.interpolateLab('#f3ead9', deep)(t)); };
 function eindicators() {
   const {y, S, india} = eranked(), V = new Map(S.map((s) => [s.state, s.v])), SUM = esum(), want = eyearNow();
   const MC = new Map(), mix = (st) => { if (!MC.has(st)) { const m = emix(st, want); MC.set(st, m && m.now.t ? m.now : null); } return MC.get(st); }, all = emixAll(want);
@@ -468,14 +468,14 @@ dash.draw('eindmap', (el) => {
   };
   if (eZoom) {
     h('h4', 'ei-ihead', eZoom);
-    h('p', 'ei-note', 'Each colour is this state’s group for that measure, as on the map: dark is among the lowest fifth of states, bright among the highest. Choose a measure to colour the map by it.');
+    h('p', 'ei-note', 'Each colour is this state’s group for that measure, as on the map: light is among the lowest fifth of states, dark among the highest. Choose a measure to colour the map by it.');
     d3.groups(L, (x) => x.group).forEach(([g, v]) => { h('div', 'ei-igrp', g); v.forEach((dd) => side.append(row(dd, dd.id === d.id ? sc : escale(dd, states), eZoom))); });
     const b2 = document.createElement('button'); b2.type = 'button'; b2.className = 'ei-btn ei-iback'; b2.textContent = '← All of India'; b2.onclick = () => ezoomTo(''); side.append(b2);
   } else {
     h('h4', 'ei-ihead', d.short);
     if (d.ref) h('p', 'ei-etake', `${d.refLabel}: ${d.fmt(d.ref)}`);
     if (d.about) h('p', 'ei-note', d.about);
-    h('p', 'ei-note', d.type === 'cat' ? 'Choose a state to zoom in and see all its figures.' : d.lower ? 'The states are split into five equal-sized groups. Lower is better here, so the brightest are the lowest. Choose a state to zoom in and see all its figures.' : `The states are split into five equal-sized groups, darkest lowest and brightest highest. Choose a state to zoom in and see all its figures.`);
+    h('p', 'ei-note', d.type === 'cat' ? 'Choose a state to zoom in and see all its figures.' : d.lower ? 'The states are split into five equal-sized groups. Lower is better here, so the darkest are the lowest. Choose a state to zoom in and see all its figures.' : `The states are split into five equal-sized groups, lightest lowest and darkest highest. Choose a state to zoom in and see all its figures.`);
     if (sc.vals) {
       const top = [...sc.vals].sort((x, y) => y[1] - x[1]);
       (d.lower ? [['Lowest (best)', top.slice(-3).reverse()], ['Highest (worst)', top.slice(0, 3)]] : [['Highest', top.slice(0, 3)], ['Lowest', top.slice(-3).reverse()]]).forEach(([lab, list]) => {
