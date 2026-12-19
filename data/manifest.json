@@ -2698,5 +2698,1499 @@
   "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections__September_to_October_2026_2026/9-Assam-Nagaon_1791798166.xlsx",
   "file": "raw/38/2077_Assam_9_Nagaon_PC.xlsx",
   "bytes": 12647
+ },
+ {
+  "category_id": 29,
+  "election": "Bye Elections 2023 July to December",
+  "id": 1903,
+  "title": "West Bengal 15- Dhupguri(SC) AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2023_July_to_December_2023/West_Bengal_15-_Dhupguri(SC)_AC_1783593474.xlsx",
+  "file": "raw/29/1903_West_Bengal_15_Dhupguri_SC_AC.xlsx",
+  "bytes": 10059
+ },
+ {
+  "category_id": 29,
+  "election": "Bye Elections 2023 July to December",
+  "id": 1904,
+  "title": "Uttarakhand 47- Bageshwar (SC) AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2023_July_to_December_2023/Uttarakhand_47-_Bageshwar_(SC)_AC_1783593550.xlsx",
+  "file": "raw/29/1904_Uttarakhand_47_Bageshwar_SC_AC.xlsx",
+  "bytes": 9841
+ },
+ {
+  "category_id": 29,
+  "election": "Bye Elections 2023 July to December",
+  "id": 1905,
+  "title": "Uttar Pradesh 354- Ghosi AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2023_July_to_December_2023/Uttar_Pradesh_354-_Ghosi_AC_1783593819.xlsx",
+  "file": "raw/29/1905_Uttar_Pradesh_354_Ghosi_AC.xlsx",
+  "bytes": 10240
+ },
+ {
+  "category_id": 29,
+  "election": "Bye Elections 2023 July to December",
+  "id": 1906,
+  "title": "Tripura 20- Boxanagar AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2023_July_to_December_2023/Tripura_20-_Boxanagar_AC_1783593985.xlsx",
+  "file": "raw/29/1906_Tripura_20_Boxanagar_AC.xlsx",
+  "bytes": 9732
+ },
+ {
+  "category_id": 29,
+  "election": "Bye Elections 2023 July to December",
+  "id": 1907,
+  "title": "Tripura 23- Dhanpur AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2023_July_to_December_2023/Tripura_23-_Dhanpur_AC_1783594013.xlsx",
+  "file": "raw/29/1907_Tripura_23_Dhanpur_AC.xlsx",
+  "bytes": 9743
+ },
+ {
+  "category_id": 29,
+  "election": "Bye Elections 2023 July to December",
+  "id": 1908,
+  "title": "Nagaland 43-Tapi(ST), AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2023_July_to_December_2023/Nagaland_43-Tapi(ST),_AC_1783594043.xlsx",
+  "file": "raw/29/1908_Nagaland_43_Tapi_ST_AC.xlsx",
+  "bytes": 9579
+ },
+ {
+  "category_id": 29,
+  "election": "Bye Elections 2023 July to December",
+  "id": 1909,
+  "title": "Kerala 98- Puthupally, AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2023_July_to_December_2023/Kerala_98-_Puthupally,_AC_1783594065.xlsx",
+  "file": "raw/29/1909_Kerala_98_Puthupally_AC.xlsx",
+  "bytes": 10003
+ },
+ {
+  "category_id": 29,
+  "election": "Bye Elections 2023 July to December",
+  "id": 1910,
+  "title": "Jharkhand 33- Dumri AC",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2023_July_to_December_2023/Jharkhand_33-_Dumri_AC_1783594104.xlsx",
+  "file": "raw/29/1910_Jharkhand_33_Dumri_AC.xlsx",
+  "bytes": 9889
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1911,
+  "title": "Bihar-195-Agiaon(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Bihar-195-Agiaon(SC)-AC-BYE-2024_1783594848.xlsx",
+  "file": "raw/30/1911_Bihar_195_Agiaon_SC_AC_BYE_2024.xlsx",
+  "bytes": 10185
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1912,
+  "title": "Gujarat-26-Vijapur-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Gujarat-26-Vijapur-AC-BYE-2024_1783594882.xlsx",
+  "file": "raw/30/1912_Gujarat_26_Vijapur_AC_BYE_2024.xlsx",
+  "bytes": 10100
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1913,
+  "title": "Gujarat-83-Porbandar-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Gujarat-83-Porbandar-AC-BYE-2024_1783594913.xlsx",
+  "file": "raw/30/1913_Gujarat_83_Porbandar_AC_BYE_2024.xlsx",
+  "bytes": 9961
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1914,
+  "title": "Gujarat-85-Manavadar-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Gujarat-85-Manavadar-AC-BYE-2024_1783594946.xlsx",
+  "file": "raw/30/1914_Gujarat_85_Manavadar_AC_BYE_2024.xlsx",
+  "bytes": 9806
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1915,
+  "title": "Gujarat-108-Khambhat-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Gujarat-108-Khambhat-AC-BYE-2024_1783594977.xlsx",
+  "file": "raw/30/1915_Gujarat_108_Khambhat_AC_BYE_2024.xlsx",
+  "bytes": 9816
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1916,
+  "title": "Gujarat-136-Vaghodia-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Gujarat-136-Vaghodia-AC-BYE-2024_1783595011.xlsx",
+  "file": "raw/30/1916_Gujarat_136_Vaghodia_AC_BYE_2024.xlsx",
+  "bytes": 9688
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1917,
+  "title": "Haryana-21-KARNAL-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Haryana-21-KARNAL-AC-BYE-2024_1783595044.xlsx",
+  "file": "raw/30/1917_Haryana_21_KARNAL_AC_BYE_2024.xlsx",
+  "bytes": 10195
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1918,
+  "title": "Jharkhand-31-Gandey-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Jharkhand-31-Gandey-AC-BYE-2024_1783595079.xlsx",
+  "file": "raw/30/1918_Jharkhand_31_Gandey_AC_BYE_2024.xlsx",
+  "bytes": 10336
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1919,
+  "title": "Tripura-7-Ramnagar-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Tripura-7-Ramnagar-AC-BYE-2024_1783595107.xlsx",
+  "file": "raw/30/1919_Tripura_7_Ramnagar_AC_BYE_2024.xlsx",
+  "bytes": 9649
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1920,
+  "title": "Uttar Pradesh-136-Dadraul-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Uttar_Pradesh-136-Dadraul-AC-BYE-2024_1783595149.xlsx",
+  "file": "raw/30/1920_Uttar_Pradesh_136_Dadraul_AC_BYE_2024.xlsx",
+  "bytes": 10254
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1921,
+  "title": "Uttar Pradesh-173-Lucknow East-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Uttar_Pradesh-173-Lucknow_East-AC-BYE-2024_1783595186.xlsx",
+  "file": "raw/30/1921_Uttar_Pradesh_173_Lucknow_East_AC_BYE_2024.xlsx",
+  "bytes": 9833
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1922,
+  "title": "Uttar Pradesh-292-Gainsari-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Uttar_Pradesh-292-Gainsari-AC-BYE-2024_1783595230.xlsx",
+  "file": "raw/30/1922_Uttar_Pradesh_292_Gainsari_AC_BYE_2024.xlsx",
+  "bytes": 10008
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1923,
+  "title": "Uttar Pradesh-403-Duddhi (ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Uttar_Pradesh-403-Duddhi_(ST)-AC-BYE-2024_1783595274.xlsx",
+  "file": "raw/30/1923_Uttar_Pradesh_403_Duddhi_ST_AC_BYE_2024.xlsx",
+  "bytes": 9948
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1924,
+  "title": "West Bengal-62-Bhagawangola-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/West_Bengal-62-Bhagawangola-AC-BYE-2024_1783595337.xlsx",
+  "file": "raw/30/1924_West_Bengal_62_Bhagawangola_AC_BYE_2024.xlsx",
+  "bytes": 10055
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1925,
+  "title": "West Bengal-113-Baranagar-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/West_Bengal-113-Baranagar-AC-BYE-2024_1783595369.xlsx",
+  "file": "raw/30/1925_West_Bengal_113_Baranagar_AC_BYE_2024.xlsx",
+  "bytes": 10186
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1926,
+  "title": "Telangana-71-Secunderabad Cantt(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Telangana-71-Secunderabad_Cantt(SC)-AC-BYE-2024_1783595400.xlsx",
+  "file": "raw/30/1926_Telangana_71_Secunderabad_Cantt_SC_AC_BYE_2024.xlsx",
+  "bytes": 10606
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1927,
+  "title": "Himachal Pradesh-18-DHARAMSHALA-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Himachal_Pradesh-18-DHARAMSHALA-AC-BYE-2024_1783595509.xlsx",
+  "file": "raw/30/1927_Himachal_Pradesh_18_DHARAMSHALA_AC_BYE_2024.xlsx",
+  "bytes": 9817
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1928,
+  "title": "Himachal Pradesh-21-LAHAUL - SPITI-ST-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Himachal_Pradesh-21-LAHAUL_-_SPITI-ST-AC-BYE-2024_1783595810.xlsx",
+  "file": "raw/30/1928_Himachal_Pradesh_21_LAHAUL_SPITI_ST_AC_BYE_2024.xlsx",
+  "bytes": 9750
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1929,
+  "title": "Himachal Pradesh-37-SUJANPUR-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Himachal_Pradesh-37-SUJANPUR-AC-BYE-2024_1783595855.xlsx",
+  "file": "raw/30/1929_Himachal_Pradesh_37_SUJANPUR_AC_BYE_2024.xlsx",
+  "bytes": 9916
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1930,
+  "title": "Himachal Pradesh-39-BARSAR-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Himachal_Pradesh-39-BARSAR-AC-BYE-2024_1783595892.xlsx",
+  "file": "raw/30/1930_Himachal_Pradesh_39_BARSAR_AC_BYE_2024.xlsx",
+  "bytes": 9722
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1931,
+  "title": "Himachal Pradesh-42-GAGRET-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Himachal_Pradesh-42-GAGRET-AC-BYE-2024_1783595945.xlsx",
+  "file": "raw/30/1931_Himachal_Pradesh_42_GAGRET_AC_BYE_2024.xlsx",
+  "bytes": 9874
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1932,
+  "title": "Himachal Pradesh-45-KUTLEHAR-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Himachal_Pradesh-45-KUTLEHAR-AC-BYE-2024_1783595984.xlsx",
+  "file": "raw/30/1932_Himachal_Pradesh_45_KUTLEHAR_AC_BYE_2024.xlsx",
+  "bytes": 9863
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1933,
+  "title": "Rajasthan-165-BAGIDORA (ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Rajasthan-165-BAGIDORA_(ST)-AC-BYE-2024_1783596017.xlsx",
+  "file": "raw/30/1933_Rajasthan_165_BAGIDORA_ST_AC_BYE_2024.xlsx",
+  "bytes": 9715
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1934,
+  "title": "Karnataka-36-Shorapur(ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Karnataka-36-Shorapur(ST)-AC-BYE-2024_1783596049.xlsx",
+  "file": "raw/30/1934_Karnataka_36_Shorapur_ST_AC_BYE_2024.xlsx",
+  "bytes": 9970
+ },
+ {
+  "category_id": 30,
+  "election": "Bye Elections 2024 Jan to June",
+  "id": 1935,
+  "title": "Tamil Nadu-233-Vilavancode-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_2024_Jan_to_June_2024/Tamil_Nadu-233-Vilavancode-AC-BYE-2024_1783596085.xlsx",
+  "file": "raw/30/1935_Tamil_Nadu_233_Vilavancode_AC_BYE_2024.xlsx",
+  "bytes": 10253
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1936,
+  "title": "Bihar-60-Rupauli-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Bihar-60-Rupauli-AC-BYE-2024_1783655298.xlsx",
+  "file": "raw/31/1936_Bihar_60_Rupauli_AC_BYE_2024.xlsx",
+  "bytes": 10320
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1937,
+  "title": "Himachal Pradesh-10-Dehra-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Himachal_Pradesh-10-Dehra-AC-BYE-2024_1783655385.xlsx",
+  "file": "raw/31/1937_Himachal_Pradesh_10_Dehra_AC_BYE_2024.xlsx",
+  "bytes": 9851
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1938,
+  "title": "Himachal Pradesh-38-Hamirpur-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Himachal_Pradesh-38-Hamirpur-AC-BYE-2024_1783655425.xlsx",
+  "file": "raw/31/1938_Himachal_Pradesh_38_Hamirpur_AC_BYE_2024.xlsx",
+  "bytes": 9712
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1939,
+  "title": "Himachal Pradesh-51-Nalagarh-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Himachal_Pradesh-51-Nalagarh-AC-BYE-2024_1783655454.xlsx",
+  "file": "raw/31/1939_Himachal_Pradesh_51_Nalagarh_AC_BYE_2024.xlsx",
+  "bytes": 9865
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1940,
+  "title": "Madhya Pradesh-123-Amarwara(ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Madhya_Pradesh-123-Amarwara(ST)-AC-BYE-2024_1783655527.xlsx",
+  "file": "raw/31/1940_Madhya_Pradesh_123_Amarwara_ST_AC_BYE_2024.xlsx",
+  "bytes": 10229
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1941,
+  "title": "Punjab-34-Jalandhar West(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Punjab-34-Jalandhar_West(SC)-AC-BYE-2024_1783655550.xlsx",
+  "file": "raw/31/1941_Punjab_34_Jalandhar_West_SC_AC_BYE_2024.xlsx",
+  "bytes": 10566
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1942,
+  "title": "Tamil Nadu-75-Vikravandi-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Tamil_Nadu-75-Vikravandi-AC-BYE-2024_1783655597.xlsx",
+  "file": "raw/31/1942_Tamil_Nadu_75_Vikravandi_AC_BYE_2024.xlsx",
+  "bytes": 11543
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1943,
+  "title": "Uttarakhand-4-Badrinath-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttarakhand-4-Badrinath-AC-BYE-2024_1783655703.xlsx",
+  "file": "raw/31/1943_Uttarakhand_4_Badrinath_AC_BYE_2024.xlsx",
+  "bytes": 9826
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1944,
+  "title": "Uttarakhand-33-Manglaur-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttarakhand-33-Manglaur-AC-BYE-2024_1783655748.xlsx",
+  "file": "raw/31/1944_Uttarakhand_33_Manglaur_AC_BYE_2024.xlsx",
+  "bytes": 9999
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1945,
+  "title": "West Bengal-35-Raiganj-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-35-Raiganj-AC-BYE-2024_1783655830.xlsx",
+  "file": "raw/31/1945_West_Bengal_35_Raiganj_AC_BYE_2024.xlsx",
+  "bytes": 10207
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1946,
+  "title": "West Bengal-90-Ranaghat Dakshin(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-90-Ranaghat_Dakshin(SC)-AC-BYE-2024_1783655943.xlsx",
+  "file": "raw/31/1946_West_Bengal_90_Ranaghat_Dakshin_SC_AC_BYE_2024.xlsx",
+  "bytes": 10023
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1947,
+  "title": "West Bengal-94-Bagda(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-94-Bagda(SC)-AC-BYE-2024_1783655983.xlsx",
+  "file": "raw/31/1947_West_Bengal_94_Bagda_SC_AC_BYE_2024.xlsx",
+  "bytes": 10207
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1948,
+  "title": "West Bengal-167-Maniktala-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-167-Maniktala-AC-BYE-2024_1783656032.xlsx",
+  "file": "raw/31/1948_West_Bengal_167_Maniktala_AC_BYE_2024.xlsx",
+  "bytes": 10211
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1949,
+  "title": "Assam-11-DHOLAI(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Assam-11-DHOLAI(SC)-AC-BYE-2024_1783656068.xlsx",
+  "file": "raw/31/1949_Assam_11_DHOLAI_SC_AC_BYE_2024.xlsx",
+  "bytes": 10055
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1950,
+  "title": "Assam-31-SIDLI (ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Assam-31-SIDLI_(ST)-AC-BYE-2024_1783656099.xlsx",
+  "file": "raw/31/1950_Assam_31_SIDLI_ST_AC_BYE_2024.xlsx",
+  "bytes": 9777
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1951,
+  "title": "Assam-32-BONGAIGAON -AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Assam-32-BONGAIGAON_-AC-BYE-2024_1783656134.xlsx",
+  "file": "raw/31/1951_Assam_32_BONGAIGAON_AC_BYE_2024.xlsx",
+  "bytes": 10170
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1952,
+  "title": "Assam-77-BEHALI-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Assam-77-BEHALI-AC-BYE-2024_1783656163.xlsx",
+  "file": "raw/31/1952_Assam_77_BEHALI_AC_BYE_2024.xlsx",
+  "bytes": 9812
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1953,
+  "title": "Assam-88-SAMAGURI -AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Assam-88-SAMAGURI_-AC-BYE-2024_1783656208.xlsx",
+  "file": "raw/31/1953_Assam_88_SAMAGURI_AC_BYE_2024.xlsx",
+  "bytes": 10334
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1954,
+  "title": "Bihar-196-TARARI-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Bihar-196-TARARI-AC-BYE-2024_1783656238.xlsx",
+  "file": "raw/31/1954_Bihar_196_TARARI_AC_BYE_2024.xlsx",
+  "bytes": 10310
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1955,
+  "title": "Bihar-203-RAMGARH-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Bihar-203-RAMGARH-AC-BYE-2024_1783656263.xlsx",
+  "file": "raw/31/1955_Bihar_203_RAMGARH_AC_BYE_2024.xlsx",
+  "bytes": 9883
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1956,
+  "title": "Bihar-227-IMAMGANJ(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Bihar-227-IMAMGANJ(SC)-AC-BYE-2024_1783656294.xlsx",
+  "file": "raw/31/1956_Bihar_227_IMAMGANJ_SC_AC_BYE_2024.xlsx",
+  "bytes": 10232
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1957,
+  "title": "Bihar-232-BELAGANJ-AC-BYE-2024.",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Bihar-232-BELAGANJ-AC-BYE-2024._1783656325.xlsx",
+  "file": "raw/31/1957_Bihar_232_BELAGANJ_AC_BYE_2024.xlsx",
+  "bytes": 10588
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1958,
+  "title": "Chhattisgarh-51-RAIPUR CITY SOUTH-AC-BYE-202",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Chhattisgarh-51-RAIPUR_CITY_SOUTH-AC-BYE-202_1783656365.xlsx",
+  "file": "raw/31/1958_Chhattisgarh_51_RAIPUR_CITY_SOUTH_AC_BYE_202.xlsx",
+  "bytes": 11679
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1959,
+  "title": "Gujarat-7-VAV-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Gujarat-7-VAV-AC-BYE-2024_1783656389.xlsx",
+  "file": "raw/31/1959_Gujarat_7_VAV_AC_BYE_2024.xlsx",
+  "bytes": 10297
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1960,
+  "title": "Karnataka-83-SHIGGAON-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Karnataka-83-SHIGGAON-AC-BYE-2024_1783656413.xlsx",
+  "file": "raw/31/1960_Karnataka_83_SHIGGAON_AC_BYE_2024.xlsx",
+  "bytes": 10122
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1961,
+  "title": "Karnataka-95-SANDUR(ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Karnataka-95-SANDUR(ST)-AC-BYE-2024_1783656441.xlsx",
+  "file": "raw/31/1961_Karnataka_95_SANDUR_ST_AC_BYE_2024.xlsx",
+  "bytes": 9899
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1962,
+  "title": "Karnataka-185-CHANNAPATNA-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Karnataka-185-CHANNAPATNA-AC-BYE-2024_1783656472.xlsx",
+  "file": "raw/31/1962_Karnataka_185_CHANNAPATNA_AC_BYE_2024.xlsx",
+  "bytes": 11730
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1963,
+  "title": "Kerala-56-PALAKKAD-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Kerala-56-PALAKKAD-AC-BYE-2024_1783656496.xlsx",
+  "file": "raw/31/1963_Kerala_56_PALAKKAD_AC_BYE_2024.xlsx",
+  "bytes": 10224
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1964,
+  "title": "Kerala-61-CHELAKKARA(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Kerala-61-CHELAKKARA(SC)-AC-BYE-2024_1783656527.xlsx",
+  "file": "raw/31/1964_Kerala_61_CHELAKKARA_SC_AC_BYE_2024.xlsx",
+  "bytes": 9973
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1965,
+  "title": "Madhya Pradesh-2-VIJAYPUR-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Madhya_Pradesh-2-VIJAYPUR-AC-BYE-2024_1783656579.xlsx",
+  "file": "raw/31/1965_Madhya_Pradesh_2_VIJAYPUR_AC_BYE_2024.xlsx",
+  "bytes": 10328
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1966,
+  "title": "Madhya Pradesh-156-BUDHNI-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Madhya_Pradesh-156-BUDHNI-AC-BYE-2024_1783656614.xlsx",
+  "file": "raw/31/1966_Madhya_Pradesh_156_BUDHNI_AC_BYE_2024.xlsx",
+  "bytes": 10957
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1967,
+  "title": "Meghalaya-56-GAMBEGRE(ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Meghalaya-56-GAMBEGRE(ST)-AC-BYE-2024_1783656645.xlsx",
+  "file": "raw/31/1967_Meghalaya_56_GAMBEGRE_ST_AC_BYE_2024.xlsx",
+  "bytes": 9936
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1968,
+  "title": "Punjab-10-DERA BABA NANAK-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Punjab-10-DERA_BABA_NANAK-AC-BYE-2024_1783656697.xlsx",
+  "file": "raw/31/1968_Punjab_10_DERA_BABA_NANAK_AC_BYE_2024.xlsx",
+  "bytes": 10335
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1969,
+  "title": "Punjab-44-CHABBEWAL(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Punjab-44-CHABBEWAL(SC)-AC-BYE-2024_1783656729.xlsx",
+  "file": "raw/31/1969_Punjab_44_CHABBEWAL_SC_AC_BYE_2024.xlsx",
+  "bytes": 9951
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1970,
+  "title": "Punjab-84-GIDDERBAHA-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Punjab-84-GIDDERBAHA-AC-BYE-2024_1783656755.xlsx",
+  "file": "raw/31/1970_Punjab_84_GIDDERBAHA_AC_BYE_2024.xlsx",
+  "bytes": 10555
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1971,
+  "title": "Punjab-103-BARNALA-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Punjab-103-BARNALA-AC-BYE-2024_1783656785.xlsx",
+  "file": "raw/31/1971_Punjab_103_BARNALA_AC_BYE_2024.xlsx",
+  "bytes": 10558
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1972,
+  "title": "Rajasthan-27-JHUNJHUNU -AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Rajasthan-27-JHUNJHUNU_-AC-BYE-2024_1783656822.xlsx",
+  "file": "raw/31/1972_Rajasthan_27_JHUNJHUNU_AC_BYE_2024.xlsx",
+  "bytes": 10308
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1973,
+  "title": "Rajasthan-67-RAMGARH-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Rajasthan-67-RAMGARH-AC-BYE-2024_1783656855.xlsx",
+  "file": "raw/31/1973_Rajasthan_67_RAMGARH_AC_BYE_2024.xlsx",
+  "bytes": 10213
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1974,
+  "title": "Rajasthan-88-DAUSA-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Rajasthan-88-DAUSA-AC-BYE-2024_1783656881.xlsx",
+  "file": "raw/31/1974_Rajasthan_88_DAUSA_AC_BYE_2024.xlsx",
+  "bytes": 10374
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1975,
+  "title": "Rajasthan-97-DEOLI - UNIARA-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Rajasthan-97-DEOLI_-_UNIARA-AC-BYE-2024_1783656918.xlsx",
+  "file": "raw/31/1975_Rajasthan_97_DEOLI_UNIARA_AC_BYE_2024.xlsx",
+  "bytes": 10082
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1976,
+  "title": "Rajasthan-110-KHINWSAR-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Rajasthan-110-KHINWSAR-AC-BYE-2024_1783656945.xlsx",
+  "file": "raw/31/1976_Rajasthan_110_KHINWSAR_AC_BYE_2024.xlsx",
+  "bytes": 10381
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1977,
+  "title": "Rajasthan-156-SALUMBER (ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Rajasthan-156-SALUMBER_(ST)-AC-BYE-2024_1783656977.xlsx",
+  "file": "raw/31/1977_Rajasthan_156_SALUMBER_ST_AC_BYE_2024.xlsx",
+  "bytes": 10000
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1978,
+  "title": "Rajasthan-161-CHORASI (ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Rajasthan-161-CHORASI_(ST)-AC-BYE-2024_1783657008.xlsx",
+  "file": "raw/31/1978_Rajasthan_161_CHORASI_ST_AC_BYE_2024.xlsx",
+  "bytes": 10221
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1979,
+  "title": "Sikkim-7-SORENG - CHAKUNG-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Sikkim-7-SORENG_-_CHAKUNG-AC-BYE-2024_1783657047.xlsx",
+  "file": "raw/31/1979_Sikkim_7_SORENG_CHAKUNG_AC_BYE_2024.xlsx",
+  "bytes": 9508
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1980,
+  "title": "Sikkim-11-NAMCHI - SINGHITHANG-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Sikkim-11-NAMCHI_-_SINGHITHANG-AC-BYE-2024_1783657083.xlsx",
+  "file": "raw/31/1980_Sikkim_11_NAMCHI_SINGHITHANG_AC_BYE_2024.xlsx",
+  "bytes": 9538
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1981,
+  "title": "Uttar Pradesh-16-MEERAPUR-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttar_Pradesh-16-MEERAPUR-AC-BYE-2024_1783657120.xlsx",
+  "file": "raw/31/1981_Uttar_Pradesh_16_MEERAPUR_AC_BYE_2024.xlsx",
+  "bytes": 10329
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1982,
+  "title": "Uttar Pradesh-29-KUNDARKI-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttar_Pradesh-29-KUNDARKI-AC-BYE-2024_1783657171.xlsx",
+  "file": "raw/31/1982_Uttar_Pradesh_29_KUNDARKI_AC_BYE_2024.xlsx",
+  "bytes": 10364
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1983,
+  "title": "Uttar Pradesh-56-GHAZIABAD-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttar_Pradesh-56-GHAZIABAD-AC-BYE-2024_1783657238.xlsx",
+  "file": "raw/31/1983_Uttar_Pradesh_56_GHAZIABAD_AC_BYE_2024.xlsx",
+  "bytes": 10589
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1984,
+  "title": "Uttar Pradesh-71-KHAIR (SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttar_Pradesh-71-KHAIR_(SC)-AC-BYE-2024_1783657279.xlsx",
+  "file": "raw/31/1984_Uttar_Pradesh_71_KHAIR_SC_AC_BYE_2024.xlsx",
+  "bytes": 9925
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1985,
+  "title": "Uttar Pradesh-110-KARHAL-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttar_Pradesh-110-KARHAL-AC-BYE-2024_1783657317.xlsx",
+  "file": "raw/31/1985_Uttar_Pradesh_110_KARHAL_AC_BYE_2024.xlsx",
+  "bytes": 10011
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1986,
+  "title": "Uttar Pradesh-213-SISHAMAU-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttar_Pradesh-213-SISHAMAU-AC-BYE-2024_1783657360.xlsx",
+  "file": "raw/31/1986_Uttar_Pradesh_213_SISHAMAU_AC_BYE_2024.xlsx",
+  "bytes": 9861
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1987,
+  "title": "Uttar Pradesh-256-PHULPUR-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttar_Pradesh-256-PHULPUR-AC-BYE-2024_1783657411.xlsx",
+  "file": "raw/31/1987_Uttar_Pradesh_256_PHULPUR_AC_BYE_2024.xlsx",
+  "bytes": 10390
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1988,
+  "title": "Uttar Pradesh-277-KATEHARI-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttar_Pradesh-277-KATEHARI-AC-BYE-2024_1783657450.xlsx",
+  "file": "raw/31/1988_Uttar_Pradesh_277_KATEHARI_AC_BYE_2024.xlsx",
+  "bytes": 10368
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1989,
+  "title": "Uttar Pradesh-397-MAJHAWAN-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttar_Pradesh-397-MAJHAWAN-AC-BYE-2024_1783657483.xlsx",
+  "file": "raw/31/1989_Uttar_Pradesh_397_MAJHAWAN_AC_BYE_2024.xlsx",
+  "bytes": 10529
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1990,
+  "title": "Uttarakhand-7-KEDARNATH-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Uttarakhand-7-KEDARNATH-AC-BYE-2024_1783657513.xlsx",
+  "file": "raw/31/1990_Uttarakhand_7_KEDARNATH_AC_BYE_2024.xlsx",
+  "bytes": 9993
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1991,
+  "title": "West Bengal-6-SITAI(SC)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-6-SITAI(SC)-AC-BYE-2024_1783657563.xlsx",
+  "file": "raw/31/1991_West_Bengal_6_SITAI_SC_AC_BYE_2024.xlsx",
+  "bytes": 10057
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1992,
+  "title": "West Bengal-14-MADARIHAT(ST)-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-14-MADARIHAT(ST)-AC-BYE-2024_1783657639.xlsx",
+  "file": "raw/31/1992_West_Bengal_14_MADARIHAT_ST_AC_BYE_2024.xlsx",
+  "bytes": 10122
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1993,
+  "title": "West Bengal-104-NAIHATI-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-104-NAIHATI-AC-BYE-2024_1783657682.xlsx",
+  "file": "raw/31/1993_West_Bengal_104_NAIHATI_AC_BYE_2024.xlsx",
+  "bytes": 10228
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1994,
+  "title": "West Bengal-121-HAROA-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-121-HAROA-AC-BYE-2024_1783657711.xlsx",
+  "file": "raw/31/1994_West_Bengal_121_HAROA_AC_BYE_2024.xlsx",
+  "bytes": 10157
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1995,
+  "title": "West Bengal-236-MEDINIPUR-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-236-MEDINIPUR-AC-BYE-2024_1783657793.xlsx",
+  "file": "raw/31/1995_West_Bengal_236_MEDINIPUR_AC_BYE_2024.xlsx",
+  "bytes": 9910
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1996,
+  "title": "West Bengal-251-TALDANGRA-AC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/West_Bengal-251-TALDANGRA-AC-BYE-2024_1783657845.xlsx",
+  "file": "raw/31/1996_West_Bengal_251_TALDANGRA_AC_BYE_2024.xlsx",
+  "bytes": 9925
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1997,
+  "title": "Kerala-4-Wayanad-PC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Kerala-4-Wayanad-PC-BYE-2024_1783657873.xlsx",
+  "file": "raw/31/1997_Kerala_4_Wayanad_PC_BYE_2024.xlsx",
+  "bytes": 12602
+ },
+ {
+  "category_id": 31,
+  "election": "Bye Elections July to Dec 2024",
+  "id": 1998,
+  "title": "Maharashtra-16-Nanded-PC-BYE-2024",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Bye_Elections_July_to_Dec_2024_2024/Maharashtra-16-Nanded-PC-BYE-2024_1783657901.xlsx",
+  "file": "raw/31/1998_Maharashtra_16_Nanded_PC_BYE_2024.xlsx",
+  "bytes": 12786
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 1999,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/1_-_Other_Abbreviations_And_Description-pdf_1783747467.xlsx",
+  "file": "raw/32/1999_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7638
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2000,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/2-List_of_Successful_Candidates_1783747544.xlsx",
+  "file": "raw/32/2000_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 11219
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2001,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/3-List_Of_Political_Parties_Participated_1783747594.xlsx",
+  "file": "raw/32/2001_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 7152
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2002,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/4-Highlight_1783747623.xlsx",
+  "file": "raw/32/2002_4_Highlight.xlsx",
+  "bytes": 8577
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2003,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/5-Performance_of_Political_Parties_1783747661.xlsx",
+  "file": "raw/32/2003_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 7644
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2004,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/6-Electors_Data_Summary_1783747694.xlsx",
+  "file": "raw/32/2004_6_Electors_Data_Summary.xlsx",
+  "bytes": 8012
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2005,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/7-Individual_Performance_Of_Women_Candidate_1783747726.xlsx",
+  "file": "raw/32/2005_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 8384
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2006,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/8-Constituency_Data_Summery_Report_1783747759.xlsx",
+  "file": "raw/32/2006_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 101203
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2007,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/9-Candidate_Data_Summary_1783747792.xlsx",
+  "file": "raw/32/2007_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7386
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2008,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/10-Detailed_Results_1783747826.xlsx",
+  "file": "raw/32/2008_10_Detailed_Results.xlsx",
+  "bytes": 24119
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2009,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/11_-_AC_Wise_Number_Of_Electors_1783747867.xlsx",
+  "file": "raw/32/2009_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 10450
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2010,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/12_-_AC_Wise_Voters_Information_1783747909.xlsx",
+  "file": "raw/32/2010_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 11724
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2011,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/13_-_AC_Wise_Candidate_data_Summary_1783747956.xlsx",
+  "file": "raw/32/2011_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 18159
+ },
+ {
+  "category_id": 32,
+  "election": "Mizoram Legislative Election 2023",
+  "id": 2012,
+  "title": "14-Electors Data Summary Annxure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Mizoram_Legislative_Election_2023_2023/14-Electors_Data_Summary_Annxure-1_1783748012.xlsx",
+  "file": "raw/32/2012_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7041
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2013,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/1_-_Other_Abbreviations_And_Description_1783748546.xlsx",
+  "file": "raw/33/2013_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7637
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2014,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/2-List_of_Successful_Candidates_1783748578.xlsx",
+  "file": "raw/33/2014_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 29507
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2015,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/3-List_Of_Political_Parties_Participated_1783748621.xlsx",
+  "file": "raw/33/2015_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 10388
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2016,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/4-Highlight_1783748659.xlsx",
+  "file": "raw/33/2016_4_Highlight.xlsx",
+  "bytes": 8606
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2017,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/5-Performance_of_Political_Parties_1783748718.xlsx",
+  "file": "raw/33/2017_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 12419
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2018,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/6-Electors_Data_Summary_1783748755.xlsx",
+  "file": "raw/33/2018_6_Electors_Data_Summary.xlsx",
+  "bytes": 8182
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2019,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/7-Individual_Performance_Of_Women_Candidate_1783748803.xlsx",
+  "file": "raw/33/2019_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 24466
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2020,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/8-Constituency_Data_Summery_Report_1783748863.xlsx",
+  "file": "raw/33/2020_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 559798
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2021,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/9-Candidate_Data_Summary_1783748897.xlsx",
+  "file": "raw/33/2021_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7505
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2022,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/10-Detailed_Results_1783748930.xlsx",
+  "file": "raw/33/2022_10_Detailed_Results.xlsx",
+  "bytes": 209416
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2023,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/11_-_AC_Wise_Number_Of_Electors_1783748982.xlsx",
+  "file": "raw/33/2023_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 27086
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2024,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/12_-_AC_Wise_Voters_Information_1783749013.xlsx",
+  "file": "raw/33/2024_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 33867
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2025,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/13_-_AC_Wise_Candidate_data_Summary_1783749052.xlsx",
+  "file": "raw/33/2025_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 72429
+ },
+ {
+  "category_id": 33,
+  "election": "Madhya Pradesh Legislative Election 2023",
+  "id": 2026,
+  "title": "14-Electors Data Summary Annxure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Madhya_Pradesh_Legislative_Election_2023_2023/14-Electors_Data_Summary_Annxure-1_1783749085.xlsx",
+  "file": "raw/33/2026_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7061
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2027,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/1_-_Other_Abbreviations_And_Description_1785326853.xlsx",
+  "file": "raw/34/2027_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7638
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2028,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/2-List_of_Successful_Candidates_1785326891.xlsx",
+  "file": "raw/34/2028_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 26413
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2029,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/3-List_Of_Political_Parties_Participated_1785326921.xlsx",
+  "file": "raw/34/2029_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 9595
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2030,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/4-Highlight_1785326981.xlsx",
+  "file": "raw/34/2030_4_Highlight.xlsx",
+  "bytes": 8601
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2031,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/5-Performance_of_Political_Parties_1785327033.xlsx",
+  "file": "raw/34/2031_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 11271
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2032,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/6-Electors_Data_Summary_1785327078.xlsx",
+  "file": "raw/34/2032_6_Electors_Data_Summary.xlsx",
+  "bytes": 8240
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2033,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/7-Individual_Performance_Of_Women_Candidate_1785327117.xlsx",
+  "file": "raw/34/2033_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 19790
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2034,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/8-Constituency_Data_Summery_Report_1785327154.xlsx",
+  "file": "raw/34/2034_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 487280
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2035,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/9-Candidate_Data_Summary_1785327206.xlsx",
+  "file": "raw/34/2035_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7489
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2036,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/10-Detailed_Results_1785327237.xlsx",
+  "file": "raw/34/2036_10_Detailed_Results.xlsx",
+  "bytes": 159259
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2037,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/11_-_AC_Wise_Number_Of_Electors_1785327284.xlsx",
+  "file": "raw/34/2037_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 24924
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2038,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/12_-_AC_Wise_Voters_Information_1785327337.xlsx",
+  "file": "raw/34/2038_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 30601
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2039,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/13_-_AC_Wise_Candidate_data_Summary_1785327467.xlsx",
+  "file": "raw/34/2039_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 64047
+ },
+ {
+  "category_id": 34,
+  "election": "Rajasthan Legislative Election 2023  Including AC 03",
+  "id": 2040,
+  "title": "14-Electors Data Summary Annxure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Including_AC_03_2023/14-Electors_Data_Summary_Annxure-1_1783750368.xlsx",
+  "file": "raw/34/2040_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7061
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2041,
+  "title": "1 - Other Abbreviations And Description",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/1_-_Other_Abbreviations_And_Description_1783750952.xlsx",
+  "file": "raw/35/2041_1_Other_Abbreviations_And_Description.xlsx",
+  "bytes": 7637
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2042,
+  "title": "2-List of Successful Candidates",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/2-List_of_Successful_Candidates_1783750983.xlsx",
+  "file": "raw/35/2042_2_List_of_Successful_Candidates.xlsx",
+  "bytes": 19432
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2043,
+  "title": "3-List Of Political Parties Participated",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/3-List_Of_Political_Parties_Participated_1783751011.xlsx",
+  "file": "raw/35/2043_3_List_Of_Political_Parties_Participated.xlsx",
+  "bytes": 10351
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2044,
+  "title": "4-Highlight",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/4-Highlight_1783751043.xlsx",
+  "file": "raw/35/2044_4_Highlight.xlsx",
+  "bytes": 8592
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2045,
+  "title": "5-Performance of Political Parties",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/5-Performance_of_Political_Parties_1783751078.xlsx",
+  "file": "raw/35/2045_5_Performance_of_Political_Parties.xlsx",
+  "bytes": 12358
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2046,
+  "title": "6-Electors Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/6-Electors_Data_Summary_1783751114.xlsx",
+  "file": "raw/35/2046_6_Electors_Data_Summary.xlsx",
+  "bytes": 8179
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2047,
+  "title": "7-Individual Performance Of Women Candidate",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/7-Individual_Performance_Of_Women_Candidate_1783751144.xlsx",
+  "file": "raw/35/2047_7_Individual_Performance_Of_Women_Candidate.xlsx",
+  "bytes": 21611
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2048,
+  "title": "8-Constituency Data Summery Report",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/8-Constituency_Data_Summery_Report_1783751173.xlsx",
+  "file": "raw/35/2048_8_Constituency_Data_Summery_Report.xlsx",
+  "bytes": 293946
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2049,
+  "title": "9-Candidate Data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/9-Candidate_Data_Summary_1783751198.xlsx",
+  "file": "raw/35/2049_9_Candidate_Data_Summary.xlsx",
+  "bytes": 7511
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2050,
+  "title": "10-Detailed Results",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/10-Detailed_Results_1783751224.xlsx",
+  "file": "raw/35/2050_10_Detailed_Results.xlsx",
+  "bytes": 177806
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2051,
+  "title": "11 - AC Wise Number Of Electors",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/11_-_AC_Wise_Number_Of_Electors_1783751251.xlsx",
+  "file": "raw/35/2051_11_AC_Wise_Number_Of_Electors.xlsx",
+  "bytes": 18001
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2052,
+  "title": "12 - AC Wise Voters Information",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/12_-_AC_Wise_Voters_Information_1783751283.xlsx",
+  "file": "raw/35/2052_12_AC_Wise_Voters_Information.xlsx",
+  "bytes": 21426
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2053,
+  "title": "13 - AC Wise Candidate data Summary",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/13_-_AC_Wise_Candidate_data_Summary_1783751312.xlsx",
+  "file": "raw/35/2053_13_AC_Wise_Candidate_data_Summary.xlsx",
+  "bytes": 43717
+ },
+ {
+  "category_id": 35,
+  "election": "Telangana Legislative Election 2023",
+  "id": 2054,
+  "title": "14-Electors Data Summary Annxure-1",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Telangana_Legislative_Election_2023_2023/14-Electors_Data_Summary_Annxure-1_1785327493.xlsx",
+  "file": "raw/35/2054_14_Electors_Data_Summary_Annxure_1.xlsx",
+  "bytes": 7061
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2055,
+  "title": "1 - Other Abbreviations And Description-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/1_-_Other_Abbreviations_And_Description-pdf_1785489338.xlsx",
+  "file": "raw/36/2055_1_Other_Abbreviations_And_Description_pdf.xlsx",
+  "bytes": 7639
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2056,
+  "title": "2-List of Successful Candidates-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/2-List_of_Successful_Candidates-pdf_1785489383.xlsx",
+  "file": "raw/36/2056_2_List_of_Successful_Candidates_pdf.xlsx",
+  "bytes": 26348
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2057,
+  "title": "3-List Of Political Parties Participated-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/3-List_Of_Political_Parties_Participated-pdf_1785489423.xlsx",
+  "file": "raw/36/2057_3_List_Of_Political_Parties_Participated_pdf.xlsx",
+  "bytes": 9539
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2058,
+  "title": "4-Highlight-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/4-Highlight-pdf_1785489455.xlsx",
+  "file": "raw/36/2058_4_Highlight_pdf.xlsx",
+  "bytes": 8601
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2059,
+  "title": "5-Performance of Political Parties-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/5-Performance_of_Political_Parties-pdf_1785489494.xlsx",
+  "file": "raw/36/2059_5_Performance_of_Political_Parties_pdf.xlsx",
+  "bytes": 11217
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2060,
+  "title": "6-Electors Data Summary-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/6-Electors_Data_Summary-pdf_1785489523.xlsx",
+  "file": "raw/36/2060_6_Electors_Data_Summary_pdf.xlsx",
+  "bytes": 8182
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2061,
+  "title": "7-Individual Performance Of Women Candidate-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/7-Individual_Performance_Of_Women_Candidate-pdf_1785489569.xlsx",
+  "file": "raw/36/2061_7_Individual_Performance_Of_Women_Candidate_pdf.xlsx",
+  "bytes": 19780
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2062,
+  "title": "8-Constituency Data Summery Report-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/8-Constituency_Data_Summery_Report-pdf_1785489598.xlsx",
+  "file": "raw/36/2062_8_Constituency_Data_Summery_Report_pdf.xlsx",
+  "bytes": 484909
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2063,
+  "title": "9-Candidate Data Summary-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/9-Candidate_Data_Summary-pdf_1785489628.xlsx",
+  "file": "raw/36/2063_9_Candidate_Data_Summary_pdf.xlsx",
+  "bytes": 7497
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2064,
+  "title": "10-Detailed Results-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/10-Detailed_Results-pdf_1785489656.xlsx",
+  "file": "raw/36/2064_10_Detailed_Results_pdf.xlsx",
+  "bytes": 158337
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2065,
+  "title": "11 - AC Wise Number Of Electors-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/11_-_AC_Wise_Number_Of_Electors-pdf_1785489692.xlsx",
+  "file": "raw/36/2065_11_AC_Wise_Number_Of_Electors_pdf.xlsx",
+  "bytes": 24842
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2066,
+  "title": "12 - AC Wise Voters Information-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/12_-_AC_Wise_Voters_Information-pdf_1785489726.xlsx",
+  "file": "raw/36/2066_12_AC_Wise_Voters_Information_pdf.xlsx",
+  "bytes": 30480
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2067,
+  "title": "13 - AC Wise Candidate data Summary-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/13_-_AC_Wise_Candidate_data_Summary-pdf_1785489774.xlsx",
+  "file": "raw/36/2067_13_AC_Wise_Candidate_data_Summary_pdf.xlsx",
+  "bytes": 63758
+ },
+ {
+  "category_id": 36,
+  "election": "Rajasthan Legislative Election 2023  Excluding AC 03",
+  "id": 2068,
+  "title": "14-Electors Data Summary Annxure-1-pdf",
+  "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/Rajasthan_Legislative_Election_2023__Excluding_AC_03_2023/14-Electors_Data_Summary_Annxure-1-pdf_1785489809.xlsx",
+  "file": "raw/36/2068_14_Electors_Data_Summary_Annxure_1_pdf.xlsx",
+  "bytes": 7061
  }
 ]

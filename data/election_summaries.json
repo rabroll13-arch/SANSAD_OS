@@ -1,0 +1,230 @@
+{
+ "AE2022-Goa": {
+  "text": "Bharatiya Janata Party (BJP) was the largest party with 20 seats and 33.7% of valid votes. Indian National Congress (INC) won 11 seats with 23.7% of valid votes, while Independents won 3 seats with 9.5% of valid votes. Overall voter turnout was 81.6%. Across the state, 3 women were elected, and the closest contest occurred in St. Andre, won by Revolutionary Goans Party (RVLTGONP) by 76 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "c223620b6af0"
+ },
+ "AE2022-Gujarat": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 156 seats and 53.3% of valid votes. Indian National Congress (INC) secured 17 seats with 27.7% of valid votes, while Aam Aadmi Party (AAAP) won 5 seats with 13.1% of valid votes. Overall voter turnout was 64.7%. There were 15 women elected, and the closest seat was Rapar, won by BJP by 577 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "0b87f8e75193"
+ },
+ "AE2022-HimachalPradesh": {
+  "text": "Indian National Congress (INC) won a majority with 40 seats and 44.2% of valid votes. Bharatiya Janata Party (BJP) won 25 seats with 43.3% of valid votes, and Independents won 3 seats with 9.8% of valid votes. Voter turnout stood at 75.4%. Across the state, 1 woman was elected, and the closest contest was in Bhoranj, won by INC by 60 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "f061039fd3b6"
+ },
+ "AE2022-Manipur": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 32 seats and 38.0% of valid votes. National People's Party (NPEP) won 7 seats with 17.4% of valid votes, followed by Janata Dal (United) (JD(U)) with 6 seats and 10.8% of valid votes. Voter turnout was 89.7%. Across the assembly, 5 women were elected, and the closest contest took place in Wabgai, won by BJP by 50 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "a7274be7695b"
+ },
+ "AE2022-Punjab": {
+  "text": "Aam Aadmi Party (AAAP) won a majority with 92 seats and 42.3% of valid votes. Indian National Congress (INC) took 18 seats with 23.1% of valid votes, while Shiromani Akali Dal (SAD) won 3 seats with 18.5% of valid votes. Overall turnout was 72.0%. A total of 13 women were elected, and the closest seat was Jalandhar Central, won by AAAP by 247 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "66c1f115106c"
+ },
+ "AE2022-UttarPradesh": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 255 seats and 41.6% of valid votes. Samajwadi Party (SP) came second with 111 seats and 32.3% of valid votes, followed by Apna Dal (Soneylal) (ADAL) with 12 seats. Overall turnout was 60.9%. Across the state, 47 women were elected, and 79.2% of candidates lost their deposits.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "eab98e877ed0"
+ },
+ "AE2022-Uttarakhand": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 47 seats and 44.7% of valid votes. Indian National Congress (INC) finished second with 19 seats and 38.2% of valid votes, while Independents and Bahujan Samaj Party (BSP) won 2 seats each. Overall voter turnout was 65.0%. A total of 8 women were elected, and the closest contest took place in Almora, won by INC by 127 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "b4fb17f9184f"
+ },
+ "AE2023-Chhattisgarh": {
+  "text": "Bharatiya Janata Party (BJP) secured a majority by winning 54 seats with 46.9% of valid votes. Indian National Congress (INC) placed second with 35 seats and 42.8% of valid votes, while Gondvana Gantantra Party (GGP) won 1 seat. Voter turnout stood at 76.6%. Across the state, 19 women candidates were elected, and the closest contest was in Kanker, won by BJP by 16 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "3e4b94a963e6"
+ },
+ "AE2023-Karnataka": {
+  "text": "Indian National Congress (INC) won a majority with 135 seats and 43.2% of valid votes. Bharatiya Janata Party (BJP) took second place with 66 seats and 36.3% of valid votes, followed by Janata Dal (Secular) (JD(S)) with 19 seats. Turnout reached 73.7%. A total of 10 women were elected, while the closest result was in Jayanagar, won by BJP by 16 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "ec16cd8c1539"
+ },
+ "AE2023-MadhyaPradesh": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 163 seats and 49.0% of valid votes. Indian National Congress (INC) finished in second place with 66 seats and 40.8% of valid votes, followed by Bharat Adivasi Party (BHRTADVSIP) with 1 seat. Overall voter turnout was 77.7%. Across the state, 27 women were elected, and the closest contest occurred in Shajapur, won by BJP by 28 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "09362afef384"
+ },
+ "AE2023-Meghalaya": {
+  "text": "National People's Party (NPEP) emerged as the largest party, winning 26 seats with 31.9% of valid votes. United Democratic Party (UDP) followed with 12 seats and 17.0% of valid votes, while All India Trinamool Congress (AITC) and Indian National Congress (INC) each won 5 seats. Turnout was 85.9%. Three women were elected, and the closest contest was in Rajabala, won by AITC by 10 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "5141ac1f095c"
+ },
+ "AE2023-Mizoram": {
+  "text": "Zoram People’s Movement (ZPM) secured a majority, winning 27 seats with 38.0% of valid votes. Mizo National Front (MNF) came second with 10 seats and 35.2% of valid votes, followed by Bharatiya Janata Party (BJP) with 2 seats. Overall turnout reached 82.3%. A total of 3 women were elected, and the closest contest took place in Tuirial, won by MNF by 13 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "843f4c80993f"
+ },
+ "AE2023-Nagaland": {
+  "text": "Nationalist Democratic Progressive Party (NDPP) emerged as the largest party with 25 seats and 32.3% of valid votes. Bharatiya Janata Party (BJP) won 12 seats with 18.9% of valid votes, followed by Nationalist Congress Party (NCP) with 7 seats. Overall voter turnout was 87.7%. Across the state, 2 women were elected, and the closest margin was in Western Angami, won by NDPP by 7 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "92d300e4c33c"
+ },
+ "AE2023-Rajasthan": {
+  "text": "Bharatiya Janata Party (BJP) won 115 seats with 42.1% of valid votes, securing a majority. Indian National Congress (INC) secured 70 seats with 40.0% of valid votes, while Independents won 8 seats with 7.5%. Overall turnout was 75.3%. A total of 20 women were elected, and BJP won the closest seat of Kotputli by 321 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "c8eca929bd8f"
+ },
+ "AE2023-Telangana": {
+  "text": "Indian National Congress (INC) won 64 seats with 39.7% of valid votes, securing a majority. Bharat Rashtra Samithi (BHRS) followed with 39 seats and 37.6% of valid votes, while Bharatiya Janata Party (BJP) secured 8 seats with 14.0%. Voter turnout reached 72.0%. Across all contestants, 88.0% of candidates lost their deposit, and 10 women were elected to the assembly.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "c78f59f683de"
+ },
+ "AE2023-Tripura": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 32 seats and 39.5% of valid votes. TMP won 13 seats with 20.0% of valid votes, followed by Communist Party of India (Marxist) (CPI(M)) with 11 seats and 25.0%. Voter turnout across the state was 89.5%. In the closest seat, Jubarajnagar, CPI(M) won by 296 votes, and 9 women were elected overall.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "6359095b5fa0"
+ },
+ "AE2024-AndhraPradesh": {
+  "text": "Telugu Desam (TDP) won a majority with 135 seats and 46.1% of valid votes. Janasena Party (JnP) won 21 seats with 6.9% of valid votes, while Yuvajana Sramika Rythu Congress Party (YSRCP) took 11 seats with 39.8%. Voter turnout stood at 81.8%. A total of 22 women were elected, and TDP won the closest seat of Madakasira (SC) by 351 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "6f85a92e30eb"
+ },
+ "AE2024-ArunachalPradesh": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 46 seats and 54.9% of valid votes, including 10 seats won unopposed. National People's Party (NPEP) won 5 seats with 16.2% of valid votes, followed by Nationalist Congress Party (NCP) with 3 seats and 10.5%. Overall turnout was 86.9%. BJP also won the closest contest in Namsang by 56 votes, and 4 women were elected.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "d34ae3b3d1ed"
+ },
+ "AE2024-Haryana": {
+  "text": "Bharatiya Janata Party (BJP) secured a majority by winning 48 seats with 40.1% of valid votes. Indian National Congress (INC) won 37 seats with 39.2% of valid votes, while Independents took 3 seats with 10.5%. Voter turnout was 68.0%. In the closest contest, BJP won the seat of Uchana Kalan by 32 votes, and 13 women were elected.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "a936897abe12"
+ },
+ "AE2024-JammuandKashmir": {
+  "text": "Jammu & Kashmir National Conference (JKN) was the largest party, winning 42 seats with 23.8% of valid votes. Bharatiya Janata Party (BJP) followed with 29 seats and 26.0% of valid votes, while Independents won 7 seats with 16.9%. Voter turnout was 64.3%. A total of 3 women were elected, and 77.9% of candidates lost their deposit.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "90b55d6f1d96"
+ },
+ "AE2024-Jharkhand": {
+  "text": "Jharkhand Mukti Morcha (JMM) emerged as the largest party, winning 34 seats with 23.7% of valid votes. Bharatiya Janata Party (BJP) won 21 seats with 33.6% of valid votes, while Indian National Congress (INC) secured 16 seats with 15.8%. Voter turnout stood at 68.3%. Across all constituencies, 12 women were elected, and AJSU Party (AJSUP) won the closest seat of Mandu by 231 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "72394c69f9b1"
+ },
+ "AE2024-Maharashtra": {
+  "text": "Bharatiya Janata Party (BJP) emerged as the largest party, winning 132 seats with 27.0% of valid votes. Shiv Sena (SHS) came second with 57 seats and 12.5% of valid votes, followed by Nationalist Congress Party (NCP) with 41 seats and 9.1%. Voter turnout across the state was 66.6%. A total of 22 women were elected to the assembly, while 85.0% of all candidates lost their deposit.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "28686760bd65"
+ },
+ "AE2024-Odisha": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 78 seats and 40.5% of valid votes. Biju Janata Dal (BJD) followed with 51 seats and 40.6% of valid votes, while Indian National Congress (INC) won 14 seats and 13.4%. Overall voter turnout stood at 74.8%. Among the successful candidates, 11 women were elected, and the closest contest occurred in Bhubaneswar Central, which BJD won by 37 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "2dd35972e2b5"
+ },
+ "AE2024-Sikkim": {
+  "text": "Sikkim Krantikari Morcha (SKM) won a majority with 31 seats and 59.0% of valid votes. Sikkim Democratic Front (SDF) secured 1 seat with 27.6% of valid votes. Voter turnout was 83.4%, and 4 women candidates were elected to the assembly. In the closest contest of the election, SKM won Lachen Mangan by 851 votes, while 56.2% of all candidates lost their deposit.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "a9791aef69b4"
+ },
+ "AE2025-Bihar": {
+  "text": "Bharatiya Janata Party (BJP) emerged as the largest party, winning 89 seats with 20.4% of valid votes. Janata Dal (United) (JD(U)) secured 85 seats with 19.6% of valid votes, followed by Rashtriya Janata Dal (RJD) with 25 seats and 23.4%. Voter turnout was 67.3%. A total of 29 women were elected, and the closest contest was in Sandesh, won by JD(U) by 27 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "230e083f4560"
+ },
+ "AE2025-NCTofDelhi": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 48 seats and 45.8% of valid votes. Aam Aadmi Party (AAAP) won 22 seats with 43.8% of valid votes. Voter turnout stood at 60.8%. A total of 5 women were elected to the assembly, and the closest contest took place in Sangam Vihar, won by BJP by 344 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "3c5739b8c535"
+ },
+ "AE2026-Assam": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 82 seats and 38.3% of valid votes. Indian National Congress (INC) followed with 19 seats and 30.2% of valid votes, while Asom Gana Parishad (AGP) and Bodoland Peoples Front (BOPF) won 10 seats each. Turnout reached 86.3%. A total of 7 women were elected, and AGP won the closest seat, Hajo-Sualkuchi, by 724 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "fe28078d1472"
+ },
+ "AE2026-Kerala": {
+  "text": "Indian National Congress (INC) emerged as the largest party, winning 63 seats with 29.0% of valid votes. Communist Party of India (Marxist) (CPI(M)) won 26 seats and 21.9% of valid votes, followed by Indian Union Muslim League (IUML) with 22 seats and 11.1%. Overall turnout stood at 79.5%. A total of 11 women were elected, and CPI(M) won the closest seat, Manalur, by 126 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "334278c43ba0"
+ },
+ "AE2026-Puducherry": {
+  "text": "All India N.r. Congress (AINRC) emerged as the largest party, winning 12 seats with 23.3% of valid votes. Dravida Munnetra Kazhagam (DMK) followed with 5 seats and 13.8% of valid votes, while Bharatiya Janata Party (BJP) won 4 seats and 12.3%. Voter turnout was 91.2%. In the assembly, 0 women were elected, while 74.8% of all candidates lost their deposit.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "7421fef678b2"
+ },
+ "AE2026-TamilNadu": {
+  "text": "Tamilaga Vettri Kazhagam (TVK) was the largest party, winning 108 seats with 35.1% of valid votes. Dravida Munnetra Kazhagam (DMK) came second with 59 seats and 24.3% of valid votes, followed by All India Anna Dravida Munnetra Kazhagam (ADMK) with 47 seats and 21.3%. Overall turnout stood at 86.0%, and 23 women were elected. The closest contest was in Tiruppattur, won by TVK by 1 vote.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "d09a0fafdeb6"
+ },
+ "AE2026-WestBengal": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 208 seats and 46.3% of valid votes. All India Trinamool Congress (AITC) placed second with 80 seats and 41.0% of valid votes, while Indian National Congress (INC) took 2 seats. Voter turnout was 93.7%, and 37 women were elected. The closest seat was Rajarhat New Town, won by BJP by 316 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "c6f847e4a788"
+ },
+ "BE2023": {
+  "text": "In by-elections held in single seats across states, not a general election, Bharatiya Janata Party (BJP) won the most seats, taking 3 seats with 30.8% of valid votes. Samajwadi Party (SP) won 1 seat with 13.8% of valid votes, and Indian National Congress (INC) won 1 seat with 12.8%. Turnout was 65.2%, and 2 women were elected. The closest seat was Bageshwar (Uttarakhand), won by BJP by 2,405 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "93989d9baf9d"
+ },
+ "BE2024": {
+  "text": "In by-elections held in single seats across states, not a general election, Bharatiya Janata Party (BJP) won the most seats, securing 33 seats with 36.5% of valid votes. Indian National Congress (INC) won 20 seats with 25.4% of valid votes, followed by All India Trinamool Congress (AITC) with 12 seats and 8.4%. Voter turnout was 64.4%, with 19 women elected. The closest seat was Manglaur (Uttarakhand), won by INC by 422 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "3579a5b687c1"
+ },
+ "BE2025": {
+  "text": "In by-elections held in single seats across states, not a general election, Bharatiya Janata Party (BJP) won the most seats, taking 4 seats with 31.8% of valid votes. Indian National Congress (INC) won 3 seats with 19.2% of valid votes, while Aam Aadmi Party (AAAP) also won 3 seats with 7.2%. Overall turnout was 65.5%, and 2 women were elected. In the closest contest, Dampa (Mizoram) was won by Mizo National Front (MNF) by 562 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "fbe1f64fc130"
+ },
+ "BE2026": {
+  "text": "In by-elections held in single seats across states, not a general election, Bharatiya Janata Party (BJP) won the most seats, taking 8 seats with 44.0% of valid votes. Indian National Congress (INC) won 3 seats with 14.1% of valid votes, followed by Tamilaga Vettri Kazhagam (TVK) with 2 seats and 4.0%. Turnout reached 68.4%, and 4 women were elected. The closest seat was Koridang (Nagaland), won by BJP by 3,123 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "558b4782f133"
+ },
+ "LS2014": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 282 seats and 31.3% of valid votes. Indian National Congress (INC) won 44 seats with 19.5% of valid votes, followed by All India Anna Dravida Munnetra Kazhagam (ADMK) with 37 seats and 3.3% of valid votes. Overall voter turnout stood at 66.4%. Across all constituencies, 62 women were elected, and the closest contest occurred in Ladakh (Jammu and Kashmir), where BJP won by 36 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "3332088695c7"
+ },
+ "LS2019": {
+  "text": "Bharatiya Janata Party (BJP) won a majority with 303 seats and 37.7% of valid votes, having won 282 seats and 31.3% of valid votes in 2014. Indian National Congress (INC) took 52 seats with 19.7% of valid votes, compared to 44 seats and 19.5% of valid votes in 2014. Dravida Munnetra Kazhagam (DMK) won 24 seats with 2.4% of valid votes. Voter turnout was 67.4%, and 78 women were elected.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "329850d19bd8"
+ },
+ "LS2024": {
+  "text": "Bharatiya Janata Party (BJP) was the largest party with 240 seats and 36.9% of valid votes, after winning 303 seats and 37.7% of valid votes in 2019. Indian National Congress (INC) won 99 seats with 21.4% of valid votes, followed by Samajwadi Party (SP) with 37 seats and 4.6% of valid votes. Overall voter turnout was 66.1%, and 74 women were elected. The closest contest was Mumbai North West (Maharashtra), won by Shiv Sena (SHS) by 48 votes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "d3aac203c618"
+ }
+}

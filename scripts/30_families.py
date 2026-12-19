@@ -16,6 +16,15 @@ built = (G / 'party_graph.html').read_text(encoding='utf-8')
 i = built.index('const D=') + len('const D=')
 j = built.index(';\nconst NS=', i)
 D = json.loads(built[i:j])
+# former MPs the Graph data has no photo for: official photos from their own sansad.in records, saved by 35_family_photos.py
+import base64
+_added = 0
+for m in D['formers']:
+    f = R / 'raw' / 'family_photos' / f"{m['id']}.jpg"
+    if not m.get('ph') and f.exists():
+        m['ph'] = base64.b64encode(f.read_bytes()).decode('ascii')
+        _added += 1
+print('former MPs given a photo from raw/family_photos:', _added)
 # nothing private may ride along: no e-mail addresses or phone numbers anywhere in the data
 text = json.dumps(D, ensure_ascii=False)
 assert not re.search(r'[\w.]+@[\w-]+\.\w+', text), 'an e-mail address is in the family data'
@@ -49,7 +58,7 @@ footer.band{border-top:0;padding:16px 0 0}
 @media(max-width:900px){.fig{height:520px}}
 .howto{margin:0 16px 10px;color:var(--mut);font-size:14px;line-height:1.45;max-width:80ch}.howto b{color:var(--ink);font-weight:600}
 h2{font-size:17px;font-weight:500}
-.key[hidden],.howto[hidden]{display:none}.tree{min-height:460px;overflow:auto;padding:4px 16px 16px}.tree svg{display:block;margin:0 auto}.treehead{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:4px 0 6px;font-size:15px}.treehead span{color:var(--mut);font-size:13px}.tlink{fill:none;stroke:var(--fa);stroke-width:2;stroke-linecap:round}.tsp{stroke-dasharray:1 6}.tmo{stroke-dasharray:8 5}.tnode{cursor:pointer}.tname{fill:var(--ink);font-size:13px}.tsub{fill:var(--mut);font-size:12px}
+.key[hidden],.howto[hidden]{display:none}#tree{min-height:460px;overflow:auto;padding:4px 16px 16px}#tree svg{display:block;margin:0 auto}.treehead{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:4px 0 6px;font-size:15px}.treehead span{color:var(--mut);font-size:13px}.tlink{fill:none;stroke:var(--fa);stroke-width:2;stroke-linecap:round}.tsp{stroke-dasharray:1 6}.tmo{stroke-dasharray:8 5}.tnode{cursor:pointer}.tname{fill:var(--ink);font-size:13px}.tsub{fill:var(--mut);font-size:12px}
 .fsort{display:flex;gap:8px;align-items:center;margin:4px 0 10px;color:var(--mut);font-size:14px}.fsort select{background:var(--panel);color:var(--ink);border:1px solid #b9ad99;border-radius:6px;padding:4px 8px;font:inherit}.fam .yr{display:block;color:var(--mut);font-size:13px;font-weight:400;margin:1px 0 2px}
 </style>''')
 # colour is for parties only, the same validated set as the home page's seat chart; every family link is one soft buff,
@@ -111,5 +120,29 @@ end = t.rindex('}\n</script>')
 t = t[:end] + '''}).catch(() => { document.getElementById('fig').textContent = 'The family data could not be loaded.'; });
 if (parent !== window) new ResizeObserver(() => parent.postMessage({familiesHeight: document.documentElement.scrollHeight}, location.origin === 'null' ? '*' : location.origin)).observe(document.body);
 </script>''' + t[end + len('}\n</script>'):]
+# Prime Ministers: "Former Prime Minister" (or "Prime Minister") where the page would say MP.
+# List: pmindia.gov.in, Former Prime Ministers, read 17 Dec 2026; matched to people on the page by sansad.in member number.
+# (Chandra Shekhar, Prime Minister 1990-91, is not on the page as a member of his own; the sitting MP of that name is someone else.)
+PM = {'f898': 'Former Prime Minister', 'f1012': 'Former Prime Minister', 'f1771': 'Former Prime Minister', 'f2336': 'Former Prime Minister',
+      'f2731': 'Former Prime Minister', 'f3960': 'Former Prime Minister', '4589': 'Prime Minister'}
+t = sub(t, "const who=o=>isFormer(o.id)?'former MP':`${HN[o.h]} MP`;",
+        "const PM=" + json.dumps(PM) + ";\nconst who=o=>PM[o.id]?PM[o.id]:isFormer(o.id)?'former MP':`${HN[o.h]} MP`;")
+t = sub(t, "const lines=former?[`Former MP · ${fHouses(m)}`", "const lines=former?[`${PM[m.id]||'Former MP'} · ${fHouses(m)}`")
+t = sub(t, "<small>${label} · ${isFormer(o.id)?'former':'sitting'} MP · ${esc(o.p)}", "<small>${label} · ${PM[o.id]||(isFormer(o.id)?'former':'sitting')+' MP'} · ${esc(o.p)}")
+# a relative's role: former or sitting, as it is (it said "sitting MP" for everyone)
+kin = "<small>${esc(e.label)} of · sitting MP · ${esc(byId.get(e.mp).p)}"
+assert t.count(kin) == 2
+t = t.replace(kin, "<small>${esc(e.label)} of · ${PM[e.mp]||(isFormer(e.mp)?'former':'sitting')+' MP'} · ${esc(byId.get(e.mp).p)}")
+# the photo goes inside the person's own box in the card, not floated top right
+t = sub(t, "c.innerHTML=`<div class=\"card\">${photo(m,'ph')}<h3>${esc(m.n)}</h3><span class=\"chip\" style=\"background:${pcol(m.p)}\">${esc(m.p)}</span><span class=\"chip out\">Former MP</span>",
+        "c.innerHTML=`<div class=\"card\"><h3>${esc(m.n)}</h3><span class=\"chip\" style=\"background:${pcol(m.p)}\">${esc(m.p)}</span><span class=\"chip out\">${PM[m.id]||'Former MP'}</span>")
+t = sub(t, '<span class="pn me"><small>Former MP</small>${esc(m.n)}</span>', '<span class="pn me">${photo(m,\'pme\')}<small>${PM[m.id]||\'Former MP\'}</small>${esc(m.n)}</span>')
+t = sub(t, "c.innerHTML=`<div class=\"card\">${photo(m,'ph')}<h3>${esc(m.n)}</h3><span class=\"chip\" style=\"background:${pcol(m.p)}\">${esc(m.p)}</span><span class=\"chip\" style=\"background:${tcol(m.t)}",
+        "c.innerHTML=`<div class=\"card\"><h3>${esc(m.n)}</h3><span class=\"chip\" style=\"background:${pcol(m.p)}\">${esc(m.p)}</span>${PM[m.id]?`<span class=\"chip out\">${PM[m.id]}</span>`:''}<span class=\"chip\" style=\"background:${tcol(m.t)}")
+t = sub(t, '<span class="pn me"><small>MP</small>${esc(m.n)}</span>', '<span class="pn me">${photo(m,\'pme\')}<small>${PM[m.id]||\'MP\'}</small>${esc(m.n)}</span>')
+t = sub(t, "const subtitle=o=>isFormer(o.id)?`${o.p} · former MP · ${o.s}`", "const subtitle=o=>PM[o.id]?`${o.p} · ${PM[o.id]} · ${o.s}`:isFormer(o.id)?`${o.p} · former MP · ${o.s}`")
+t = sub(t, '</style>', '.tpm{fill:#9f452f;font-weight:600}.pme{display:block;width:84px;height:104px;object-fit:cover;object-position:top;border-radius:6px;margin:2px auto 6px;background:var(--panel)}\n</style>')
+# staggered list rows, as on the rest of the site
+t = sub(t, '</body>', '<script>' + (Path(__file__).parent / 'stagger.js').read_text(encoding='utf-8') + '</script>\n</body>')
 (OUT / 'families.html').write_text(t, encoding='utf-8')
 print(f"families.json {len(D['mps'])} MPs, {len(D['edges'])} links, {(OUT / 'families.json').stat().st_size // 1024} KB; families.html written")

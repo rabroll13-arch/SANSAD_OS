@@ -14,30 +14,18 @@ AE2022-HimachalPradesh,GRAND TOTAL = sum of seats,4219635,4219635,1
 AE2023-Karnataka,seats in file,224,224,1
 AE2023-Karnataka,seats where candidates + NOTA = TURN OUT total,224,224,1
 AE2023-Karnataka,GRAND TOTAL = sum of seats,39155182,39155182,1
-AE2023-MadhyaPradesh,seats in file,230,230,1
-AE2023-MadhyaPradesh,seats where candidates + NOTA = TURN OUT total,230,230,1
-AE2023-MadhyaPradesh,GRAND TOTAL = sum of seats,43493222,43493222,1
 AE2022-Manipur,seats in file,60,60,1
 AE2022-Manipur,seats where candidates + NOTA = TURN OUT total,60,60,1
 AE2022-Manipur,GRAND TOTAL = sum of seats,1857664,1857664,1
 AE2023-Meghalaya,seats in file,60,60,1
 AE2023-Meghalaya,seats where candidates + NOTA = TURN OUT total,60,60,1
 AE2023-Meghalaya,GRAND TOTAL = sum of seats,1872854,1887534,0
-AE2023-Mizoram,seats in file,40,40,1
-AE2023-Mizoram,seats where candidates + NOTA = TURN OUT total,40,40,1
-AE2023-Mizoram,GRAND TOTAL = sum of seats,702646,702646,1
 AE2023-Nagaland,seats in file,60,60,1
 AE2023-Nagaland,seats where candidates + NOTA = TURN OUT total,60,60,1
 AE2023-Nagaland,GRAND TOTAL = sum of seats,1144892,1144892,1
 AE2022-Punjab,seats in file,117,117,1
 AE2022-Punjab,seats where candidates + NOTA = TURN OUT total,117,117,1
 AE2022-Punjab,GRAND TOTAL = sum of seats,15563732,15563732,1
-AE2023-Rajasthan,seats in file,200,200,1
-AE2023-Rajasthan,seats where candidates + NOTA = TURN OUT total,200,200,1
-AE2023-Rajasthan,GRAND TOTAL = sum of seats,39830823,39830823,1
-AE2023-Telangana,seats in file,119,119,1
-AE2023-Telangana,seats where candidates + NOTA = TURN OUT total,119,119,1
-AE2023-Telangana,GRAND TOTAL = sum of seats,23439945,23439945,1
 AE2023-Tripura,seats in file,60,60,1
 AE2023-Tripura,seats where candidates + NOTA = TURN OUT total,60,60,1
 AE2023-Tripura,GRAND TOTAL = sum of seats,2529659,2529659,1
@@ -47,6 +35,1210 @@ AE2022-UttarPradesh,GRAND TOTAL = sum of seats,92162897,92162897,1
 AE2022-Uttarakhand,seats in file,70,70,1
 AE2022-Uttarakhand,seats where candidates + NOTA = TURN OUT total,70,70,1
 AE2022-Uttarakhand,GRAND TOTAL = sum of seats,5377007,5377007,1
+LS2019,seats,543,543,1
+LS2019,seats with a reservation (SC/ST/GEN) found,543,543,1
+LS2019,candidates,8054,8054,1
+LS2019,electors,911950734,911950734,1
+LS2019,electors by gender found,543,543,1
+LS2019,"party AITC (all India): contested, won, votes","(62, 22, 24929330)","(62, 22, 24929330)",1
+LS2019,"party BSP (all India): contested, won, votes","(383, 10, 22246501)","(383, 10, 22246501)",1
+LS2019,"party BJP (all India): contested, won, votes","(436, 303, 229076879)","(436, 303, 229076879)",1
+LS2019,"party CPI (all India): contested, won, votes","(49, 2, 3576184)","(49, 2, 3576184)",1
+LS2019,"party CPIM (all India): contested, won, votes","(69, 3, 10744908)","(69, 3, 10744908)",1
+LS2019,"party INC (all India): contested, won, votes","(421, 52, 119495214)","(421, 52, 119495214)",1
+LS2019,"party NCP (all India): contested, won, votes","(34, 5, 8500331)","(34, 5, 8500331)",1
+LS2019,"party AAAP in Punjab: contested, won, votes","(13, 1, 1015773)","(13, 1, 1015773)",1
+LS2019,"party AAAP in NCT OF Delhi: contested, won, votes","(7, 0, 1571687)","(7, 0, 1571687)",1
+LS2019,"party ADMK in Tamil Nadu: contested, won, votes","(22, 1, 8307345)","(22, 1, 8307345)",1
+LS2019,"party AGP in Assam: contested, won, votes","(3, 0, 1480697)","(3, 0, 1480697)",1
+LS2019,"party AIFB in West Bengal: contested, won, votes","(3, 0, 239312)","(3, 0, 239312)",1
+LS2019,"party AIMIM in Telangana: contested, won, votes","(1, 1, 517471)","(1, 1, 517471)",1
+LS2019,"party AINRC in Puducherry: contested, won, votes","(1, 0, 247956)","(1, 0, 247956)",1
+LS2019,"party AIUDF in Assam: contested, won, votes","(3, 1, 1402088)","(3, 1, 1402088)",1
+LS2019,"party AJSUP in Jharkhand: contested, won, votes","(1, 1, 648277)","(1, 1, 648277)",1
+LS2019,"party BJD in Odisha: contested, won, votes","(21, 12, 10174021)","(21, 12, 10174021)",1
+LS2019,"party BLSP in Bihar: contested, won, votes","(5, 0, 1462518)","(5, 0, 1462518)",1
+LS2019,"party BOPF in Assam: contested, won, votes","(1, 0, 446774)","(1, 0, 446774)",1
+LS2019,"party DMDK in Tamil Nadu: contested, won, votes","(4, 0, 929590)","(4, 0, 929590)",1
+LS2019,"party DMK in Tamil Nadu: contested, won, votes","(24, 24, 14363332)","(24, 24, 14363332)",1
+LS2019,"party INLD in Haryana: contested, won, votes","(10, 0, 240258)","(10, 0, 240258)",1
+LS2019,"party IPFT in Tripura: contested, won, votes","(2, 0, 89529)","(2, 0, 89529)",1
+LS2019,"party IUML in Kerala: contested, won, votes","(2, 2, 1111697)","(2, 2, 1111697)",1
+LS2019,"party JD(S) in Karnataka: contested, won, votes","(7, 1, 3397229)","(7, 1, 3397229)",1
+LS2019,"party JD(U) in Bihar: contested, won, votes","(17, 16, 8902719)","(17, 16, 8902719)",1
+LS2019,"party JKN in Jammu & Kashmir: contested, won, votes","(3, 3, 280356)","(3, 3, 280356)",1
+LS2019,"party JKNPP in Jammu & Kashmir: contested, won, votes","(5, 0, 34044)","(5, 0, 34044)",1
+LS2019,"party JKPDP in Jammu & Kashmir: contested, won, votes","(2, 0, 84054)","(2, 0, 84054)",1
+LS2019,"party JMM in Jharkhand: contested, won, votes","(4, 1, 1722635)","(4, 1, 1722635)",1
+LS2019,"party JVM in Jharkhand: contested, won, votes","(2, 0, 750799)","(2, 0, 750799)",1
+LS2019,"party KEC(M) in Kerala: contested, won, votes","(1, 1, 421046)","(1, 1, 421046)",1
+LS2019,"party LJP in Bihar: contested, won, votes","(6, 6, 3206979)","(6, 6, 3206979)",1
+LS2019,"party MNF in Mizoram: contested, won, votes","(1, 1, 224286)","(1, 1, 224286)",1
+LS2019,"party NPEP in Manipur: contested, won, votes","(1, 0, 30726)","(1, 0, 30726)",1
+LS2019,"party NPEP in Meghalaya: contested, won, votes","(1, 1, 304455)","(1, 1, 304455)",1
+LS2019,"party NPEP in Nagaland: contested, won, votes","(1, 0, 14997)","(1, 0, 14997)",1
+LS2019,"party NPF in Manipur: contested, won, votes","(1, 1, 363527)","(1, 1, 363527)",1
+LS2019,"party PPA in Arunachal Pradesh: contested, won, votes","(2, 0, 27703)","(2, 0, 27703)",1
+LS2019,"party RJD in Bihar: contested, won, votes","(19, 0, 6270769)","(19, 0, 6270769)",1
+LS2019,"party RJD in Jharkhand: contested, won, votes","(2, 0, 361478)","(2, 0, 361478)",1
+LS2019,"party RLD in Uttar Pradesh: contested, won, votes","(3, 0, 1447363)","(3, 0, 1447363)",1
+LS2019,"party RSP in Kerala: contested, won, votes","(1, 1, 499677)","(1, 1, 499677)",1
+LS2019,"party RSP in West Bengal: contested, won, votes","(4, 0, 208275)","(4, 0, 208275)",1
+LS2019,"party SAD in Punjab: contested, won, votes","(10, 2, 3778574)","(10, 2, 3778574)",1
+LS2019,"party SDF in Sikkim: contested, won, votes","(1, 0, 154489)","(1, 0, 154489)",1
+LS2019,"party SHS in Maharashtra: contested, won, votes","(23, 18, 12589064)","(23, 18, 12589064)",1
+LS2019,"party SKM in Sikkim: contested, won, votes","(1, 1, 166922)","(1, 1, 166922)",1
+LS2019,"party SP in Uttar Pradesh: contested, won, votes","(37, 5, 15533620)","(37, 5, 15533620)",1
+LS2019,"party TDP in Andhra Pradesh: contested, won, votes","(25, 3, 12515345)","(25, 3, 12515345)",1
+LS2019,"party TRS in Telangana: contested, won, votes","(17, 9, 7696848)","(17, 9, 7696848)",1
+LS2019,"party UDP in Meghalaya: contested, won, votes","(1, 0, 267256)","(1, 0, 267256)",1
+LS2019,"party YSRCP in Andhra Pradesh: contested, won, votes","(25, 22, 15537006)","(25, 22, 15537006)",1
+LS2019,"party NDPP in Nagaland: contested, won, votes","(1, 1, 500510)","(1, 1, 500510)",1
+LS2019,"deposits lost, parties above (ECI 2019 counts NOTA in the 1/6 test; this site does not)",719,720,0
+LS2019,winner+margin Andaman & Nicobar Islands Andaman & Nicobar Islands,"('INC', 1407)","('INC', 1407)",1
+LS2019,winner+margin Andhra Pradesh Kakinada,"('YSRCP', 25738)","('YSRCP', 25738)",1
+LS2019,winner+margin Andhra Pradesh Amalapuram ,"('YSRCP', 39795)","('YSRCP', 39795)",1
+LS2019,winner+margin Andhra Pradesh Rajahmundry,"('YSRCP', 121634)","('YSRCP', 121634)",1
+LS2019,winner+margin Andhra Pradesh Narsapuram,"('YSRCP', 32676)","('YSRCP', 32676)",1
+LS2019,winner+margin Andhra Pradesh Eluru ,"('YSRCP', 165925)","('YSRCP', 165925)",1
+LS2019,winner+margin Andhra Pradesh Machilipatnam ,"('YSRCP', 60238)","('YSRCP', 60238)",1
+LS2019,winner+margin Andhra Pradesh Vijayawada,"('TDP', 8726)","('TDP', 8726)",1
+LS2019,winner+margin Andhra Pradesh Guntur,"('TDP', 4205)","('TDP', 4205)",1
+LS2019,winner+margin Andhra Pradesh Narasaraopet,"('YSRCP', 154002)","('YSRCP', 154002)",1
+LS2019,winner+margin Andhra Pradesh Bapatla ,"('YSRCP', 16065)","('YSRCP', 16065)",1
+LS2019,winner+margin Andhra Pradesh Ongole ,"('YSRCP', 214851)","('YSRCP', 214851)",1
+LS2019,winner+margin Andhra Pradesh Nandyal,"('YSRCP', 250119)","('YSRCP', 250119)",1
+LS2019,winner+margin Andhra Pradesh Kurnool,"('YSRCP', 149067)","('YSRCP', 149067)",1
+LS2019,winner+margin Andhra Pradesh Anantapur,"('YSRCP', 141428)","('YSRCP', 141428)",1
+LS2019,winner+margin Andhra Pradesh Hindupur,"('YSRCP', 140748)","('YSRCP', 140748)",1
+LS2019,winner+margin Andhra Pradesh Kadapa,"('YSRCP', 380726)","('YSRCP', 380726)",1
+LS2019,winner+margin Andhra Pradesh Nellore,"('YSRCP', 148571)","('YSRCP', 148571)",1
+LS2019,winner+margin Andhra Pradesh Tirupati ,"('YSRCP', 228376)","('YSRCP', 228376)",1
+LS2019,winner+margin Andhra Pradesh Rajampet,"('YSRCP', 268284)","('YSRCP', 268284)",1
+LS2019,winner+margin Andhra Pradesh Chittoor ,"('YSRCP', 137271)","('YSRCP', 137271)",1
+LS2019,winner+margin Andhra Pradesh Aruku ,"('YSRCP', 224089)","('YSRCP', 224089)",1
+LS2019,winner+margin Andhra Pradesh Srikakulam,"('TDP', 6653)","('TDP', 6653)",1
+LS2019,winner+margin Andhra Pradesh Vizianagaram,"('YSRCP', 48036)","('YSRCP', 48036)",1
+LS2019,winner+margin Andhra Pradesh Visakhapatnam,"('YSRCP', 4414)","('YSRCP', 4414)",1
+LS2019,winner+margin Andhra Pradesh Anakapalli,"('YSRCP', 89192)","('YSRCP', 89192)",1
+LS2019,winner+margin Arunachal Pradesh ARUNACHAL WEST,"('BJP', 174843)","('BJP', 174843)",1
+LS2019,winner+margin Arunachal Pradesh ARUNACHAL EAST,"('BJP', 69948)","('BJP', 69948)",1
+LS2019,winner+margin Assam Kaliabor,"('INC', 209994)","('INC', 209994)",1
+LS2019,winner+margin Assam Jorhat,"('BJP', 82653)","('BJP', 82653)",1
+LS2019,winner+margin Assam Dibrugarh,"('BJP', 364566)","('BJP', 364566)",1
+LS2019,winner+margin Assam Lakhimpur,"('BJP', 350551)","('BJP', 350551)",1
+LS2019,winner+margin Assam Karimganj ,"('BJP', 38389)","('BJP', 38389)",1
+LS2019,winner+margin Assam Silchar,"('BJP', 81596)","('BJP', 81596)",1
+LS2019,winner+margin Assam Autonomous District,"('BJP', 239626)","('BJP', 239626)",1
+LS2019,winner+margin Assam Dhubri,"('AIUDF', 226258)","('AIUDF', 226258)",1
+LS2019,winner+margin Assam Kokrajhar,"('IND', 37786)","('IND', 37786)",1
+LS2019,winner+margin Assam Barpeta,"('INC', 140307)","('INC', 140307)",1
+LS2019,winner+margin Assam Gauhati,"('BJP', 345606)","('BJP', 345606)",1
+LS2019,winner+margin Assam Mangaldoi,"('BJP', 138545)","('BJP', 138545)",1
+LS2019,winner+margin Assam Tezpur,"('BJP', 242841)","('BJP', 242841)",1
+LS2019,winner+margin Assam Nowgong,"('INC', 16752)","('INC', 16752)",1
+LS2019,winner+margin Bihar Nalanda,"('JD(U)', 256137)","('JD(U)', 256137)",1
+LS2019,winner+margin Bihar Patna Sahib,"('BJP', 284657)","('BJP', 284657)",1
+LS2019,winner+margin Bihar Pataliputra,"('BJP', 39321)","('BJP', 39321)",1
+LS2019,winner+margin Bihar Arrah,"('BJP', 147285)","('BJP', 147285)",1
+LS2019,winner+margin Bihar Buxar,"('BJP', 117609)","('BJP', 117609)",1
+LS2019,winner+margin Bihar Valmiki Nagar,"('JD(U)', 354616)","('JD(U)', 354616)",1
+LS2019,winner+margin Bihar Paschim Champaran,"('BJP', 293906)","('BJP', 293906)",1
+LS2019,winner+margin Bihar Sasaram (SC),"('BJP', 165745)","('BJP', 165745)",1
+LS2019,winner+margin Bihar Purvi Champaran,"('BJP', 293648)","('BJP', 293648)",1
+LS2019,winner+margin Bihar Karakat,"('JD(U)', 84542)","('JD(U)', 84542)",1
+LS2019,winner+margin Bihar Sheohar,"('BJP', 340360)","('BJP', 340360)",1
+LS2019,winner+margin Bihar Jahanabad,"('JD(U)', 1751)","('JD(U)', 1751)",1
+LS2019,winner+margin Bihar Sitamarhi,"('JD(U)', 250539)","('JD(U)', 250539)",1
+LS2019,winner+margin Bihar Aurangabad,"('BJP', 70552)","('BJP', 70552)",1
+LS2019,winner+margin Bihar Gaya (SC),"('JD(U)', 152426)","('JD(U)', 152426)",1
+LS2019,winner+margin Bihar Madhubani,"('BJP', 454940)","('BJP', 454940)",1
+LS2019,winner+margin Bihar Nawada,"('LJP', 148072)","('LJP', 148072)",1
+LS2019,winner+margin Bihar Jhanjharpur,"('JD(U)', 322951)","('JD(U)', 322951)",1
+LS2019,winner+margin Bihar Jamui (SC),"('LJP', 241049)","('LJP', 241049)",1
+LS2019,winner+margin Bihar Supaul,"('JD(U)', 266853)","('JD(U)', 266853)",1
+LS2019,winner+margin Bihar Araria,"('BJP', 137241)","('BJP', 137241)",1
+LS2019,winner+margin Bihar Kishanganj,"('INC', 34466)","('INC', 34466)",1
+LS2019,winner+margin Bihar Katihar,"('JD(U)', 57203)","('JD(U)', 57203)",1
+LS2019,winner+margin Bihar Purnia,"('JD(U)', 263461)","('JD(U)', 263461)",1
+LS2019,winner+margin Bihar Madhepura,"('JD(U)', 301527)","('JD(U)', 301527)",1
+LS2019,winner+margin Bihar Darbhanga,"('BJP', 267979)","('BJP', 267979)",1
+LS2019,winner+margin Bihar Muzaffarpur,"('BJP', 409988)","('BJP', 409988)",1
+LS2019,winner+margin Bihar Vaishali,"('LJP', 234584)","('LJP', 234584)",1
+LS2019,winner+margin Bihar Gopalganj (SC),"('JD(U)', 286434)","('JD(U)', 286434)",1
+LS2019,winner+margin Bihar Siwan,"('JD(U)', 116958)","('JD(U)', 116958)",1
+LS2019,winner+margin Bihar Maharajganj,"('BJP', 230772)","('BJP', 230772)",1
+LS2019,winner+margin Bihar Saran,"('BJP', 138411)","('BJP', 138411)",1
+LS2019,winner+margin Bihar Hajipur (SC),"('LJP', 205449)","('LJP', 205449)",1
+LS2019,winner+margin Bihar Ujiarpur,"('BJP', 277278)","('BJP', 277278)",1
+LS2019,winner+margin Bihar Samastipur (SC),"('LJP', 251643)","('LJP', 251643)",1
+LS2019,winner+margin Bihar Begusarai,"('BJP', 422217)","('BJP', 422217)",1
+LS2019,winner+margin Bihar Khagaria,"('LJP', 248570)","('LJP', 248570)",1
+LS2019,winner+margin Bihar Bhagalpur,"('JD(U)', 277630)","('JD(U)', 277630)",1
+LS2019,winner+margin Bihar Banka,"('JD(U)', 200532)","('JD(U)', 200532)",1
+LS2019,winner+margin Bihar Munger,"('JD(U)', 167937)","('JD(U)', 167937)",1
+LS2019,winner+margin Chandigarh CHANDIGARH,"('BJP', 46970)","('BJP', 46970)",1
+LS2019,winner+margin Chhattisgarh SARGUJA,"('BJP', 157873)","('BJP', 157873)",1
+LS2019,winner+margin Chhattisgarh RAIGARH,"('BJP', 66027)","('BJP', 66027)",1
+LS2019,winner+margin Chhattisgarh JANJGIR-CHAMPA,"('BJP', 83255)","('BJP', 83255)",1
+LS2019,winner+margin Chhattisgarh KORBA,"('INC', 26249)","('INC', 26249)",1
+LS2019,winner+margin Chhattisgarh BILASPUR,"('BJP', 141763)","('BJP', 141763)",1
+LS2019,winner+margin Chhattisgarh RAJNANDGAON,"('BJP', 111966)","('BJP', 111966)",1
+LS2019,winner+margin Chhattisgarh DURG,"('BJP', 391978)","('BJP', 391978)",1
+LS2019,winner+margin Chhattisgarh RAIPUR,"('BJP', 348238)","('BJP', 348238)",1
+LS2019,winner+margin Chhattisgarh MAHASAMUND,"('BJP', 90511)","('BJP', 90511)",1
+LS2019,winner+margin Chhattisgarh BASTAR,"('INC', 38982)","('INC', 38982)",1
+LS2019,winner+margin Chhattisgarh KANKER,"('BJP', 6914)","('BJP', 6914)",1
+LS2019,winner+margin Dadra & Nagar Haveli Dadra And Nagar Haveli,"('IND', 9001)","('IND', 9001)",1
+LS2019,winner+margin Daman & Diu Daman & diu,"('BJP', 9942)","('BJP', 9942)",1
+LS2019,winner+margin Goa North Goa,"('BJP', 80247)","('BJP', 80247)",1
+LS2019,winner+margin Goa South Goa,"('INC', 9755)","('INC', 9755)",1
+LS2019,winner+margin Gujarat Dahod,"('BJP', 127596)","('BJP', 127596)",1
+LS2019,winner+margin Gujarat Vadodara,"('BJP', 589177)","('BJP', 589177)",1
+LS2019,winner+margin Gujarat Chhota Udaipur,"('BJP', 377943)","('BJP', 377943)",1
+LS2019,winner+margin Gujarat Bharuch,"('BJP', 334214)","('BJP', 334214)",1
+LS2019,winner+margin Gujarat Bardoli,"('BJP', 215447)","('BJP', 215447)",1
+LS2019,winner+margin Gujarat Surat,"('BJP', 548230)","('BJP', 548230)",1
+LS2019,winner+margin Gujarat Navsari,"('BJP', 689668)","('BJP', 689668)",1
+LS2019,winner+margin Gujarat Valsad,"('BJP', 353797)","('BJP', 353797)",1
+LS2019,winner+margin Gujarat Kachchh,"('BJP', 305513)","('BJP', 305513)",1
+LS2019,winner+margin Gujarat Banaskantha,"('BJP', 368296)","('BJP', 368296)",1
+LS2019,winner+margin Gujarat Patan,"('BJP', 193879)","('BJP', 193879)",1
+LS2019,winner+margin Gujarat Mahesana,"('BJP', 281519)","('BJP', 281519)",1
+LS2019,winner+margin Gujarat Sabarkantha,"('BJP', 268986)","('BJP', 268986)",1
+LS2019,winner+margin Gujarat Gandhinagar,"('BJP', 557014)","('BJP', 557014)",1
+LS2019,winner+margin Gujarat Ahmedabad East,"('BJP', 434330)","('BJP', 434330)",1
+LS2019,winner+margin Gujarat Ahmedabad West,"('BJP', 321546)","('BJP', 321546)",1
+LS2019,winner+margin Gujarat Surendranagar,"('BJP', 277437)","('BJP', 277437)",1
+LS2019,winner+margin Gujarat Rajkot,"('BJP', 368407)","('BJP', 368407)",1
+LS2019,winner+margin Gujarat Porbandar,"('BJP', 229823)","('BJP', 229823)",1
+LS2019,winner+margin Gujarat Jamnagar,"('BJP', 236804)","('BJP', 236804)",1
+LS2019,winner+margin Gujarat Junagadh,"('BJP', 150211)","('BJP', 150211)",1
+LS2019,winner+margin Gujarat Amreli,"('BJP', 201431)","('BJP', 201431)",1
+LS2019,winner+margin Gujarat Bhavnagar,"('BJP', 329519)","('BJP', 329519)",1
+LS2019,winner+margin Gujarat Anand,"('BJP', 197718)","('BJP', 197718)",1
+LS2019,winner+margin Gujarat Kheda,"('BJP', 367145)","('BJP', 367145)",1
+LS2019,winner+margin Gujarat Panchmahal,"('BJP', 428541)","('BJP', 428541)",1
+LS2019,winner+margin Haryana Ambala,"('BJP', 342345)","('BJP', 342345)",1
+LS2019,winner+margin Haryana Kurukshetra,"('BJP', 384591)","('BJP', 384591)",1
+LS2019,winner+margin Haryana Sirsa,"('BJP', 309918)","('BJP', 309918)",1
+LS2019,winner+margin Haryana Hisar,"('BJP', 314068)","('BJP', 314068)",1
+LS2019,winner+margin Haryana Karnal,"('BJP', 656142)","('BJP', 656142)",1
+LS2019,winner+margin Haryana Sonipat,"('BJP', 164864)","('BJP', 164864)",1
+LS2019,winner+margin Haryana Rohtak,"('BJP', 7503)","('BJP', 7503)",1
+LS2019,winner+margin Haryana Bhiwani-Mahendragarh,"('BJP', 444463)","('BJP', 444463)",1
+LS2019,winner+margin Haryana Gurgaon,"('BJP', 386256)","('BJP', 386256)",1
+LS2019,winner+margin Haryana Faridabad,"('BJP', 638239)","('BJP', 638239)",1
+LS2019,winner+margin Himachal Pradesh Kangra,"('BJP', 477623)","('BJP', 477623)",1
+LS2019,winner+margin Himachal Pradesh Mandi,"('BJP', 405459)","('BJP', 405459)",1
+LS2019,winner+margin Himachal Pradesh Hamirpur,"('BJP', 399572)","('BJP', 399572)",1
+LS2019,winner+margin Himachal Pradesh Shimla,"('BJP', 327514)","('BJP', 327514)",1
+LS2019,winner+margin Jammu & Kashmir Baramulla,"('JKN', 30233)","('JKN', 30233)",1
+LS2019,winner+margin Jammu & Kashmir Srinagar,"('JKN', 70050)","('JKN', 70050)",1
+LS2019,winner+margin Jammu & Kashmir Anantnag,"('JKN', 6676)","('JKN', 6676)",1
+LS2019,winner+margin Jammu & Kashmir Ladakh,"('BJP', 10930)","('BJP', 10930)",1
+LS2019,winner+margin Jammu & Kashmir Udhampur,"('BJP', 357252)","('BJP', 357252)",1
+LS2019,winner+margin Jammu & Kashmir Jammu,"('BJP', 302875)","('BJP', 302875)",1
+LS2019,winner+margin Jharkhand Rajmahal,"('JMM', 99195)","('JMM', 99195)",1
+LS2019,winner+margin Jharkhand Dumka,"('BJP', 47590)","('BJP', 47590)",1
+LS2019,winner+margin Jharkhand Godda,"('BJP', 184227)","('BJP', 184227)",1
+LS2019,winner+margin Jharkhand Chatra,"('BJP', 377871)","('BJP', 377871)",1
+LS2019,winner+margin Jharkhand Kodarma,"('BJP', 455600)","('BJP', 455600)",1
+LS2019,winner+margin Jharkhand Giridih,"('AJSUP', 248347)","('AJSUP', 248347)",1
+LS2019,winner+margin Jharkhand Dhanbad,"('BJP', 486194)","('BJP', 486194)",1
+LS2019,winner+margin Jharkhand Ranchi,"('BJP', 282780)","('BJP', 282780)",1
+LS2019,winner+margin Jharkhand Jamshedpur,"('BJP', 302090)","('BJP', 302090)",1
+LS2019,winner+margin Jharkhand Singhbhum,"('INC', 72155)","('INC', 72155)",1
+LS2019,winner+margin Jharkhand Khunti,"('BJP', 1445)","('BJP', 1445)",1
+LS2019,winner+margin Jharkhand Lohardaga,"('BJP', 10363)","('BJP', 10363)",1
+LS2019,winner+margin Jharkhand Palamau,"('BJP', 477606)","('BJP', 477606)",1
+LS2019,winner+margin Jharkhand Hazaribagh,"('BJP', 479548)","('BJP', 479548)",1
+LS2019,winner+margin Karnataka Gulbarga,"('BJP', 95452)","('BJP', 95452)",1
+LS2019,winner+margin Karnataka Raichur,"('BJP', 117716)","('BJP', 117716)",1
+LS2019,winner+margin Karnataka Bidar,"('BJP', 116834)","('BJP', 116834)",1
+LS2019,winner+margin Karnataka Koppal,"('BJP', 38397)","('BJP', 38397)",1
+LS2019,winner+margin Karnataka Bellary,"('BJP', 55707)","('BJP', 55707)",1
+LS2019,winner+margin Karnataka Haveri,"('BJP', 140882)","('BJP', 140882)",1
+LS2019,winner+margin Karnataka Dharwad,"('BJP', 205072)","('BJP', 205072)",1
+LS2019,winner+margin Karnataka Uttara Kannada,"('BJP', 479649)","('BJP', 479649)",1
+LS2019,winner+margin Karnataka Davanagere,"('BJP', 169702)","('BJP', 169702)",1
+LS2019,winner+margin Karnataka Shimoga,"('BJP', 223360)","('BJP', 223360)",1
+LS2019,winner+margin Karnataka Udupi Chikmagalur,"('BJP', 349599)","('BJP', 349599)",1
+LS2019,winner+margin Karnataka Hassan,"('JD(S)', 141324)","('JD(S)', 141324)",1
+LS2019,winner+margin Karnataka Dakshina Kannada,"('BJP', 274621)","('BJP', 274621)",1
+LS2019,winner+margin Karnataka Chitradurga,"('BJP', 80178)","('BJP', 80178)",1
+LS2019,winner+margin Karnataka Tumkur,"('BJP', 13339)","('BJP', 13339)",1
+LS2019,winner+margin Karnataka Mandya,"('IND', 125876)","('IND', 125876)",1
+LS2019,winner+margin Karnataka Mysore,"('BJP', 138647)","('BJP', 138647)",1
+LS2019,winner+margin Karnataka Chamarajanagar,"('BJP', 1817)","('BJP', 1817)",1
+LS2019,winner+margin Karnataka Bangalore Rural,"('INC', 206870)","('INC', 206870)",1
+LS2019,winner+margin Karnataka Bangalore North,"('BJP', 147518)","('BJP', 147518)",1
+LS2019,winner+margin Karnataka Bangalore central,"('BJP', 70968)","('BJP', 70968)",1
+LS2019,winner+margin Karnataka Bangalore South,"('BJP', 331192)","('BJP', 331192)",1
+LS2019,winner+margin Karnataka Chikkballapur,"('BJP', 182110)","('BJP', 182110)",1
+LS2019,winner+margin Karnataka Kolar,"('BJP', 210021)","('BJP', 210021)",1
+LS2019,winner+margin Karnataka Chikkodi,"('BJP', 118877)","('BJP', 118877)",1
+LS2019,winner+margin Karnataka Belgaum,"('BJP', 391304)","('BJP', 391304)",1
+LS2019,winner+margin Karnataka Bagalkot,"('BJP', 168187)","('BJP', 168187)",1
+LS2019,winner+margin Karnataka Bijapur,"('BJP', 258038)","('BJP', 258038)",1
+LS2019,winner+margin Kerala Alathur ,"('INC', 158968)","('INC', 158968)",1
+LS2019,winner+margin Kerala Thrissur,"('INC', 93633)","('INC', 93633)",1
+LS2019,winner+margin Kerala Chalakudy,"('INC', 132274)","('INC', 132274)",1
+LS2019,winner+margin Kerala Ernakulam,"('INC', 169153)","('INC', 169153)",1
+LS2019,winner+margin Kerala Idukki,"('INC', 171053)","('INC', 171053)",1
+LS2019,winner+margin Kerala Kottayam,"('KEC(M)', 106259)","('KEC(M)', 106259)",1
+LS2019,winner+margin Kerala Alappuzha,"('CPIM', 10474)","('CPIM', 10474)",1
+LS2019,winner+margin Kerala Mavelikkara ,"('INC', 61138)","('INC', 61138)",1
+LS2019,winner+margin Kerala Pathanamthitta,"('INC', 44243)","('INC', 44243)",1
+LS2019,winner+margin Kerala Kollam,"('RSP', 148856)","('RSP', 148856)",1
+LS2019,winner+margin Kerala Attingal,"('INC', 38247)","('INC', 38247)",1
+LS2019,winner+margin Kerala Thiruvananthapuram,"('INC', 99989)","('INC', 99989)",1
+LS2019,winner+margin Kerala Kasaragod,"('INC', 40438)","('INC', 40438)",1
+LS2019,winner+margin Kerala Kannur,"('INC', 94559)","('INC', 94559)",1
+LS2019,winner+margin Kerala Vadakara,"('INC', 84663)","('INC', 84663)",1
+LS2019,winner+margin Kerala Wayanad,"('INC', 431770)","('INC', 431770)",1
+LS2019,winner+margin Kerala Kozhikode,"('INC', 85225)","('INC', 85225)",1
+LS2019,winner+margin Kerala Malappuram,"('IUML', 260153)","('IUML', 260153)",1
+LS2019,winner+margin Kerala Ponnani,"('IUML', 193273)","('IUML', 193273)",1
+LS2019,winner+margin Kerala Palakkad,"('INC', 11637)","('INC', 11637)",1
+LS2019,winner+margin Lakshadweep Lakshadweep,"('NCP', 823)","('NCP', 823)",1
+LS2019,winner+margin Madhya Pradesh DEWAS,"('BJP', 372249)","('BJP', 372249)",1
+LS2019,winner+margin Madhya Pradesh UJJAIN,"('BJP', 365637)","('BJP', 365637)",1
+LS2019,winner+margin Madhya Pradesh MANDSOUR,"('BJP', 376734)","('BJP', 376734)",1
+LS2019,winner+margin Madhya Pradesh RATLAM,"('BJP', 90636)","('BJP', 90636)",1
+LS2019,winner+margin Madhya Pradesh DHAR,"('BJP', 156029)","('BJP', 156029)",1
+LS2019,winner+margin Madhya Pradesh INDORE,"('BJP', 547754)","('BJP', 547754)",1
+LS2019,winner+margin Madhya Pradesh KHARGONE,"('BJP', 202510)","('BJP', 202510)",1
+LS2019,winner+margin Madhya Pradesh KHANDWA,"('BJP', 273343)","('BJP', 273343)",1
+LS2019,winner+margin Madhya Pradesh BETUL,"('BJP', 360241)","('BJP', 360241)",1
+LS2019,winner+margin Madhya Pradesh MORENA,"('BJP', 113341)","('BJP', 113341)",1
+LS2019,winner+margin Madhya Pradesh BHIND,"('BJP', 199885)","('BJP', 199885)",1
+LS2019,winner+margin Madhya Pradesh GWALIOR,"('BJP', 146842)","('BJP', 146842)",1
+LS2019,winner+margin Madhya Pradesh GUNA,"('BJP', 125549)","('BJP', 125549)",1
+LS2019,winner+margin Madhya Pradesh SAGAR,"('BJP', 305542)","('BJP', 305542)",1
+LS2019,winner+margin Madhya Pradesh TIKAMGARH,"('BJP', 348059)","('BJP', 348059)",1
+LS2019,winner+margin Madhya Pradesh DAMOH,"('BJP', 353411)","('BJP', 353411)",1
+LS2019,winner+margin Madhya Pradesh KHAJURAHO,"('BJP', 492382)","('BJP', 492382)",1
+LS2019,winner+margin Madhya Pradesh SATNA,"('BJP', 231473)","('BJP', 231473)",1
+LS2019,winner+margin Madhya Pradesh REWA,"('BJP', 312808)","('BJP', 312808)",1
+LS2019,winner+margin Madhya Pradesh SIDHI,"('BJP', 286524)","('BJP', 286524)",1
+LS2019,winner+margin Madhya Pradesh SHAHDOL,"('BJP', 403333)","('BJP', 403333)",1
+LS2019,winner+margin Madhya Pradesh JABALPUR,"('BJP', 454744)","('BJP', 454744)",1
+LS2019,winner+margin Madhya Pradesh MANDLA,"('BJP', 97674)","('BJP', 97674)",1
+LS2019,winner+margin Madhya Pradesh BALAGHAT,"('BJP', 242066)","('BJP', 242066)",1
+LS2019,winner+margin Madhya Pradesh CHHINDWARA,"('INC', 37536)","('INC', 37536)",1
+LS2019,winner+margin Madhya Pradesh HOSHANGABAD,"('BJP', 553682)","('BJP', 553682)",1
+LS2019,winner+margin Madhya Pradesh VIDISHA,"('BJP', 503084)","('BJP', 503084)",1
+LS2019,winner+margin Madhya Pradesh BHOPAL,"('BJP', 364822)","('BJP', 364822)",1
+LS2019,winner+margin Madhya Pradesh RAJGARH,"('BJP', 431019)","('BJP', 431019)",1
+LS2019,winner+margin Maharashtra Kalyan,"('SHS', 344343)","('SHS', 344343)",1
+LS2019,winner+margin Maharashtra Thane,"('SHS', 412145)","('SHS', 412145)",1
+LS2019,winner+margin Maharashtra Mumbai North,"('BJP', 465247)","('BJP', 465247)",1
+LS2019,winner+margin Maharashtra Mumbai North West,"('SHS', 260328)","('SHS', 260328)",1
+LS2019,winner+margin Maharashtra Mumbai North East,"('BJP', 226486)","('BJP', 226486)",1
+LS2019,winner+margin Maharashtra Mumbai North central,"('BJP', 130005)","('BJP', 130005)",1
+LS2019,winner+margin Maharashtra Mumbai South central,"('SHS', 152139)","('SHS', 152139)",1
+LS2019,winner+margin Maharashtra Mumbai   South,"('SHS', 100067)","('SHS', 100067)",1
+LS2019,winner+margin Maharashtra Raigad,"('NCP', 31438)","('NCP', 31438)",1
+LS2019,winner+margin Maharashtra Maval,"('SHS', 215913)","('SHS', 215913)",1
+LS2019,winner+margin Maharashtra Nandurbar ,"('BJP', 95629)","('BJP', 95629)",1
+LS2019,winner+margin Maharashtra Pune,"('BJP', 324628)","('BJP', 324628)",1
+LS2019,winner+margin Maharashtra Dhule,"('BJP', 229243)","('BJP', 229243)",1
+LS2019,winner+margin Maharashtra Baramati,"('NCP', 155774)","('NCP', 155774)",1
+LS2019,winner+margin Maharashtra Jalgaon,"('BJP', 411617)","('BJP', 411617)",1
+LS2019,winner+margin Maharashtra Shirur,"('NCP', 58483)","('NCP', 58483)",1
+LS2019,winner+margin Maharashtra Raver,"('BJP', 335882)","('BJP', 335882)",1
+LS2019,winner+margin Maharashtra Ahmadnagar ,"('BJP', 281474)","('BJP', 281474)",1
+LS2019,winner+margin Maharashtra Buldhana,"('SHS', 133287)","('SHS', 133287)",1
+LS2019,winner+margin Maharashtra Shirdi,"('SHS', 120195)","('SHS', 120195)",1
+LS2019,winner+margin Maharashtra Akola,"('BJP', 275596)","('BJP', 275596)",1
+LS2019,winner+margin Maharashtra Beed,"('BJP', 168368)","('BJP', 168368)",1
+LS2019,winner+margin Maharashtra Amravati ,"('IND', 36951)","('IND', 36951)",1
+LS2019,winner+margin Maharashtra Osmanabad,"('SHS', 127566)","('SHS', 127566)",1
+LS2019,winner+margin Maharashtra Wardha,"('BJP', 187191)","('BJP', 187191)",1
+LS2019,winner+margin Maharashtra Latur ,"('BJP', 289111)","('BJP', 289111)",1
+LS2019,winner+margin Maharashtra Ramtek ,"('SHS', 126783)","('SHS', 126783)",1
+LS2019,winner+margin Maharashtra Nagpur ,"('BJP', 216009)","('BJP', 216009)",1
+LS2019,winner+margin Maharashtra Solapur ,"('BJP', 158608)","('BJP', 158608)",1
+LS2019,winner+margin Maharashtra Bhandara - gondiya,"('BJP', 197394)","('BJP', 197394)",1
+LS2019,winner+margin Maharashtra Madha,"('BJP', 85764)","('BJP', 85764)",1
+LS2019,winner+margin Maharashtra Gadchiroli-Chimur,"('BJP', 77526)","('BJP', 77526)",1
+LS2019,winner+margin Maharashtra Sangli,"('BJP', 164352)","('BJP', 164352)",1
+LS2019,winner+margin Maharashtra Chandrapur,"('INC', 44763)","('INC', 44763)",1
+LS2019,winner+margin Maharashtra Satara,"('NCP', 126528)","('NCP', 126528)",1
+LS2019,winner+margin Maharashtra Ratnagiri - sindhudurg,"('SHS', 178322)","('SHS', 178322)",1
+LS2019,winner+margin Maharashtra Yavatmal-Washim,"('SHS', 117939)","('SHS', 117939)",1
+LS2019,winner+margin Maharashtra Kolhapur,"('SHS', 270568)","('SHS', 270568)",1
+LS2019,winner+margin Maharashtra Hingoli ,"('SHS', 277856)","('SHS', 277856)",1
+LS2019,winner+margin Maharashtra Hatkanangle,"('SHS', 96039)","('SHS', 96039)",1
+LS2019,winner+margin Maharashtra Nanded,"('BJP', 40148)","('BJP', 40148)",1
+LS2019,winner+margin Maharashtra Parbhani,"('SHS', 42199)","('SHS', 42199)",1
+LS2019,winner+margin Maharashtra Jalna,"('BJP', 332815)","('BJP', 332815)",1
+LS2019,winner+margin Maharashtra Aurangabad,"('AIMIM', 4492)","('AIMIM', 4492)",1
+LS2019,winner+margin Maharashtra Dindori ,"('BJP', 198779)","('BJP', 198779)",1
+LS2019,winner+margin Maharashtra Nashik,"('SHS', 292204)","('SHS', 292204)",1
+LS2019,winner+margin Maharashtra Palghar ,"('SHS', 88883)","('SHS', 88883)",1
+LS2019,winner+margin Maharashtra Bhiwandi,"('BJP', 156329)","('BJP', 156329)",1
+LS2019,winner+margin Manipur Inner manipur,"('BJP', 17755)","('BJP', 17755)",1
+LS2019,winner+margin Manipur Outer manipur,"('NPF', 73782)","('NPF', 73782)",1
+LS2019,winner+margin Meghalaya Shillong,"('INC', 152433)","('INC', 152433)",1
+LS2019,winner+margin Meghalaya Tura ,"('NPEP', 64030)","('NPEP', 64030)",1
+LS2019,winner+margin Mizoram MIZORAM,"('MNF', 8140)","('MNF', 8140)",1
+LS2019,winner+margin Nagaland Nagaland,"('NDPP', 16344)","('NDPP', 16344)",1
+LS2019,winner+margin NCT OF Delhi CHANDNI CHOWK                 ,"('BJP', 228145)","('BJP', 228145)",1
+LS2019,winner+margin NCT OF Delhi NORTH EAST DELHI              ,"('BJP', 366102)","('BJP', 366102)",1
+LS2019,winner+margin NCT OF Delhi EAST DELHI                    ,"('BJP', 391222)","('BJP', 391222)",1
+LS2019,winner+margin NCT OF Delhi NEW DELHI                     ,"('BJP', 256504)","('BJP', 256504)",1
+LS2019,winner+margin NCT OF Delhi NORTH WEST DELHI              ,"('BJP', 553897)","('BJP', 553897)",1
+LS2019,winner+margin NCT OF Delhi WEST DELHI                    ,"('BJP', 578486)","('BJP', 578486)",1
+LS2019,winner+margin NCT OF Delhi SOUTH DELHI                   ,"('BJP', 367043)","('BJP', 367043)",1
+LS2019,winner+margin Odisha Sundargarh ,"('BJP', 223065)","('BJP', 223065)",1
+LS2019,winner+margin Odisha Sambalpur,"('BJP', 9162)","('BJP', 9162)",1
+LS2019,winner+margin Odisha Keonjhar ,"('BJD', 66203)","('BJD', 66203)",1
+LS2019,winner+margin Odisha Mayurbhanj ,"('BJP', 25256)","('BJP', 25256)",1
+LS2019,winner+margin Odisha Balasore,"('BJP', 12956)","('BJP', 12956)",1
+LS2019,winner+margin Odisha Bhadrak ,"('BJD', 28791)","('BJD', 28791)",1
+LS2019,winner+margin Odisha Jajpur ,"('BJD', 101693)","('BJD', 101693)",1
+LS2019,winner+margin Odisha Dhenkanal,"('BJD', 35412)","('BJD', 35412)",1
+LS2019,winner+margin Odisha Bolangir,"('BJP', 19516)","('BJP', 19516)",1
+LS2019,winner+margin Odisha Kalahandi,"('BJP', 26814)","('BJP', 26814)",1
+LS2019,winner+margin Odisha Nabarangpur ,"('BJD', 41634)","('BJD', 41634)",1
+LS2019,winner+margin Odisha Kandhamal,"('BJD', 149216)","('BJD', 149216)",1
+LS2019,winner+margin Odisha Cuttack,"('BJD', 121201)","('BJD', 121201)",1
+LS2019,winner+margin Odisha Kendrapara ,"('BJD', 153581)","('BJD', 153581)",1
+LS2019,winner+margin Odisha Jagatsinghpur ,"('BJD', 271655)","('BJD', 271655)",1
+LS2019,winner+margin Odisha Puri,"('BJD', 11714)","('BJD', 11714)",1
+LS2019,winner+margin Odisha Bhubaneswar,"('BJP', 23839)","('BJP', 23839)",1
+LS2019,winner+margin Odisha Aska,"('BJD', 204707)","('BJD', 204707)",1
+LS2019,winner+margin Odisha Berhampur,"('BJD', 94844)","('BJD', 94844)",1
+LS2019,winner+margin Odisha Koraput ,"('INC', 3613)","('INC', 3613)",1
+LS2019,winner+margin Odisha Bargarh,"('BJP', 63939)","('BJP', 63939)",1
+LS2019,winner+margin Puducherry Puducherry,"('INC', 197025)","('INC', 197025)",1
+LS2019,winner+margin Punjab Bathinda,"('SAD', 21772)","('SAD', 21772)",1
+LS2019,winner+margin Punjab Sangrur,"('AAAP', 110211)","('AAAP', 110211)",1
+LS2019,winner+margin Punjab Patiala,"('INC', 162718)","('INC', 162718)",1
+LS2019,winner+margin Punjab Gurdaspur,"('BJP', 82459)","('BJP', 82459)",1
+LS2019,winner+margin Punjab Amritsar,"('INC', 99626)","('INC', 99626)",1
+LS2019,winner+margin Punjab Khadoor Sahib,"('INC', 140573)","('INC', 140573)",1
+LS2019,winner+margin Punjab Jalandhar,"('INC', 19491)","('INC', 19491)",1
+LS2019,winner+margin Punjab Hoshiarpur,"('BJP', 48530)","('BJP', 48530)",1
+LS2019,winner+margin Punjab Anandpur Sahib,"('INC', 46884)","('INC', 46884)",1
+LS2019,winner+margin Punjab Ludhiana,"('INC', 76372)","('INC', 76372)",1
+LS2019,winner+margin Punjab Fatehgarh Sahib,"('INC', 93898)","('INC', 93898)",1
+LS2019,winner+margin Punjab Faridkot,"('INC', 83256)","('INC', 83256)",1
+LS2019,winner+margin Punjab Firozpur,"('SAD', 198850)","('SAD', 198850)",1
+LS2019,winner+margin Rajasthan Ganganagar,"('BJP', 406978)","('BJP', 406978)",1
+LS2019,winner+margin Rajasthan Bikaner (SC),"('BJP', 264081)","('BJP', 264081)",1
+LS2019,winner+margin Rajasthan Churu,"('BJP', 334402)","('BJP', 334402)",1
+LS2019,winner+margin Rajasthan Jhunjhunu,"('BJP', 302547)","('BJP', 302547)",1
+LS2019,winner+margin Rajasthan Sikar,"('BJP', 297156)","('BJP', 297156)",1
+LS2019,winner+margin Rajasthan Jaipur Rural,"('BJP', 393171)","('BJP', 393171)",1
+LS2019,winner+margin Rajasthan Jaipur,"('BJP', 430626)","('BJP', 430626)",1
+LS2019,winner+margin Rajasthan Alwar,"('BJP', 329971)","('BJP', 329971)",1
+LS2019,winner+margin Rajasthan BHARATPUR,"('BJP', 318399)","('BJP', 318399)",1
+LS2019,winner+margin Rajasthan KARAULI-DHOLPUR,"('BJP', 97682)","('BJP', 97682)",1
+LS2019,winner+margin Rajasthan Dausa,"('BJP', 78444)","('BJP', 78444)",1
+LS2019,winner+margin Rajasthan TONK-SAWAI MADHOPUR,"('BJP', 111291)","('BJP', 111291)",1
+LS2019,winner+margin Rajasthan Ajmer,"('BJP', 416424)","('BJP', 416424)",1
+LS2019,winner+margin Rajasthan Nagaur,"('RLTP', 181260)","('RLTP', 181260)",1
+LS2019,winner+margin Rajasthan Pali,"('BJP', 481597)","('BJP', 481597)",1
+LS2019,winner+margin Rajasthan Jodhpur,"('BJP', 274440)","('BJP', 274440)",1
+LS2019,winner+margin Rajasthan Barmer,"('BJP', 323808)","('BJP', 323808)",1
+LS2019,winner+margin Rajasthan Jalore,"('BJP', 261110)","('BJP', 261110)",1
+LS2019,winner+margin Rajasthan Udaipur,"('BJP', 437914)","('BJP', 437914)",1
+LS2019,winner+margin Rajasthan Banswara,"('BJP', 305464)","('BJP', 305464)",1
+LS2019,winner+margin Rajasthan Chittorgarh,"('BJP', 576247)","('BJP', 576247)",1
+LS2019,winner+margin Rajasthan Rajsamand,"('BJP', 551916)","('BJP', 551916)",1
+LS2019,winner+margin Rajasthan Bhilwara,"('BJP', 612000)","('BJP', 612000)",1
+LS2019,winner+margin Rajasthan Kota,"('BJP', 279677)","('BJP', 279677)",1
+LS2019,winner+margin Rajasthan JHALAWAR-BARAN,"('BJP', 453928)","('BJP', 453928)",1
+LS2019,winner+margin Sikkim Sikkim,"('SKM', 12433)","('SKM', 12433)",1
+LS2019,winner+margin Tamil Nadu Tenkasi ,"('DMK', 120767)","('DMK', 120767)",1
+LS2019,winner+margin Tamil Nadu Chennai central,"('DMK', 301520)","('DMK', 301520)",1
+LS2019,winner+margin Tamil Nadu Sriperumbudur,"('DMK', 507955)","('DMK', 507955)",1
+LS2019,winner+margin Tamil Nadu Tirunelveli,"('DMK', 185720)","('DMK', 185720)",1
+LS2019,winner+margin Tamil Nadu Kancheepuram ,"('DMK', 286632)","('DMK', 286632)",1
+LS2019,winner+margin Tamil Nadu Kanniyakumari,"('INC', 259933)","('INC', 259933)",1
+LS2019,winner+margin Tamil Nadu Arakkonam,"('DMK', 328956)","('DMK', 328956)",1
+LS2019,winner+margin Tamil Nadu Krishnagiri,"('INC', 156765)","('INC', 156765)",1
+LS2019,winner+margin Tamil Nadu Dharmapuri,"('DMK', 70753)","('DMK', 70753)",1
+LS2019,winner+margin Tamil Nadu Tiruvannamalai,"('DMK', 304187)","('DMK', 304187)",1
+LS2019,winner+margin Tamil Nadu Arani,"('INC', 230806)","('INC', 230806)",1
+LS2019,winner+margin Tamil Nadu Viluppuram,"('DMK', 128068)","('DMK', 128068)",1
+LS2019,winner+margin Tamil Nadu Kallakurichi,"('DMK', 399919)","('DMK', 399919)",1
+LS2019,winner+margin Tamil Nadu Salem,"('DMK', 146926)","('DMK', 146926)",1
+LS2019,winner+margin Tamil Nadu Namakkal,"('DMK', 265151)","('DMK', 265151)",1
+LS2019,winner+margin Tamil Nadu Erode,"('DMK', 210618)","('DMK', 210618)",1
+LS2019,winner+margin Tamil Nadu Tiruppur,"('CPI', 93368)","('CPI', 93368)",1
+LS2019,winner+margin Tamil Nadu Nilgiris ,"('DMK', 205823)","('DMK', 205823)",1
+LS2019,winner+margin Tamil Nadu Coimbatore,"('CPIM', 179143)","('CPIM', 179143)",1
+LS2019,winner+margin Tamil Nadu Pollachi,"('DMK', 175883)","('DMK', 175883)",1
+LS2019,winner+margin Tamil Nadu Dindigul,"('DMK', 538972)","('DMK', 538972)",1
+LS2019,winner+margin Tamil Nadu Karur,"('INC', 420546)","('INC', 420546)",1
+LS2019,winner+margin Tamil Nadu Tiruchirappalli,"('INC', 459286)","('INC', 459286)",1
+LS2019,winner+margin Tamil Nadu Perambalur,"('DMK', 403518)","('DMK', 403518)",1
+LS2019,winner+margin Tamil Nadu Cuddalore ,"('DMK', 143983)","('DMK', 143983)",1
+LS2019,winner+margin Tamil Nadu Chidambaram ,"('VCK', 3219)","('VCK', 3219)",1
+LS2019,winner+margin Tamil Nadu Mayiladuthurai,"('DMK', 261314)","('DMK', 261314)",1
+LS2019,winner+margin Tamil Nadu Nagapattinam ,"('CPI', 211353)","('CPI', 211353)",1
+LS2019,winner+margin Tamil Nadu Thanjavur,"('DMK', 368129)","('DMK', 368129)",1
+LS2019,winner+margin Tamil Nadu Sivaganga,"('INC', 332244)","('INC', 332244)",1
+LS2019,winner+margin Tamil Nadu Madurai,"('CPIM', 139395)","('CPIM', 139395)",1
+LS2019,winner+margin Tamil Nadu Theni ,"('ADMK', 76693)","('ADMK', 76693)",1
+LS2019,winner+margin Tamil Nadu Vellore,"('DMK', 8141)","('DMK', 8141)",1
+LS2019,winner+margin Tamil Nadu Virudhunagar,"('INC', 154554)","('INC', 154554)",1
+LS2019,winner+margin Tamil Nadu Thiruvallur ,"('INC', 356955)","('INC', 356955)",1
+LS2019,winner+margin Tamil Nadu Ramanathapuram,"('IUML', 127122)","('IUML', 127122)",1
+LS2019,winner+margin Tamil Nadu Chennai North,"('DMK', 461518)","('DMK', 461518)",1
+LS2019,winner+margin Tamil Nadu Thoothukkudi,"('DMK', 347209)","('DMK', 347209)",1
+LS2019,winner+margin Tamil Nadu Chennai South,"('DMK', 262223)","('DMK', 262223)",1
+LS2019,winner+margin Telangana Peddapalle ,"('TRS', 95180)","('TRS', 95180)",1
+LS2019,winner+margin Telangana Karimnagar ,"('BJP', 89508)","('BJP', 89508)",1
+LS2019,winner+margin Telangana Nizamabad,"('BJP', 70875)","('BJP', 70875)",1
+LS2019,winner+margin Telangana Zahirabad,"('TRS', 6229)","('TRS', 6229)",1
+LS2019,winner+margin Telangana Medak,"('TRS', 316427)","('TRS', 316427)",1
+LS2019,winner+margin Telangana Malkajgiri,"('INC', 10919)","('INC', 10919)",1
+LS2019,winner+margin Telangana Secundrabad,"('BJP', 62114)","('BJP', 62114)",1
+LS2019,winner+margin Telangana Hyderabad,"('AIMIM', 282186)","('AIMIM', 282186)",1
+LS2019,winner+margin Telangana CHEVELLA,"('TRS', 14317)","('TRS', 14317)",1
+LS2019,winner+margin Telangana Mahbubnagar,"('TRS', 77829)","('TRS', 77829)",1
+LS2019,winner+margin Telangana Nagarkurnool,"('TRS', 189748)","('TRS', 189748)",1
+LS2019,winner+margin Telangana Nalgonda,"('INC', 25682)","('INC', 25682)",1
+LS2019,winner+margin Telangana Bhongir ,"('INC', 5219)","('INC', 5219)",1
+LS2019,winner+margin Telangana Warangal,"('TRS', 350298)","('TRS', 350298)",1
+LS2019,winner+margin Telangana Mahabubabad  ,"('TRS', 146663)","('TRS', 146663)",1
+LS2019,winner+margin Telangana Khammam ,"('TRS', 168062)","('TRS', 168062)",1
+LS2019,winner+margin Telangana Adilabad ,"('BJP', 58560)","('BJP', 58560)",1
+LS2019,winner+margin Tripura Tripura West,"('BJP', 305689)","('BJP', 305689)",1
+LS2019,winner+margin Tripura Tripura East,"('BJP', 204290)","('BJP', 204290)",1
+LS2019,winner+margin Uttar Pradesh Domariyaganj,"('BJP', 105321)","('BJP', 105321)",1
+LS2019,winner+margin Uttar Pradesh Kheri,"('BJP', 218807)","('BJP', 218807)",1
+LS2019,winner+margin Uttar Pradesh Basti,"('BJP', 30354)","('BJP', 30354)",1
+LS2019,winner+margin Uttar Pradesh Dhaurahra,"('BJP', 160611)","('BJP', 160611)",1
+LS2019,winner+margin Uttar Pradesh Sant Kabir Nagar,"('BJP', 35749)","('BJP', 35749)",1
+LS2019,winner+margin Uttar Pradesh Sitapur,"('BJP', 100833)","('BJP', 100833)",1
+LS2019,winner+margin Uttar Pradesh Maharajganj,"('BJP', 340424)","('BJP', 340424)",1
+LS2019,winner+margin Uttar Pradesh Hardoi,"('BJP', 132474)","('BJP', 132474)",1
+LS2019,winner+margin Uttar Pradesh Gorakhpur,"('BJP', 301664)","('BJP', 301664)",1
+LS2019,winner+margin Uttar Pradesh Misrikh,"('BJP', 100672)","('BJP', 100672)",1
+LS2019,winner+margin Uttar Pradesh Saharanpur,"('BSP', 22417)","('BSP', 22417)",1
+LS2019,winner+margin Uttar Pradesh Kushi Nagar,"('BJP', 337560)","('BJP', 337560)",1
+LS2019,winner+margin Uttar Pradesh Unnao,"('BJP', 400956)","('BJP', 400956)",1
+LS2019,winner+margin Uttar Pradesh Kairana,"('BJP', 92160)","('BJP', 92160)",1
+LS2019,winner+margin Uttar Pradesh Deoria,"('BJP', 249931)","('BJP', 249931)",1
+LS2019,winner+margin Uttar Pradesh Mohanlalganj,"('BJP', 90204)","('BJP', 90204)",1
+LS2019,winner+margin Uttar Pradesh Muzaffarnagar,"('BJP', 6526)","('BJP', 6526)",1
+LS2019,winner+margin Uttar Pradesh Bansgaon,"('BJP', 153468)","('BJP', 153468)",1
+LS2019,winner+margin Uttar Pradesh Lucknow,"('BJP', 347302)","('BJP', 347302)",1
+LS2019,winner+margin Uttar Pradesh Bijnor,"('BSP', 69941)","('BSP', 69941)",1
+LS2019,winner+margin Uttar Pradesh Lalganj,"('BSP', 161597)","('BSP', 161597)",1
+LS2019,winner+margin Uttar Pradesh Rae Bareli,"('INC', 167178)","('INC', 167178)",1
+LS2019,winner+margin Uttar Pradesh Nagina,"('BSP', 166832)","('BSP', 166832)",1
+LS2019,winner+margin Uttar Pradesh Azamgarh,"('SP', 259874)","('SP', 259874)",1
+LS2019,winner+margin Uttar Pradesh Amethi,"('BJP', 55120)","('BJP', 55120)",1
+LS2019,winner+margin Uttar Pradesh Sultanpur,"('BJP', 14526)","('BJP', 14526)",1
+LS2019,winner+margin Uttar Pradesh Moradabad,"('SP', 97878)","('SP', 97878)",1
+LS2019,winner+margin Uttar Pradesh Ghosi,"('BSP', 122568)","('BSP', 122568)",1
+LS2019,winner+margin Uttar Pradesh Pratapgarh,"('BJP', 117752)","('BJP', 117752)",1
+LS2019,winner+margin Uttar Pradesh Rampur,"('SP', 109997)","('SP', 109997)",1
+LS2019,winner+margin Uttar Pradesh Salempur,"('BJP', 112615)","('BJP', 112615)",1
+LS2019,winner+margin Uttar Pradesh Farrukhabad,"('BJP', 221702)","('BJP', 221702)",1
+LS2019,winner+margin Uttar Pradesh Sambhal,"('SP', 174826)","('SP', 174826)",1
+LS2019,winner+margin Uttar Pradesh Ballia,"('BJP', 15519)","('BJP', 15519)",1
+LS2019,winner+margin Uttar Pradesh Etawah,"('BJP', 64437)","('BJP', 64437)",1
+LS2019,winner+margin Uttar Pradesh Amroha,"('BSP', 63248)","('BSP', 63248)",1
+LS2019,winner+margin Uttar Pradesh Kannauj,"('BJP', 12353)","('BJP', 12353)",1
+LS2019,winner+margin Uttar Pradesh Meerut,"('BJP', 4729)","('BJP', 4729)",1
+LS2019,winner+margin Uttar Pradesh Kanpur,"('BJP', 155934)","('BJP', 155934)",1
+LS2019,winner+margin Uttar Pradesh Baghpat,"('BJP', 23502)","('BJP', 23502)",1
+LS2019,winner+margin Uttar Pradesh Jaunpur,"('BSP', 80936)","('BSP', 80936)",1
+LS2019,winner+margin Uttar Pradesh Machhlishahr,"('BJP', 181)","('BJP', 181)",1
+LS2019,winner+margin Uttar Pradesh Akbarpur,"('BJP', 275142)","('BJP', 275142)",1
+LS2019,winner+margin Uttar Pradesh Ghaziabad,"('BJP', 501500)","('BJP', 501500)",1
+LS2019,winner+margin Uttar Pradesh Ghazipur,"('BSP', 119392)","('BSP', 119392)",1
+LS2019,winner+margin Uttar Pradesh Jalaun,"('BJP', 158377)","('BJP', 158377)",1
+LS2019,winner+margin Uttar Pradesh Gautam Buddha Nagar,"('BJP', 336922)","('BJP', 336922)",1
+LS2019,winner+margin Uttar Pradesh Chandauli,"('BJP', 13959)","('BJP', 13959)",1
+LS2019,winner+margin Uttar Pradesh Jhansi,"('BJP', 365683)","('BJP', 365683)",1
+LS2019,winner+margin Uttar Pradesh Bulandshahr,"('BJP', 290057)","('BJP', 290057)",1
+LS2019,winner+margin Uttar Pradesh Varanasi,"('BJP', 479505)","('BJP', 479505)",1
+LS2019,winner+margin Uttar Pradesh Hamirpur,"('BJP', 248652)","('BJP', 248652)",1
+LS2019,winner+margin Uttar Pradesh Aligarh,"('BJP', 229261)","('BJP', 229261)",1
+LS2019,winner+margin Uttar Pradesh Bhadohi,"('BJP', 43615)","('BJP', 43615)",1
+LS2019,winner+margin Uttar Pradesh Banda,"('BJP', 58938)","('BJP', 58938)",1
+LS2019,winner+margin Uttar Pradesh Hathras,"('BJP', 260208)","('BJP', 260208)",1
+LS2019,winner+margin Uttar Pradesh Mirzapur,"('ADAL', 232008)","('ADAL', 232008)",1
+LS2019,winner+margin Uttar Pradesh Fatehpur,"('BJP', 198205)","('BJP', 198205)",1
+LS2019,winner+margin Uttar Pradesh Mathura,"('BJP', 293471)","('BJP', 293471)",1
+LS2019,winner+margin Uttar Pradesh Robertsganj,"('ADAL', 54336)","('ADAL', 54336)",1
+LS2019,winner+margin Uttar Pradesh Kaushambi,"('BJP', 38722)","('BJP', 38722)",1
+LS2019,winner+margin Uttar Pradesh Agra,"('BJP', 211546)","('BJP', 211546)",1
+LS2019,winner+margin Uttar Pradesh Phulpur,"('BJP', 171968)","('BJP', 171968)",1
+LS2019,winner+margin Uttar Pradesh Fatehpur Sikri,"('BJP', 495065)","('BJP', 495065)",1
+LS2019,winner+margin Uttar Pradesh Allahabad,"('BJP', 184275)","('BJP', 184275)",1
+LS2019,winner+margin Uttar Pradesh Firozabad,"('BJP', 28781)","('BJP', 28781)",1
+LS2019,winner+margin Uttar Pradesh Barabanki,"('BJP', 110140)","('BJP', 110140)",1
+LS2019,winner+margin Uttar Pradesh Mainpuri,"('SP', 94389)","('SP', 94389)",1
+LS2019,winner+margin Uttar Pradesh Faizabad,"('BJP', 65477)","('BJP', 65477)",1
+LS2019,winner+margin Uttar Pradesh Etah,"('BJP', 122670)","('BJP', 122670)",1
+LS2019,winner+margin Uttar Pradesh Ambedkar Nagar,"('BSP', 95880)","('BSP', 95880)",1
+LS2019,winner+margin Uttar Pradesh Badaun,"('BJP', 18454)","('BJP', 18454)",1
+LS2019,winner+margin Uttar Pradesh Bahraich,"('BJP', 128752)","('BJP', 128752)",1
+LS2019,winner+margin Uttar Pradesh Aonla,"('BJP', 113743)","('BJP', 113743)",1
+LS2019,winner+margin Uttar Pradesh Kaiserganj,"('BJP', 261601)","('BJP', 261601)",1
+LS2019,winner+margin Uttar Pradesh Bareilly,"('BJP', 167282)","('BJP', 167282)",1
+LS2019,winner+margin Uttar Pradesh Shrawasti,"('BSP', 5320)","('BSP', 5320)",1
+LS2019,winner+margin Uttar Pradesh Pilibhit,"('BJP', 255627)","('BJP', 255627)",1
+LS2019,winner+margin Uttar Pradesh Gonda,"('BJP', 166360)","('BJP', 166360)",1
+LS2019,winner+margin Uttar Pradesh Shahjahanpur,"('BJP', 268418)","('BJP', 268418)",1
+LS2019,winner+margin Uttarakhand Tehri Garhwal,"('BJP', 300586)","('BJP', 300586)",1
+LS2019,winner+margin Uttarakhand Garhwal,"('BJP', 302669)","('BJP', 302669)",1
+LS2019,winner+margin Uttarakhand Almora,"('BJP', 232986)","('BJP', 232986)",1
+LS2019,winner+margin Uttarakhand Nainital-udhamsingh Nagar,"('BJP', 339096)","('BJP', 339096)",1
+LS2019,winner+margin Uttarakhand Hardwar,"('BJP', 258729)","('BJP', 258729)",1
+LS2019,winner+margin West Bengal Birbhum,"('AITC', 88924)","('AITC', 88924)",1
+LS2019,winner+margin West Bengal Baharampur,"('INC', 80696)","('INC', 80696)",1
+LS2019,winner+margin West Bengal Murshidabad,"('AITC', 226417)","('AITC', 226417)",1
+LS2019,winner+margin West Bengal Krishnanagar,"('AITC', 63218)","('AITC', 63218)",1
+LS2019,winner+margin West Bengal Ranaghat,"('BJP', 233428)","('BJP', 233428)",1
+LS2019,winner+margin West Bengal Bangaon,"('BJP', 111594)","('BJP', 111594)",1
+LS2019,winner+margin West Bengal Barrackpore,"('BJP', 14857)","('BJP', 14857)",1
+LS2019,winner+margin West Bengal Dum dum,"('AITC', 53002)","('AITC', 53002)",1
+LS2019,winner+margin West Bengal Barasat,"('AITC', 110169)","('AITC', 110169)",1
+LS2019,winner+margin West Bengal Basirhat,"('AITC', 350369)","('AITC', 350369)",1
+LS2019,winner+margin West Bengal Jaynagar,"('AITC', 316775)","('AITC', 316775)",1
+LS2019,winner+margin West Bengal Mathurapur,"('AITC', 203974)","('AITC', 203974)",1
+LS2019,winner+margin West Bengal Diamond harbour,"('AITC', 320594)","('AITC', 320594)",1
+LS2019,winner+margin West Bengal Jadavpur,"('AITC', 295239)","('AITC', 295239)",1
+LS2019,winner+margin West Bengal Kolkata Dakshin,"('AITC', 155192)","('AITC', 155192)",1
+LS2019,winner+margin West Bengal Kolkata Uttar,"('AITC', 127095)","('AITC', 127095)",1
+LS2019,winner+margin West Bengal Howrah,"('AITC', 103695)","('AITC', 103695)",1
+LS2019,winner+margin West Bengal Uluberia,"('AITC', 215359)","('AITC', 215359)",1
+LS2019,winner+margin West Bengal Srerampur,"('AITC', 98536)","('AITC', 98536)",1
+LS2019,winner+margin West Bengal Hooghly,"('BJP', 73362)","('BJP', 73362)",1
+LS2019,winner+margin West Bengal Arambagh,"('AITC', 1142)","('AITC', 1142)",1
+LS2019,winner+margin West Bengal Tamluk,"('AITC', 190165)","('AITC', 190165)",1
+LS2019,winner+margin West Bengal Kanthi,"('AITC', 111668)","('AITC', 111668)",1
+LS2019,winner+margin West Bengal Ghatal,"('AITC', 107973)","('AITC', 107973)",1
+LS2019,winner+margin West Bengal Jhargram,"('BJP', 11767)","('BJP', 11767)",1
+LS2019,winner+margin West Bengal Cooch behar,"('BJP', 54231)","('BJP', 54231)",1
+LS2019,winner+margin West Bengal Medinipur,"('BJP', 88952)","('BJP', 88952)",1
+LS2019,winner+margin West Bengal Alipurduars,"('BJP', 243989)","('BJP', 243989)",1
+LS2019,winner+margin West Bengal Purulia,"('BJP', 204732)","('BJP', 204732)",1
+LS2019,winner+margin West Bengal Jalpaiguri,"('BJP', 184004)","('BJP', 184004)",1
+LS2019,winner+margin West Bengal Bankura,"('BJP', 174333)","('BJP', 174333)",1
+LS2019,winner+margin West Bengal Darjeeling,"('BJP', 413443)","('BJP', 413443)",1
+LS2019,winner+margin West Bengal Bishnupur,"('BJP', 78047)","('BJP', 78047)",1
+LS2019,winner+margin West Bengal Raiganj,"('BJP', 60574)","('BJP', 60574)",1
+LS2019,winner+margin West Bengal Bardhaman Purba,"('AITC', 89311)","('AITC', 89311)",1
+LS2019,winner+margin West Bengal Balurghat,"('BJP', 33293)","('BJP', 33293)",1
+LS2019,winner+margin West Bengal Bardhaman Durgapur,"('BJP', 2439)","('BJP', 2439)",1
+LS2019,winner+margin West Bengal Maldaha Uttar,"('BJP', 84288)","('BJP', 84288)",1
+LS2019,winner+margin West Bengal Asansol,"('BJP', 197637)","('BJP', 197637)",1
+LS2019,winner+margin West Bengal Maldaha Dakshin,"('INC', 8222)","('INC', 8222)",1
+LS2019,winner+margin West Bengal Bolpur,"('AITC', 106402)","('AITC', 106402)",1
+LS2019,winner+margin West Bengal Jangipur,"('AITC', 245782)","('AITC', 245782)",1
+LS2014,seats,543,543,1
+LS2014,seats with a reservation (SC/ST/GEN) found,543,543,1
+LS2014,candidates,8251,8251,1
+LS2014,electors,834082814,834082814,1
+LS2014,electors by gender found,543,543,1
+LS2014,"party BJP (all India): contested, won, votes","(428, 282, 171660230)","(428, 282, 171660230)",1
+LS2014,"party BSP (all India): contested, won, votes","(503, 0, 22946346)","(503, 0, 22946346)",1
+LS2014,"party CPI (all India): contested, won, votes","(67, 1, 4327460)","(67, 1, 4327460)",1
+LS2014,"party CPM (all India): contested, won, votes","(93, 9, 17988955)","(93, 9, 17988955)",1
+LS2014,"party INC (all India): contested, won, votes","(464, 44, 106935942)","(464, 44, 106935942)",1
+LS2014,"party NCP (all India): contested, won, votes","(36, 6, 8635558)","(36, 6, 8635558)",1
+LS2014,"party AAAP in NCT OF Delhi: contested, won, votes","(7, 0, 2722887)","(7, 0, 2722887)",1
+LS2014,"party ADMK in Tamil Nadu: contested, won, votes","(39, 37, 17978922)","(39, 37, 17978922)",1
+LS2014,"party ADMK in Puducherry: contested, won, votes","(1, 0, 132657)","(1, 0, 132657)",1
+LS2014,"party AGP in Assam: contested, won, votes","(12, 0, 577730)","(12, 0, 577730)",1
+LS2014,"party AIFB in West Bengal: contested, won, votes","(3, 0, 1106038)","(3, 0, 1106038)",1
+LS2014,"party AINRC in Puducherry: contested, won, votes","(1, 1, 255826)","(1, 1, 255826)",1
+LS2014,"party AITC in Arunachal Pradesh: contested, won, votes","(1, 0, 9135)","(1, 0, 9135)",1
+LS2014,"party AITC in Manipur: contested, won, votes","(2, 0, 52655)","(2, 0, 52655)",1
+LS2014,"party AITC in West Bengal: contested, won, votes","(42, 34, 20316262)","(42, 34, 20316262)",1
+LS2014,"party AIUDF in Assam: contested, won, votes","(10, 3, 2237612)","(10, 3, 2237612)",1
+LS2014,"party AJSUP in Jharkhand: contested, won, votes","(9, 0, 481667)","(9, 0, 481667)",1
+LS2014,"party BJD in Orissa: contested, won, votes","(21, 20, 9489946)","(21, 20, 9489946)",1
+LS2014,"party BOPF in Assam: contested, won, votes","(2, 0, 330106)","(2, 0, 330106)",1
+LS2014,"party DMDK in Tamil Nadu: contested, won, votes","(14, 0, 2078843)","(14, 0, 2078843)",1
+LS2014,"party DMK in Tamil Nadu: contested, won, votes","(34, 0, 9570666)","(34, 0, 9570666)",1
+LS2014,"party DMK in Puducherry: contested, won, votes","(1, 0, 60580)","(1, 0, 60580)",1
+LS2014,"party HJCBL in Haryana: contested, won, votes","(2, 0, 703698)","(2, 0, 703698)",1
+LS2014,"party INLD in Haryana: contested, won, votes","(10, 2, 2799899)","(10, 2, 2799899)",1
+LS2014,"party IUML in Kerala: contested, won, votes","(2, 2, 816226)","(2, 2, 816226)",1
+LS2014,"party JD(S) in Karnataka: contested, won, votes","(25, 2, 3406465)","(25, 2, 3406465)",1
+LS2014,"party JD(S) in Kerala: contested, won, votes","(1, 0, 303595)","(1, 0, 303595)",1
+LS2014,"party JD(U) in Bihar: contested, won, votes","(38, 2, 5662444)","(38, 2, 5662444)",1
+LS2014,"party JKN in Jammu & Kashmir: contested, won, votes","(3, 0, 396713)","(3, 0, 396713)",1
+LS2014,"party JKNPP in Jammu & Kashmir: contested, won, votes","(5, 0, 43452)","(5, 0, 43452)",1
+LS2014,"party JKPDP in Jammu & Kashmir: contested, won, votes","(5, 3, 732644)","(5, 3, 732644)",1
+LS2014,"party JMM in Jharkhand: contested, won, votes","(4, 2, 1205031)","(4, 2, 1205031)",1
+LS2014,"party JVM in Jharkhand: contested, won, votes","(14, 0, 1567655)","(14, 0, 1567655)",1
+LS2014,"party KEC(M) in Kerala: contested, won, votes","(1, 1, 424194)","(1, 1, 424194)",1
+LS2014,"party LJP in Bihar: contested, won, votes","(7, 6, 2295929)","(7, 6, 2295929)",1
+LS2014,"party MNS in Maharashtra: contested, won, votes","(10, 0, 708010)","(10, 0, 708010)",1
+LS2014,"party NPEP in Meghalaya: contested, won, votes","(1, 1, 239301)","(1, 1, 239301)",1
+LS2014,"party NPF in Manipur: contested, won, votes","(1, 0, 281133)","(1, 0, 281133)",1
+LS2014,"party NPF in Nagaland: contested, won, votes","(1, 1, 713372)","(1, 1, 713372)",1
+LS2014,"party PMK in Puducherry: contested, won, votes","(1, 0, 22754)","(1, 0, 22754)",1
+LS2014,"party PPA in Arunachal Pradesh: contested, won, votes","(2, 0, 47018)","(2, 0, 47018)",1
+LS2014,"party RJD in Bihar: contested, won, votes","(27, 4, 7224893)","(27, 4, 7224893)",1
+LS2014,"party RJD in Jharkhand: contested, won, votes","(1, 0, 212571)","(1, 0, 212571)",1
+LS2014,"party RLD in Uttar Pradesh: contested, won, votes","(8, 0, 689409)","(8, 0, 689409)",1
+LS2014,"party RSP in West Bengal: contested, won, votes","(4, 0, 1255794)","(4, 0, 1255794)",1
+LS2014,"party SAD in Punjab: contested, won, votes","(10, 4, 3636148)","(10, 4, 3636148)",1
+LS2014,"party SDF in Sikkim: contested, won, votes","(1, 1, 163698)","(1, 1, 163698)",1
+LS2014,"party SHS in Maharashtra: contested, won, votes","(20, 18, 10050652)","(20, 18, 10050652)",1
+LS2014,"party SP in Uttar Pradesh: contested, won, votes","(78, 5, 17988967)","(78, 5, 17988967)",1
+LS2014,"party TDP in Andhra Pradesh: contested, won, votes","(30, 16, 14099230)","(30, 16, 14099230)",1
+LS2014,"party TRS in Andhra Pradesh: contested, won, votes","(17, 11, 6736270)","(17, 11, 6736270)",1
+LS2014,"party UDP in Meghalaya: contested, won, votes","(1, 0, 106817)","(1, 0, 106817)",1
+LS2014,"deposits lost, parties above (ECI 2019 counts NOTA in the 1/6 test; this site does not)",960,960,1
+LS2014,winner+margin Andaman & Nicobar Islands Andaman & Nicobar Islands,"('BJP', 7812)","('BJP', 7812)",1
+LS2014,winner+margin Andhra Pradesh Adilabad ,"('TRS', 171290)","('TRS', 171290)",1
+LS2014,winner+margin Andhra Pradesh Amalapuram ,"('TDP', 120576)","('TDP', 120576)",1
+LS2014,winner+margin Andhra Pradesh Anakapalli,"('TDP', 47932)","('TDP', 47932)",1
+LS2014,winner+margin Andhra Pradesh Anantapur,"('TDP', 61991)","('TDP', 61991)",1
+LS2014,winner+margin Andhra Pradesh Aruku ,"('YSRCP', 91398)","('YSRCP', 91398)",1
+LS2014,winner+margin Andhra Pradesh Bapatla ,"('TDP', 32754)","('TDP', 32754)",1
+LS2014,winner+margin Andhra Pradesh Bhongir ,"('TRS', 30544)","('TRS', 30544)",1
+LS2014,winner+margin Andhra Pradesh Chelvella,"('TRS', 73023)","('TRS', 73023)",1
+LS2014,winner+margin Andhra Pradesh Chittoor ,"('TDP', 44138)","('TDP', 44138)",1
+LS2014,winner+margin Andhra Pradesh Eluru ,"('TDP', 101926)","('TDP', 101926)",1
+LS2014,winner+margin Andhra Pradesh Guntur,"('TDP', 69111)","('TDP', 69111)",1
+LS2014,winner+margin Andhra Pradesh Hindupur,"('TDP', 97325)","('TDP', 97325)",1
+LS2014,winner+margin Andhra Pradesh Hyderabad,"('AIMIM', 202454)","('AIMIM', 202454)",1
+LS2014,winner+margin Andhra Pradesh Kadapa,"('YSRCP', 190323)","('YSRCP', 190323)",1
+LS2014,winner+margin Andhra Pradesh Kakinada,"('TDP', 3431)","('TDP', 3431)",1
+LS2014,winner+margin Andhra Pradesh Karimnagar ,"('TRS', 204652)","('TRS', 204652)",1
+LS2014,winner+margin Andhra Pradesh Khammam ,"('YSRCP', 12204)","('YSRCP', 12204)",1
+LS2014,winner+margin Andhra Pradesh Kurnool,"('YSRCP', 44131)","('YSRCP', 44131)",1
+LS2014,winner+margin Andhra Pradesh Machilipatnam ,"('TDP', 81057)","('TDP', 81057)",1
+LS2014,winner+margin Andhra Pradesh Mahabubabad  ,"('TRS', 34992)","('TRS', 34992)",1
+LS2014,winner+margin Andhra Pradesh Mahbubnagar,"('TRS', 2590)","('TRS', 2590)",1
+LS2014,winner+margin Andhra Pradesh Malkajgiri,"('TDP', 28166)","('TDP', 28166)",1
+LS2014,winner+margin Andhra Pradesh Medak,"('TRS', 397029)","('TRS', 397029)",1
+LS2014,winner+margin Andhra Pradesh Nagarkurnool,"('INC', 16676)","('INC', 16676)",1
+LS2014,winner+margin Andhra Pradesh Nalgonda,"('INC', 193156)","('INC', 193156)",1
+LS2014,winner+margin Andhra Pradesh Nandyal,"('YSRCP', 105766)","('YSRCP', 105766)",1
+LS2014,winner+margin Andhra Pradesh Narasaraopet,"('TDP', 35280)","('TDP', 35280)",1
+LS2014,winner+margin Andhra Pradesh Narsapuram,"('BJP', 85351)","('BJP', 85351)",1
+LS2014,winner+margin Andhra Pradesh Nellore,"('YSRCP', 13478)","('YSRCP', 13478)",1
+LS2014,winner+margin Andhra Pradesh Nizamabad,"('TRS', 167184)","('TRS', 167184)",1
+LS2014,winner+margin Andhra Pradesh Ongole ,"('YSRCP', 15559)","('YSRCP', 15559)",1
+LS2014,winner+margin Andhra Pradesh Peddapalle ,"('TRS', 291158)","('TRS', 291158)",1
+LS2014,winner+margin Andhra Pradesh Rajahmundry,"('TDP', 167434)","('TDP', 167434)",1
+LS2014,winner+margin Andhra Pradesh Rajampet,"('YSRCP', 174762)","('YSRCP', 174762)",1
+LS2014,winner+margin Andhra Pradesh Secundrabad,"('BJP', 254735)","('BJP', 254735)",1
+LS2014,winner+margin Andhra Pradesh Srikakulam,"('TDP', 127692)","('TDP', 127692)",1
+LS2014,winner+margin Andhra Pradesh Tirupati ,"('YSRCP', 37425)","('YSRCP', 37425)",1
+LS2014,winner+margin Andhra Pradesh Vijayawada,"('TDP', 74714)","('TDP', 74714)",1
+LS2014,winner+margin Andhra Pradesh Visakhapatnam,"('BJP', 90488)","('BJP', 90488)",1
+LS2014,winner+margin Andhra Pradesh Vizianagaram,"('TDP', 106911)","('TDP', 106911)",1
+LS2014,winner+margin Andhra Pradesh Warangal,"('TRS', 392574)","('TRS', 392574)",1
+LS2014,winner+margin Andhra Pradesh Zahirabad,"('TRS', 144631)","('TRS', 144631)",1
+LS2014,winner+margin Arunachal Pradesh Arunachal East,"('INC', 12478)","('INC', 12478)",1
+LS2014,winner+margin Arunachal Pradesh Arunachal West,"('BJP', 41738)","('BJP', 41738)",1
+LS2014,winner+margin Assam Autonomous District,"('INC', 24095)","('INC', 24095)",1
+LS2014,winner+margin Assam Barpeta,"('AIUDF', 42341)","('AIUDF', 42341)",1
+LS2014,winner+margin Assam Dhubri,"('AIUDF', 229730)","('AIUDF', 229730)",1
+LS2014,winner+margin Assam Dibrugarh,"('BJP', 185347)","('BJP', 185347)",1
+LS2014,winner+margin Assam Gauhati,"('BJP', 315784)","('BJP', 315784)",1
+LS2014,winner+margin Assam Jorhat,"('BJP', 102420)","('BJP', 102420)",1
+LS2014,winner+margin Assam Kaliabor,"('INC', 93874)","('INC', 93874)",1
+LS2014,winner+margin Assam Karimganj ,"('AIUDF', 102094)","('AIUDF', 102094)",1
+LS2014,winner+margin Assam Kokrajhar,"('IND', 355779)","('IND', 355779)",1
+LS2014,winner+margin Assam Lakhimpur,"('BJP', 292138)","('BJP', 292138)",1
+LS2014,winner+margin Assam Mangaldoi,"('BJP', 22884)","('BJP', 22884)",1
+LS2014,winner+margin Assam Nowgong,"('BJP', 143559)","('BJP', 143559)",1
+LS2014,winner+margin Assam Silchar,"('INC', 35241)","('INC', 35241)",1
+LS2014,winner+margin Assam Tezpur,"('BJP', 86020)","('BJP', 86020)",1
+LS2014,winner+margin Bihar Araria,"('RJD', 146504)","('RJD', 146504)",1
+LS2014,winner+margin Bihar Arrah,"('BJP', 135870)","('BJP', 135870)",1
+LS2014,winner+margin Bihar Aurangabad,"('BJP', 66347)","('BJP', 66347)",1
+LS2014,winner+margin Bihar Banka,"('RJD', 10144)","('RJD', 10144)",1
+LS2014,winner+margin Bihar Begusarai,"('BJP', 58335)","('BJP', 58335)",1
+LS2014,winner+margin Bihar Bhagalpur,"('RJD', 9485)","('RJD', 9485)",1
+LS2014,winner+margin Bihar Buxar,"('BJP', 132338)","('BJP', 132338)",1
+LS2014,winner+margin Bihar Darbhanga,"('BJP', 35043)","('BJP', 35043)",1
+LS2014,winner+margin Bihar Gaya (Sc),"('BJP', 115504)","('BJP', 115504)",1
+LS2014,winner+margin Bihar Gopalganj (Sc),"('BJP', 286936)","('BJP', 286936)",1
+LS2014,winner+margin Bihar Hajipur (Sc),"('LJP', 225500)","('LJP', 225500)",1
+LS2014,winner+margin Bihar Jahanabad,"('BLSP', 42340)","('BLSP', 42340)",1
+LS2014,winner+margin Bihar Jamui (Sc),"('LJP', 85947)","('LJP', 85947)",1
+LS2014,winner+margin Bihar Jhanjharpur,"('BJP', 55408)","('BJP', 55408)",1
+LS2014,winner+margin Bihar Karakat,"('BLSP', 105241)","('BLSP', 105241)",1
+LS2014,winner+margin Bihar Katihar,"('NCP', 114740)","('NCP', 114740)",1
+LS2014,winner+margin Bihar Khagaria,"('LJP', 76003)","('LJP', 76003)",1
+LS2014,winner+margin Bihar Kishanganj,"('INC', 194612)","('INC', 194612)",1
+LS2014,winner+margin Bihar Madhepura,"('RJD', 56209)","('RJD', 56209)",1
+LS2014,winner+margin Bihar Madhubani,"('BJP', 20535)","('BJP', 20535)",1
+LS2014,winner+margin Bihar Maharajganj,"('BJP', 38415)","('BJP', 38415)",1
+LS2014,winner+margin Bihar Munger,"('LJP', 109084)","('LJP', 109084)",1
+LS2014,winner+margin Bihar Muzaffarpur,"('BJP', 222422)","('BJP', 222422)",1
+LS2014,winner+margin Bihar Nalanda,"('JD(U)', 9627)","('JD(U)', 9627)",1
+LS2014,winner+margin Bihar Nawada,"('BJP', 140157)","('BJP', 140157)",1
+LS2014,winner+margin Bihar Paschim Champaran,"('BJP', 110254)","('BJP', 110254)",1
+LS2014,winner+margin Bihar Pataliputra,"('BJP', 40322)","('BJP', 40322)",1
+LS2014,winner+margin Bihar Patna Sahib,"('BJP', 265805)","('BJP', 265805)",1
+LS2014,winner+margin Bihar Purnia,"('JD(U)', 116669)","('JD(U)', 116669)",1
+LS2014,winner+margin Bihar Purvi Champaran,"('BJP', 192163)","('BJP', 192163)",1
+LS2014,winner+margin Bihar Samastipur (Sc),"('LJP', 6872)","('LJP', 6872)",1
+LS2014,winner+margin Bihar Saran,"('BJP', 40948)","('BJP', 40948)",1
+LS2014,winner+margin Bihar Sasaram (Sc),"('BJP', 63327)","('BJP', 63327)",1
+LS2014,winner+margin Bihar Sheohar,"('BJP', 136239)","('BJP', 136239)",1
+LS2014,winner+margin Bihar Sitamarhi,"('BLSP', 147965)","('BLSP', 147965)",1
+LS2014,winner+margin Bihar Siwan,"('BJP', 113847)","('BJP', 113847)",1
+LS2014,winner+margin Bihar Supaul,"('INC', 59672)","('INC', 59672)",1
+LS2014,winner+margin Bihar Ujiarpur,"('BJP', 60469)","('BJP', 60469)",1
+LS2014,winner+margin Bihar Vaishali,"('LJP', 99267)","('LJP', 99267)",1
+LS2014,winner+margin Bihar Valmiki Nagar,"('BJP', 117795)","('BJP', 117795)",1
+LS2014,winner+margin Chandigarh Chandigarh,"('BJP', 69642)","('BJP', 69642)",1
+LS2014,winner+margin Chhattisgarh Bastar,"('BJP', 124359)","('BJP', 124359)",1
+LS2014,winner+margin Chhattisgarh Bilaspur,"('BJP', 176436)","('BJP', 176436)",1
+LS2014,winner+margin Chhattisgarh Durg,"('INC', 16848)","('INC', 16848)",1
+LS2014,winner+margin Chhattisgarh Janjgir-Champa,"('BJP', 174961)","('BJP', 174961)",1
+LS2014,winner+margin Chhattisgarh Kanker,"('BJP', 35158)","('BJP', 35158)",1
+LS2014,winner+margin Chhattisgarh Korba,"('BJP', 4265)","('BJP', 4265)",1
+LS2014,winner+margin Chhattisgarh Mahasamund,"('BJP', 1217)","('BJP', 1217)",1
+LS2014,winner+margin Chhattisgarh Raigarh,"('BJP', 216750)","('BJP', 216750)",1
+LS2014,winner+margin Chhattisgarh Raipur,"('BJP', 171646)","('BJP', 171646)",1
+LS2014,winner+margin Chhattisgarh Rajnandgaon,"('BJP', 235911)","('BJP', 235911)",1
+LS2014,winner+margin Chhattisgarh Sarguja,"('BJP', 147236)","('BJP', 147236)",1
+LS2014,winner+margin Dadra & Nagar Haveli Dadar & Nagar Haveli,"('BJP', 6214)","('BJP', 6214)",1
+LS2014,winner+margin Daman & Diu Daman & Diu,"('BJP', 9222)","('BJP', 9222)",1
+LS2014,winner+margin Goa North Goa,"('BJP', 105599)","('BJP', 105599)",1
+LS2014,winner+margin Goa South Goa,"('BJP', 32330)","('BJP', 32330)",1
+LS2014,winner+margin Gujarat Ahmedabad East,"('BJP', 326633)","('BJP', 326633)",1
+LS2014,winner+margin Gujarat Ahmedabad West,"('BJP', 320311)","('BJP', 320311)",1
+LS2014,winner+margin Gujarat Amreli,"('BJP', 156232)","('BJP', 156232)",1
+LS2014,winner+margin Gujarat Anand,"('BJP', 63426)","('BJP', 63426)",1
+LS2014,winner+margin Gujarat Banaskantha,"('BJP', 202334)","('BJP', 202334)",1
+LS2014,winner+margin Gujarat Bardoli,"('BJP', 123884)","('BJP', 123884)",1
+LS2014,winner+margin Gujarat Bharuch,"('BJP', 153273)","('BJP', 153273)",1
+LS2014,winner+margin Gujarat Bhavnagar,"('BJP', 295488)","('BJP', 295488)",1
+LS2014,winner+margin Gujarat Chhota Udaipur,"('BJP', 179729)","('BJP', 179729)",1
+LS2014,winner+margin Gujarat Dahod,"('BJP', 230354)","('BJP', 230354)",1
+LS2014,winner+margin Gujarat Gandhinagar,"('BJP', 483121)","('BJP', 483121)",1
+LS2014,winner+margin Gujarat Jamnagar,"('BJP', 175289)","('BJP', 175289)",1
+LS2014,winner+margin Gujarat Junagadh,"('BJP', 135832)","('BJP', 135832)",1
+LS2014,winner+margin Gujarat Kachchh,"('BJP', 254482)","('BJP', 254482)",1
+LS2014,winner+margin Gujarat Kheda,"('BJP', 232901)","('BJP', 232901)",1
+LS2014,winner+margin Gujarat Mahesana,"('BJP', 208891)","('BJP', 208891)",1
+LS2014,winner+margin Gujarat Navsari,"('BJP', 558116)","('BJP', 558116)",1
+LS2014,winner+margin Gujarat Panchmahal,"('BJP', 170596)","('BJP', 170596)",1
+LS2014,winner+margin Gujarat Patan,"('BJP', 138719)","('BJP', 138719)",1
+LS2014,winner+margin Gujarat Porbandar,"('BJP', 267971)","('BJP', 267971)",1
+LS2014,winner+margin Gujarat Rajkot,"('BJP', 246428)","('BJP', 246428)",1
+LS2014,winner+margin Gujarat Sabarkantha,"('BJP', 84455)","('BJP', 84455)",1
+LS2014,winner+margin Gujarat Surat,"('BJP', 533190)","('BJP', 533190)",1
+LS2014,winner+margin Gujarat Surendranagar,"('BJP', 202907)","('BJP', 202907)",1
+LS2014,winner+margin Gujarat Vadodara,"('BJP', 570128)","('BJP', 570128)",1
+LS2014,winner+margin Gujarat Valsad,"('BJP', 208004)","('BJP', 208004)",1
+LS2014,winner+margin Haryana Ambala,"('BJP', 340074)","('BJP', 340074)",1
+LS2014,winner+margin Haryana Bhiwani-Mahendragarh,"('BJP', 129394)","('BJP', 129394)",1
+LS2014,winner+margin Haryana Faridabad,"('BJP', 466873)","('BJP', 466873)",1
+LS2014,winner+margin Haryana Gurgaon,"('BJP', 274722)","('BJP', 274722)",1
+LS2014,winner+margin Haryana Hisar,"('INLD', 31847)","('INLD', 31847)",1
+LS2014,winner+margin Haryana Karnal,"('BJP', 360147)","('BJP', 360147)",1
+LS2014,winner+margin Haryana Kurukshetra,"('BJP', 129736)","('BJP', 129736)",1
+LS2014,winner+margin Haryana Rohtak,"('INC', 170627)","('INC', 170627)",1
+LS2014,winner+margin Haryana Sirsa,"('INLD', 115736)","('INLD', 115736)",1
+LS2014,winner+margin Haryana Sonipat,"('BJP', 77414)","('BJP', 77414)",1
+LS2014,winner+margin Himachal Pradesh Hamirpur,"('BJP', 98403)","('BJP', 98403)",1
+LS2014,winner+margin Himachal Pradesh Kangra,"('BJP', 170072)","('BJP', 170072)",1
+LS2014,winner+margin Himachal Pradesh Mandi,"('BJP', 39856)","('BJP', 39856)",1
+LS2014,winner+margin Himachal Pradesh Shimla,"('BJP', 84187)","('BJP', 84187)",1
+LS2014,winner+margin Jammu & Kashmir Anantnag,"('JKPDP', 65417)","('JKPDP', 65417)",1
+LS2014,winner+margin Jammu & Kashmir Baramulla,"('JKPDP', 29219)","('JKPDP', 29219)",1
+LS2014,winner+margin Jammu & Kashmir Jammu,"('BJP', 257280)","('BJP', 257280)",1
+LS2014,winner+margin Jammu & Kashmir Ladakh,"('BJP', 36)","('BJP', 36)",1
+LS2014,winner+margin Jammu & Kashmir Srinagar,"('JKPDP', 42280)","('JKPDP', 42280)",1
+LS2014,winner+margin Jammu & Kashmir Udhampur,"('BJP', 60976)","('BJP', 60976)",1
+LS2014,winner+margin Jharkhand Chatra,"('BJP', 178026)","('BJP', 178026)",1
+LS2014,winner+margin Jharkhand Dhanbad,"('BJP', 292954)","('BJP', 292954)",1
+LS2014,winner+margin Jharkhand Dumka,"('JMM', 39030)","('JMM', 39030)",1
+LS2014,winner+margin Jharkhand Giridih,"('BJP', 40313)","('BJP', 40313)",1
+LS2014,winner+margin Jharkhand Godda,"('BJP', 60682)","('BJP', 60682)",1
+LS2014,winner+margin Jharkhand Hazaribagh,"('BJP', 159128)","('BJP', 159128)",1
+LS2014,winner+margin Jharkhand Jamshedpur,"('BJP', 99876)","('BJP', 99876)",1
+LS2014,winner+margin Jharkhand Khunti,"('BJP', 92248)","('BJP', 92248)",1
+LS2014,winner+margin Jharkhand Kodarma,"('BJP', 98654)","('BJP', 98654)",1
+LS2014,winner+margin Jharkhand Lohardaga,"('BJP', 6489)","('BJP', 6489)",1
+LS2014,winner+margin Jharkhand Palamau,"('BJP', 263942)","('BJP', 263942)",1
+LS2014,winner+margin Jharkhand Rajmahal,"('JMM', 41337)","('JMM', 41337)",1
+LS2014,winner+margin Jharkhand Ranchi,"('BJP', 199303)","('BJP', 199303)",1
+LS2014,winner+margin Jharkhand Singhbhum,"('BJP', 87524)","('BJP', 87524)",1
+LS2014,winner+margin Karnataka Bagalkot,"('BJP', 116560)","('BJP', 116560)",1
+LS2014,winner+margin Karnataka Bangalore Central,"('BJP', 137500)","('BJP', 137500)",1
+LS2014,winner+margin Karnataka Bangalore North,"('BJP', 229764)","('BJP', 229764)",1
+LS2014,winner+margin Karnataka Bangalore Rural,"('INC', 231480)","('INC', 231480)",1
+LS2014,winner+margin Karnataka Bangalore South,"('BJP', 228575)","('BJP', 228575)",1
+LS2014,winner+margin Karnataka Belgaum,"('BJP', 75860)","('BJP', 75860)",1
+LS2014,winner+margin Karnataka Bellary,"('BJP', 85144)","('BJP', 85144)",1
+LS2014,winner+margin Karnataka Bidar,"('BJP', 92222)","('BJP', 92222)",1
+LS2014,winner+margin Karnataka Bijapur,"('BJP', 69819)","('BJP', 69819)",1
+LS2014,winner+margin Karnataka Chamarajanagar,"('INC', 141182)","('INC', 141182)",1
+LS2014,winner+margin Karnataka Chikkballapur,"('INC', 9520)","('INC', 9520)",1
+LS2014,winner+margin Karnataka Chikkodi,"('INC', 3003)","('INC', 3003)",1
+LS2014,winner+margin Karnataka Chitradurga,"('INC', 101291)","('INC', 101291)",1
+LS2014,winner+margin Karnataka Dakshina Kannada,"('BJP', 143709)","('BJP', 143709)",1
+LS2014,winner+margin Karnataka Davanagere,"('BJP', 17607)","('BJP', 17607)",1
+LS2014,winner+margin Karnataka Dharwad,"('BJP', 113657)","('BJP', 113657)",1
+LS2014,winner+margin Karnataka Gulbarga,"('INC', 74733)","('INC', 74733)",1
+LS2014,winner+margin Karnataka Hassan,"('JD(S)', 100462)","('JD(S)', 100462)",1
+LS2014,winner+margin Karnataka Haveri,"('BJP', 87571)","('BJP', 87571)",1
+LS2014,winner+margin Karnataka Kolar,"('INC', 47850)","('INC', 47850)",1
+LS2014,winner+margin Karnataka Koppal,"('BJP', 32414)","('BJP', 32414)",1
+LS2014,winner+margin Karnataka Mandya,"('JD(S)', 5518)","('JD(S)', 5518)",1
+LS2014,winner+margin Karnataka Mysore,"('BJP', 31608)","('BJP', 31608)",1
+LS2014,winner+margin Karnataka Raichur,"('INC', 1499)","('INC', 1499)",1
+LS2014,winner+margin Karnataka Shimoga,"('BJP', 363305)","('BJP', 363305)",1
+LS2014,winner+margin Karnataka Tumkur,"('INC', 74041)","('INC', 74041)",1
+LS2014,winner+margin Karnataka Udupi Chikmagalur,"('BJP', 181643)","('BJP', 181643)",1
+LS2014,winner+margin Karnataka Uttara Kannada,"('BJP', 140700)","('BJP', 140700)",1
+LS2014,winner+margin Kerala Alappuzha,"('INC', 19407)","('INC', 19407)",1
+LS2014,winner+margin Kerala Alathur ,"('CPM', 37312)","('CPM', 37312)",1
+LS2014,winner+margin Kerala Attingal,"('CPM', 69378)","('CPM', 69378)",1
+LS2014,winner+margin Kerala Chalakudy,"('IND', 13884)","('IND', 13884)",1
+LS2014,winner+margin Kerala Ernakulam,"('INC', 87047)","('INC', 87047)",1
+LS2014,winner+margin Kerala Idukki,"('IND', 50542)","('IND', 50542)",1
+LS2014,winner+margin Kerala Kannur,"('CPM', 6566)","('CPM', 6566)",1
+LS2014,winner+margin Kerala Kasaragod,"('CPM', 6921)","('CPM', 6921)",1
+LS2014,winner+margin Kerala Kollam,"('RSP', 37649)","('RSP', 37649)",1
+LS2014,winner+margin Kerala Kottayam,"('KEC(M)', 120599)","('KEC(M)', 120599)",1
+LS2014,winner+margin Kerala Kozhikode,"('INC', 16883)","('INC', 16883)",1
+LS2014,winner+margin Kerala Malappuram,"('IUML', 194739)","('IUML', 194739)",1
+LS2014,winner+margin Kerala Mavelikkara ,"('INC', 32737)","('INC', 32737)",1
+LS2014,winner+margin Kerala Palakkad,"('CPM', 105300)","('CPM', 105300)",1
+LS2014,winner+margin Kerala Pathanamthitta,"('INC', 56191)","('INC', 56191)",1
+LS2014,winner+margin Kerala Ponnani,"('IUML', 25410)","('IUML', 25410)",1
+LS2014,winner+margin Kerala Thiruvananthapuram,"('INC', 15470)","('INC', 15470)",1
+LS2014,winner+margin Kerala Thrissur,"('CPI', 38227)","('CPI', 38227)",1
+LS2014,winner+margin Kerala Vadakara,"('INC', 3306)","('INC', 3306)",1
+LS2014,winner+margin Kerala Wayanad,"('INC', 20870)","('INC', 20870)",1
+LS2014,winner+margin Lakshadweep Lakshadweep,"('NCP', 1535)","('NCP', 1535)",1
+LS2014,winner+margin Madhya Pradesh Balaghat,"('BJP', 96041)","('BJP', 96041)",1
+LS2014,winner+margin Madhya Pradesh Betul,"('BJP', 328614)","('BJP', 328614)",1
+LS2014,winner+margin Madhya Pradesh Bhind,"('BJP', 159961)","('BJP', 159961)",1
+LS2014,winner+margin Madhya Pradesh Bhopal,"('BJP', 370696)","('BJP', 370696)",1
+LS2014,winner+margin Madhya Pradesh Chhindwara,"('INC', 116537)","('INC', 116537)",1
+LS2014,winner+margin Madhya Pradesh Damoh,"('BJP', 213299)","('BJP', 213299)",1
+LS2014,winner+margin Madhya Pradesh Dewas,"('BJP', 260313)","('BJP', 260313)",1
+LS2014,winner+margin Madhya Pradesh Dhar,"('BJP', 104328)","('BJP', 104328)",1
+LS2014,winner+margin Madhya Pradesh Guna,"('INC', 120792)","('INC', 120792)",1
+LS2014,winner+margin Madhya Pradesh Gwalior,"('BJP', 29699)","('BJP', 29699)",1
+LS2014,winner+margin Madhya Pradesh Hoshangabad,"('BJP', 389960)","('BJP', 389960)",1
+LS2014,winner+margin Madhya Pradesh Indore,"('BJP', 466901)","('BJP', 466901)",1
+LS2014,winner+margin Madhya Pradesh Jabalpur,"('BJP', 208639)","('BJP', 208639)",1
+LS2014,winner+margin Madhya Pradesh Khajuraho,"('BJP', 247490)","('BJP', 247490)",1
+LS2014,winner+margin Madhya Pradesh Khandwa,"('BJP', 259714)","('BJP', 259714)",1
+LS2014,winner+margin Madhya Pradesh Khargone,"('BJP', 257879)","('BJP', 257879)",1
+LS2014,winner+margin Madhya Pradesh Mandla,"('BJP', 110469)","('BJP', 110469)",1
+LS2014,winner+margin Madhya Pradesh Mandsour,"('BJP', 303649)","('BJP', 303649)",1
+LS2014,winner+margin Madhya Pradesh Morena,"('BJP', 132981)","('BJP', 132981)",1
+LS2014,winner+margin Madhya Pradesh Rajgarh,"('BJP', 228737)","('BJP', 228737)",1
+LS2014,winner+margin Madhya Pradesh Ratlam,"('BJP', 108457)","('BJP', 108457)",1
+LS2014,winner+margin Madhya Pradesh Rewa,"('BJP', 168726)","('BJP', 168726)",1
+LS2014,winner+margin Madhya Pradesh Sagar,"('BJP', 120737)","('BJP', 120737)",1
+LS2014,winner+margin Madhya Pradesh Satna,"('BJP', 8688)","('BJP', 8688)",1
+LS2014,winner+margin Madhya Pradesh Shahdol,"('BJP', 241301)","('BJP', 241301)",1
+LS2014,winner+margin Madhya Pradesh Sidhi,"('BJP', 108046)","('BJP', 108046)",1
+LS2014,winner+margin Madhya Pradesh Tikamgarh,"('BJP', 208731)","('BJP', 208731)",1
+LS2014,winner+margin Madhya Pradesh Ujjain,"('BJP', 309663)","('BJP', 309663)",1
+LS2014,winner+margin Madhya Pradesh Vidisha,"('BJP', 410698)","('BJP', 410698)",1
+LS2014,winner+margin Maharashtra Ahmadnagar ,"('BJP', 209122)","('BJP', 209122)",1
+LS2014,winner+margin Maharashtra Akola,"('BJP', 203116)","('BJP', 203116)",1
+LS2014,winner+margin Maharashtra Amravati ,"('SHS', 137932)","('SHS', 137932)",1
+LS2014,winner+margin Maharashtra Aurangabad,"('SHS', 162000)","('SHS', 162000)",1
+LS2014,winner+margin Maharashtra Baramati,"('NCP', 69719)","('NCP', 69719)",1
+LS2014,winner+margin Maharashtra Beed,"('BJP', 136454)","('BJP', 136454)",1
+LS2014,winner+margin Maharashtra Bhandara - Gondiya,"('BJP', 149254)","('BJP', 149254)",1
+LS2014,winner+margin Maharashtra Bhiwandi,"('BJP', 109450)","('BJP', 109450)",1
+LS2014,winner+margin Maharashtra Buldhana,"('SHS', 159579)","('SHS', 159579)",1
+LS2014,winner+margin Maharashtra Chandrapur,"('BJP', 236269)","('BJP', 236269)",1
+LS2014,winner+margin Maharashtra Dhule,"('BJP', 130723)","('BJP', 130723)",1
+LS2014,winner+margin Maharashtra Dindori ,"('BJP', 247619)","('BJP', 247619)",1
+LS2014,winner+margin Maharashtra Gadchiroli-Chimur,"('BJP', 236870)","('BJP', 236870)",1
+LS2014,winner+margin Maharashtra Hatkanangle,"('SWP', 177810)","('SWP', 177810)",1
+LS2014,winner+margin Maharashtra Hingoli ,"('INC', 1632)","('INC', 1632)",1
+LS2014,winner+margin Maharashtra Jalgaon,"('BJP', 383525)","('BJP', 383525)",1
+LS2014,winner+margin Maharashtra Jalna,"('BJP', 206798)","('BJP', 206798)",1
+LS2014,winner+margin Maharashtra Kalyan,"('SHS', 250749)","('SHS', 250749)",1
+LS2014,winner+margin Maharashtra Kolhapur,"('NCP', 33259)","('NCP', 33259)",1
+LS2014,winner+margin Maharashtra Latur ,"('BJP', 253395)","('BJP', 253395)",1
+LS2014,winner+margin Maharashtra Madha,"('NCP', 25344)","('NCP', 25344)",1
+LS2014,winner+margin Maharashtra Maval,"('SHS', 157397)","('SHS', 157397)",1
+LS2014,winner+margin Maharashtra Mumbai   South,"('SHS', 128564)","('SHS', 128564)",1
+LS2014,winner+margin Maharashtra Mumbai North,"('BJP', 446582)","('BJP', 446582)",1
+LS2014,winner+margin Maharashtra Mumbai North Central,"('BJP', 186771)","('BJP', 186771)",1
+LS2014,winner+margin Maharashtra Mumbai North East,"('BJP', 317122)","('BJP', 317122)",1
+LS2014,winner+margin Maharashtra Mumbai North West,"('SHS', 183028)","('SHS', 183028)",1
+LS2014,winner+margin Maharashtra Mumbai South Central,"('SHS', 138180)","('SHS', 138180)",1
+LS2014,winner+margin Maharashtra Nagpur ,"('BJP', 284848)","('BJP', 284848)",1
+LS2014,winner+margin Maharashtra Nanded,"('INC', 81455)","('INC', 81455)",1
+LS2014,winner+margin Maharashtra Nandurbar ,"('BJP', 106905)","('BJP', 106905)",1
+LS2014,winner+margin Maharashtra Nashik,"('SHS', 187336)","('SHS', 187336)",1
+LS2014,winner+margin Maharashtra Osmanabad,"('SHS', 234325)","('SHS', 234325)",1
+LS2014,winner+margin Maharashtra Palghar ,"('BJP', 239520)","('BJP', 239520)",1
+LS2014,winner+margin Maharashtra Parbhani,"('SHS', 127155)","('SHS', 127155)",1
+LS2014,winner+margin Maharashtra Pune,"('BJP', 315769)","('BJP', 315769)",1
+LS2014,winner+margin Maharashtra Raigad,"('SHS', 2110)","('SHS', 2110)",1
+LS2014,winner+margin Maharashtra Ramtek ,"('SHS', 175791)","('SHS', 175791)",1
+LS2014,winner+margin Maharashtra Ratnagiri - Sindhudurg,"('SHS', 150051)","('SHS', 150051)",1
+LS2014,winner+margin Maharashtra Raver,"('BJP', 318068)","('BJP', 318068)",1
+LS2014,winner+margin Maharashtra Sangli,"('BJP', 239292)","('BJP', 239292)",1
+LS2014,winner+margin Maharashtra Satara,"('NCP', 366594)","('NCP', 366594)",1
+LS2014,winner+margin Maharashtra Shirdi,"('SHS', 199922)","('SHS', 199922)",1
+LS2014,winner+margin Maharashtra Shirur,"('SHS', 301814)","('SHS', 301814)",1
+LS2014,winner+margin Maharashtra Solapur ,"('BJP', 149674)","('BJP', 149674)",1
+LS2014,winner+margin Maharashtra Thane,"('SHS', 281299)","('SHS', 281299)",1
+LS2014,winner+margin Maharashtra Wardha,"('BJP', 215783)","('BJP', 215783)",1
+LS2014,winner+margin Maharashtra Yavatmal-Washim,"('SHS', 93816)","('SHS', 93816)",1
+LS2014,winner+margin Manipur Inner Manipur,"('INC', 94674)","('INC', 94674)",1
+LS2014,winner+margin Manipur Outer Manipur,"('INC', 15637)","('INC', 15637)",1
+LS2014,winner+margin Meghalaya Shillong,"('INC', 40379)","('INC', 40379)",1
+LS2014,winner+margin Meghalaya Tura ,"('NPEP', 39716)","('NPEP', 39716)",1
+LS2014,winner+margin Mizoram Mizoram,"('INC', 6154)","('INC', 6154)",1
+LS2014,winner+margin Nagaland Nagaland,"('NPF', 400225)","('NPF', 400225)",1
+LS2014,winner+margin Nct Of Delhi Chandni Chowk                 ,"('BJP', 136320)","('BJP', 136320)",1
+LS2014,winner+margin Nct Of Delhi East Delhi                    ,"('BJP', 190463)","('BJP', 190463)",1
+LS2014,winner+margin Nct Of Delhi New Delhi                     ,"('BJP', 162708)","('BJP', 162708)",1
+LS2014,winner+margin Nct Of Delhi North East Delhi              ,"('BJP', 144084)","('BJP', 144084)",1
+LS2014,winner+margin Nct Of Delhi North West Delhi              ,"('BJP', 106802)","('BJP', 106802)",1
+LS2014,winner+margin Nct Of Delhi South Delhi                   ,"('BJP', 107000)","('BJP', 107000)",1
+LS2014,winner+margin Nct Of Delhi West Delhi                    ,"('BJP', 268586)","('BJP', 268586)",1
+LS2014,winner+margin Odisha Aska,"('BJD', 311997)","('BJD', 311997)",1
+LS2014,winner+margin Odisha Balasore,"('BJD', 141825)","('BJD', 141825)",1
+LS2014,winner+margin Odisha Bargarh,"('BJD', 11178)","('BJD', 11178)",1
+LS2014,winner+margin Odisha Berhampur,"('BJD', 127720)","('BJD', 127720)",1
+LS2014,winner+margin Odisha Bhadrak ,"('BJD', 179359)","('BJD', 179359)",1
+LS2014,winner+margin Odisha Bhubaneswar,"('BJD', 189477)","('BJD', 189477)",1
+LS2014,winner+margin Odisha Bolangir,"('BJD', 104299)","('BJD', 104299)",1
+LS2014,winner+margin Odisha Cuttack,"('BJD', 306762)","('BJD', 306762)",1
+LS2014,winner+margin Odisha Dhenkanal,"('BJD', 137340)","('BJD', 137340)",1
+LS2014,winner+margin Odisha Jagatsinghpur ,"('BJD', 276394)","('BJD', 276394)",1
+LS2014,winner+margin Odisha Jajpur ,"('BJD', 320271)","('BJD', 320271)",1
+LS2014,winner+margin Odisha Kalahandi,"('BJD', 56347)","('BJD', 56347)",1
+LS2014,winner+margin Odisha Kandhamal,"('BJD', 181017)","('BJD', 181017)",1
+LS2014,winner+margin Odisha Kendrapara ,"('BJD', 209300)","('BJD', 209300)",1
+LS2014,winner+margin Odisha Keonjhar ,"('BJD', 157317)","('BJD', 157317)",1
+LS2014,winner+margin Odisha Koraput ,"('BJD', 19328)","('BJD', 19328)",1
+LS2014,winner+margin Odisha Mayurbhanj ,"('BJD', 122866)","('BJD', 122866)",1
+LS2014,winner+margin Odisha Nabarangpur ,"('BJD', 2042)","('BJD', 2042)",1
+LS2014,winner+margin Odisha Puri,"('BJD', 263361)","('BJD', 263361)",1
+LS2014,winner+margin Odisha Sambalpur,"('BJD', 30576)","('BJD', 30576)",1
+LS2014,winner+margin Odisha Sundargarh ,"('BJP', 18829)","('BJP', 18829)",1
+LS2014,winner+margin Puducherry Puducherry,"('AINRC', 60854)","('AINRC', 60854)",1
+LS2014,winner+margin Punjab Amritsar,"('INC', 102770)","('INC', 102770)",1
+LS2014,winner+margin Punjab Anandpur Sahib,"('SAD', 23697)","('SAD', 23697)",1
+LS2014,winner+margin Punjab Bathinda,"('SAD', 19395)","('SAD', 19395)",1
+LS2014,winner+margin Punjab Faridkot,"('AAAP', 172516)","('AAAP', 172516)",1
+LS2014,winner+margin Punjab Fatehgarh Sahib,"('AAAP', 54144)","('AAAP', 54144)",1
+LS2014,winner+margin Punjab Firozpur,"('SAD', 31420)","('SAD', 31420)",1
+LS2014,winner+margin Punjab Gurdaspur,"('BJP', 136065)","('BJP', 136065)",1
+LS2014,winner+margin Punjab Hoshiarpur,"('BJP', 13582)","('BJP', 13582)",1
+LS2014,winner+margin Punjab Jalandhar,"('INC', 70981)","('INC', 70981)",1
+LS2014,winner+margin Punjab Khadoor Sahib,"('SAD', 100569)","('SAD', 100569)",1
+LS2014,winner+margin Punjab Ludhiana,"('INC', 19709)","('INC', 19709)",1
+LS2014,winner+margin Punjab Patiala,"('AAAP', 20942)","('AAAP', 20942)",1
+LS2014,winner+margin Punjab Sangrur,"('AAAP', 211721)","('AAAP', 211721)",1
+LS2014,winner+margin Rajasthan Ajmer,"('BJP', 171983)","('BJP', 171983)",1
+LS2014,winner+margin Rajasthan Alwar,"('BJP', 283895)","('BJP', 283895)",1
+LS2014,winner+margin Rajasthan Banswara,"('BJP', 91916)","('BJP', 91916)",1
+LS2014,winner+margin Rajasthan Barmer,"('BJP', 87461)","('BJP', 87461)",1
+LS2014,winner+margin Rajasthan Bharatpur,"('BJP', 245468)","('BJP', 245468)",1
+LS2014,winner+margin Rajasthan Bhilwara,"('BJP', 246264)","('BJP', 246264)",1
+LS2014,winner+margin Rajasthan Bikaner,"('BJP', 308079)","('BJP', 308079)",1
+LS2014,winner+margin Rajasthan Chittorgarh,"('BJP', 316857)","('BJP', 316857)",1
+LS2014,winner+margin Rajasthan Churu,"('BJP', 294739)","('BJP', 294739)",1
+LS2014,winner+margin Rajasthan Dausa,"('BJP', 45404)","('BJP', 45404)",1
+LS2014,winner+margin Rajasthan Ganganagar,"('BJP', 291741)","('BJP', 291741)",1
+LS2014,winner+margin Rajasthan Jaipur,"('BJP', 539345)","('BJP', 539345)",1
+LS2014,winner+margin Rajasthan Jaipur Rural,"('BJP', 332896)","('BJP', 332896)",1
+LS2014,winner+margin Rajasthan Jalore,"('BJP', 381145)","('BJP', 381145)",1
+LS2014,winner+margin Rajasthan Jhalawar-Baran,"('BJP', 281546)","('BJP', 281546)",1
+LS2014,winner+margin Rajasthan Jhunjhunu,"('BJP', 233835)","('BJP', 233835)",1
+LS2014,winner+margin Rajasthan Jodhpur,"('BJP', 410051)","('BJP', 410051)",1
+LS2014,winner+margin Rajasthan Karauli-Dholpur,"('BJP', 27216)","('BJP', 27216)",1
+LS2014,winner+margin Rajasthan Kota,"('BJP', 200782)","('BJP', 200782)",1
+LS2014,winner+margin Rajasthan Nagaur,"('BJP', 75218)","('BJP', 75218)",1
+LS2014,winner+margin Rajasthan Pali,"('BJP', 399039)","('BJP', 399039)",1
+LS2014,winner+margin Rajasthan Rajsamand,"('BJP', 395705)","('BJP', 395705)",1
+LS2014,winner+margin Rajasthan Sikar,"('BJP', 239196)","('BJP', 239196)",1
+LS2014,winner+margin Rajasthan Tonk-Sawai Madhopur,"('BJP', 135506)","('BJP', 135506)",1
+LS2014,winner+margin Rajasthan Udaipur,"('BJP', 236762)","('BJP', 236762)",1
+LS2014,winner+margin Sikkim Sikkim,"('SDF', 41742)","('SDF', 41742)",1
+LS2014,winner+margin Tamil Nadu Arakkonam,"('ADMK', 240766)","('ADMK', 240766)",1
+LS2014,winner+margin Tamil Nadu Arani,"('ADMK', 243844)","('ADMK', 243844)",1
+LS2014,winner+margin Tamil Nadu Chennai Central,"('ADMK', 45841)","('ADMK', 45841)",1
+LS2014,winner+margin Tamil Nadu Chennai North,"('ADMK', 99704)","('ADMK', 99704)",1
+LS2014,winner+margin Tamil Nadu Chennai South,"('ADMK', 135575)","('ADMK', 135575)",1
+LS2014,winner+margin Tamil Nadu Chidambaram ,"('ADMK', 128495)","('ADMK', 128495)",1
+LS2014,winner+margin Tamil Nadu Coimbatore,"('ADMK', 42016)","('ADMK', 42016)",1
+LS2014,winner+margin Tamil Nadu Cuddalore ,"('ADMK', 203125)","('ADMK', 203125)",1
+LS2014,winner+margin Tamil Nadu Dharmapuri,"('PMK', 77146)","('PMK', 77146)",1
+LS2014,winner+margin Tamil Nadu Dindigul,"('ADMK', 127845)","('ADMK', 127845)",1
+LS2014,winner+margin Tamil Nadu Erode,"('ADMK', 211563)","('ADMK', 211563)",1
+LS2014,winner+margin Tamil Nadu Kallakurichi,"('ADMK', 223507)","('ADMK', 223507)",1
+LS2014,winner+margin Tamil Nadu Kancheepuram ,"('ADMK', 146866)","('ADMK', 146866)",1
+LS2014,winner+margin Tamil Nadu Kanniyakumari,"('BJP', 128662)","('BJP', 128662)",1
+LS2014,winner+margin Tamil Nadu Karur,"('ADMK', 195247)","('ADMK', 195247)",1
+LS2014,winner+margin Tamil Nadu Krishnagiri,"('ADMK', 206591)","('ADMK', 206591)",1
+LS2014,winner+margin Tamil Nadu Madurai,"('ADMK', 199424)","('ADMK', 199424)",1
+LS2014,winner+margin Tamil Nadu Mayiladuthurai,"('ADMK', 277050)","('ADMK', 277050)",1
+LS2014,winner+margin Tamil Nadu Nagapattinam ,"('ADMK', 106079)","('ADMK', 106079)",1
+LS2014,winner+margin Tamil Nadu Namakkal,"('ADMK', 294374)","('ADMK', 294374)",1
+LS2014,winner+margin Tamil Nadu Nilgiris ,"('ADMK', 104940)","('ADMK', 104940)",1
+LS2014,winner+margin Tamil Nadu Perambalur,"('ADMK', 213048)","('ADMK', 213048)",1
+LS2014,winner+margin Tamil Nadu Pollachi,"('ADMK', 140974)","('ADMK', 140974)",1
+LS2014,winner+margin Tamil Nadu Ramanathapuram,"('ADMK', 119324)","('ADMK', 119324)",1
+LS2014,winner+margin Tamil Nadu Salem,"('ADMK', 267610)","('ADMK', 267610)",1
+LS2014,winner+margin Tamil Nadu Sivaganga,"('ADMK', 229385)","('ADMK', 229385)",1
+LS2014,winner+margin Tamil Nadu Sriperumbudur,"('ADMK', 102646)","('ADMK', 102646)",1
+LS2014,winner+margin Tamil Nadu Tenkasi ,"('ADMK', 161774)","('ADMK', 161774)",1
+LS2014,winner+margin Tamil Nadu Thanjavur,"('ADMK', 144119)","('ADMK', 144119)",1
+LS2014,winner+margin Tamil Nadu Theni ,"('ADMK', 314532)","('ADMK', 314532)",1
+LS2014,winner+margin Tamil Nadu Thiruvallur ,"('ADMK', 323430)","('ADMK', 323430)",1
+LS2014,winner+margin Tamil Nadu Thoothukkudi,"('ADMK', 124002)","('ADMK', 124002)",1
+LS2014,winner+margin Tamil Nadu Tiruchirappalli,"('ADMK', 150476)","('ADMK', 150476)",1
+LS2014,winner+margin Tamil Nadu Tirunelveli,"('ADMK', 126099)","('ADMK', 126099)",1
+LS2014,winner+margin Tamil Nadu Tiruppur,"('ADMK', 179315)","('ADMK', 179315)",1
+LS2014,winner+margin Tamil Nadu Tiruvannamalai,"('ADMK', 168606)","('ADMK', 168606)",1
+LS2014,winner+margin Tamil Nadu Vellore,"('ADMK', 59393)","('ADMK', 59393)",1
+LS2014,winner+margin Tamil Nadu Viluppuram,"('ADMK', 193367)","('ADMK', 193367)",1
+LS2014,winner+margin Tamil Nadu Virudhunagar,"('ADMK', 145551)","('ADMK', 145551)",1
+LS2014,winner+margin Tripura Tripura East,"('CPM', 484358)","('CPM', 484358)",1
+LS2014,winner+margin Tripura Tripura West,"('CPM', 503486)","('CPM', 503486)",1
+LS2014,winner+margin Uttar Pradesh Agra,"('BJP', 300263)","('BJP', 300263)",1
+LS2014,winner+margin Uttar Pradesh Akbarpur,"('BJP', 278997)","('BJP', 278997)",1
+LS2014,winner+margin Uttar Pradesh Aligarh,"('BJP', 286736)","('BJP', 286736)",1
+LS2014,winner+margin Uttar Pradesh Allahabad,"('BJP', 62009)","('BJP', 62009)",1
+LS2014,winner+margin Uttar Pradesh Ambedkar Nagar,"('BJP', 139429)","('BJP', 139429)",1
+LS2014,winner+margin Uttar Pradesh Amethi,"('INC', 107903)","('INC', 107903)",1
+LS2014,winner+margin Uttar Pradesh Amroha,"('BJP', 158214)","('BJP', 158214)",1
+LS2014,winner+margin Uttar Pradesh Aonla,"('BJP', 138429)","('BJP', 138429)",1
+LS2014,winner+margin Uttar Pradesh Azamgarh,"('SP', 63204)","('SP', 63204)",1
+LS2014,winner+margin Uttar Pradesh Badaun,"('SP', 166347)","('SP', 166347)",1
+LS2014,winner+margin Uttar Pradesh Baghpat,"('BJP', 209866)","('BJP', 209866)",1
+LS2014,winner+margin Uttar Pradesh Bahraich,"('BJP', 95645)","('BJP', 95645)",1
+LS2014,winner+margin Uttar Pradesh Ballia,"('BJP', 139434)","('BJP', 139434)",1
+LS2014,winner+margin Uttar Pradesh Banda,"('BJP', 115788)","('BJP', 115788)",1
+LS2014,winner+margin Uttar Pradesh Bansgaon,"('BJP', 189516)","('BJP', 189516)",1
+LS2014,winner+margin Uttar Pradesh Barabanki,"('BJP', 211878)","('BJP', 211878)",1
+LS2014,winner+margin Uttar Pradesh Bareilly,"('BJP', 240685)","('BJP', 240685)",1
+LS2014,winner+margin Uttar Pradesh Basti,"('BJP', 33562)","('BJP', 33562)",1
+LS2014,winner+margin Uttar Pradesh Bhadohi,"('BJP', 158141)","('BJP', 158141)",1
+LS2014,winner+margin Uttar Pradesh Bijnor,"('BJP', 205774)","('BJP', 205774)",1
+LS2014,winner+margin Uttar Pradesh Bulandshahr,"('BJP', 421973)","('BJP', 421973)",1
+LS2014,winner+margin Uttar Pradesh Chandauli,"('BJP', 156756)","('BJP', 156756)",1
+LS2014,winner+margin Uttar Pradesh Deoria,"('BJP', 265386)","('BJP', 265386)",1
+LS2014,winner+margin Uttar Pradesh Dhaurahra,"('BJP', 125675)","('BJP', 125675)",1
+LS2014,winner+margin Uttar Pradesh Domariyaganj,"('BJP', 103588)","('BJP', 103588)",1
+LS2014,winner+margin Uttar Pradesh Etah,"('BJP', 201001)","('BJP', 201001)",1
+LS2014,winner+margin Uttar Pradesh Etawah,"('BJP', 172946)","('BJP', 172946)",1
+LS2014,winner+margin Uttar Pradesh Faizabad,"('BJP', 282775)","('BJP', 282775)",1
+LS2014,winner+margin Uttar Pradesh Farrukhabad,"('BJP', 150502)","('BJP', 150502)",1
+LS2014,winner+margin Uttar Pradesh Fatehpur,"('BJP', 187206)","('BJP', 187206)",1
+LS2014,winner+margin Uttar Pradesh Fatehpur Sikri,"('BJP', 173106)","('BJP', 173106)",1
+LS2014,winner+margin Uttar Pradesh Firozabad,"('SP', 114059)","('SP', 114059)",1
+LS2014,winner+margin Uttar Pradesh Gautam Buddha Nagar,"('BJP', 280212)","('BJP', 280212)",1
+LS2014,winner+margin Uttar Pradesh Ghaziabad,"('BJP', 567260)","('BJP', 567260)",1
+LS2014,winner+margin Uttar Pradesh Ghazipur,"('BJP', 32452)","('BJP', 32452)",1
+LS2014,winner+margin Uttar Pradesh Ghosi,"('BJP', 146015)","('BJP', 146015)",1
+LS2014,winner+margin Uttar Pradesh Gonda,"('BJP', 160412)","('BJP', 160412)",1
+LS2014,winner+margin Uttar Pradesh Gorakhpur,"('BJP', 312783)","('BJP', 312783)",1
+LS2014,winner+margin Uttar Pradesh Hamirpur,"('BJP', 266788)","('BJP', 266788)",1
+LS2014,winner+margin Uttar Pradesh Hardoi,"('BJP', 81343)","('BJP', 81343)",1
+LS2014,winner+margin Uttar Pradesh Hathras,"('BJP', 326386)","('BJP', 326386)",1
+LS2014,winner+margin Uttar Pradesh Jalaun,"('BJP', 287202)","('BJP', 287202)",1
+LS2014,winner+margin Uttar Pradesh Jaunpur,"('BJP', 146310)","('BJP', 146310)",1
+LS2014,winner+margin Uttar Pradesh Jhansi,"('BJP', 190467)","('BJP', 190467)",1
+LS2014,winner+margin Uttar Pradesh Kairana,"('BJP', 236828)","('BJP', 236828)",1
+LS2014,winner+margin Uttar Pradesh Kaiserganj,"('BJP', 78218)","('BJP', 78218)",1
+LS2014,winner+margin Uttar Pradesh Kannauj,"('SP', 19907)","('SP', 19907)",1
+LS2014,winner+margin Uttar Pradesh Kanpur,"('BJP', 222946)","('BJP', 222946)",1
+LS2014,winner+margin Uttar Pradesh Kaushambi,"('BJP', 42900)","('BJP', 42900)",1
+LS2014,winner+margin Uttar Pradesh Kheri,"('BJP', 110274)","('BJP', 110274)",1
+LS2014,winner+margin Uttar Pradesh Kushi Nagar,"('BJP', 85540)","('BJP', 85540)",1
+LS2014,winner+margin Uttar Pradesh Lalganj,"('BJP', 63086)","('BJP', 63086)",1
+LS2014,winner+margin Uttar Pradesh Lucknow,"('BJP', 272749)","('BJP', 272749)",1
+LS2014,winner+margin Uttar Pradesh Machhlishahr,"('BJP', 172155)","('BJP', 172155)",1
+LS2014,winner+margin Uttar Pradesh Maharajganj,"('BJP', 240458)","('BJP', 240458)",1
+LS2014,winner+margin Uttar Pradesh Mainpuri,"('SP', 364666)","('SP', 364666)",1
+LS2014,winner+margin Uttar Pradesh Mathura,"('BJP', 330743)","('BJP', 330743)",1
+LS2014,winner+margin Uttar Pradesh Meerut,"('BJP', 232326)","('BJP', 232326)",1
+LS2014,winner+margin Uttar Pradesh Mirzapur,"('AD', 219079)","('AD', 219079)",1
+LS2014,winner+margin Uttar Pradesh Misrikh,"('BJP', 87363)","('BJP', 87363)",1
+LS2014,winner+margin Uttar Pradesh Mohanlalganj,"('BJP', 145416)","('BJP', 145416)",1
+LS2014,winner+margin Uttar Pradesh Moradabad,"('BJP', 87504)","('BJP', 87504)",1
+LS2014,winner+margin Uttar Pradesh Muzaffarnagar,"('BJP', 401150)","('BJP', 401150)",1
+LS2014,winner+margin Uttar Pradesh Nagina,"('BJP', 92390)","('BJP', 92390)",1
+LS2014,winner+margin Uttar Pradesh Phulpur,"('BJP', 308308)","('BJP', 308308)",1
+LS2014,winner+margin Uttar Pradesh Pilibhit,"('BJP', 307052)","('BJP', 307052)",1
+LS2014,winner+margin Uttar Pradesh Pratapgarh,"('AD', 168222)","('AD', 168222)",1
+LS2014,winner+margin Uttar Pradesh Rae Bareli,"('INC', 352713)","('INC', 352713)",1
+LS2014,winner+margin Uttar Pradesh Rampur,"('BJP', 23435)","('BJP', 23435)",1
+LS2014,winner+margin Uttar Pradesh Robertsganj,"('BJP', 190486)","('BJP', 190486)",1
+LS2014,winner+margin Uttar Pradesh Saharanpur,"('BJP', 65090)","('BJP', 65090)",1
+LS2014,winner+margin Uttar Pradesh Salempur,"('BJP', 232342)","('BJP', 232342)",1
+LS2014,winner+margin Uttar Pradesh Sambhal,"('BJP', 5174)","('BJP', 5174)",1
+LS2014,winner+margin Uttar Pradesh Sant Kabir Nagar,"('BJP', 97978)","('BJP', 97978)",1
+LS2014,winner+margin Uttar Pradesh Shahjahanpur,"('BJP', 235529)","('BJP', 235529)",1
+LS2014,winner+margin Uttar Pradesh Shrawasti,"('BJP', 85913)","('BJP', 85913)",1
+LS2014,winner+margin Uttar Pradesh Sitapur,"('BJP', 51027)","('BJP', 51027)",1
+LS2014,winner+margin Uttar Pradesh Sultanpur,"('BJP', 178902)","('BJP', 178902)",1
+LS2014,winner+margin Uttar Pradesh Unnao,"('BJP', 310173)","('BJP', 310173)",1
+LS2014,winner+margin Uttar Pradesh Varanasi,"('BJP', 371784)","('BJP', 371784)",1
+LS2014,winner+margin Uttarakhand Almora,"('BJP', 95690)","('BJP', 95690)",1
+LS2014,winner+margin Uttarakhand Garhwal,"('BJP', 184526)","('BJP', 184526)",1
+LS2014,winner+margin Uttarakhand Hardwar,"('BJP', 177822)","('BJP', 177822)",1
+LS2014,winner+margin Uttarakhand Nainital-Udhamsingh Nagar,"('BJP', 284717)","('BJP', 284717)",1
+LS2014,winner+margin Uttarakhand Tehri Garhwal,"('BJP', 192503)","('BJP', 192503)",1
+LS2014,winner+margin West Bengal Alipurduars,"('AITC', 21397)","('AITC', 21397)",1
+LS2014,winner+margin West Bengal Arambagh,"('AITC', 346845)","('AITC', 346845)",1
+LS2014,winner+margin West Bengal Asansol,"('BJP', 70480)","('BJP', 70480)",1
+LS2014,winner+margin West Bengal Baharampur,"('INC', 356567)","('INC', 356567)",1
+LS2014,winner+margin West Bengal Balurghat,"('AITC', 106964)","('AITC', 106964)",1
+LS2014,winner+margin West Bengal Bangaon,"('AITC', 146601)","('AITC', 146601)",1
+LS2014,winner+margin West Bengal Bankura,"('AITC', 98506)","('AITC', 98506)",1
+LS2014,winner+margin West Bengal Barasat,"('AITC', 173141)","('AITC', 173141)",1
+LS2014,winner+margin West Bengal Bardhaman Purba,"('AITC', 114379)","('AITC', 114379)",1
+LS2014,winner+margin West Bengal Barrackpore,"('AITC', 206773)","('AITC', 206773)",1
+LS2014,winner+margin West Bengal Basirhat,"('AITC', 109659)","('AITC', 109659)",1
+LS2014,winner+margin West Bengal Birbhum,"('AITC', 67263)","('AITC', 67263)",1
+LS2014,winner+margin West Bengal Bishnupur,"('AITC', 149685)","('AITC', 149685)",1
+LS2014,winner+margin West Bengal Bolpur,"('AITC', 236112)","('AITC', 236112)",1
+LS2014,winner+margin West Bengal Burdwan - Durgapur,"('AITC', 107331)","('AITC', 107331)",1
+LS2014,winner+margin West Bengal Cooch Behar,"('AITC', 87107)","('AITC', 87107)",1
+LS2014,winner+margin West Bengal Darjeeling,"('BJP', 197239)","('BJP', 197239)",1
+LS2014,winner+margin West Bengal Diamond Harbour,"('AITC', 71298)","('AITC', 71298)",1
+LS2014,winner+margin West Bengal Dum Dum,"('AITC', 154934)","('AITC', 154934)",1
+LS2014,winner+margin West Bengal Ghatal,"('AITC', 260891)","('AITC', 260891)",1
+LS2014,winner+margin West Bengal Hooghly,"('AITC', 189084)","('AITC', 189084)",1
+LS2014,winner+margin West Bengal Howrah,"('AITC', 196956)","('AITC', 196956)",1
+LS2014,winner+margin West Bengal Jadavpur,"('AITC', 125203)","('AITC', 125203)",1
+LS2014,winner+margin West Bengal Jalpaiguri,"('AITC', 69606)","('AITC', 69606)",1
+LS2014,winner+margin West Bengal Jangipur,"('INC', 8161)","('INC', 8161)",1
+LS2014,winner+margin West Bengal Jhargram,"('AITC', 347883)","('AITC', 347883)",1
+LS2014,winner+margin West Bengal Joynagar,"('AITC', 108384)","('AITC', 108384)",1
+LS2014,winner+margin West Bengal Kanthi,"('AITC', 229490)","('AITC', 229490)",1
+LS2014,winner+margin West Bengal Kolkata Dakshin,"('AITC', 136339)","('AITC', 136339)",1
+LS2014,winner+margin West Bengal Kolkata Uttar,"('AITC', 96226)","('AITC', 96226)",1
+LS2014,winner+margin West Bengal Krishnanagar,"('AITC', 71255)","('AITC', 71255)",1
+LS2014,winner+margin West Bengal Maldaha Dakshin,"('INC', 164111)","('INC', 164111)",1
+LS2014,winner+margin West Bengal Maldaha Uttar,"('INC', 65705)","('INC', 65705)",1
+LS2014,winner+margin West Bengal Mathurapur,"('AITC', 138768)","('AITC', 138768)",1
+LS2014,winner+margin West Bengal Medinipur,"('AITC', 185128)","('AITC', 185128)",1
+LS2014,winner+margin West Bengal Murshidabad,"('CPM', 18453)","('CPM', 18453)",1
+LS2014,winner+margin West Bengal Purulia,"('AITC', 153877)","('AITC', 153877)",1
+LS2014,winner+margin West Bengal Raiganj,"('CPM', 1634)","('CPM', 1634)",1
+LS2014,winner+margin West Bengal Ranaghat,"('AITC', 201767)","('AITC', 201767)",1
+LS2014,winner+margin West Bengal Srerampur,"('AITC', 152526)","('AITC', 152526)",1
+LS2014,winner+margin West Bengal Tamluk,"('AITC', 246481)","('AITC', 246481)",1
+LS2014,winner+margin West Bengal Uluberia,"('AITC', 201222)","('AITC', 201222)",1
 LS2024,contested seats,542,542,1
 LS2024,candidates,8359,8359,1
 LS2024,women candidates,800,800,1
@@ -598,6 +1790,933 @@ LS2024,winner+margin Jammu and Kashmir 3,"('JKN', 281794)","('JKN', 281794)",1
 LS2024,winner+margin Jammu and Kashmir 4,"('BJP', 124373)","('BJP', 124373)",1
 LS2024,winner+margin Jammu and Kashmir 5,"('BJP', 135498)","('BJP', 135498)",1
 LS2024,winner+margin Ladakh 1,"('IND', 27862)","('IND', 27862)",1
+AE2023-MadhyaPradesh,contested seats,230,230,1
+AE2023-MadhyaPradesh,candidates,2534,2534,1
+AE2023-MadhyaPradesh,women candidates,252,252,1
+AE2023-MadhyaPradesh,women elected,27,27,1
+AE2023-MadhyaPradesh,electors,56057953,56057953,1
+AE2023-MadhyaPradesh,voters at booths (male),22503473,22503473,1
+AE2023-MadhyaPradesh,deposits lost,2041,2041,1
+AE2023-MadhyaPradesh,valid votes,43065512,43065512,1
+AE2023-MadhyaPradesh,NOTA votes,427710,427710,1
+AE2023-MadhyaPradesh,party AAAP contested,66,66,1
+AE2023-MadhyaPradesh,party AAAP won,0,0,1
+AE2023-MadhyaPradesh,party AAAP votes,233458,233458,1
+AE2023-MadhyaPradesh,party BJP contested,230,230,1
+AE2023-MadhyaPradesh,party BJP won,163,163,1
+AE2023-MadhyaPradesh,party BJP votes,21116197,21116197,1
+AE2023-MadhyaPradesh,party BSP contested,181,181,1
+AE2023-MadhyaPradesh,party BSP won,0,0,1
+AE2023-MadhyaPradesh,party BSP votes,1477202,1477202,1
+AE2023-MadhyaPradesh,party CPI(M) contested,4,4,1
+AE2023-MadhyaPradesh,party CPI(M) won,0,0,1
+AE2023-MadhyaPradesh,party CPI(M) votes,5880,5880,1
+AE2023-MadhyaPradesh,party INC contested,230,230,1
+AE2023-MadhyaPradesh,party INC won,66,66,1
+AE2023-MadhyaPradesh,party INC votes,17571582,17571582,1
+AE2023-MadhyaPradesh,party AIFB contested,7,7,1
+AE2023-MadhyaPradesh,party AIFB won,0,0,1
+AE2023-MadhyaPradesh,party AIFB votes,2399,2399,1
+AE2023-MadhyaPradesh,party AIMIM contested,4,4,1
+AE2023-MadhyaPradesh,party AIMIM won,0,0,1
+AE2023-MadhyaPradesh,party AIMIM votes,38616,38616,1
+AE2023-MadhyaPradesh,party CPI contested,9,9,1
+AE2023-MadhyaPradesh,party CPI won,0,0,1
+AE2023-MadhyaPradesh,party CPI votes,14888,14888,1
+AE2023-MadhyaPradesh,party JD(U) contested,10,10,1
+AE2023-MadhyaPradesh,party JD(U) won,0,0,1
+AE2023-MadhyaPradesh,party JD(U) votes,7034,7034,1
+AE2023-MadhyaPradesh,party LJPRV contested,2,2,1
+AE2023-MadhyaPradesh,party LJPRV won,0,0,1
+AE2023-MadhyaPradesh,party LJPRV votes,930,930,1
+AE2023-MadhyaPradesh,party SP contested,71,71,1
+AE2023-MadhyaPradesh,party SP won,0,0,1
+AE2023-MadhyaPradesh,party SP votes,197935,197935,1
+AE2023-MadhyaPradesh,party AACP contested,1,1,1
+AE2023-MadhyaPradesh,party AACP won,0,0,1
+AE2023-MadhyaPradesh,party AACP votes,1063,1063,1
+AE2023-MadhyaPradesh,party AAPP contested,1,1,1
+AE2023-MadhyaPradesh,party AAPP won,0,0,1
+AE2023-MadhyaPradesh,party AAPP votes,3029,3029,1
+AE2023-MadhyaPradesh,party AaSamP contested,3,3,1
+AE2023-MadhyaPradesh,party AaSamP won,0,0,1
+AE2023-MadhyaPradesh,party AaSamP votes,1476,1476,1
+AE2023-MadhyaPradesh,party ABASP contested,3,3,1
+AE2023-MadhyaPradesh,party ABASP won,0,0,1
+AE2023-MadhyaPradesh,party ABASP votes,1597,1597,1
+AE2023-MadhyaPradesh,party AHBCD contested,1,1,1
+AE2023-MadhyaPradesh,party AHBCD won,0,0,1
+AE2023-MadhyaPradesh,party AHBCD votes,44,44,1
+AE2023-MadhyaPradesh,party AKBHAD contested,1,1,1
+AE2023-MadhyaPradesh,party AKBHAD won,0,0,1
+AE2023-MadhyaPradesh,party AKBHAD votes,132,132,1
+AE2023-MadhyaPradesh,party AKNDBRTSMR contested,5,5,1
+AE2023-MadhyaPradesh,party AKNDBRTSMR won,0,0,1
+AE2023-MadhyaPradesh,party AKNDBRTSMR votes,1284,1284,1
+AE2023-MadhyaPradesh,party AMBHRTP contested,5,5,1
+AE2023-MadhyaPradesh,party AMBHRTP won,0,0,1
+AE2023-MadhyaPradesh,party AMBHRTP votes,2045,2045,1
+AE2023-MadhyaPradesh,party ANSP contested,1,1,1
+AE2023-MadhyaPradesh,party ANSP won,0,0,1
+AE2023-MadhyaPradesh,party ANSP votes,867,867,1
+AE2023-MadhyaPradesh,party APKGNTRP contested,5,5,1
+AE2023-MadhyaPradesh,party APKGNTRP won,0,0,1
+AE2023-MadhyaPradesh,party APKGNTRP votes,1646,1646,1
+AE2023-MadhyaPradesh,party APoI contested,2,2,1
+AE2023-MadhyaPradesh,party APoI won,0,0,1
+AE2023-MadhyaPradesh,party APoI votes,491,491,1
+AE2023-MadhyaPradesh,party ASPKR contested,86,86,1
+AE2023-MadhyaPradesh,party ASPKR won,0,0,1
+AE2023-MadhyaPradesh,party ASPKR votes,142421,142421,1
+AE2023-MadhyaPradesh,party AZSP contested,2,2,1
+AE2023-MadhyaPradesh,party AZSP won,0,0,1
+AE2023-MadhyaPradesh,party AZSP votes,741,741,1
+AE2023-MadhyaPradesh,party BGDRPP contested,3,3,1
+AE2023-MadhyaPradesh,party BGDRPP won,0,0,1
+AE2023-MadhyaPradesh,party BGDRPP votes,619,619,1
+AE2023-MadhyaPradesh,party BGVP contested,5,5,1
+AE2023-MadhyaPradesh,party BGVP won,0,0,1
+AE2023-MadhyaPradesh,party BGVP votes,846,846,1
+AE2023-MadhyaPradesh,party BGWP contested,2,2,1
+AE2023-MadhyaPradesh,party BGWP won,0,0,1
+AE2023-MadhyaPradesh,party BGWP votes,1439,1439,1
+AE2023-MadhyaPradesh,party BHJMP contested,7,7,1
+AE2023-MadhyaPradesh,party BHJMP won,0,0,1
+AE2023-MadhyaPradesh,party BHJMP votes,1949,1949,1
+AE2023-MadhyaPradesh,party BHRTADVSIP contested,8,8,1
+AE2023-MadhyaPradesh,party BHRTADVSIP won,1,1,1
+AE2023-MadhyaPradesh,party BHRTADVSIP votes,106092,106092,1
+AE2023-MadhyaPradesh,party BHRTGNRJP contested,1,1,1
+AE2023-MadhyaPradesh,party BHRTGNRJP won,0,0,1
+AE2023-MadhyaPradesh,party BHRTGNRJP votes,4109,4109,1
+AE2023-MadhyaPradesh,party BHRTSBHTP contested,4,4,1
+AE2023-MadhyaPradesh,party BHRTSBHTP won,0,0,1
+AE2023-MadhyaPradesh,party BHRTSBHTP votes,866,866,1
+AE2023-MadhyaPradesh,party BHUDRP contested,4,4,1
+AE2023-MadhyaPradesh,party BHUDRP won,0,0,1
+AE2023-MadhyaPradesh,party BHUDRP votes,3811,3811,1
+AE2023-MadhyaPradesh,party BKSP contested,1,1,1
+AE2023-MadhyaPradesh,party BKSP won,0,0,1
+AE2023-MadhyaPradesh,party BKSP votes,636,636,1
+AE2023-MadhyaPradesh,party BMJP contested,2,2,1
+AE2023-MadhyaPradesh,party BMJP won,0,0,1
+AE2023-MadhyaPradesh,party BMJP votes,255,255,1
+AE2023-MadhyaPradesh,party BMUP contested,25,25,1
+AE2023-MadhyaPradesh,party BMUP won,0,0,1
+AE2023-MadhyaPradesh,party BMUP votes,12533,12533,1
+AE2023-MadhyaPradesh,party BRAPMND contested,1,1,1
+AE2023-MadhyaPradesh,party BRAPMND won,0,0,1
+AE2023-MadhyaPradesh,party BRAPMND votes,1161,1161,1
+AE2023-MadhyaPradesh,party BRTSRNMYGP contested,2,2,1
+AE2023-MadhyaPradesh,party BRTSRNMYGP won,0,0,1
+AE2023-MadhyaPradesh,party BRTSRNMYGP votes,790,790,1
+AE2023-MadhyaPradesh,party BSaP contested,1,1,1
+AE2023-MadhyaPradesh,party BSaP won,0,0,1
+AE2023-MadhyaPradesh,party BSaP votes,3216,3216,1
+AE2023-MadhyaPradesh,party BSCP contested,52,52,1
+AE2023-MadhyaPradesh,party BSCP won,0,0,1
+AE2023-MadhyaPradesh,party BSCP votes,56872,56872,1
+AE2023-MadhyaPradesh,party BSKRP contested,3,3,1
+AE2023-MadhyaPradesh,party BSKRP won,0,0,1
+AE2023-MadhyaPradesh,party BSKRP votes,551,551,1
+AE2023-MadhyaPradesh,party BTP contested,2,2,1
+AE2023-MadhyaPradesh,party BTP won,0,0,1
+AE2023-MadhyaPradesh,party BTP votes,1190,1190,1
+AE2023-MadhyaPradesh,party BVD contested,2,2,1
+AE2023-MadhyaPradesh,party BVD won,0,0,1
+AE2023-MadhyaPradesh,party BVD votes,1398,1398,1
+AE2023-MadhyaPradesh,party GGP contested,37,37,1
+AE2023-MadhyaPradesh,party GGP won,0,0,1
+AE2023-MadhyaPradesh,party GGP votes,400026,400026,1
+AE2023-MadhyaPradesh,party GNASURKP contested,10,10,1
+AE2023-MadhyaPradesh,party GNASURKP won,0,0,1
+AE2023-MadhyaPradesh,party GNASURKP votes,8016,8016,1
+AE2023-MadhyaPradesh,party INDPPLSADH contested,13,13,1
+AE2023-MadhyaPradesh,party INDPPLSADH won,0,0,1
+AE2023-MadhyaPradesh,party INDPPLSADH votes,2736,2736,1
+AE2023-MadhyaPradesh,party JAC contested,5,5,1
+AE2023-MadhyaPradesh,party JAC won,0,0,1
+AE2023-MadhyaPradesh,party JAC votes,1625,1625,1
+AE2023-MadhyaPradesh,party JANADIP contested,35,35,1
+AE2023-MadhyaPradesh,party JANADIP won,0,0,1
+AE2023-MadhyaPradesh,party JANADIP votes,17151,17151,1
+AE2023-MadhyaPradesh,party JASP contested,1,1,1
+AE2023-MadhyaPradesh,party JASP won,0,0,1
+AE2023-MadhyaPradesh,party JASP votes,199,199,1
+AE2023-MadhyaPradesh,party JKiP contested,1,1,1
+AE2023-MadhyaPradesh,party JKiP won,0,0,1
+AE2023-MadhyaPradesh,party JKiP votes,1236,1236,1
+AE2023-MadhyaPradesh,party JLokP contested,2,2,1
+AE2023-MadhyaPradesh,party JLokP won,0,0,1
+AE2023-MadhyaPradesh,party JLokP votes,481,481,1
+AE2023-MadhyaPradesh,party JNSGNDWP contested,2,2,1
+AE2023-MadhyaPradesh,party JNSGNDWP won,0,0,1
+AE2023-MadhyaPradesh,party JNSGNDWP votes,1656,1656,1
+AE2023-MadhyaPradesh,party JPJD contested,4,4,1
+AE2023-MadhyaPradesh,party JPJD won,0,0,1
+AE2023-MadhyaPradesh,party JPJD votes,1390,1390,1
+AE2023-MadhyaPradesh,party JSDP contested,2,2,1
+AE2023-MadhyaPradesh,party JSDP won,0,0,1
+AE2023-MadhyaPradesh,party JSDP votes,941,941,1
+AE2023-MadhyaPradesh,party KRJAP contested,4,4,1
+AE2023-MadhyaPradesh,party KRJAP won,0,0,1
+AE2023-MadhyaPradesh,party KRJAP votes,5785,5785,1
+AE2023-MadhyaPradesh,party LSMP contested,2,2,1
+AE2023-MadhyaPradesh,party LSMP won,0,0,1
+AE2023-MadhyaPradesh,party LSMP votes,1941,1941,1
+AE2023-MadhyaPradesh,party LSWP contested,2,2,1
+AE2023-MadhyaPradesh,party LSWP won,0,0,1
+AE2023-MadhyaPradesh,party LSWP votes,598,598,1
+AE2023-MadhyaPradesh,party LTSP contested,1,1,1
+AE2023-MadhyaPradesh,party LTSP won,0,0,1
+AE2023-MadhyaPradesh,party LTSP votes,882,882,1
+AE2023-MadhyaPradesh,party MKRP contested,3,3,1
+AE2023-MadhyaPradesh,party MKRP won,0,0,1
+AE2023-MadhyaPradesh,party MKRP votes,2169,2169,1
+AE2023-MadhyaPradesh,party MLCNG contested,1,1,1
+AE2023-MadhyaPradesh,party MLCNG won,0,0,1
+AE2023-MadhyaPradesh,party MLCNG votes,511,511,1
+AE2023-MadhyaPradesh,party MPJVP contested,2,2,1
+AE2023-MadhyaPradesh,party MPJVP won,0,0,1
+AE2023-MadhyaPradesh,party MPJVP votes,290,290,1
+AE2023-MadhyaPradesh,party NDS contested,2,2,1
+AE2023-MadhyaPradesh,party NDS won,0,0,1
+AE2023-MadhyaPradesh,party NDS votes,484,484,1
+AE2023-MadhyaPradesh,party NJP contested,2,2,1
+AE2023-MadhyaPradesh,party NJP won,0,0,1
+AE2023-MadhyaPradesh,party NJP votes,218,218,1
+AE2023-MadhyaPradesh,party NNS contested,1,1,1
+AE2023-MadhyaPradesh,party NNS won,0,0,1
+AE2023-MadhyaPradesh,party NNS votes,673,673,1
+AE2023-MadhyaPradesh,party NVDYJP contested,1,1,1
+AE2023-MadhyaPradesh,party NVDYJP won,0,0,1
+AE2023-MadhyaPradesh,party NVDYJP votes,258,258,1
+AE2023-MadhyaPradesh,party NWLP contested,7,7,1
+AE2023-MadhyaPradesh,party NWLP won,0,0,1
+AE2023-MadhyaPradesh,party NWLP votes,2008,2008,1
+AE2023-MadhyaPradesh,party NYP contested,2,2,1
+AE2023-MadhyaPradesh,party NYP won,0,0,1
+AE2023-MadhyaPradesh,party NYP votes,493,493,1
+AE2023-MadhyaPradesh,party PBI contested,1,1,1
+AE2023-MadhyaPradesh,party PBI won,0,0,1
+AE2023-MadhyaPradesh,party PBI votes,1218,1218,1
+AE2023-MadhyaPradesh,party PHJSP contested,1,1,1
+AE2023-MadhyaPradesh,party PHJSP won,0,0,1
+AE2023-MadhyaPradesh,party PHJSP votes,9603,9603,1
+AE2023-MadhyaPradesh,party PPID contested,33,33,1
+AE2023-MadhyaPradesh,party PPID won,0,0,1
+AE2023-MadhyaPradesh,party PPID votes,18762,18762,1
+AE2023-MadhyaPradesh,party PRVPOI contested,6,6,1
+AE2023-MadhyaPradesh,party PRVPOI won,0,0,1
+AE2023-MadhyaPradesh,party PRVPOI votes,1727,1727,1
+AE2023-MadhyaPradesh,party PSJP contested,1,1,1
+AE2023-MadhyaPradesh,party PSJP won,0,0,1
+AE2023-MadhyaPradesh,party PSJP votes,221,221,1
+AE2023-MadhyaPradesh,party PSPU contested,5,5,1
+AE2023-MadhyaPradesh,party PSPU won,0,0,1
+AE2023-MadhyaPradesh,party PSPU votes,1553,1553,1
+AE2023-MadhyaPradesh,party PuPP contested,6,6,1
+AE2023-MadhyaPradesh,party PuPP won,0,0,1
+AE2023-MadhyaPradesh,party PuPP votes,2447,2447,1
+AE2023-MadhyaPradesh,party RaNP contested,2,2,1
+AE2023-MadhyaPradesh,party RaNP won,0,0,1
+AE2023-MadhyaPradesh,party RaNP votes,373,373,1
+AE2023-MadhyaPradesh,party RGOP contested,8,8,1
+AE2023-MadhyaPradesh,party RGOP won,0,0,1
+AE2023-MadhyaPradesh,party RGOP votes,8214,8214,1
+AE2023-MadhyaPradesh,party RKSP contested,1,1,1
+AE2023-MadhyaPradesh,party RKSP won,0,0,1
+AE2023-MadhyaPradesh,party RKSP votes,234,234,1
+AE2023-MadhyaPradesh,party RMGP contested,2,2,1
+AE2023-MadhyaPradesh,party RMGP won,0,0,1
+AE2023-MadhyaPradesh,party RMGP votes,964,964,1
+AE2023-MadhyaPradesh,party RPI(A) contested,6,6,1
+AE2023-MadhyaPradesh,party RPI(A) won,0,0,1
+AE2023-MadhyaPradesh,party RPI(A) votes,4489,4489,1
+AE2023-MadhyaPradesh,party RRSM contested,1,1,1
+AE2023-MadhyaPradesh,party RRSM won,0,0,1
+AE2023-MadhyaPradesh,party RRSM votes,942,942,1
+AE2023-MadhyaPradesh,party RSHTNP contested,2,2,1
+AE2023-MadhyaPradesh,party RSHTNP won,0,0,1
+AE2023-MadhyaPradesh,party RSHTNP votes,1402,1402,1
+AE2023-MadhyaPradesh,party RSHTPRTBAP contested,1,1,1
+AE2023-MadhyaPradesh,party RSHTPRTBAP won,0,0,1
+AE2023-MadhyaPradesh,party RSHTPRTBAP votes,664,664,1
+AE2023-MadhyaPradesh,party RSMD contested,2,2,1
+AE2023-MadhyaPradesh,party RSMD won,0,0,1
+AE2023-MadhyaPradesh,party RSMD votes,457,457,1
+AE2023-MadhyaPradesh,party RSPS contested,2,2,1
+AE2023-MadhyaPradesh,party RSPS won,0,0,1
+AE2023-MadhyaPradesh,party RSPS votes,794,794,1
+AE2023-MadhyaPradesh,party RSTWDIBHRT contested,6,6,1
+AE2023-MadhyaPradesh,party RSTWDIBHRT won,0,0,1
+AE2023-MadhyaPradesh,party RSTWDIBHRT votes,3633,3633,1
+AE2023-MadhyaPradesh,party RTJAWP contested,2,2,1
+AE2023-MadhyaPradesh,party RTJAWP won,0,0,1
+AE2023-MadhyaPradesh,party RTJAWP votes,576,576,1
+AE2023-MadhyaPradesh,party RTJSD contested,1,1,1
+AE2023-MadhyaPradesh,party RTJSD won,0,0,1
+AE2023-MadhyaPradesh,party RTJSD votes,278,278,1
+AE2023-MadhyaPradesh,party RTORP contested,5,5,1
+AE2023-MadhyaPradesh,party RTORP won,0,0,1
+AE2023-MadhyaPradesh,party RTORP votes,2177,2177,1
+AE2023-MadhyaPradesh,party SADSP contested,3,3,1
+AE2023-MadhyaPradesh,party SADSP won,0,0,1
+AE2023-MadhyaPradesh,party SADSP votes,2273,2273,1
+AE2023-MadhyaPradesh,party SAJD contested,1,1,1
+AE2023-MadhyaPradesh,party SAJD won,0,0,1
+AE2023-MadhyaPradesh,party SAJD votes,627,627,1
+AE2023-MadhyaPradesh,party SamSP contested,2,2,1
+AE2023-MadhyaPradesh,party SamSP won,0,0,1
+AE2023-MadhyaPradesh,party SamSP votes,228,228,1
+AE2023-MadhyaPradesh,party SaSP contested,1,1,1
+AE2023-MadhyaPradesh,party SaSP won,0,0,1
+AE2023-MadhyaPradesh,party SaSP votes,171,171,1
+AE2023-MadhyaPradesh,party SDP(MP) contested,2,2,1
+AE2023-MadhyaPradesh,party SDP(MP) won,0,0,1
+AE2023-MadhyaPradesh,party SDP(MP) votes,474,474,1
+AE2023-MadhyaPradesh,party SDPI contested,5,5,1
+AE2023-MadhyaPradesh,party SDPI won,0,0,1
+AE2023-MadhyaPradesh,party SDPI votes,2534,2534,1
+AE2023-MadhyaPradesh,party SMARTIP contested,1,1,1
+AE2023-MadhyaPradesh,party SMARTIP won,0,0,1
+AE2023-MadhyaPradesh,party SMARTIP votes,568,568,1
+AE2023-MadhyaPradesh,party SMTMLOKSMJ contested,6,6,1
+AE2023-MadhyaPradesh,party SMTMLOKSMJ won,0,0,1
+AE2023-MadhyaPradesh,party SMTMLOKSMJ votes,1525,1525,1
+AE2023-MadhyaPradesh,party SNJSP contested,1,1,1
+AE2023-MadhyaPradesh,party SNJSP won,0,0,1
+AE2023-MadhyaPradesh,party SNJSP votes,317,317,1
+AE2023-MadhyaPradesh,party SPAKP contested,9,9,1
+AE2023-MadhyaPradesh,party SPAKP won,0,0,1
+AE2023-MadhyaPradesh,party SPAKP votes,6855,6855,1
+AE2023-MadhyaPradesh,party SUCI contested,8,8,1
+AE2023-MadhyaPradesh,party SUCI won,0,0,1
+AE2023-MadhyaPradesh,party SUCI votes,2767,2767,1
+AE2023-MadhyaPradesh,party SWAJANPA contested,1,1,1
+AE2023-MadhyaPradesh,party SWAJANPA won,0,0,1
+AE2023-MadhyaPradesh,party SWAJANPA votes,362,362,1
+AE2023-MadhyaPradesh,party SWJP contested,1,1,1
+AE2023-MadhyaPradesh,party SWJP won,0,0,1
+AE2023-MadhyaPradesh,party SWJP votes,1392,1392,1
+AE2023-MadhyaPradesh,party SYKTKP contested,1,1,1
+AE2023-MadhyaPradesh,party SYKTKP won,0,0,1
+AE2023-MadhyaPradesh,party SYKTKP votes,352,352,1
+AE2023-MadhyaPradesh,party UNP contested,2,2,1
+AE2023-MadhyaPradesh,party UNP won,0,0,1
+AE2023-MadhyaPradesh,party UNP votes,393,393,1
+AE2023-MadhyaPradesh,party VBA contested,3,3,1
+AE2023-MadhyaPradesh,party VBA won,0,0,1
+AE2023-MadhyaPradesh,party VBA votes,2190,2190,1
+AE2023-MadhyaPradesh,party VBP contested,9,9,1
+AE2023-MadhyaPradesh,party VBP won,0,0,1
+AE2023-MadhyaPradesh,party VBP votes,7330,7330,1
+AE2023-MadhyaPradesh,party VINPA contested,1,1,1
+AE2023-MadhyaPradesh,party VINPA won,0,0,1
+AE2023-MadhyaPradesh,party VINPA votes,315,315,1
+AE2023-MadhyaPradesh,party VNDHYJNTP contested,20,20,1
+AE2023-MadhyaPradesh,party VNDHYJNTP won,0,0,1
+AE2023-MadhyaPradesh,party VNDHYJNTP votes,41204,41204,1
+AE2023-MadhyaPradesh,party IND contested,1166,1166,1
+AE2023-MadhyaPradesh,party IND won,0,0,1
+AE2023-MadhyaPradesh,party IND votes,1459850,1459850,1
+AE2023-Mizoram,contested seats,40,40,1
+AE2023-Mizoram,candidates,174,174,1
+AE2023-Mizoram,women candidates,18,18,1
+AE2023-Mizoram,women elected,3,3,1
+AE2023-Mizoram,electors,857063,857063,1
+AE2023-Mizoram,voters at booths (male),330650,330650,1
+AE2023-Mizoram,deposits lost,68,68,1
+AE2023-Mizoram,valid votes,699867,699867,1
+AE2023-Mizoram,NOTA votes,2779,2779,1
+AE2023-Mizoram,party AAAP contested,4,4,1
+AE2023-Mizoram,party AAAP won,0,0,1
+AE2023-Mizoram,party AAAP votes,615,615,1
+AE2023-Mizoram,party BJP contested,23,23,1
+AE2023-Mizoram,party BJP won,2,2,1
+AE2023-Mizoram,party BJP votes,35524,35524,1
+AE2023-Mizoram,party INC contested,40,40,1
+AE2023-Mizoram,party INC won,1,1,1
+AE2023-Mizoram,party INC votes,146172,146172,1
+AE2023-Mizoram,party MNF contested,40,40,1
+AE2023-Mizoram,party MNF won,10,10,1
+AE2023-Mizoram,party MNF votes,246676,246676,1
+AE2023-Mizoram,party ZPM contested,40,40,1
+AE2023-Mizoram,party ZPM won,27,27,1
+AE2023-Mizoram,party ZPM votes,266127,266127,1
+AE2023-Mizoram,party IND contested,27,27,1
+AE2023-Mizoram,party IND won,0,0,1
+AE2023-Mizoram,party IND votes,4753,4753,1
+AE2023-Rajasthan,contested seats,200,200,1
+AE2023-Rajasthan,candidates,1875,1875,1
+AE2023-Rajasthan,women candidates,183,183,1
+AE2023-Rajasthan,women elected,20,20,1
+AE2023-Rajasthan,electors,52931152,52931152,1
+AE2023-Rajasthan,voters at booths (male),20487861,20487861,1
+AE2023-Rajasthan,deposits lost,1421,1421,1
+AE2023-Rajasthan,valid votes,39447716,39447716,1
+AE2023-Rajasthan,NOTA votes,383107,383107,1
+AE2023-Rajasthan,party AAAP contested,86,86,1
+AE2023-Rajasthan,party AAAP won,0,0,1
+AE2023-Rajasthan,party AAAP votes,160649,160649,1
+AE2023-Rajasthan,party BJP contested,200,200,1
+AE2023-Rajasthan,party BJP won,115,115,1
+AE2023-Rajasthan,party BJP votes,16608741,16608741,1
+AE2023-Rajasthan,party BSP contested,185,185,1
+AE2023-Rajasthan,party BSP won,2,2,1
+AE2023-Rajasthan,party BSP votes,721554,721554,1
+AE2023-Rajasthan,party CPI(M) contested,17,17,1
+AE2023-Rajasthan,party CPI(M) won,0,0,1
+AE2023-Rajasthan,party CPI(M) votes,382378,382378,1
+AE2023-Rajasthan,party INC contested,199,199,1
+AE2023-Rajasthan,party INC won,70,70,1
+AE2023-Rajasthan,party INC votes,15763069,15763069,1
+AE2023-Rajasthan,party RLTP contested,78,78,1
+AE2023-Rajasthan,party RLTP won,1,1,1
+AE2023-Rajasthan,party RLTP votes,946209,946209,1
+AE2023-Rajasthan,party AIMIM contested,10,10,1
+AE2023-Rajasthan,party AIMIM won,0,0,1
+AE2023-Rajasthan,party AIMIM votes,4342,4342,1
+AE2023-Rajasthan,party CPI contested,9,9,1
+AE2023-Rajasthan,party CPI won,0,0,1
+AE2023-Rajasthan,party CPI votes,14954,14954,1
+AE2023-Rajasthan,party CPI(ML)(L) contested,3,3,1
+AE2023-Rajasthan,party CPI(ML)(L) won,0,0,1
+AE2023-Rajasthan,party CPI(ML)(L) votes,4065,4065,1
+AE2023-Rajasthan,party JNJP contested,20,20,1
+AE2023-Rajasthan,party JNJP won,0,0,1
+AE2023-Rajasthan,party JNJP votes,57288,57288,1
+AE2023-Rajasthan,party LJPRV contested,9,9,1
+AE2023-Rajasthan,party LJPRV won,0,0,1
+AE2023-Rajasthan,party LJPRV votes,3181,3181,1
+AE2023-Rajasthan,party SHS contested,1,1,1
+AE2023-Rajasthan,party SHS won,0,0,1
+AE2023-Rajasthan,party SHS votes,57823,57823,1
+AE2023-Rajasthan,party SP contested,5,5,1
+AE2023-Rajasthan,party SP won,0,0,1
+AE2023-Rajasthan,party SP votes,3952,3952,1
+AE2023-Rajasthan,party AADMPRVTNP contested,4,4,1
+AE2023-Rajasthan,party AADMPRVTNP won,0,0,1
+AE2023-Rajasthan,party AADMPRVTNP votes,1362,1362,1
+AE2023-Rajasthan,party ABCD(A) contested,1,1,1
+AE2023-Rajasthan,party ABCD(A) won,0,0,1
+AE2023-Rajasthan,party ABCD(A) votes,1060,1060,1
+AE2023-Rajasthan,party AKBAP contested,1,1,1
+AE2023-Rajasthan,party AKBAP won,0,0,1
+AE2023-Rajasthan,party AKBAP votes,172,172,1
+AE2023-Rajasthan,party ALP contested,11,11,1
+AE2023-Rajasthan,party ALP won,0,0,1
+AE2023-Rajasthan,party ALP votes,9772,9772,1
+AE2023-Rajasthan,party AMJNMTP contested,3,3,1
+AE2023-Rajasthan,party AMJNMTP won,0,0,1
+AE2023-Rajasthan,party AMJNMTP votes,2196,2196,1
+AE2023-Rajasthan,party APoI contested,5,5,1
+AE2023-Rajasthan,party APoI won,0,0,1
+AE2023-Rajasthan,party APoI votes,2504,2504,1
+AE2023-Rajasthan,party ARJP contested,21,21,1
+AE2023-Rajasthan,party ARJP won,0,0,1
+AE2023-Rajasthan,party ARJP votes,23503,23503,1
+AE2023-Rajasthan,party ASPKR contested,48,48,1
+AE2023-Rajasthan,party ASPKR won,0,0,1
+AE2023-Rajasthan,party ASPKR votes,355259,355259,1
+AE2023-Rajasthan,party ASSP contested,4,4,1
+AE2023-Rajasthan,party ASSP won,0,0,1
+AE2023-Rajasthan,party ASSP votes,4584,4584,1
+AE2023-Rajasthan,party BaJD contested,1,1,1
+AE2023-Rajasthan,party BaJD won,0,0,1
+AE2023-Rajasthan,party BaJD votes,363,363,1
+AE2023-Rajasthan,party BHNKP contested,1,1,1
+AE2023-Rajasthan,party BHNKP won,0,0,1
+AE2023-Rajasthan,party BHNKP votes,454,454,1
+AE2023-Rajasthan,party BHRTADVSIP contested,27,27,1
+AE2023-Rajasthan,party BHRTADVSIP won,3,3,1
+AE2023-Rajasthan,party BHRTADVSIP votes,929969,929969,1
+AE2023-Rajasthan,party BHTJP contested,1,1,1
+AE2023-Rajasthan,party BHTJP won,0,0,1
+AE2023-Rajasthan,party BHTJP votes,185,185,1
+AE2023-Rajasthan,party BHYUJEP contested,4,4,1
+AE2023-Rajasthan,party BHYUJEP won,0,0,1
+AE2023-Rajasthan,party BHYUJEP votes,2045,2045,1
+AE2023-Rajasthan,party BJSTP contested,1,1,1
+AE2023-Rajasthan,party BJSTP won,0,0,1
+AE2023-Rajasthan,party BJSTP votes,110,110,1
+AE2023-Rajasthan,party BLokSP contested,1,1,1
+AE2023-Rajasthan,party BLokSP won,0,0,1
+AE2023-Rajasthan,party BLokSP votes,594,594,1
+AE2023-Rajasthan,party BMAP contested,1,1,1
+AE2023-Rajasthan,party BMAP won,0,0,1
+AE2023-Rajasthan,party BMAP votes,1159,1159,1
+AE2023-Rajasthan,party BMUP contested,18,18,1
+AE2023-Rajasthan,party BMUP won,0,0,1
+AE2023-Rajasthan,party BMUP votes,11995,11995,1
+AE2023-Rajasthan,party BPLP contested,1,1,1
+AE2023-Rajasthan,party BPLP won,0,0,1
+AE2023-Rajasthan,party BPLP votes,888,888,1
+AE2023-Rajasthan,party BSSPA contested,1,1,1
+AE2023-Rajasthan,party BSSPA won,0,0,1
+AE2023-Rajasthan,party BSSPA votes,1388,1388,1
+AE2023-Rajasthan,party BSSSSP contested,3,3,1
+AE2023-Rajasthan,party BSSSSP won,0,0,1
+AE2023-Rajasthan,party BSSSSP votes,2593,2593,1
+AE2023-Rajasthan,party BTC contested,10,10,1
+AE2023-Rajasthan,party BTC won,0,0,1
+AE2023-Rajasthan,party BTC votes,10908,10908,1
+AE2023-Rajasthan,party BTP contested,17,17,1
+AE2023-Rajasthan,party BTP won,0,0,1
+AE2023-Rajasthan,party BTP votes,97426,97426,1
+AE2023-Rajasthan,party GNASURKP contested,3,3,1
+AE2023-Rajasthan,party GNASURKP won,0,0,1
+AE2023-Rajasthan,party GNASURKP votes,757,757,1
+AE2023-Rajasthan,party HJP contested,2,2,1
+AE2023-Rajasthan,party HJP won,0,0,1
+AE2023-Rajasthan,party HJP votes,800,800,1
+AE2023-Rajasthan,party IICR contested,1,1,1
+AE2023-Rajasthan,party IICR won,0,0,1
+AE2023-Rajasthan,party IICR votes,755,755,1
+AE2023-Rajasthan,party IPGP contested,22,22,1
+AE2023-Rajasthan,party IPGP won,0,0,1
+AE2023-Rajasthan,party IPGP votes,17528,17528,1
+AE2023-Rajasthan,party JAC contested,4,4,1
+AE2023-Rajasthan,party JAC won,0,0,1
+AE2023-Rajasthan,party JAC votes,2187,2187,1
+AE2023-Rajasthan,party JASP contested,1,1,1
+AE2023-Rajasthan,party JASP won,0,0,1
+AE2023-Rajasthan,party JASP votes,170,170,1
+AE2023-Rajasthan,party JHNDCGP contested,2,2,1
+AE2023-Rajasthan,party JHNDCGP won,0,0,1
+AE2023-Rajasthan,party JHNDCGP votes,1352,1352,1
+AE2023-Rajasthan,party JMBP contested,1,1,1
+AE2023-Rajasthan,party JMBP won,0,0,1
+AE2023-Rajasthan,party JMBP votes,237,237,1
+AE2023-Rajasthan,party JSR contested,1,1,1
+AE2023-Rajasthan,party JSR won,0,0,1
+AE2023-Rajasthan,party JSR votes,47032,47032,1
+AE2023-Rajasthan,party JSVP contested,1,1,1
+AE2023-Rajasthan,party JSVP won,0,0,1
+AE2023-Rajasthan,party JSVP votes,101,101,1
+AE2023-Rajasthan,party LOKJANP contested,1,1,1
+AE2023-Rajasthan,party LOKJANP won,0,0,1
+AE2023-Rajasthan,party LOKJANP votes,81,81,1
+AE2023-Rajasthan,party MCPI contested,1,1,1
+AE2023-Rajasthan,party MCPI won,0,0,1
+AE2023-Rajasthan,party MCPI votes,290,290,1
+AE2023-Rajasthan,party MKAD contested,2,2,1
+AE2023-Rajasthan,party MKAD won,0,0,1
+AE2023-Rajasthan,party MKAD votes,1559,1559,1
+AE2023-Rajasthan,party nafp contested,1,1,1
+AE2023-Rajasthan,party nafp won,0,0,1
+AE2023-Rajasthan,party nafp votes,208,208,1
+AE2023-Rajasthan,party NHP contested,2,2,1
+AE2023-Rajasthan,party NHP won,0,0,1
+AE2023-Rajasthan,party NHP votes,157,157,1
+AE2023-Rajasthan,party NJMP contested,6,6,1
+AE2023-Rajasthan,party NJMP won,0,0,1
+AE2023-Rajasthan,party NJMP votes,4137,4137,1
+AE2023-Rajasthan,party PHCPP contested,1,1,1
+AE2023-Rajasthan,party PHCPP won,0,0,1
+AE2023-Rajasthan,party PHCPP votes,1426,1426,1
+AE2023-Rajasthan,party PLBP contested,2,2,1
+AE2023-Rajasthan,party PLBP won,0,0,1
+AE2023-Rajasthan,party PLBP votes,143,143,1
+AE2023-Rajasthan,party PPID contested,4,4,1
+AE2023-Rajasthan,party PPID won,0,0,1
+AE2023-Rajasthan,party PPID votes,1415,1415,1
+AE2023-Rajasthan,party PRVPOI contested,5,5,1
+AE2023-Rajasthan,party PRVPOI won,0,0,1
+AE2023-Rajasthan,party PRVPOI votes,2439,2439,1
+AE2023-Rajasthan,party PuPP contested,2,2,1
+AE2023-Rajasthan,party PuPP won,0,0,1
+AE2023-Rajasthan,party PuPP votes,1848,1848,1
+AE2023-Rajasthan,party RaJPa contested,1,1,1
+AE2023-Rajasthan,party RaJPa won,0,0,1
+AE2023-Rajasthan,party RaJPa votes,90,90,1
+AE2023-Rajasthan,party RBD contested,1,1,1
+AE2023-Rajasthan,party RBD won,0,0,1
+AE2023-Rajasthan,party RBD votes,153,153,1
+AE2023-Rajasthan,party RDF contested,2,2,1
+AE2023-Rajasthan,party RDF won,0,0,1
+AE2023-Rajasthan,party RDF votes,874,874,1
+AE2023-Rajasthan,party RJAVP contested,1,1,1
+AE2023-Rajasthan,party RJAVP won,0,0,1
+AE2023-Rajasthan,party RJAVP votes,473,473,1
+AE2023-Rajasthan,party RJVP contested,3,3,1
+AE2023-Rajasthan,party RJVP won,0,0,1
+AE2023-Rajasthan,party RJVP votes,1255,1255,1
+AE2023-Rajasthan,party RLD contested,1,1,1
+AE2023-Rajasthan,party RLD won,1,1,1
+AE2023-Rajasthan,party RLD votes,81878,81878,1
+AE2023-Rajasthan,party RPI contested,1,1,1
+AE2023-Rajasthan,party RPI won,0,0,1
+AE2023-Rajasthan,party RPI votes,155,155,1
+AE2023-Rajasthan,party RPPRINAT contested,4,4,1
+AE2023-Rajasthan,party RPPRINAT won,0,0,1
+AE2023-Rajasthan,party RPPRINAT votes,2129,2129,1
+AE2023-Rajasthan,party RRP contested,1,1,1
+AE2023-Rajasthan,party RRP won,0,0,1
+AE2023-Rajasthan,party RRP votes,774,774,1
+AE2023-Rajasthan,party RSD contested,1,1,1
+AE2023-Rajasthan,party RSD won,0,0,1
+AE2023-Rajasthan,party RSD votes,124,124,1
+AE2023-Rajasthan,party RSHTRJNTS contested,9,9,1
+AE2023-Rajasthan,party RSHTRJNTS won,0,0,1
+AE2023-Rajasthan,party RSHTRJNTS votes,55731,55731,1
+AE2023-Rajasthan,party RSTJNSRYP contested,1,1,1
+AE2023-Rajasthan,party RSTJNSRYP won,0,0,1
+AE2023-Rajasthan,party RSTJNSRYP votes,15975,15975,1
+AE2023-Rajasthan,party RSTWDIBHRT contested,3,3,1
+AE2023-Rajasthan,party RSTWDIBHRT won,0,0,1
+AE2023-Rajasthan,party RSTWDIBHRT votes,1042,1042,1
+AE2023-Rajasthan,party RTORP contested,26,26,1
+AE2023-Rajasthan,party RTORP won,0,0,1
+AE2023-Rajasthan,party RTORP votes,17264,17264,1
+AE2023-Rajasthan,party RVyP contested,2,2,1
+AE2023-Rajasthan,party RVyP won,0,0,1
+AE2023-Rajasthan,party RVyP votes,2782,2782,1
+AE2023-Rajasthan,party SAD(M) contested,1,1,1
+AE2023-Rajasthan,party SAD(M) won,0,0,1
+AE2023-Rajasthan,party SAD(M) votes,213,213,1
+AE2023-Rajasthan,party SDPI contested,3,3,1
+AE2023-Rajasthan,party SDPI won,0,0,1
+AE2023-Rajasthan,party SDPI votes,4444,4444,1
+AE2023-Rajasthan,party SMBSP contested,1,1,1
+AE2023-Rajasthan,party SMBSP won,0,0,1
+AE2023-Rajasthan,party SMBSP votes,115,115,1
+AE2023-Rajasthan,party SWNTRABYKT contested,1,1,1
+AE2023-Rajasthan,party SWNTRABYKT won,0,0,1
+AE2023-Rajasthan,party SWNTRABYKT votes,682,682,1
+AE2023-Rajasthan,party UMEDPI contested,2,2,1
+AE2023-Rajasthan,party UMEDPI won,0,0,1
+AE2023-Rajasthan,party UMEDPI votes,2668,2668,1
+AE2023-Rajasthan,party VM contested,1,1,1
+AE2023-Rajasthan,party VM won,0,0,1
+AE2023-Rajasthan,party VM votes,33781,33781,1
+AE2023-Rajasthan,party WPOI contested,3,3,1
+AE2023-Rajasthan,party WPOI won,0,0,1
+AE2023-Rajasthan,party WPOI votes,1190,1190,1
+AE2023-Rajasthan,party IND contested,734,734,1
+AE2023-Rajasthan,party IND won,8,8,1
+AE2023-Rajasthan,party IND votes,2950608,2950608,1
+AE2023-Telangana,contested seats,119,119,1
+AE2023-Telangana,candidates,2290,2290,1
+AE2023-Telangana,women candidates,222,222,1
+AE2023-Telangana,women elected,10,10,1
+AE2023-Telangana,electors,32618257,32618257,1
+AE2023-Telangana,voters at booths (male),11586852,11586852,1
+AE2023-Telangana,deposits lost,2015,2015,1
+AE2023-Telangana,valid votes,23267992,23267992,1
+AE2023-Telangana,NOTA votes,171953,171953,1
+AE2023-Telangana,party BJP contested,111,111,1
+AE2023-Telangana,party BJP won,8,8,1
+AE2023-Telangana,party BJP votes,3257528,3257528,1
+AE2023-Telangana,party BSP contested,107,107,1
+AE2023-Telangana,party BSP won,0,0,1
+AE2023-Telangana,party BSP votes,321074,321074,1
+AE2023-Telangana,party CPI(M) contested,19,19,1
+AE2023-Telangana,party CPI(M) won,0,0,1
+AE2023-Telangana,party CPI(M) votes,52364,52364,1
+AE2023-Telangana,party INC contested,118,118,1
+AE2023-Telangana,party INC won,64,64,1
+AE2023-Telangana,party INC votes,9235833,9235833,1
+AE2023-Telangana,party AIMIM contested,9,9,1
+AE2023-Telangana,party AIMIM won,7,7,1
+AE2023-Telangana,party AIMIM votes,519379,519379,1
+AE2023-Telangana,party BHRS contested,119,119,1
+AE2023-Telangana,party BHRS won,39,39,1
+AE2023-Telangana,party BHRS votes,8753956,8753956,1
+AE2023-Telangana,party AIFB contested,41,41,1
+AE2023-Telangana,party AIFB won,0,0,1
+AE2023-Telangana,party AIFB votes,146130,146130,1
+AE2023-Telangana,party CPI contested,1,1,1
+AE2023-Telangana,party CPI won,1,1,1
+AE2023-Telangana,party CPI votes,80336,80336,1
+AE2023-Telangana,party CPI(ML)(L) contested,4,4,1
+AE2023-Telangana,party CPI(ML)(L) won,0,0,1
+AE2023-Telangana,party CPI(ML)(L) votes,593,593,1
+AE2023-Telangana,party ABDP contested,11,11,1
+AE2023-Telangana,party ABDP won,0,0,1
+AE2023-Telangana,party ABDP votes,5689,5689,1
+AE2023-Telangana,party AIBPSP contested,1,1,1
+AE2023-Telangana,party AIBPSP won,0,0,1
+AE2023-Telangana,party AIBPSP votes,80,80,1
+AE2023-Telangana,party AIMEIEM contested,7,7,1
+AE2023-Telangana,party AIMEIEM won,0,0,1
+AE2023-Telangana,party AIMEIEM votes,929,929,1
+AE2023-Telangana,party AIMEP contested,5,5,1
+AE2023-Telangana,party AIMEP won,0,0,1
+AE2023-Telangana,party AIMEP votes,1371,1371,1
+AE2023-Telangana,party AINHCP contested,5,5,1
+AE2023-Telangana,party AINHCP won,0,0,1
+AE2023-Telangana,party AINHCP votes,788,788,1
+AE2023-Telangana,party AINSMP contested,2,2,1
+AE2023-Telangana,party AINSMP won,0,0,1
+AE2023-Telangana,party AINSMP votes,394,394,1
+AE2023-Telangana,party AODRP contested,43,43,1
+AE2023-Telangana,party AODRP won,0,0,1
+AE2023-Telangana,party AODRP votes,61960,61960,1
+AE2023-Telangana,party ASPKR contested,4,4,1
+AE2023-Telangana,party ASPKR won,0,0,1
+AE2023-Telangana,party ASPKR votes,1002,1002,1
+AE2023-Telangana,party AYSRCP contested,2,2,1
+AE2023-Telangana,party AYSRCP won,0,0,1
+AE2023-Telangana,party AYSRCP votes,135,135,1
+AE2023-Telangana,party BAHUBP contested,1,1,1
+AE2023-Telangana,party BAHUBP won,0,0,1
+AE2023-Telangana,party BAHUBP votes,152,152,1
+AE2023-Telangana,party BALP contested,4,4,1
+AE2023-Telangana,party BALP won,0,0,1
+AE2023-Telangana,party BALP votes,692,692,1
+AE2023-Telangana,party BARESP contested,10,10,1
+AE2023-Telangana,party BARESP won,0,0,1
+AE2023-Telangana,party BARESP votes,1948,1948,1
+AE2023-Telangana,party BCUF contested,1,1,1
+AE2023-Telangana,party BCUF won,0,0,1
+AE2023-Telangana,party BCUF votes,198,198,1
+AE2023-Telangana,party BCYP contested,45,45,1
+AE2023-Telangana,party BCYP won,0,0,1
+AE2023-Telangana,party BCYP votes,12793,12793,1
+AE2023-Telangana,party BHOP contested,1,1,1
+AE2023-Telangana,party BHOP won,0,0,1
+AE2023-Telangana,party BHOP votes,217,217,1
+AE2023-Telangana,party BHRTSMJDLP contested,1,1,1
+AE2023-Telangana,party BHRTSMJDLP won,0,0,1
+AE2023-Telangana,party BHRTSMJDLP votes,179,179,1
+AE2023-Telangana,party BHRTSWDCNG contested,15,15,1
+AE2023-Telangana,party BHRTSWDCNG won,0,0,1
+AE2023-Telangana,party BHRTSWDCNG votes,2241,2241,1
+AE2023-Telangana,party BKSP contested,2,2,1
+AE2023-Telangana,party BKSP won,0,0,1
+AE2023-Telangana,party BKSP votes,602,602,1
+AE2023-Telangana,party BLFP contested,10,10,1
+AE2023-Telangana,party BLFP won,0,0,1
+AE2023-Telangana,party BLFP votes,2625,2625,1
+AE2023-Telangana,party BLIP contested,5,5,1
+AE2023-Telangana,party BLIP won,0,0,1
+AE2023-Telangana,party BLIP votes,620,620,1
+AE2023-Telangana,party BMUP contested,33,33,1
+AE2023-Telangana,party BMUP won,0,0,1
+AE2023-Telangana,party BMUP votes,8342,8342,1
+AE2023-Telangana,party BRS contested,1,1,1
+AE2023-Telangana,party BRS won,0,0,1
+AE2023-Telangana,party BRS votes,90,90,1
+AE2023-Telangana,party BUJNBHRTP contested,1,1,1
+AE2023-Telangana,party BUJNBHRTP won,0,0,1
+AE2023-Telangana,party BUJNBHRTP votes,151,151,1
+AE2023-Telangana,party CPIM contested,3,3,1
+AE2023-Telangana,party CPIM won,0,0,1
+AE2023-Telangana,party CPIM votes,681,681,1
+AE2023-Telangana,party DABAP contested,5,5,1
+AE2023-Telangana,party DABAP won,0,0,1
+AE2023-Telangana,party DABAP votes,716,716,1
+AE2023-Telangana,party DHRMSMJP contested,101,101,1
+AE2023-Telangana,party DHRMSMJP won,0,0,1
+AE2023-Telangana,party DHRMSMJP votes,38953,38953,1
+AE2023-Telangana,party DJHP contested,5,5,1
+AE2023-Telangana,party DJHP won,0,0,1
+AE2023-Telangana,party DJHP votes,1235,1235,1
+AE2023-Telangana,party DJMK contested,1,1,1
+AE2023-Telangana,party DJMK won,0,0,1
+AE2023-Telangana,party DJMK votes,48,48,1
+AE2023-Telangana,party GGP contested,6,6,1
+AE2023-Telangana,party GGP won,0,0,1
+AE2023-Telangana,party GGP votes,3071,3071,1
+AE2023-Telangana,party GNASURKP contested,8,8,1
+AE2023-Telangana,party GNASURKP won,0,0,1
+AE2023-Telangana,party GNASURKP votes,1729,1729,1
+AE2023-Telangana,party GNDWDKP contested,7,7,1
+AE2023-Telangana,party GNDWDKP won,0,0,1
+AE2023-Telangana,party GNDWDKP votes,2960,2960,1
+AE2023-Telangana,party IBP contested,4,4,1
+AE2023-Telangana,party IBP won,0,0,1
+AE2023-Telangana,party IBP votes,1158,1158,1
+AE2023-Telangana,party INDPJC contested,7,7,1
+AE2023-Telangana,party INDPJC won,0,0,1
+AE2023-Telangana,party INDPJC votes,1080,1080,1
+AE2023-Telangana,party INJSP contested,1,1,1
+AE2023-Telangana,party INJSP won,0,0,1
+AE2023-Telangana,party INJSP votes,98,98,1
+AE2023-Telangana,party IPBP contested,33,33,1
+AE2023-Telangana,party IPBP won,0,0,1
+AE2023-Telangana,party IPBP votes,6446,6446,1
+AE2023-Telangana,party JAC contested,4,4,1
+AE2023-Telangana,party JAC won,0,0,1
+AE2023-Telangana,party JAC votes,808,808,1
+AE2023-Telangana,party JASWP contested,4,4,1
+AE2023-Telangana,party JASWP won,0,0,1
+AE2023-Telangana,party JASWP votes,1366,1366,1
+AE2023-Telangana,party JJSP contested,2,2,1
+AE2023-Telangana,party JJSP won,0,0,1
+AE2023-Telangana,party JJSP votes,889,889,1
+AE2023-Telangana,party JMBP contested,13,13,1
+AE2023-Telangana,party JMBP won,0,0,1
+AE2023-Telangana,party JMBP votes,2179,2179,1
+AE2023-Telangana,party JnP contested,8,8,1
+AE2023-Telangana,party JnP won,0,0,1
+AE2023-Telangana,party JnP votes,59001,59001,1
+AE2023-Telangana,party JNRJP contested,3,3,1
+AE2023-Telangana,party JNRJP won,0,0,1
+AE2023-Telangana,party JNRJP votes,431,431,1
+AE2023-Telangana,party JSKHP contested,13,13,1
+AE2023-Telangana,party JSKHP won,0,0,1
+AE2023-Telangana,party JSKHP votes,2557,2557,1
+AE2023-Telangana,party LJD contested,3,3,1
+AE2023-Telangana,party LJD won,0,0,1
+AE2023-Telangana,party LJD votes,369,369,1
+AE2023-Telangana,party MBT contested,7,7,1
+AE2023-Telangana,party MBT won,0,0,1
+AE2023-Telangana,party MBT votes,49423,49423,1
+AE2023-Telangana,party MCPI contested,26,26,1
+AE2023-Telangana,party MCPI won,0,0,1
+AE2023-Telangana,party MCPI votes,15344,15344,1
+AE2023-Telangana,party mmsp contested,3,3,1
+AE2023-Telangana,party mmsp won,0,0,1
+AE2023-Telangana,party mmsp votes,302,302,1
+AE2023-Telangana,party MTRSP contested,5,5,1
+AE2023-Telangana,party MTRSP won,0,0,1
+AE2023-Telangana,party MTRSP votes,2045,2045,1
+AE2023-Telangana,party NIP contested,5,5,1
+AE2023-Telangana,party NIP won,0,0,1
+AE2023-Telangana,party NIP votes,732,732,1
+AE2023-Telangana,party NJANP contested,1,1,1
+AE2023-Telangana,party NJANP won,0,0,1
+AE2023-Telangana,party NJANP votes,38,38,1
+AE2023-Telangana,party NNKP contested,3,3,1
+AE2023-Telangana,party NNKP won,0,0,1
+AE2023-Telangana,party NNKP votes,593,593,1
+AE2023-Telangana,party NRCP contested,26,26,1
+AE2023-Telangana,party NRCP won,0,0,1
+AE2023-Telangana,party NRCP votes,7276,7276,1
+AE2023-Telangana,party PEOPRTCP contested,2,2,1
+AE2023-Telangana,party PEOPRTCP won,0,0,1
+AE2023-Telangana,party PEOPRTCP votes,1685,1685,1
+AE2023-Telangana,party PEP contested,16,16,1
+AE2023-Telangana,party PEP won,0,0,1
+AE2023-Telangana,party PEP votes,2353,2353,1
+AE2023-Telangana,party PGSP contested,1,1,1
+AE2023-Telangana,party PGSP won,0,0,1
+AE2023-Telangana,party PGSP votes,81,81,1
+AE2023-Telangana,party PPID contested,4,4,1
+AE2023-Telangana,party PPID won,0,0,1
+AE2023-Telangana,party PPID votes,1464,1464,1
+AE2023-Telangana,party PPOI contested,25,25,1
+AE2023-Telangana,party PPOI won,0,0,1
+AE2023-Telangana,party PPOI votes,4394,4394,1
+AE2023-Telangana,party PRCP contested,5,5,1
+AE2023-Telangana,party PRCP won,0,0,1
+AE2023-Telangana,party PRCP votes,1617,1617,1
+AE2023-Telangana,party PRJSNP contested,1,1,1
+AE2023-Telangana,party PRJSNP won,0,0,1
+AE2023-Telangana,party PRJSNP votes,484,484,1
+AE2023-Telangana,party PRJVLGUP contested,7,7,1
+AE2023-Telangana,party PRJVLGUP won,0,0,1
+AE2023-Telangana,party PRJVLGUP votes,3518,3518,1
+AE2023-Telangana,party PRJVNIP contested,4,4,1
+AE2023-Telangana,party PRJVNIP won,0,0,1
+AE2023-Telangana,party PRJVNIP votes,910,910,1
+AE2023-Telangana,party PRSHP contested,8,8,1
+AE2023-Telangana,party PRSHP won,0,0,1
+AE2023-Telangana,party PRSHP votes,4303,4303,1
+AE2023-Telangana,party PS contested,3,3,1
+AE2023-Telangana,party PS won,0,0,1
+AE2023-Telangana,party PS votes,541,541,1
+AE2023-Telangana,party RaJPa contested,1,1,1
+AE2023-Telangana,party RaJPa won,0,0,1
+AE2023-Telangana,party RaJPa votes,1391,1391,1
+AE2023-Telangana,party RCPI(R) contested,2,2,1
+AE2023-Telangana,party RCPI(R) won,0,0,1
+AE2023-Telangana,party RCPI(R) votes,787,787,1
+AE2023-Telangana,party RDHP contested,2,2,1
+AE2023-Telangana,party RDHP won,0,0,1
+AE2023-Telangana,party RDHP votes,294,294,1
+AE2023-Telangana,party RJ contested,1,1,1
+AE2023-Telangana,party RJ won,0,0,1
+AE2023-Telangana,party RJ votes,118,118,1
+AE2023-Telangana,party RPC(S) contested,2,2,1
+AE2023-Telangana,party RPC(S) won,0,0,1
+AE2023-Telangana,party RPC(S) votes,323,323,1
+AE2023-Telangana,party RPI contested,9,9,1
+AE2023-Telangana,party RPI won,0,0,1
+AE2023-Telangana,party RPI votes,3033,3033,1
+AE2023-Telangana,party RPI(A) contested,3,3,1
+AE2023-Telangana,party RPI(A) won,0,0,1
+AE2023-Telangana,party RPI(A) votes,1607,1607,1
+AE2023-Telangana,party RPPRINAT contested,6,6,1
+AE2023-Telangana,party RPPRINAT won,0,0,1
+AE2023-Telangana,party RPPRINAT votes,2027,2027,1
+AE2023-Telangana,party rpsn contested,1,1,1
+AE2023-Telangana,party rpsn won,0,0,1
+AE2023-Telangana,party rpsn votes,75,75,1
+AE2023-Telangana,party RSHTSMNYPP contested,4,4,1
+AE2023-Telangana,party RSHTSMNYPP won,0,0,1
+AE2023-Telangana,party RSHTSMNYPP votes,601,601,1
+AE2023-Telangana,party RSPS contested,1,1,1
+AE2023-Telangana,party RSPS won,0,0,1
+AE2023-Telangana,party RSPS votes,36,36,1
+AE2023-Telangana,party SHP contested,4,4,1
+AE2023-Telangana,party SHP won,0,0,1
+AE2023-Telangana,party SHP votes,923,923,1
+AE2023-Telangana,party SJPI contested,6,6,1
+AE2023-Telangana,party SJPI won,0,0,1
+AE2023-Telangana,party SJPI votes,1360,1360,1
+AE2023-Telangana,party SKJLP contested,2,2,1
+AE2023-Telangana,party SKJLP won,0,0,1
+AE2023-Telangana,party SKJLP votes,346,346,1
+AE2023-Telangana,party SP(I) contested,7,7,1
+AE2023-Telangana,party SP(I) won,0,0,1
+AE2023-Telangana,party SP(I) votes,3634,3634,1
+AE2023-Telangana,party sps contested,6,6,1
+AE2023-Telangana,party sps won,0,0,1
+AE2023-Telangana,party sps votes,5324,5324,1
+AE2023-Telangana,party SUCI contested,3,3,1
+AE2023-Telangana,party SUCI won,0,0,1
+AE2023-Telangana,party SUCI votes,1332,1332,1
+AE2023-Telangana,party TDDP contested,5,5,1
+AE2023-Telangana,party TDDP won,0,0,1
+AE2023-Telangana,party TDDP votes,1073,1073,1
+AE2023-Telangana,party TECPI contested,4,4,1
+AE2023-Telangana,party TECPI won,0,0,1
+AE2023-Telangana,party TECPI votes,1893,1893,1
+AE2023-Telangana,party telp contested,2,2,1
+AE2023-Telangana,party telp won,0,0,1
+AE2023-Telangana,party telp votes,880,880,1
+AE2023-Telangana,party TJP contested,3,3,1
+AE2023-Telangana,party TJP won,0,0,1
+AE2023-Telangana,party TJP votes,2031,2031,1
+AE2023-Telangana,party TLGNARJYS contested,10,10,1
+AE2023-Telangana,party TLGNARJYS won,0,0,1
+AE2023-Telangana,party TLGNARJYS votes,1678,1678,1
+AE2023-Telangana,party TPJRP contested,2,2,1
+AE2023-Telangana,party TPJRP won,0,0,1
+AE2023-Telangana,party TPJRP votes,130,130,1
+AE2023-Telangana,party TPSP contested,2,2,1
+AE2023-Telangana,party TPSP won,0,0,1
+AE2023-Telangana,party TPSP votes,2320,2320,1
+AE2023-Telangana,party TRP contested,8,8,1
+AE2023-Telangana,party TRP won,0,0,1
+AE2023-Telangana,party TRP votes,1461,1461,1
+AE2023-Telangana,party TRPS contested,2,2,1
+AE2023-Telangana,party TRPS won,0,0,1
+AE2023-Telangana,party TRPS votes,360,360,1
+AE2023-Telangana,party TSP contested,2,2,1
+AE2023-Telangana,party TSP won,0,0,1
+AE2023-Telangana,party TSP votes,598,598,1
+AE2023-Telangana,party URTP contested,3,3,1
+AE2023-Telangana,party URTP won,0,0,1
+AE2023-Telangana,party URTP votes,784,784,1
+AE2023-Telangana,party VSWABHRTP contested,1,1,1
+AE2023-Telangana,party VSWABHRTP won,0,0,1
+AE2023-Telangana,party VSWABHRTP votes,55,55,1
+AE2023-Telangana,party VTRP contested,40,40,1
+AE2023-Telangana,party VTRP won,0,0,1
+AE2023-Telangana,party VTRP votes,11379,11379,1
+AE2023-Telangana,party YGATLSIP contested,30,30,1
+AE2023-Telangana,party YGATLSIP won,0,0,1
+AE2023-Telangana,party YGATLSIP votes,11992,11992,1
+AE2023-Telangana,party YVTRP contested,3,3,1
+AE2023-Telangana,party YVTRP won,0,0,1
+AE2023-Telangana,party YVTRP votes,1005,1005,1
+AE2023-Telangana,party IND contested,991,991,1
+AE2023-Telangana,party IND won,0,0,1
+AE2023-Telangana,party IND votes,513873,513873,1
 AE2024-AndhraPradesh,contested seats,175,175,1
 AE2024-AndhraPradesh,candidates,2387,2387,1
 AE2024-AndhraPradesh,women candidates,231,231,1
@@ -5911,3 +8030,97 @@ BE2026,Thattanchavady: valid+NOTA within voters,True,True,1
 BE2026,Rejinagar: valid+NOTA within voters,True,True,1
 BE2026,Nandigram: valid+NOTA within voters,True,True,1
 BE2026,Nagaon (PC): valid+NOTA within voters,True,True,1
+BE2023,Dhupguri: valid+NOTA within voters,True,True,1
+BE2023,Bageshwar: valid+NOTA within voters,True,True,1
+BE2023,Ghosi: valid+NOTA within voters,True,True,1
+BE2023,Boxanagar: valid+NOTA within voters,True,True,1
+BE2023,Dhanpur: valid+NOTA within voters,True,True,1
+BE2023,Tapi: valid+NOTA within voters,True,True,1
+BE2023,Puthuppally: valid+NOTA within voters,True,True,1
+BE2023,Dumri: valid+NOTA within voters,True,True,1
+BE2024,Agiaon: valid+NOTA within voters,True,True,1
+BE2024,Vijapur: valid+NOTA within voters,True,True,1
+BE2024,Porbandar: valid+NOTA within voters,True,True,1
+BE2024,Manavadar: valid+NOTA within voters,True,True,1
+BE2024,Khambhat: valid+NOTA within voters,True,True,1
+BE2024,Vaghodia: valid+NOTA within voters,True,True,1
+BE2024,Karnal: valid+NOTA within voters,True,True,1
+BE2024,Gandey: valid+NOTA within voters,True,True,1
+BE2024,Ramnagar: valid+NOTA within voters,True,True,1
+BE2024,Dadraul: valid+NOTA within voters,True,True,1
+BE2024,Lucknow East: valid+NOTA within voters,True,True,1
+BE2024,Gainsari: valid+NOTA within voters,True,True,1
+BE2024,Duddhi: valid+NOTA within voters,True,True,1
+BE2024,Bhagawangola: valid+NOTA within voters,True,True,1
+BE2024,Baranagar: valid+NOTA within voters,True,True,1
+BE2024,Secunderabad Cantt: valid+NOTA within voters,True,True,1
+BE2024,Dharamshala: valid+NOTA within voters,True,True,1
+BE2024,Lahaul & Spiti: valid+NOTA within voters,True,True,1
+BE2024,Sujanpur: valid+NOTA within voters,True,True,1
+BE2024,Barsar: valid+NOTA within voters,True,True,1
+BE2024,Gagret: valid+NOTA within voters,True,True,1
+BE2024,Kutlehar: valid+NOTA within voters,True,True,1
+BE2024,Bagidora: valid+NOTA within voters,True,True,1
+BE2024,Shorapur: valid+NOTA within voters,True,True,1
+BE2024,Vilavancode: valid+NOTA within voters,True,True,1
+BE2024,Rupauli: valid+NOTA within voters,True,True,1
+BE2024,Dehra: valid+NOTA within voters,True,True,1
+BE2024,Hamirpur: valid+NOTA within voters,True,True,1
+BE2024,Nalagarh: valid+NOTA within voters,True,True,1
+BE2024,Amarwara: valid+NOTA within voters,True,True,1
+BE2024,Jalandhar West: valid+NOTA within voters,True,True,1
+BE2024,Vikravandi: valid+NOTA within voters,True,True,1
+BE2024,Badrinath: valid+NOTA within voters,True,True,1
+BE2024,Manglaur: valid+NOTA within voters,True,True,1
+BE2024,Raiganj: valid+NOTA within voters,True,True,1
+BE2024,Ranaghat Dakshin: valid+NOTA within voters,True,True,1
+BE2024,Bagda: valid+NOTA within voters,True,True,1
+BE2024,Maniktala: valid+NOTA within voters,False,True,0
+BE2024,Dholai: valid+NOTA within voters,True,True,1
+BE2024,Sidli: valid+NOTA within voters,True,True,1
+BE2024,Bongaigaon: valid+NOTA within voters,True,True,1
+BE2024,Behali: valid+NOTA within voters,True,True,1
+BE2024,Samaguri: valid+NOTA within voters,True,True,1
+BE2024,Tarari: valid+NOTA within voters,True,True,1
+BE2024,Ramgarh: valid+NOTA within voters,True,True,1
+BE2024,Imamganj: valid+NOTA within voters,True,True,1
+BE2024,Belaganj: valid+NOTA within voters,True,True,1
+BE2024,Raipur City South: valid+NOTA within voters,True,True,1
+BE2024,Vav: valid+NOTA within voters,True,True,1
+BE2024,Shiggaon: valid+NOTA within voters,True,True,1
+BE2024,Sandur: valid+NOTA within voters,True,True,1
+BE2024,Channapatna: valid+NOTA within voters,True,True,1
+BE2024,Palakkad: valid+NOTA within voters,True,True,1
+BE2024,Chelakkara: valid+NOTA within voters,True,True,1
+BE2024,Vijaypur: valid+NOTA within voters,True,True,1
+BE2024,Budhni: valid+NOTA within voters,True,True,1
+BE2024,Gambegre: valid+NOTA within voters,True,True,1
+BE2024,Dera Baba Nanak: valid+NOTA within voters,True,True,1
+BE2024,Chabbewal: valid+NOTA within voters,True,True,1
+BE2024,Gidderbaha: valid+NOTA within voters,True,True,1
+BE2024,Barnala: valid+NOTA within voters,True,True,1
+BE2024,Jhunjhunu: valid+NOTA within voters,True,True,1
+BE2024,Ramgarh: valid+NOTA within voters,True,True,1
+BE2024,Dausa: valid+NOTA within voters,True,True,1
+BE2024,Deoli - Uniara: valid+NOTA within voters,True,True,1
+BE2024,Khinwsar: valid+NOTA within voters,True,True,1
+BE2024,Salumber: valid+NOTA within voters,True,True,1
+BE2024,Chorasi: valid+NOTA within voters,True,True,1
+BE2024,Meerapur: valid+NOTA within voters,True,True,1
+BE2024,Kundarki: valid+NOTA within voters,True,True,1
+BE2024,Ghaziabad: valid+NOTA within voters,True,True,1
+BE2024,Khair: valid+NOTA within voters,True,True,1
+BE2024,Karhal: valid+NOTA within voters,True,True,1
+BE2024,Sishamau: valid+NOTA within voters,True,True,1
+BE2024,Phulpur: valid+NOTA within voters,True,True,1
+BE2024,Katehari: valid+NOTA within voters,True,True,1
+BE2024,Majhawan: valid+NOTA within voters,True,True,1
+BE2024,Kedarnath: valid+NOTA within voters,True,True,1
+BE2024,Sitai: valid+NOTA within voters,True,True,1
+BE2024,Madarihat: valid+NOTA within voters,True,True,1
+BE2024,Naihati: valid+NOTA within voters,True,True,1
+BE2024,Haroa: valid+NOTA within voters,True,True,1
+BE2024,Medinipur: valid+NOTA within voters,True,True,1
+BE2024,Taldangra: valid+NOTA within voters,True,True,1
+BE2024,Wayanad (PC): valid+NOTA within voters,True,True,1
+BE2024,Nanded (PC): valid+NOTA within voters,True,True,1

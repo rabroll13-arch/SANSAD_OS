@@ -23,9 +23,9 @@ BHHITP,BHHITP
 BHNGSRP,BHNGSRP
 BHYUJEP,Bharatiya Yuva Jan Ekta Party
 BNJD,Bharatiya National Janata Dal
-BRP,BRP
-BRPP,BRPP
-BSDL,BSDL
+BRP,Bharatiya Rashtravadi Paksha
+BRPP,Bharatiya Republican Paksha
+BSDL,Bahujan Suraksha Dal
 BSP,Bahujan Samaj Party
 BTJP,Bhartiya Jan Parishad
 BTP,Bhartiya Tribal Party
@@ -34,7 +34,7 @@ CPI(M),Communist Party of India (Marxist)
 CPI(ML)(L),Communist Party of India (Marxist-Leninist) (Liberation)
 DBSP,Democratic Bharatiya Samaj Party
 DHBHP,Dhanwan Bharat Party
-GAGUP,GAGUP
+GAGUP,Garvi Gujarat Party
 GNASURKP,Gana Suraksha Party
 GNNS,GNNS
 GSNJP,Gunj Satya Ni Janata Party
@@ -45,18 +45,18 @@ JD(S),Janata Dal (Secular)
 JD(U),Janata Dal (United)
 JNMNP,JNMNP
 JSDP,Jan Sewa Driver Party
-JSVP,JSVP
+JSVP,Jan Sangharsh Virat Party
 LGP,Log Party
 LJPRV,Lok Janshakti Party(Ram Vilas)
 LSWP,Loktantrik Samajwadi Party
-LoRP,LoRP
-NIRBHP,NIRBHP
+LoRP,Loktantrik Rashrtavadi Party
+NIRBHP,Nirbhay Bharteey Party
 NIUP,New India United Party
 NMSP,National Maha Sabha Party
 NYP,National Youth Party
 PPSP,Pachchasi Parivartan Samaj Party
 PRJVJP,PRJVJP
-REALDP,REALDP
+REALDP,Real Democracy Party
 RMNMP,RMNMP
 RPWP,Rashtriya Power Party
 RSPS,Rashtriya Samaj Paksha
@@ -66,8 +66,8 @@ RTSMJD,Rashtriya Samaj Dal (R)
 RWJD,RWJD
 RaJPa,Rashtriya Jankranti Party
 RaNP,Rashtra Nirman Party
-SABHP,SABHP
-SANVP,SANVP
+SABHP,Sarvodaya Bharat Party
+SANVP,Sanyukt Vikas Party
 SDPI,Social Democratic Party Of India
 SP,Samajwadi Party
 SSJPS,SSJPS
@@ -77,10 +77,10 @@ SVPP,Sardar Vallabhbhai Patel Party
 SWNTRABYKT,Swatantrata Abhivyakti Party
 SaSP,Sainik Samaj Party
 VINPA,Vikas India Party
-VPP,VPP
+VPP,Vyavastha Parivartan Party
 BVD,Bhartiya Veer Dal
 HCHLJP,Himachal Janta Party
-HIMJKP,HIMJKP
+HIMJKP,Himachal Jan Kranti Party
 HSP,Hindu Samaj Party
 RSHTLKNTP,RSHTLKNTP
 RTRYDVBHMP,Rashtriya Devbhumi Party
@@ -93,7 +93,7 @@ RJSNP,Rashtriya Janhit Sangharsh Party
 RPPRINAT,Republican Party of India (Athawale)
 AADMPRVTNP,Aam Aadmi Parivartan Party
 ABHSLP,Akhil Bharatiya Socialist Party
-ABRS,ABRS
+ABRS,Akhil Bharatiya Rajarya Sabha
 ALPU,Aam Lok Party United
 APNEP,Apni Ekta Party
 APNJBP,Aas Punjab Party
@@ -106,28 +106,28 @@ BSP(A),Bahujan Samaj Party (Ambedkar)
 CPIM,Communist Party Of India (marxist-leninist) Red Star
 ILVK,ILVK
 IPBP,India Praja Bandhu Party
-JJJKP,JJJKP
+JJJKP,Jai Jawan Jai Kisan Party
 JNASRP,JNASRP
 JNBRDP,JNBRDP
 KRSKBP,KRSKBP
-LIP,LIP
+LIP,Lok Insaaf Party
 MLPOIRF,Marxist Leninist Party of India (Red Flag)
 NAPt,National Apni Party
 NATJUP,Nationalist Justice Party
 PKD,PKD
 PLCP,PLCP
-PLP,PLP
+PLP,Punjab Labour Party
 PNJBNP,Punjab National Party
 PPID,Peoples Party of India (Democratic)
-RAPI,RAPI
+RAPI,"Rashtrawadi Party of India,"
 RPI(A),Republican Party of India (A)
-RPIE,RPIE
+RPIE,Republican Party of India Ektavadi
 RSP,Revolutionary Socialist Party
 SAD,Shiromani Akali Dal
 SAD(M),Shiromani Akali Dal (Amritsar)(Simranjit Singh Mann)
 SADAHAQ,SADAHAQ
 SADS,SADS
-SAKAP,SAKAP
+SAKAP,Samaj Adhikar Kalyan Party
 SBM,Samaj Bhalai Morcha
 SJVP,Sanjhi Virasat Party
 SMJSNGP,Samajik Sangharsh Party
@@ -135,22 +135,22 @@ SNYKSNGRHP,Sanyukt Sangharsh Party
 SRVSNJP,SRVSNJP
 VIPIN,VIPIN
 AACP,Adarshwaadi Congress Party
-AAMJP,AAMJP
+AAMJP,Aam Janata Party
 AAPP,Aapki Apni Party (Peoples)
 ABD,Adim Bhartiya Dal
 ABHASP,Abhay Samaj Party
-ABLP,ABLP
+ABLP,Akhil Bhartiya Lok Dal
 ABVP,Akhand Bharat Vikas Party
 ADAL,Apna Dal (Soneylal)
 ADBP,ADBP
 ADJP,"Adarsh Janta Party,"
 ADPT,Apna Desh Party
 ADRSP,Adarsh Samaj Party
-ADUP,ADUP
+ADUP,Apna Dal United Party
 AEP,AEP
 AIFB,All India Forward Bloc
-AIMF,AIMF
-AIPF,AIPF
+AIMF,All India Minorities Front
+AIPF,All India Peoples' Front (Radical)
 AJPI,Aam Janta Party (India)
 AKBHAD,Akhil Bhartiya Apna Dal
 AKBJANP,AKBJANP
@@ -161,10 +161,10 @@ APNBHRTSNT,APNBHRTSNT
 APNDLK,Apna Dal (Kamerawadi)
 APoI,Ambedkarite Party of India
 ARADD,ARADD
-ASP,ASP
+ASP,Ambedkar Samaj Party
 ASSP,Asankhya Samaj Party
 ASaP,Awami Samta Party
-AYP,AYP
+AYP,Ambedkar Yug Party
 AZAD,AZAD
 AcnP,AcnP
 AkBNP,AkBNP
@@ -179,7 +179,7 @@ BHATARSP,BHATARSP
 BHJMP,Bharatiya Jan Morcha Party
 BHLKSTP,BHLKSTP
 BHMPP,Bharat Mahaparivar Party
-BHNKP,BHNKP
+BHNKP,Bharatiya Nav Kranti Party
 BHRGDPS,BHRGDPS
 BHRTAPNSMJ,BHRTAPNSMJ
 BHRTDMTJP,BHRTDMTJP
@@ -196,25 +196,25 @@ BKVD,BKVD
 BKrD,Bhartiya Krishak Dal
 BLokSP,Bharat Lok Sewak Party
 BMJP,Bharatiya Majdoor Janta Party
-BMVSP,BMVSP
+BMVSP,Bhartiya Manav Samaj Party
 BNRP,Bharatiya Nagrik Party
 BPA,BPA
-BRPI,BRPI
+BRPI,Bhartiya Republican Party (Insan)
 BRSBD,Bhartiya Sabka Dal
 BSCP,Bhartiya Shakti Chetna Party
 BSHP,BSHP
 BSKP,Bharatiya Sarvodaya Kranti Party
 BSNPty,BSNPty
 BSRD,BSRD
-BSSPA,BSSPA
-BSUSP,BSUSP
+BSSPA,Bharatiya Samta Samaj Party
+BSUSP,Bhartiya Kisan Union Samaj Party
 BTSDJP,BTSDJP
 BTSTP,BTSTP
-BUNKD,BUNKD
+BUNKD,Bundelkhand Kranti Dal
 BVBHVP,BVBHVP
-BaJD,BaJD
-BaSaP,BaSaP
-BaVaP,BaVaP
+BaJD,Bhartiya Janta Dal
+BaSaP,Bhartiya Sarvjan Party
+BaVaP,Bhartiya Vanchitsamaj Party
 BhaRP,Bhartiya Rashtrawadi Party
 DESP,DESP
 DSBHP,DSBHP
@@ -224,21 +224,21 @@ GBVP,GBVP
 GKP,GKP
 HINDSMJP,Hindustan Samaj Party
 HINUP,HINUP
-HND,HND
+HND,Hindusthan Nirman Dal
 HP,HP
-HuSP,HuSP
+HuSP,Hum Sabki Party
 INAPI,INAPI
-INJSP,INJSP
+INJSP,India Janshakti Party
 INL,Indian National League
 IUML,Indian Union Muslim League
-IVD,IVD
+IVD,Inqalab Vikas Dal
 IWP,IWP
 JAISMP,Jai Samta Party
-JANADIP,JANADIP
+JANADIP,Jan Adhikar Party
 JANKP,JANKP
 JANKRPR,Janta Kranti Party (Rashtravadi)
-JAPL,JAPL
-JDL,JDL
+JAPL,Jan Adhikar Party (Loktantrik)
+JDL,Jansatta Dal Loktantrik
 JJUI,JJUI
 JKiP,Janhit Kisan Party
 JNABHNP,JNABHNP
@@ -246,24 +246,24 @@ JNDHRSKTP,JNDHRSKTP
 JNLKVKSP,Janlok Vikas Party
 JNTARKSHKP,JNTARKSHKP
 JRJP,Jagrook Janta Party
-JRPa,JRPa
+JRPa,Janta Raj Party
 JSEP,Jan Shakti Ekta Party
-JSP,JSP
+JSP,Jansatta Party
 JaRaP,Jan Raajya Party
-JaSSP,JaSSP
-KMBS,KMBS
+JaSSP,Jan Seva Sahayak Party
+KMBS,Kisan Majdoor Berojgar Sangh
 KPL,KPL
-KSRSP,KSRSP
+KSRSP,"Kisan Raksha Party,"
 KiRP,KiRP
 LD,Lok Dal
 LJD,Loktantrik Janta Dal
-LJP,LJP
+LJP,Lok Jan Shakti Party
 LKBNDHP,LKBNDHP
 LOKJANP,Loktantrik Janshakti Party
 LPOI,LPOI
 LPRSTRP,Lokpriya Rashtrawadi Party
-LPSP,LPSP
-LS,LS
+LPSP,Lokpriya Samaj Party
+LS,Lok Shakti
 LSMP,Lok Samaj Party
 LTJP,LTJP
 LTSP,Loktanter Suraksha Party
@@ -275,16 +275,16 @@ MCPI,Marxist Communist Party of India (United)
 MIHISE,MIHISE
 MKUP,Majdoor Kisan Union Party
 MNDP,Minorities Democratic Party
-MNVP,MNVP
-MOP,MOP
+MNVP,Manuvadi Party
+MOP,Moderate Party
 MOSP,Moolniwasi Samaj Party
 MaKDL,MaKDL
 MeyP,MeyP
 NACP,NACP
-NAP,NAP
+NAP,Naitik Party
 NBEP,Naki Bharatiya Ekta Party
 NDPF,NDPF
-NEP,NEP
+NEP,Nagrik Ekta Party
 NINSHAD,NINSHAD
 NJANP,Nationalist Janshakti Party
 NKP,NKP
@@ -292,23 +292,23 @@ NYAYPR,NYAYPR
 PBI,"Proutist Bloc, India"
 PECP,Peace Party
 PGSP,Pragatisheel Samaj Party
-PHSP,PHSP
+PHSP,Pichhra Samaj Party
 PMSP,Pragatisheel Manav Samaj Party
 PSJP,Parivartan Samaj Party
 RAJUP,Rashtriya Janutthan Party
-RASJGP,RASJGP
-RBP,RBP
+RASJGP,Rashtriya Jan Gaurav Party
+RBP,Rashtriya Backward Party
 RBS,Republican Bahujan Sena
 RDEMFR,RDEMFR
 RJAVP,Rashtriya Jatigat Aarakshan Virodhi Party
 RJBVP,Rashtriya Jantantrik Bharat Vikas Party
 RKKD,RKKD
 RKRSKD,RKRSKD
-RKSP,RKSP
+RKSP,Rashtriya Krantikari Samajwadi Party
 RLD,Rashtriya Lok Dal
 RMEP,Rashtriya Mazdoor Ekta Party
-RMGP,RMGP
-RPD,RPD
+RMGP,Rashtriya Mahan Gantantra Party
+RPD,Rashtriya Parivartan Dal
 RRP,Rashtriya Rashtrawadi Party
 RSMD,Rashtriya Samanta Dal
 RSOSP,Rashtriya Shoshit Samaj Party
@@ -325,28 +325,28 @@ RTLJP,RTLJP
 RTVP,RTVP
 RTYVMRD,RTYVMRD
 RUC,Rashtriya Ulama Council
-RVLP,RVLP
-RVMP,RVMP
-RVyP,RVyP
+RVLP,RASHTRIYA VIKLANG PARTY
+RVMP,Rashtriya Vikas Manch Party
+RVyP,Rashtriya Vyapari Party
 RaLoPa,RaLoPa
 RasJM,RasJM
-RrSP,RrSP
-RshJP,RshJP
+RrSP,Rashtriya Sarvajan Party
+RshJP,Rashtriya Janshanti Party
 RtrJP,Rashtriya Janta Party
 SABJANP,Sabhi Jan Party
 SACP,Sabse Achchhi Party
 SAKP,SAKP
-SAKSP,SAKSP
+SAKSP,Samrat Ashok Sena Party
 SASEPA,SASEPA
-SATKP,SATKP
+SATKP,Satya Kranti Party
 SBSP,Suheldev Bharatiya Samaj Party
 SBSPSP,Subhashwadi Bhartiya Samajwadi Party (Subhas Party)
 SDHIP,SDHIP
 SDJSWP,SDJSWP
-SDSP,SDSP
-SDU,SDU
+SDSP,Samdarshi Samaj Party
+SDU,Sabka Dal United
 SECINQP,SECINQP
-SGUP,SGUP
+SGUP,Samagra Utthan Party
 SHtP,SHtP
 SILP,SILP
 SJAP,Sarvjan Awaz Party
@@ -357,7 +357,7 @@ SP(I),Socialist Party (India)
 SRSMJNP,Sarva Samaj Janata Party
 SRVRJYP,SRVRJYP
 SRVSNTP,Sarvjan Sanatan Party
-SSAD,SSAD
+SSAD,Sanyukt Samajwadi Dal
 SSD,Shoshit Samaj Dal
 SURSAP,SURSAP
 SVSAP,Sarv Samaj Party
@@ -366,7 +366,7 @@ SaPP,Samaj Parivartan Party
 SamAP,Saman Adhikar Party
 SamVP,SamVP
 SatBP,Satya Bahumat Party
-SwaBP,SwaBP
+SwaBP,Swarna Bharat Party
 UPRP,Uttar Pradesh Republican Party
 VIJAYBHA,VIJAYBHA
 VIP,Vanchitsamaj Insaaf Party
@@ -384,7 +384,7 @@ JEP,JEP
 NDS,Nyaydharmsabha
 RaAP,RaAP
 UJPA,UJPA
-UKDD,UKDD
+UKDD,Uttarakhand Kranti Dal (Democratic)
 UKDP,UKDP
 UKKD,Uttarakhand Kranti Dal
 UPP,Uttarakhand Parivartan Party
@@ -395,11 +395,11 @@ AASPP,Aap Sabki Apni Party
 AJP,Azad Janata Party
 AKNDLP,AKNDLP
 BALP,Baliraja Party
-BSHSP,BSHSP
+BSHSP,Bhartiya Sarvjan Hitey Samaj Party
 CMP,CMP
-CSM,CSM
+CSM,Chhattisgarh Swabhiman Manch
 CSP,CSP
-FDLP,FDLP
+FDLP,Forward Democratic Labour Party
 GGP,Gondvana Gantantra Party
 HJP,Hindustan Janta Party
 HMR,Hamar Raj Party
@@ -415,19 +415,19 @@ RJsbhP,Rashtriya Jansabha Party
 RP(K),Republican Paksha (khoripa)
 RPI,Republican Party of India
 RSTWDIBHRT,Rashtravadi Bharat Party
-SDP(MP),SDP(MP)
+SDP(MP),Sarvadharam Party (madhya Pradesh)
 SRVADID,Sarv Adi Dal
 SSBD,Shakti Sena (Bharat Desh)
 bhmm,Bhrashtachar Mukti Morcha
-chp,chp
+chp,Chhattisgarhiya Party
 ABML(S),Akhil Bharatiya Muslim League (Secular)
 AHNP,Aihra National Party
 AIMEIEM,All India Majlis-E-Inquilab-E-Millat
 AIMEP,All India Mahila Empowerment Party
 AIUC,All India Ulama Congress
-AMKP,AMKP
+AMKP,Azad Mazdoor Kissan Party
 BBKD,BhartiyaBahujanKranti Dal
-BDBRAJP,BDBRAJP
+BDBRAJP,Bharatiya Dr. B.R.Ambedkar Janta Party
 BHRTPRJAIK,Bharatiya Praja Aikyata Party
 BPKP,Bharatiya Prajagala Kalyana Paksha
 BTBP,BTBP
@@ -441,7 +441,7 @@ HJPS,Hindustan Janta Party Secular
 ICF,Indian Christian Front
 ILP(AP),Indian Labour Party (Ambedkar Phule)
 IMP,Indian Movement Party
-INCP,INCP
+INCP,Indian New Congress Party
 JNASPNDNAP,JNASPNDNAP
 JaHP,Janahitha Paksha
 KAP,Karunaadu Party
@@ -452,7 +452,7 @@ KJSP,KJSP
 KKMP,Karnataka Karmikara Paksha
 KMP,KMP
 KP,Kannada Paksha
-KPJP,KPJP
+KPJP,Karnataka Pragnyavantha Janatha Party
 KPPR,Karnataka Praja Party (RaithaParva)
 KRPP,KRPP
 KRRS,KRRS
@@ -483,57 +483,57 @@ VJYJNP,VJYJNP
 WPOI,Welfare Party Of India
 YSEP,Young Star Empowerment Party
 ABASP,Akhil Bhartiya Aarakshit Samaj Party
-AHBCD,AHBCD
+AHBCD,Akhand Bharat Chetna Dal
 AKNDBRTSMR,Akhand Bharat Samrajya Party
-AMBHRTP,AMBHRTP
+AMBHRTP,Aam Bhartiya Party
 ANSP,Ahinsa Samaj Party
 APKGNTRP,Aapka Gantantra Party
 AZSP,Azad Samaj Party
 AaSamP,Aadim Samaj Party
 BGDRPP,Bhagidari Party(P)
-BGVP,BGVP
-BGWP,BGWP
+BGVP,Bhartiya Gan Varta Party
+BGWP,Bahujan Gondwana Party
 BHRTADVSIP,Bharat Adivasi Party
-BHRTGNRJP,BHRTGNRJP
-BHRTSBHTP,BHRTSBHTP
+BHRTGNRJP,Bhartiya Ganrajya Party
+BHRTSBHTP,Bharatiya Sabhyata Party
 BHUDRP,Bahujan Dravida Party
-BKSP,BKSP
-BRAPMND,BRAPMND
-BRTSRNMYGP,BRTSRNMYGP
+BKSP,Bhartiya Krantisangh Party
+BRAPMND,Bharastachar Apraadh Mukt Nyay Dal
+BRTSRNMYGP,Bhartiya Swarnim Yug Party
 BSKRP,Bharatiya Sampuran Krantikari Party
 BSaP,Bhartiya Samajik Party
 INDPPLSADH,Indian Peoples Adhikar Party
-JLokP,JLokP
+JLokP,Jai Lok Party
 JNSGNDWP,Janseva Gondwana Party
 JPJD,Jai Prakash Janata Dal
 KRJAP,Kranti Janshakti Party
-MKRP,MKRP
+MKRP,Mahakaushal Rashtriya Party
 MLCNG,Malwa Congress
 MPJVP,Madhya Pradesh Jan Vikas Party
-NJP,NJP
-NNS,NNS
-NVDYJP,NVDYJP
+NJP,National Jagaran Party
+NNS,Narmadakhand Navnirman Sena
+NVDYJP,Navodaya Jantantrik Party
 NWLP,National World Leader Party
 PHJSP,Prahar Janshakti Party
 PuPP,Public Political Party
-RRSM,RRSM
-RSHTNP,RSHTNP
-RSHTPRTBAP,RSHTPRTBAP
+RRSM,Rashtriya Rakshak Morcha
+RSHTNP,Rashtriya Navjagran Party
+RSHTPRTBAP,Rashtriya Pratibha Party
 RTJAWP,Rashtriya Jan Awaz Party
 RTJSD,Rashtriya Jansanchar Dal
-SADSP,SADSP
-SAJD,SAJD
+SADSP,Saman Aadmi Saman Party
+SAJD,Samajwadi Aam Janata Dal
 SMARTIP,Smart Indians Party
-SMTMLOKSMJ,SMTMLOKSMJ
-SNJSP,SNJSP
+SMTMLOKSMJ,Samatamoolak Samaj Party
+SNJSP,Satyanishth Jan Sewak Party
 SPAKP,Sapaks Party
 SWJP,Samajwadi Jan Parishad
-SYKTKP,SYKTKP
+SYKTKP,Sanyukt Kranti Party
 SamSP,Samata Samadhan Party
-UNP,UNP
+UNP,United National Party
 VBA,Vanchit Bahujan Aaghadi
-VBP,VBP
-VNDHYJNTP,VNDHYJNTP
+VBP,Vastavik Bharat Party
+VNDHYJNTP,Vindhya Janta Party
 GNC,GNC
 HSPDP,HSPDP
 PDF,PDF
@@ -546,51 +546,51 @@ RJD,Rashtriya Janata Dal
 RSNPLSP,RSNPLSP
 ABCD(A),Akhil Bharatiya Congress Dal (Ambedkar)
 AKBAP,Akhil Bhartiya Aamjan Party
-ALP,ALP
+ALP,Abhinav Loktantra Party
 AMJNMTP,"Aam Janmat Party,"
 ARJP,Abhinav Rajasthan Party
 BHTJP,Bhartiya Janraj Party
-BJSTP,BJSTP
+BJSTP,Bhartiya Jan Satta Party
 BMAP,Bharatiya Mulnivasi Aazad Party
-BPLP,BPLP
+BPLP,Bhartiya Public Labour Party
 BSSSSP,Bahujan Shoshit Samaj Sangharsh Samta Party
 BTC,Bheem Tribal Congress
-IICR,IICR
+IICR,Indian Indira Congress (r)
 IPGP,Indian Peoples Green Party
 JHNDCGP,Jai Hind Congress Party
 JNJP,Jannayak Janta Party
-JSR,JSR
-MKAD,MKAD
-NHP,NHP
+JSR,Janta Sena Rajasthan
+MKAD,Majdoor Kisan Akali Dal
+NHP,Nav Hind Party
 NJMP,National Janmandal Party
 PHCPP,Pehchan People’s Party
-PLBP,PLBP
-RBD,RBD
-RDF,RDF
-RJVP,RJVP
+PLBP,People’s Liberal Party
+RBD,Rashtra Bhakt Dal
+RDF,Rajasthan Democratic Front
+RJVP,Rajasthan Vikas Party
 RLTP,Rashtriya Loktantrik Party
 RSD,Rashtriya Sawarn Dal
-RSHTRJNTS,RSHTRJNTS
-RSTJNSRYP,RSTJNSRYP
+RSHTRJNTS,Rashtriya Janata Sena
+RSTJNSRYP,Rashtriya Jan Shourya Party
 SMBSP,Samrat Mihir Bhoj Samaj Party
 UMEDPI,Ummeed Party of India
-VM,VM
+VM,Vikas Manch
 nafp,National Future Party
-ABDP,ABDP
+ABDP,Aabaad Party
 AIBPSP,All India Backward People Sunami Party
-AINSMP,AINSMP
+AINSMP,All India Samata Party
 AODRP,Alliance of Democratic Reforms Party
 AYSRCP,Anna YSR Congress Party
-BAHUBP,BAHUBP
-BCUF,BCUF
+BAHUBP,Bahujan Bal Party
+BCUF,B. C. United Front
 BCYP,Bharatha Chaitanya Yuvajana Party
 BHOP,Bharosa Party
 BHRS,Bharat Rashtra Samithi
-BHRTSMJDLP,BHRTSMJDLP
-BHRTSWDCNG,BHRTSWDCNG
+BHRTSMJDLP,Bharath Samaj Devlop Party
+BHRTSWDCNG,Bhartiya Swadeshi Congress
 BLFP,Bahujana Left Party
 BLIP,Blue India Party
-BRS,BRS
+BRS,Bahujana Rashtra Samithi
 DABAP,Dalita Bahujana Party
 DHRMSMJP,Dharma Samaj Party
 DJHP,Desh Janhit Party
@@ -600,31 +600,31 @@ IBP,Indian Believers Party (IBP)
 INDPJC,Indian Praja Congress
 JASWP,Jai Swaraj Party
 JJSP,Jatiya Jana Sena Party
-JNRJP,JNRJP
+JNRJP,Jana Rajyam Party
 JSKHP,Jana Shankhaaraavam Party
 JnP,Janasena Party
-MBT,MBT
+MBT,Majlis Bachao Tahreek
 MTRSP,Mana Telangana Rashtra Samaikya Party
 NIP,New India Party
 NNKP,National Nava Kranthi Party
 PEOPRTCP,People Protection Party
 PEP,Praja Ektha Party
 PPOI,Pyramid Party of India
-PRJSNP,PRJSNP
+PRJSNP,Praja Sena Party
 PRJVLGUP,Praja Velugu Party
 PRJVNIP,Prajavani Party
 PRSHP,Praja Shanthi Party
 PS,Prajarajya Samithi
 RCPI(R),Revolutionary Communist Party Of India (rasik Bhatt)
-RDHP,RDHP
+RDHP,Rajyadhikara Party
 RJ,Rashtriya Janmorcha
 RPC(S),Rashtriya Praja Congress (Secular)
 RSHTSMNYPP,Rashtra Samanya Praja Party
-SHP,SHP
+SHP,Shramajeevi Party
 SJPI,Social Justice Party of India
 SKJLP,Sakala Janula Party
-TDDP,TDDP
-TECPI,TECPI
+TDDP,Telangana Dravida Prajala Party
+TECPI,Telangana Communist Party Of India
 TJP,Telangana Jaghir Party
 TLGNARJYS,Telangana Rajya Samithi
 TPJRP,Telangana Prajaa Jeevana Rythu Party
@@ -632,19 +632,19 @@ TPSP,Telangana Praja Shakthi Party
 TRP,Telangana Republican Party
 TRPS,Telangana Rashtra Punahnirmana Samithi
 TSP,Telangana Sakalajanula Party
-URTP,URTP
-VSWABHRTP,VSWABHRTP
+URTP,Uttara Raashtra Telangana Party
+VSWABHRTP,Vishwa Bharath Party
 VTRP,Vidhyarthula Rajakiya Party
 YGATLSIP,Yuga Thulasi Party
 YVTRP,Yuva Taram Party
-mmsp,mmsp
-sps,sps
-telp,telp
-IPFT,IPFT
+mmsp,Majlis Markaz-e-siyasee Party
+sps,Samaikyandhra Parirakshana Samithi
+telp,Telangana Labour Party
+IPFT,Indigenous People's Front of Tripura
 NCPN,NCPN
 TLSP,TLSP
 TMP,TMP
-TRIPP,TRIPP
+TRIPP,Tripura Peoples Party
 ABJS,Akhil Bharatiya Jan Sangh
 AINDKSJNTP,All India Kisan Janatha party
 ANC,Ambedkar National Congress
@@ -1122,11 +1122,32 @@ PDS,Party for Democratic Socialism
 RAJSPty,Rastriya Aam Jan Seva Party
 SWARAJ,Swaraj India
 WBSP,West Bengal Socialist Party
+Aam Janta Party (Socialist),Aam Janta Party (Socialist)
+Aam Nagrik Yuva Party,Aam Nagrik Yuva Party
+All India Pattali Munnetra Katchi,All India Pattali Munnetra Katchi
+BRKP(D),Bharat Rakshak Party (Democratic)
+Bhartiya Republican Party (Insan),Bhartiya Republican Party (Insan)
+Bhartiya Sarvjan Hitay Samaj Party,Bhartiya Sarvjan Hitay Samaj Party
+DS,Dhoom Sena
+Desiya Sirupanmayinar Makkal Iyakkam,Desiya Sirupanmayinar Makkal Iyakkam
+Hindusthan Nirman Dal,Hindusthan Nirman Dal
+Kisan Majdoor Berojgar Sangh,Kisan Majdoor Berojgar Sangh
+MJLMSMJP,Majloom Samaj Party
+NSCBRAP,Netaji Subhash Chander Bose Rashtriya Azad Party
+Pichhra Samaj Party,Pichhra Samaj Party
+Punjab Labour Party,Punjab Labour Party
+RJSTHNRJP,Rajasthan Raj Party
+RMGLMP,Rashtriya Mangalam Party
+Rashtriya Janmat Party,Rashtriya Janmat Party
+Rashtriya Kisan Congress Party,Rashtriya Kisan Congress Party
+SUSP,Sunder Samaj Party
+Sarvjan Sukhay Party,Sarvjan Sukhay Party
+Tamil Thayaga Makkal Munnetra Katchi,Tamil Thayaga Makkal Munnetra Katchi
+Vijaya Janata Party,Vijaya Janata Party
 APKAWZP,Aapki Awaaz Party
 Jammu & Kashmir National Panthers Party (India),Jammu & Kashmir National Panthers Party (India)
 Janatha Chaluvali Bharatha,Janatha Chaluvali Bharatha
 MPC,Mizoram People's Conference
-Majlis Markaz-e-Siyasee Party,Majlis Markaz-e-Siyasee Party
 Marumalarchi Janatha Katchi,Marumalarchi Janatha Katchi
 National Lok Seva Party,National Lok Seva Party
 Praja Shakti Democratic Party,Praja Shakti Democratic Party
@@ -1134,8 +1155,6 @@ SACSP,Sacho Sach Party
 Telugu Rajadhikara Samithi Party,Telugu Rajadhikara Samithi Party
 All India Janaraksha Party,All India Janaraksha Party
 BhAmAP,Bharatiya Aam Awam Party
-Bharatiya Sabhyata Party,Bharatiya Sabhyata Party
-Bhartiya Gan Varta Party,Bhartiya Gan Varta Party
 Democratic Trinamool Congress,Democratic Trinamool Congress
 Mamata All India Trinamool Congress,Mamata All India Trinamool Congress
 Pragatisheel Janta Party,Pragatisheel Janta Party
@@ -1143,10 +1162,466 @@ RPI(S),Republican Party of India (Sivaraj)
 Rashtriya Apna Dal,Rashtriya Apna Dal
 Rashtriya Samadhan Janmorcha,Rashtriya Samadhan Janmorcha
 Rashtriya Samajhit Dal,Rashtriya Samajhit Dal
-AADP,Azad Party
+A S P,Adarsh Samaj Party
+AAP,awami aamjan party
+ABAS,Akhil Bharatiya Ashok Sena
 ABHKP,Akhil Bharatiya Hind Kranti Party
-ABHSP,Akhil Bhartiya Hamara Samaj Party
 ABMP,Akhil Bharatiya Manavata Paksha
+ABSC,Akhil Bharatiya Samajwadi Congress
+ABSP,Akhand Bharat Samaj Party
+ABSR,Akhil Bharatiya Shivsena Rashtrawadi
+ABVCP,Akhil Bhartiya Vikas Congress Party
+AD,Apna Dal
+ADSMK,Anaithindia Dravidar Samudaya Munnetra Kazhagam
+ADSP,Aadivasi Sena Party
+AGRJP,Agar Jan Party
+AIACP,All India Azaad Congress Party
+AIRSP,All India Ravidas Samata Party
+AJKMP,All J & K Kisan Majdoor Party
+AKAAD,Aazadi Ka Antim Aandolan Dal
+AKAKRP,All Jammu and Kashmir Republican Party
+AKBMP,Akhil Bhartiya Mithila Party
+AMP,Adarsh Manavtawadi Party
+AMS,Aadijan Mukti Sena
+AOP,Aama Odisha Party
+APCP,Ati Picchara party
+APM,Ambedkar People's Movement
+APRSSP,Andhra Pradesh Rashtra Samaikya Samithi Party
+ARVP,Adarsh Rashtriya Vikas Party
+ARWP,Akhil Rashtrawadi Party
+AVIRP,AARAKSHAN VIRODHI PARTY
+Aa S P,Asankhya Samaj Party
+AwVP,Awami Vikas Party
+BA S D,Bahujan Sangharshh Dal
+BBM,Bharipa Bahujan Mahasangh
+BBMP,Bharat Bhrashtachar Mitao Party
+BBPSP,Brihattar Bharat Prajatantra Sewa Party
+BC,Bundelkhand Congress
+BCBDP,B.C.Bharata Desam Party
+BCP,Bhartiya Chaitanya Party
+BEMP,Bhartiya Ekta Manch Party
+BGTD,Bharatiya Gaon Taj Dal
+BHBP,Bharatiya Bahujan Party
+BHPP,Bharatiya Peoples Party
+BHSSP,Bhartiya Satya Sangharsh Party
+BIP,Bharatiya Inqalab Party
+BJJD,Bhartiya Jantantrik Janata Dal
+BJM,Bhartiya Jan Manch
+BJPARTY,Bihar Janta Party
+BJSP,Bharatiya Jawala Shakti Paksha
+BKLJP,Bharat Ki Lok Jimmedar Party
+BKSL,Bharatiya Kisan Sena Loktantrik
+BMNSP,Bharatiya Mool Niwasi Samaj Party
+BMSM,Bharatiya Minorities Suraksha Mahasangh
+BNIP,Bhartiya Naujawan Inklav Party
+BNNP,Bharat Nav Nirman Party
+BPC,Bhartiya Pragatisheel Congress
+BRABSVP,Bharatiya Rashtriya Bahujan Samaj Vikas Party
+BRAVP,Braj Vikas Party
+BRMD,Bharatiya Rashtriya Mazdoor Dal
+BRVP,Bhartiya Vikas Party
+BSD,Bharatiya Samaj Dal
+BSDS,Bhartiya Shramik Dal Socialist
+BSKD,Bhartiya Samajik Kranti Dal
+BSP(K),Bahujan Sangharsh Party (Kanshiram)
+BVLP,Bharat Vishal Party
+BVM,Bharat Vikas Morcha
+BYS,Bharatiya Yuva Shakti
+BhJaSP,Bharti Jan Suraksha Party
+BhNP,Bharat Nirman Party
+BhNaP,Bharatiya Navyuvak Party
+BhSMP,Bharatiya Sant Mat Party
+CPI(ML) (L),CPI(ML) (L)
+CPM,Communist Party of India (Marxist)
+DCP,Democratic Congress Party
+DESEP,Democratic Secular Party
+DFBL,Desiya Forward Bloc
+DND,Dharam Nirpeksh Dal
+DNP,Deshbhakt Nirman Party
+DPPS,Democratic Prajakranthi Party Secularist
+DaP,Dharmarajya Paksha
+DaVP,Dalit Vikas Party(Bharat)
+EKSP,Eklavya Samaj Party
+ESKP,Ex-Sainik Kissan Party
+GOA,Goemcarancho Otrec Astro
+GRIP,Great India Party
+GSRP,Goa Su-Raj Party
+HEP,Hindustan Ekta Party
+HJCBL,Haryana Janhit Congress (BL)
+HKRD,Hindustan Krantikari Dal
+HSCP,Hindustan Swaraj Congress Party
+HiPPa,Hindusthan Praja Paksha
+HiSP,Himachal Swabhiman Party
+IBSP,Indian Bahujan Samajwadi Party
+IBSPK,Indian Bahujan Sandesh Party (Kanshiram)
+ICSP,Indian Christian Secular Party
+IJP,Indian Justice Party
+IKL,Indian Krantikari Lehar
+IOP,Indian Oceanic Party
+IPP,Indian Peace Party
+ISSP,Indian Savarn Samaj Party
+IVP,Indians Victory Party
+JAP,Jantantra Party
+JBSP,Jai Bharat Samanta Party
+JDP,Jharkhand Disom Party
+JGP,Jago Party
+JHAP,Jharkhand Anushilan Party
+JKM,Jawan Kisan Morcha
+JKNPP,Jammu & Kashmir National Panthers Party
+JKP(N),Jharkhand Party (Naren)
+JM,Jan Morcha
+JND,Jan-Nyay Dal
+JPS,Janvadi Party(Socialist)
+JSK,Jan Sevak Party
+JSMP,Jan Samanta Party
+JVBP,Jai Vijaya Bharathi Party
+JVD,Jharkhand Vikas Dal
+JVM,Jharkhand Vikas Morcha (Prajatantrik)
+JaRaPa,Jan Raksha Party
+JaSPa,Jai Samaikyandhra Party
+JanSP,Janral Samaj Party
+KOKD,Kosal Kranti Dal
+KVD,Krantikari Vikas Dal
+LB,Lok Bharati
+LKJP,Loktantrik Janata Party (Secular)
+LPI(V),Labour Party of India (V.V. Prasad)
+LPR,Lok Parivartan Party(DC)
+LSP,Lok Satta Party
+MAHP,Mahanwadi Party
+MAMAK,Manithaneya Makkal Katchi
+MCO,Marxist Co-Ordination
+MD,Mahan Dal
+MDMK,Marumalarchi Dravida Munnetra Kazhagam
+MDPF,Manipur Democratic Peoples's Front
+MEDP,Megh Desham Party
+MHD,Mahamukti Dal
+MMM,Manav Mukti Morcha
+MPS(T),Maharashtra Parivartan Sena (T)
+MaJP,Manavadhikar Janshakti Party
+MaSP,Mahajana Socialist Party
+MaSPa,Mahila Swabhiman Party
+MwSP,Manavtawadi Samaj Party
+NADP,Naya Daur Party
+NAJC,National Janhit Congress (AB)
+NBDP,Nav Bharat Democratic Party
+NBNP,Nava Bharat National Party
+NDEP,National Development Party
+NNP,Navbharat Nirman Party
+NOC,National Organisation Congress
+NP,National Party
+NRSN,Narayani Sena
+NSBP,Nirjatita Samaj Biplabi Party
+NTP,National Tiger Party
+NaLP,National Lokmat Party
+PAP,Prajatantra Aadhar Party
+PG,Peoples Guardian
+PHRC,Poorvanchal Rashtriya Congress
+PPI,Parcham Party of India
+PPIS,People's Party of India(secular)
+PRSP,Prajatantrik Samadhan Party
+QED,Qaumi Ekta Dal
+RAC,Rashtriya Congress (Babu Jagjivanram)
+RAHM,Rashtriya Ahinsa Manch
+RAIM,Rashtriya Indepndent Morcha
+RAKP,Rashtriya Karmyog Party
+RAPa,Rashtriya Aam Party
+RBC,Republican Backward Congress
+RBHP,Rashtriya Bahujan Hitay Party
+REP,Rashtriya Ekta Party
+RJAP,Rashtriya Janadhikar Party
+RJJM,Rashtriya Jan-Jagram Morcha
+RJNP,Rashtriya Janasachetan Party (R.J.P.)
+RJP(E),Rashtriya Janshakti Party(Eklavya)
+RJPK,Rashtriya Janwadi Party (Krantikari)
+RKEP,Rashtriya Komi Ekta Party
+RMOP,RASHTRIYA MORCHA PARTY
+RND,Rashtriya Naujawan Dal
+RPP(LB),"Rashtrawadi Parivartan Party (L.B,)"
+RPS,Rayalaseema Parirakshana Samithi
+RSPK(B),Revolutionary Socialist Party of Kerala (Bolshevik) RSP.B
+RSSDP,Rashtriya Sant Sandesh Party
+RTKP,Rashtriya Kranti Party
+RVP,Rashtriya Vikas Party
+RWSP,Rashtrawadi Samaj Party
+RaAD,Rashtriya Ambedkar Dal
+RaBaP,Rashtriya Bandhutwa Party
+RaCP,Rashtriya Congress(J) Party
+RaIP,Rastriya Insaaf Party
+RaJSP,Rashtriya Janadhikar Suraksha Party
+RaMSP,Rashtriya Manav samman Party
+RsAD,Rashtriya Apna Dal
+RtJP,Rashtriya Janpriya Party
+S(J),Swaraj (J)
+SARP,Samtawadi Republican Party
+SDP,Socialistic Democratic Party
+SJD,Socialist Janata (Democratic)
+SJP(R),Samajwadi Janata Party (Rashtriya)
+SJPA,Sarva Janata Party
+SKLP,Sarvajan Kalyan Loktantrik Party
+SLAP,Social Action Party
+SLP(L),Socialist Party (Lohia)
+SPP,Samyak Parivartan Party
+SSKP,Sarva Samaj Kalyan Party
+SSPD,SARVAJAN SAMAJ PARTY (D)
+STR,Samaikya Telugu Rajyam
+SVRP,Shivrajya Party
+SWPI,Swarajya Party Of India
+SaBP,Sankhyanupati Bhagidari Party
+SaDa,Sarvshreshth Dal
+SaSaP,Samajwadi Samaj Party
+SaVP,Samta Vikas Party
+TLP,Telangana Loksatta Party
+TNMC,Tamil Nadu Makkal Congress
+TPGC,Tripura Pragatishil Gramin Congress
+TRMRPPI,The Religion of Man Revolving Political Party of India
+TRS,Telangana Rashtra Samithi
+TTNC,Thrinamool Tamil Nadu Congress
+UCPI,United Communist Party of India
+UMK,Ulzaipali Makkal Katchy
+UPI,Union Party of India
+VAJP,Vanchit Jamat Party
+VHS,Vishva Hindustani Sangathan
+VJCP,Vichara Jagruthi Congress Paksha
+VSP,Vishva Shakti Party
+VoP,Voters Party
+YuS,Yuva Sarkar
+aicp,New All India Congress Party
+aimpr,All India Mazdoor Party (Rangreta)
+asdp,Dr. Ambedkar Samajvadi Democratic Party
+bhp,Bhartiya Party
+bjyp,Bhartiya Jan Yug Party
+grac,Gorkha Rashtriya Congress
+hkd,Hindustan Kranti Dal
+jhspt,Jai Hind Samaj Party
+kajp,Kalyankari Jantantrik Party
+lpi,The Lok Party of India
+nuzp,National Unionist Zamindara Party
+ojm,Odisha Jan Morcha
+pms,Pragatisheel Magahi Samaj
+ravp,Rajnaitik Vikalp Party
+rdsc,Regional Democratic Secular Congress
+shsap,Shoshit Sandesh Party
+skd,Samata Kranti Dal
+AABHAP,Aajad Bharat Party (Democratic)
+AAHPty,Aap Aur Hum Party
+AAM,Aam Adhikar Morcha
+ABGP,Akhil Bhartiya Gondwana Party
+ABHP,Adhunik Bharat Party
+ABNNP,Akhil Bhartiya Navnirman Party
+ABSKP,Akhil Bharat Samagra Kranti Party
+ABSSP,Akhil Bhartiya Sarvadharma Samaj Party
+ACP,Andhra Chaitanya Party
+ADRP,Assam Dristi Party
+AIJAP,All India Jana Andolan Party
+AIMAK,Anaithu Makkal Katchi
+AINPP,All India Praja Party
+AIP,All Indians Party
+AIRCP,All Indian Rajiv Congress Party
+AIVP,Akila India Vallalar Peravai
+AJM,Asom Jana Morcha
+AJNSP,Aadarsh Janata Sewa Party
+AKSP,Akhand Samaj Party
+ALINLBP,All India Labour Party
+ALoP,Aasra Lokmanch Party
+AMPK,Anaithu Makkal Puratchi Katchi
+ANIJP,Andaman & Nicobar Janta Party
+ANNADATA,Annadata Party
+ANRP,Adarsh Nyay Rakshak Party
+APEP,All Pensioner’s Party
+ARK,Akhand Rashtrawadi Party
+ASDC,Autonomous State Demand Committee
+ASDHP,Asli Deshi Party
+ASJP,Apna Samaj Party
+AVVP,Adhikar Vikas Party
+AgIMK,Agila India Makkal Kazhagam
+BAEP,Bharatiya Aavaam Ekta Party
+BARP,Bhartiya Anarakshit Party
+BBPP,Bharatiya Bahujan Parivartan Party
+BEPP,Bhapase Party
+BHABHAPA,Bhartiya Bhaichara Party
+BHAPRAP,Bharat Prabhat Party
+BHBHP,Bharat Bhoomi Party
+BHHF,Bhartiya Hind Fauj
+BJAZP,Bahujan Azad Party
+BJSPP,Bhartiya Jan Sampark Party
+BKVP,Bhartiya Kranti Vir Party
+BLND,Bihar Lok Nirman Dal
+BLSD,Bhartiya Lok Seva Dal
+BMFP,Bhartiya Manavadhikaar Federal Party
+BMtrP,Bhartiya Mitra Party
+BND,Bhartiya Nojawan Dal
+BNDl,Bahujan Nyay Dal
+BNSKP,Bhartiya New Sanskar Krantikari Party
+BNavP,Bhartiya Navodaya Party
+BRM,Bharatiya Rashtriya Morcha
+BRPPA,Bahujana Raajyam Party (Phule Ambedkar)
+BRSP,Bharatiya Rashtravadi Samanta Party
+BSPM,Bahujan Samyak Party (Mission)
+BTARP,Bhartiya Amrit Party
+BaHaP,Bhartiya Harit Party
+BhBSP,Bharatiya Bahujan Samta Party
+CDF,Christian Democratic Front
+CHALP,Challengers Party
+CHKAP,Chandigarh Ki Aawaz Party
+CPI(ML)RS,Communist Party of India (Marxist-Leninist) Red Star
+CoAP,Corruption Abolition Party
+DAMK,Dhesiya Makkal Kazhagam
+DCLF,Democratic Corruption Liberation Front
+DKSP,Daksha Party
+DPI,Democratic Party of India
+DPIN,Democratic Party of India (Ambedkar)
+DSSP,"Dogra Swabhiman Sangathan Party,"
+DUUK,Desiya Uzhavar Uzhaipalar Kazhagam
+EP,Engineers Party
+ESP,Ekta Samaj Party
+FPI,Freethought Party of India
+GJPP,Gujarat Janta Panchayat Party
+HAPa,Hamari Apni Party
+HBP,Hum Bhartiya Party
+HCP,Hind Congress Party
+HMRD,Hardam Manavtawadi Rashtriya Dal
+HMSKP,Hamro Sikkim Party
+IDRP,Indian Democratic Republican Front
+IMK,Ilantamilar Munnani Kazhagam
+INDPP,Independent People’s Party
+IRNP,Indian Rakshaka Nayakudu Party
+JAAP,Jan Adesh Akshuni Sena
+JAJGP,Jana Jagruti Party
+JANSAPP,Jan Satya Path Party
+JD,Jwala Dal
+JGHTP,Jago Hindustan Party
+JHBHP,Janhit Bharat Party
+JKPPAP,Jammu & Kashmir Pir Panjal Awami Party
+JKPS,"Jharkhand Party (Secular),"
+JNSMP,Jan Samman party
+JP,Janata Party
+JPD,Janapaalana Party (Democratic)
+JRVP,Janta Raj Vikas Party
+JTVP,Jantantrik Vikas Party
+JaSD,Jan Shakti Dal
+KARASP,Kartavya Rashtriya Party
+KBD,Kanshiram Bahujan Dal
+KHSNP,Khusro Sena Party
+KKJHS,Kranti Kari Jai Hind Sena
+KPOI,Kisan Party of India
+KSRP,"Kisan Raj Party,"
+LJGP,Lokjagar Party
+LJSPty,Lok Jan Sangharsh Party
+LKSGM,Loksangram
+LOGAP,Lok Gathbandhan Party
+LSD,Lok Sewa Dal
+MAHKRS,Maharashtra Kranti Sena
+MDKMGPH,Mazdoor Dalit Kisaan Mahila Gareeb Party (Hindustani)
+MKDVP,Mazdoor Kirayedar Vikas Party
+MLJK,Marumalarchi Janatha Katchi
+MNM,Makkal Needhi Maiam
+MPEP,Manipur People’s Party
+MPP,Mundadugu Praja Party
+MSHP,"Maharashtra Swabhimaan Paksh,"
+MSJP,Mahasankalp Janta Party
+MYSP,Mahila & Yuva Shakti Party
+MaNPa,Manvadhikar National Party
+ManJP,Maanavvaadi Janta Party
+ManKP,Manav Kranti Party
+NABMUP,National Bhrashtachar Mukt Party
+NALAP,National Labour Party
+NATWOMP,National Women's Party
+NAWPP,Nawan Punjab Party
+NDDHP,National Dalitha Dhal Party
+NDPOI,New Democratic Party of India
+NED,Navbharat Ekta Dal
+NEINDP,North East India Development Party
+NFFF,National Fifty Fifty Front
+NNMP,Navnirman Party
+NPRP,Nava Praja Rajyam Party
+NPSF,Nationalist People's Front
+NRCong,National Republican Congress
+NSBHP,Navsarjan Bharat Party
+NVSP,Nava Samaj Party
+PDP,Peoples Democratic Party
+PJSP,Prajaa Swaraaj Party
+PLM,Pragatisheel Lok Manch
+PMP,Public Mission Party
+PNP,Pravasi Nivasi Party
+PRISMP,Peoples Representation for Identity and Status of Mizoram (PRISM) Party
+PRJP,Prithviraj Janshakti Party
+PSPL,Pragatishil Samajwadi Party (Lohia)
+PUDEP,Puducherry Development Party
+PUJP,Purvanchal Janta Party (Secular)
+PUNEKP,Punjab Ekta Party
+PrStP,Praja Satta Party
+RACHEP,Rashtrawadi Chetna Party
+RADM,Rashtriya Azad Manch
+RAHIS,Rashtriya Hind Sena
+RAJADP,Rashtriya Jan Adhikar Party
+RAKRD,Rashtravadi Kranti Dal
+RAPty,Rashtriya Aamjan Party
+RASAP,Rashtriya Sahara Party
+RASHLSP,Rashtriya Lok Sarvadhikar Party
+RBJJP,Rashtriya Bharatiya Jan Jan Party
+RD,Radical Democrats
+RDU,Rashtriya Dal United
+RHSP,Rashtriya Samrasta Party
+RJAPU,Rashtriya Jan Adhikar Party (United)
+RJPD,Rashtriya Janvikas Party (Democratic)
+RJanPty,Rashtriya Jansurajya Party
+RJnPty,Rashtriya Jansena Party
+RMMP,Rashtriya Matadata Party
+RNNBP,Rashtriya Nav Nirman Bharat Party
+RPB,Rashtravadi Party (Bharat)
+RPI(KM),Republican Party of India (Kamble)
+RPP,Rashtriya Pragati Party
+RRS,Rayalaseema Rashtra Samithi
+RSDal,Rashtrawadi Shramjeevi Dal
+RSJVP,Rashtriya Sarvjan Vikas Party
+RSP(S),Rashtriya Samajwadi Party (Secular)
+RSPSR,Rashtriya Samta Party (Secular)
+RSTSAHP,Rashtriya Sahyog Party
+RTAMP,Rashtriya Aadarsh Member Party
+RTSGP,Rashtriya Sangail Party
+RVZP,Rashtra Vikas Zumbes Party
+SADT,Shiromani Akali Dal (Taksali)
+SAPRP,Samaanya Praja Party
+SAVIPA,SARVA VIKAS PARTY
+SDC,Secular Democratic Congress
+SFP,Saaf Party
+SHF,Shane Hind Fourm
+SJDD,Samajwadi Janata Dal Democratic
+SJPT,Shri Janta Party
+SJSMP,Sajag Samaj Party
+SKPP,Sikkim Republican Party
+SLDP,Shiromani Lok Dal Party
+SMFB,Samajwadi Forward Bloc
+SNP,Samajik Nyaya Party
+STBSP,Svatantra Bharat Satyagrah Party
+STPI,Samajtantric Party of India
+SUCI(C),SOCIALIST UNITY CENTRE OF INDIA (COMMUNIST)
+SUTF,Sikkim United Front
+SVJSP,Sarvjan Sewa Party
+SoJP,Socialist Janata Party
+TELYS,Telangana Yuva Shakti
+TGPJP,Telangana Prajala Party
+TJS,Telangana Jana Samithi
+TMC(M),Tamil Maanila Congress (Moopanar)
+ToP,Tola Party
+UBM,Universal Brotherhood Movement
+UDFS,United Democratic Front Secular
+UPNSE,Uttar Pradesh Navnirman Sena
+USIP,United States of India Party
+UTSAP,United Socialist Party
+UtPP,Uttarakhand Pragatisheel Party
+VCSMP,Vanchit Samaj Party
+VMMKT,Vivasayigal Makkal Munnetra Katchi
+VMSKP,"Vishwa Manav Samaj Kalyan Parishad,"
+YJJP,Yuva Jan Jagriti Party
+YKP,Yuva Krantikari Party
+YSRPP,Yekikrutha Sankshema Rashtriya Praja Party
+bmd,Dr. Bhimrao Ambedkar Dal
+cvgrp,Chhattisgarh Vikas Ganga Rashtriya Party
+rajpt,Rashtriya Janmat Party
+swbi,Swarnim Bharat Inquilab
+AADP,Azad Party
+ABHSP,Akhil Bhartiya Hamara Samaj Party
 ABMVMP,Akhil Bhartiya Manavadhikar Vichar Manch Party
 ABSHP,Akhil Bhartiya Sarvjan Hit Party
 ABSPARTY,Akhil Bhartiya Sudhar Party
@@ -1154,14 +1629,9 @@ ABSTP,Akhand Bharat Swatantra Party
 AIAM,All India Arya Mahasabha
 AIMK,Anaithu India Makkal Katchi
 AIPDP,All India People Development Party
-AJM,Asom Jana Morcha
 AKLVJYP,Akhila Vijaya Party
 ANDC,Andaman Nicobar Democratic Congress
-ANRP,Adarsh Nyay Rakshak Party
 APNHQP,Apna Haq Party
-ASDC,Autonomous State Demand Committee
-ASJP,Apna Samaj Party
-AVIRP,AARAKSHAN VIRODHI PARTY
 AVRMK,Aravor Munnetra Kazhagam
 AWMIPCHDAP,Aawami Pichhada Party
 BAP(R),Bhartiya Awam Party (Rastriya)
@@ -1172,33 +1642,20 @@ BHRJAP,Bhartiya Jan Adhikar Party
 BHRTJNTM,Bhartiya Jantantra Morcha
 BHRTYLKVNP,Bhartiya Lokvani Party
 BHUNP,Bhartiya Uday Nirman Party
-BIP,Bharatiya Inqalab Party
-BKLJP,Bharat Ki Lok Jimmedar Party
-BKVP,Bhartiya Kranti Vir Party
 BLKSKTIP,Bharatiya Lokshakti Party
 BNGLRNNP,Bengaluru Nava Nirmana Party
 BNGNBNRMS,Bangali Nabanirman Sena
 BNPA,Bahujan National Party (Ambedkar)
 BPS,Bharat Peoples Sena
 BRED,Bhartiya Rashtriya Ekta Dal
-BRKP(D),Bharat Rakshak Party (Democratic)
-BRM,Bharatiya Rashtriya Morcha
 BRMNP,Bhartiya Manavta Party
 BRTYLKNYKP,Bhartiya Lok Nayak Party
 BYKD,Bharathiya YuvaKula Dalam
-BhBSP,Bharatiya Bahujan Samta Party
-BhNP,Bharat Nirman Party
-CHALP,Challengers Party
 CHNYUTP,Chennai Youth Party
 CSBGP,Chhatrapati Shivaji Bhartiya Garib Party
-CoAP,Corruption Abolition Party
-DAMK,Dhesiya Makkal Kazhagam
 DIGVBHP,Digvijaya Bharatha Party
 DKD,Dalit Kranti Dal
-DS,Dhoom Sena
 DSPI,Democratic Socialist Party of India
-DaP,Dharmarajya Paksha
-EKSP,Eklavya Samaj Party
 ESBD,Ekam Sanatan Bharat Dal
 GBLRPBP,Global Republican Party
 GJRTLKTNTP,Gujarat Loktantra Party
@@ -1216,77 +1673,46 @@ JNSKTSMTP,Janshakti Samta Party
 JNSNKP,Janhit Sankalp Party
 JNTASP,Janta Shashan Party
 JNTSMTP,Janta Samta Party
-JRVP,Janta Raj Vikas Party
 JSPVR,Janta Samajwadi Party (Vivek Raj)
 JUSTIP,Justice Party
-JaSD,Jan Shakti Dal
-KKJHS,Kranti Kari Jai Hind Sena
 KMSMP,Kamera Samaj Party
 KPJD,Karpoori Janta Dal
 KRUNDSVKRA,Karunada Sevakara Party
 KSNVSWP,Kisan Vishwa Party
 KTKD,Kisan Kranti Dal
-LJSPty,Lok Jan Sangharsh Party
 LKSNP,Lok Sena Party
 LLRP,Loktantrik Lok Rajyam Party
-LSD,Lok Sewa Dal
 LSNP,Loktantrik Samajik Nyay Party
 MAHMMK,Mahathma Makkal Munnetra Kazhakam
-MAHP,Mahanwadi Party
 MAIIJP,Mission All India Independent Justice Party
-MDMK,Marumalarchi Dravida Munnetra Kazhagam
-MEDP,Megh Desham Party
-MJLMSMJP,Majloom Samaj Party
 MNDB,Mission Naya Digant Party
 MNGSMJP,Mang Samaj Party
 MSMDNP,Manav Samadhan Party
 MTP,Maa Telangana Party
-ManKP,Manav Kranti Party
-MwSP,Manavtawadi Samaj Party
 NBPP,National Black Panther Party
 NJNDL,National Jan Dal
 NNRP,Naari Nar Rakshak Party
-NP,National Party
-NSBHP,Navsarjan Bharat Party
-NSCBRAP,Netaji Subhash Chander Bose Rashtriya Azad Party
 NWLBRP,New Labour Party
-PAP,Prajatantra Aadhar Party
 PASIP,Public Adhikar Socialist Indian Party
 PBM,Prabuddhwadi Bahujan Morcha
 PLTIJSTP,Political Justice Party
 PNGDSP,Punnagai Desam Party
-PPI,Parcham Party of India
-PPIS,People's Party of India(secular)
-PRJP,Prithviraj Janshakti Party
-RACHEP,Rashtrawadi Chetna Party
 RASTSA,Rashtriya Janshakti Samaj Party
 RATLJNTAP,Rastriya Atal Janta Party
 RDD,Rashtra Dharak Dal
 RJKMP,Rashtriya Jan Karmath Party
 RJKPS,Rashtriya Jan Kalyan Party Secular
-RJP(E),Rashtriya Janshakti Party(Eklavya)
-RJSTHNRJP,Rajasthan Raj Party
 RJUP,Rashtriya Jan Utkarsh Party
 RJnJnP,Rashtriya Jan Jan Party
-RJnPty,Rashtriya Jansena Party
 RKBP,Rashtriya Kisan Bahujan Party
 RKSYPP,Rishivadi Karm Sheel Young Parmarthi Party
 RMBP,Rashtriya Mahaswaraj Bhumi Party
-RMGLMP,Rashtriya Mangalam Party
 RNVP,Rashtriya Narayanwadi Vikas Party
 RPIS,Republican Party of India (Social)
-RRS,Rayalaseema Rashtra Samithi
 RSHSNSP,Rashtriya Sanskriti Party
 RSHTBHUP,Rashtriy Bahujan Party
-RSSDP,Rashtriya Sant Sandesh Party
-RVP,Rashtriya Vikas Party
 RViP,Rashtriya Vikalp Party
-RaCP,Rashtriya Congress(J) Party
 SANBP,Sanyukt Bharat Paksh
-SDC,Secular Democratic Congress
-SJPA,Sarva Janata Party
-SJSMP,Sajag Samaj Party
-SLDP,Shiromani Lok Dal Party
 SMSSMJP,Samst Samaj Party
 SNHRABHRTP,Sunahara Bharat Party
 SNYGWDIP,Sanyogwadi Party
@@ -1297,29 +1723,17 @@ SRPSP,Sardar Patel Siddhant Party
 SRVRP,Sarvar Party
 SSF,Sehajdhari Sikh Party
 STHSHKRVP,Saath Sahakar Vikas Party
-SUSP,Sunder Samaj Party
 SWSSP,Swayam Shashan Party
 SWTNKSP,Swatantra Kisan Party
-SaBP,Sankhyanupati Bhagidari Party
 SaSPa,Sarvjan Samta Party
 TAGRNP,The Agrani Party
 TCPY,Telugu Congress Party
-TMC(M),Tamil Maanila Congress (Moopanar)
 TMNP,Tamilnadu Makkal Nalvazhvu Periyakkam
-UMK,Ulzaipali Makkal Katchy
 UTRASMNTP,Uttarakhand Samanta Party
 VKRMSP,Vishwa Kalyan Rashtriya Manav Samaj Party
 VRA,Vidarbha Rajya Aghadi
 VSJNP,Vishal Janta Party
-VSP,Vishva Shakti Party
 VTIP,Vidiyalai Thedum Indhiyargal Party
 VTIPP,Voters Independent Party
 YBS,Yuva Bihar Sena
 YIPP,Youth India Peace Party
-YKP,Yuva Krantikari Party
-aimpr,All India Mazdoor Party (Rangreta)
-bhp,Bhartiya Party
-bmd,Dr. Bhimrao Ambedkar Dal
-cvgrp,Chhattisgarh Vikas Ganga Rashtriya Party
-grac,Gorkha Rashtriya Congress
-pms,Pragatisheel Magahi Samaj

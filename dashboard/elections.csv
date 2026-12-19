@@ -1,4 +1,6 @@
 election,type,name,year
+LS2014,Lok Sabha,Lok Sabha 2014,2014
+LS2019,Lok Sabha,Lok Sabha 2019,2019
 LS2024,Lok Sabha,Lok Sabha 2024,2024
 AE2022-Goa,State Assembly,Goa 2022,2022
 AE2022-Gujarat,State Assembly,Gujarat 2022,2022
@@ -31,5 +33,7 @@ AE2026-Kerala,State Assembly,Kerala 2026,2026
 AE2026-Puducherry,State Assembly,Puducherry 2026,2026
 AE2026-TamilNadu,State Assembly,Tamil Nadu 2026,2026
 AE2026-WestBengal,State Assembly,West Bengal 2026,2026
+BE2023,Bye-election,Bye-elections 2023,2023
+BE2024,Bye-election,Bye-elections 2024,2024
 BE2025,Bye-election,Bye-elections 2025,2025
 BE2026,Bye-election,Bye-elections 2026,2026

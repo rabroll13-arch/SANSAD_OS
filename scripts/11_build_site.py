@@ -100,6 +100,43 @@ CSS2 = '''
 @media (prefers-reduced-motion: no-preference) { .ei-lamp { animation: eilamp 2.4s ease-in-out infinite; } @keyframes eilamp { 50% { opacity: .35; } } }
 @media print { .ei-page[hidden] { display: grid !important; } }
 
+.ei-h3 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 20px; color: #8f3b26; margin: 26px 0 6px; }
+#dev-local .ei-lead { font-size: 16px; max-width: 72ch; }
+.ei-lsub { margin: -4px 0 10px; color: #5f574c; font-size: 14px; }
+.ei-lfind { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0 0 10px; }
+.ei-lfact { background: #f6efe2; border-radius: 8px; padding: 8px 10px; display: flex; gap: 8px; align-items: baseline; }
+.ei-lfact b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 26px; line-height: 1; color: #8f3b26; flex: none; }
+.ei-lfact span { font-size: 12.5px; line-height: 1.3; color: #3d362e; }
+.ei-luse { font-size: 13.5px; color: #3d362e; margin: 0 0 12px; padding-left: 10px; border-left: 3px solid #9f452f; }
+.ei-lctl { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 8px; }
+.ei-lctl select { font-size: 13px; padding: 5px 6px; }
+.ei-lcard { background: #f6efe2; border-radius: 8px; padding: 6px 12px; margin-bottom: 6px; font-size: 13.5px; }
+.ei-lcard p { margin: 3px 0; }
+.ei-lcard:empty { display: none; }
+.ei-lsay { font-size: 15px; font-weight: 600; margin: 4px 0 0; max-width: 80ch; color: #221d17; }
+.ei-lstack { display: grid; gap: 2px; margin-top: 6px; }
+.ei-lrow { display: grid; grid-template-columns: 150px minmax(0, 1fr) 46px; align-items: center; gap: 8px; font-size: 13px; border-radius: 4px; }
+.ei-lrow.india { font-weight: 700; }
+.ei-lrow.on { background: #f1e8d8; }
+.ei-lgap { display: block; text-align: center; color: #8a8174; font-size: 12px; line-height: 1; padding-left: 150px; }
+.ei-lname { all: unset; cursor: pointer; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ei-lname:hover { text-decoration: underline; } .ei-lname:focus-visible { outline: 2px solid #b9563d; }
+.ei-lbar { display: flex; height: 13px; border-radius: 3px; overflow: hidden; background: #ece3d3; }
+.ei-lbar i { display: block; height: 100%; box-shadow: inset -2px 0 0 #fffcf6; }
+.ei-ldots { position: relative; height: 13px; background: linear-gradient(#e4dac8, #e4dac8) center / 100% 1px no-repeat; }
+.ei-ldots i { position: absolute; top: 50%; }
+.ei-ldots .ln { height: 2px; margin-top: -1px; }
+.ei-ldots .d0, .ei-ldots .d1 { width: 9px; height: 9px; border-radius: 50%; margin: -4.5px 0 0 -4.5px; box-sizing: border-box; }
+.ei-ldots .d0 { border: 2px solid; background: #fffcf6; }
+.ei-lval { font-variant-numeric: tabular-nums; color: #3d362e; }
+.ei-lmorebtn { all: unset; cursor: pointer; font-size: 13px; color: #1c5fb8; margin: 6px 0 0 158px; }
+.ei-lmorebtn:hover { text-decoration: underline; }
+.ei-lmore { margin-top: 14px; }
+@media (max-width: 760px) { .ei-lfind { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .ei-lrow { grid-template-columns: 92px minmax(0, 1fr) 38px; font-size: 12px; } .ei-lgap { padding-left: 92px; } .ei-lmorebtn { margin-left: 100px; } .ei-lfact b { font-size: 22px; } }
+.ei-lheatpick { margin: 10px 0 6px; flex-wrap: wrap; }
+.ei-lheat { max-width: 640px; margin: 4px 0 12px; }
+.ei-lheat svg { display: block; max-width: 100%; height: auto; }
 /* contrast on paper: a dark ink top bar and a red-sandstone quote ribbon */
 .ei-mast { background: #1f1a14; border-bottom: 3px solid #b9563d; box-shadow: 0 2px 10px rgba(31, 26, 20, .18); }
 .ei-brand { color: #fbf3e8; }
@@ -108,6 +145,16 @@ CSS2 = '''
 .ei-nav button:hover { color: #ffffff; background: rgba(251, 243, 232, .1); }
 .ei-nav button[aria-current="page"] { color: #fbf3e8; background: #b9563d; }
 .ei-mast button:focus-visible { outline: 2px solid #e4cba2; outline-offset: 2px; }
+/* TEST: magnetic button in the top bar (button#ei-magnet + its script); remove both to undo */
+.ei-magnet { all: unset; margin-left: auto; cursor: pointer; width: 38px; height: 38px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 50%; font-size: 18px; font-weight: 700; color: #1f1a14; background: #f2c28a;
+  box-shadow: 0 2px 10px rgba(242, 194, 138, .25); transition: transform .35s cubic-bezier(.2, .8, .2, 1), box-shadow .2s, background .2s; will-change: transform; }
+.ei-magnet span { display: inline-block; transition: transform .35s cubic-bezier(.2, .8, .2, 1); }
+.ei-magnet.is-near { background: #f6d2a6; box-shadow: 0 6px 20px rgba(242, 194, 138, .45); transition-duration: .12s; }
+.ei-magnet.is-near span { transition-duration: .12s; }
+/* pinned to the bar's top-right corner, with room kept clear for it, so the page links never wrap round it */
+.ei-magnet { position: absolute; top: 13px; right: max(var(--ei-gut), env(safe-area-inset-right, 0px)); margin: 0; z-index: 1; }
+.ei-mast { padding-right: calc(max(var(--ei-gut), env(safe-area-inset-right, 0px)) + 52px); }
+@media (hover: none), (max-width: 820px) { .ei-magnet { display: none; } .ei-mast { padding-right: max(var(--ei-gut), env(safe-area-inset-right, 0px)); } }
 .ei-mast + .ei-qcard, .ei-qcard.ei-qcard { background: radial-gradient(120% 180% at 0% 0%, #a84a30 0%, transparent 55%), linear-gradient(110deg, #8f3b26 0%, #6b2817 100%) !important; border-bottom: 0; }
 .ei-qcard .ei-qmark, .ei-qcard .ei-qlab { color: #f2c28a !important; }
 .ei-qcard .ei-qmark { text-shadow: 0 0 24px rgba(242, 194, 138, .35); opacity: 1; }
@@ -200,6 +247,7 @@ ECON_JS = (Path(__file__).parent / 'econ.js').read_text(encoding='utf8')
 import csv as _csv
 from collections import Counter as _Counter
 _R = Path(__file__).resolve().parent.parent
+_NEL = sum(1 for _ in _csv.DictReader(open(_R / 'data' / 'elections.csv', encoding='utf-8-sig')))
 _el = [r for r in _csv.DictReader(open(_R / 'data' / 'elections.csv', encoding='utf-8-sig')) if r['type'] == 'State Assembly']
 _seats = list(_csv.DictReader(open(_R / 'data' / 'constituencies.csv', encoding='utf-8-sig')))
 _GOV = []
@@ -221,12 +269,36 @@ GOV_JS = GOV_JS.replace('const GOV = [];', 'const GOV = ' + json.dumps(_GOV, ens
 _INF = {}
 for r in _csv.DictReader(open(_R / 'dashboard' / 'state_infra.csv', encoding='utf-8')):
     _INF.setdefault(r['measure'], {}).setdefault(r['state'], []).append([r['year'], round(float(r['value']), 1)])
+# local bodies (data/local_bodies.csv, made by 31_local_bodies.py from two RBI reports)
+for r in _csv.DictReader(open(_R / 'data' / 'local_bodies.csv', encoding='utf-8')):
+    _INF.setdefault(r['measure'], {}).setdefault(r['state'], []).append([r['year'], round(float(r['value']), 2)])
 for _m in _INF.values():
     for _v in _m.values():
         _v.sort()
 INFRA_JS = (Path(__file__).parent / 'infra.js').read_text(encoding='utf8')
 assert INFRA_JS.count('const INFRA = {};') == 1
 INFRA_JS = INFRA_JS.replace('const INFRA = {};', 'const INFRA = ' + json.dumps(_INF, ensure_ascii=False, separators=(',', ':')) + ';')
+# report-card summaries written by Gemini and checked by 32_state_summaries.py; the page shows one only if its headline figures still match
+_SUM = _R / 'data' / 'state_summaries.json'
+_DSUM = {k: {'t': v['text'], **v['check']} for k, v in json.loads(_SUM.read_text(encoding='utf-8')).items()} if _SUM.exists() else {}
+assert INFRA_JS.count('const DSUM = {};') == 1
+INFRA_JS = INFRA_JS.replace('const DSUM = {};', 'const DSUM = ' + json.dumps(_DSUM, ensure_ascii=False, separators=(',', ':')) + ';')
+# Results: election summaries from 34_election_summaries.py; one is used only while the figures it was written from
+# are unchanged (elect_facts.py works them out the way the page does)
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).parent))
+from elect_facts import facts as _efacts, fingerprint as _efp
+_ES, _EF = _R / 'data' / 'election_summaries.json', _efacts()
+_ESUM = {k: v['text'] for k, v in (json.loads(_ES.read_text(encoding='utf-8')) if _ES.exists() else {}).items() if k in _EF and v['facts'] == _efp(_EF[k])}
+print('election summaries in use', len(_ESUM), 'of', len(_EF))
+ESUM_JS = (Path(__file__).parent / 'esum.js').read_text(encoding='utf8')
+# TEST (design): dark-mode wipe, number odometer and depth carousel on the Development tab; remove these two lines and {DEVFX_JS} to undo
+DEVFX_JS = (Path(__file__).parent / 'devfx.js').read_text(encoding='utf8')
+# staggered list rows on every page (stagger.js); remove this line and {STAGGER_JS} to undo
+STAGGER_JS = (Path(__file__).parent / 'stagger.js').read_text(encoding='utf8')
+CSS2 += (Path(__file__).parent / 'devfx.css').read_text(encoding='utf8')
+assert ESUM_JS.count('const ELSUM = {};') == 1
+ESUM_JS = ESUM_JS.replace('const ELSUM = {};', 'const ELSUM = ' + json.dumps(_ESUM, ensure_ascii=False, separators=(',', ':')) + ';')
 CSS2 += '''
 .ei-parl { display: grid; gap: 12px; }
 .ei-parlbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
@@ -288,6 +360,10 @@ CSS2 += '''
 .ei-dsc { text-align: center; }
 .ei-dbadge { font-weight: 500; white-space: nowrap; font-size: 13px; opacity: .9; }
 td small, .ei-dswbox small { display: block; color: #5f574c; font-size: 12px; }
+.ei-dsum { margin: 2px 0 12px; padding: 10px 14px; border-left: 3px solid #8f3b26; background: #f6efe1; border-radius: 0 6px 6px 0; max-width: 72ch; }
+.ei-dsum p { margin: 0 0 4px; font-size: 1.02rem; line-height: 1.55; color: #221d17; }
+.ei-dsum small { color: #6b6255; font-size: .8rem; }
+.ei-esum { margin-top: 10px; }
 .ei-dtiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 4px 0 10px; }
 .ei-dtile { background: #fffcf6; border: 1px solid #ddd2c0; border-radius: 10px; padding: 10px 12px; }
 .ei-dtile .ei-dtl { display: block; color: #5f574c; font-size: 13px; } .ei-dtile b { display: block; font-size: 20px; margin: 2px 0; } .ei-dtile small { color: #5f574c; font-size: 13px; }
@@ -469,7 +545,7 @@ HTML = f'''<meta name="dash-one-writer">
 <meta name="dash-form" content="freeform">
 <style>{css}{CSS2}</style>
 <div class="ei">
-  <div class="ei-mast"><h1 class="ei-brand" id="title"><span class="ei-lamp" aria-hidden="true"></span>India Elections 2024–2026</h1><nav class="ei-nav" aria-label="Pages">{nav}</nav></div>
+  <div class="ei-mast"><h1 class="ei-brand" id="title"><span class="ei-lamp" aria-hidden="true"></span>India Elections 2014–2026</h1><nav class="ei-nav" aria-label="Pages">{nav}</nav><button type="button" class="ei-magnet" id="ei-magnet" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></button></div>
   {RIBBON}
 
 {filters.replace('class="ei-filters" id="filters"', 'class="ei-filters" id="filters" data-for="results"')}
@@ -495,7 +571,7 @@ HTML = f'''<meta name="dash-one-writer">
     </section>
     <div class="ei-doors">
       <button type="button" data-go="map" id="door-map"><b>Map</b><span>All 543 Lok Sabha seats, coloured by party, margin, turnout or declared assets</span></button>
-      <button type="button" data-go="results" id="door-results"><b>Results</b><span>34 sets of elections, every seat and every candidate</span></button>
+      <button type="button" data-go="results" id="door-results"><b>Results</b><span>{_NEL} sets of elections, every seat and every candidate</span></button>
       <button type="button" data-go="people" id="door-people"><b>People</b><span>Lok Sabha 2024 winners and runners-up, with what they declared</span></button>
       <button type="button" data-go="families" id="door-families"><b>Families</b><span>MPs whose parent or spouse also sat in Parliament, since 1952</span></button>
       <button type="button" data-go="booths" id="door-booths"><b>Booths</b><span>Delhi 2025, vote by polling station</span></button>
@@ -708,6 +784,30 @@ HTML = f'''<meta name="dash-one-writer">
       <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="crimehead"></tr></thead><tbody data-draw="crime"></tbody></table></div>
       <p class="ei-note">Rates are cases registered in 2024 per lakh people, using NCRB’s mid-year population projections; crimes against women are per lakh women, and crimes against Scheduled Castes per lakh SC people as counted in the 2011 Census, which is out of date. Where a state had fewer than 20 cases against Scheduled Castes the rate is not shown. NCRB itself cautions that states with online or easier registration of complaints can show higher figures, so rates are not a straight measure of how safe a state is.</p>
       <p class="ei-note">Source: National Crime Records Bureau, Crime in India 2024, Tables 1A.1, 1A.2 and 3A.1 (Volume I) and 7A.1 (Volume II). Election years: this site’s ECI data.</p></section>
+    <section class="ei-card" id="dev-local"><h3 class="ei-h2">Gram Panchayats and Municipal Corporations</h3>
+      <p class="ei-lsub">Where village councils and city governments get their money, and what they spend it on. Figures from the Reserve Bank of India.</p>
+      <div class="ei-lfind" data-draw="lfind"></div>
+      <p class="ei-luse"><b>Use it to</b> see how much your local bodies depend on grants, compare your state with its neighbours, and ask your Gram Sabha or city council about local taxes and fees.</p>
+      <div class="ei-lctl" data-draw="lctl"></div>
+      <div class="ei-lcard" data-draw="lcard"></div>
+      <p class="ei-lsay" data-draw="lsay"></p>
+      <div data-draw="lchart"></div>
+      <details class="ei-rules ei-lmore"><summary>Maps and full tables</summary>
+      <div class="ei-key ei-gkey"><span><i style="background:#2f9e8f"></i>Better</span><span><i style="background:#b07f00"></i>Near</span><span><i style="background:#c8452f"></i>Worse</span></div>
+      <p class="ei-note">Only the own-revenue columns are compared with India: Better is 1.2 times India’s share or more, Worse is 0.8 times or less. Click a heading to sort.</p>
+      <h3 class="ei-h3">Gram Panchayats, 2024-25</h3>
+      <div data-draw="gpannote">—</div>
+      <div data-draw="gpanmap"></div>
+      <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="gpanhead"></tr></thead><tbody data-draw="gpan"></tbody></table></div>
+      <h3 class="ei-h3">Municipal Corporations, 2021-22 (Accounts)</h3>
+      <div data-draw="muninote">—</div>
+      <div data-draw="munimap"></div>
+      <div class="ei-scroll"><table class="ei-table ei-egrow ei-infra"><thead><tr data-draw="munihead"></tr></thead><tbody data-draw="muni"></tbody></table></div>
+      </details>
+      <details class="ei-rules"><summary>About these figures</summary>
+      <p class="ei-note">Gram Panchayats: averages per Gram Panchayat for 2024-25, provisional, from a fixed panel of 2.25 lakh Gram Panchayats (RBI’s note); not state totals, and not per villager, since Gram Panchayats differ in size. Own money is Own Source Revenue: own tax revenue (such as property tax) and own non-tax revenue (fees and charges). Where RBI gives no Grants from State, that part is shown in grey. 25 states have figures.</p>
+      <p class="ei-note">Municipal Corporations: large cities only, not municipal councils or nagar panchayats. 2021-22 is the latest year of audited Accounts; later years are estimates. Own money is Own Revenue (Own Tax plus Own Non-Tax Revenue). Salaries and pensions are Establishment Expenditure, as a share of Revenue Expenditure.</p>
+      <p class="ei-note">Sources: Reserve Bank of India, Panchayati Raj Institutions, Appendix I (Total Receipts of Gram Panchayats) and Appendix II (Total Expenditure of Gram Panchayats), from Ministry of Panchayati Raj data and RBI staff estimates; Reserve Bank of India, Report on Municipal Finances, November 2024, Statements 1, 3, 4, 5, 7 and 8.</p></details></section>
   </section>
 
   <section class="ei-page" id="govts" hidden>
@@ -725,12 +825,13 @@ HTML = f'''<meta name="dash-one-writer">
     <div class="ei-hero"><h2 class="ei-big" id="sources-h">Where the numbers come from</h2>
     <p class="ei-lead">Each block names the official source behind a page, with a link, and what to keep in mind when reading its figures.</p></div>
     <section class="ei-card ei-src" id="method">
-      <div class="ei-srow"><h3>Results</h3><div><p><a href="https://www.eci.gov.in/statistical-reports">ECI statistical reports</a>, prepared by ECI for academic and research purposes from Index Card data. The statutory forms held by Returning Officers are final. For the 16 assembly elections of 2022 and 2023 only ECI’s “Detailed Results” report is used: turnout there is valid votes plus NOTA over electors, with no split by gender, and five of those files (Goa, Manipur, Punjab, Uttar Pradesh, Uttarakhand) do not mark SC and ST seats, so reservation is left blank. Meghalaya 2023 lists NOTA votes for one seat only; its state total is 14,680 votes higher than its seats add up to.</p><p>Vote share excludes NOTA. Seats won unopposed (Surat in 2024 and ten in Arunachal Pradesh in 2024) count as seats, but not in turnout, margins, NOTA or deposits. A deposit is lost at one-sixth of valid votes or less, unless the candidate won. Parties are counted singly, not as alliances. Two Maharashtra parties share the abbreviation BTJSP. West Bengal 2026 includes AC 144 (Falta). Bye-elections are grouped by year.</p></div></div>
+      <div class="ei-srow"><h3>Results</h3><div><p><a href="https://www.eci.gov.in/statistical-reports">ECI statistical reports</a>, prepared by ECI for academic and research purposes from Index Card data. The statutory forms held by Returning Officers are final. For the 16 assembly elections of 2022 and 2023 only ECI’s “Detailed Results” report is used: turnout there is valid votes plus NOTA over electors, with no split by gender, and five of those files (Goa, Manipur, Punjab, Uttar Pradesh, Uttarakhand) do not mark SC and ST seats, so reservation is left blank. Meghalaya 2023 lists NOTA votes for one seat only; its state total is 14,680 votes higher than its seats add up to. The Lok Sabha elections of 2019 and 2014 come from ECI’s statistical reports for those years, saved by hand because ECI’s archive site does not allow automated download. ECI’s 2014 spreadsheet of detailed results leaves out Odisha and Chhattisgarh, so those 32 seats were read from the PDF of the same report, and each seat adds up to its printed total. For 2014, electors are taken from ECI’s seat summaries, which add up to its national total; its turnout table differs by 13,039 electors across 77 seats. ECI’s 2019 count of deposits lost includes NOTA votes in the one-sixth test, so it shows one more lost deposit (Congress, Fatehpur Sikri) than this site.</p><p>Vote share excludes NOTA. Seats won unopposed (Surat in 2024 and ten in Arunachal Pradesh in 2024) count as seats, but not in turnout, margins, NOTA or deposits. A deposit is lost at one-sixth of valid votes or less, unless the candidate won. Parties are counted singly, not as alliances. Two Maharashtra parties share the abbreviation BTJSP. West Bengal 2026 includes AC 144 (Falta). Bye-elections are grouped by year.</p></div></div>
       <div class="ei-srow"><h3>Booths</h3><div><p>Form 20 result sheets for the Delhi Assembly election of 2025, from the <a href="https://www.ceodelhi.gov.in/PSWiseVotersAss2025.aspx">Chief Electoral Officer, Delhi</a>. Most sheets are scans and were read by software. A row is kept only if its votes fit its printed total, and a seat only if its party shares agree with ECI’s within 1.5 points. Booths where a main party had fewer than ten votes are often missing from scanned seats. Independents are not shown separately.</p></div></div>
       <div class="ei-srow"><h3>People</h3><div><p>Affidavits on <a href="https://affidavit.eci.gov.in/">ECI’s affidavit portal</a>. Figures are self-declared and have not been audited. Net worth is the candidate’s own movable plus immovable assets, shown only when the same amount appears twice in the affidavit; liabilities are shown separately. Criminal case counts are read from the affidavit’s summary (items 5 and 6 of Part B). Handwritten and regional-language affidavits often cannot be read by software and are left blank. Home addresses, PAN numbers and relatives’ names are not kept.</p></div></div>
       <div class="ei-srow"><h3>Posts and organisations</h3><div><p>Member profiles on <a href="https://sansad.in/ls/members">Digital Sansad</a>. Current posts are those Parliament lists with no end date. Wayanad is blank because Parliament now lists the by-election winner.</p></div></div>
       <div class="ei-srow"><h3>Parliament</h3><div><p>Current members of both Houses from the member lists on <a href="https://sansad.in/ls/members">Digital Sansad (Lok Sabha)</a> and <a href="https://sansad.in/rs/members">Digital Sansad (Rajya Sabha)</a>, with vacancies counted against 543 and 245 seats. Party names follow Parliament’s lists, with one spelling per party across both Houses. Recorded votes are divisions only: most bills pass by voice vote, which records no names. Each division is read from the House’s own printed debate, linked beside it, and its names are shown only when they add up to the printed Ayes and Noes (or to the count printed at the head of each list, where the Chair’s count was later corrected or was read out in Hindi). Where they do not, the vote is shown with the Chair’s totals only, marked “totals only”, and no names. So far these are Rajya Sabha divisions from 2000 to 2025 and 159 Lok Sabha divisions on 34 bills from 2009 to 2025, mostly Constitution (Amendment) Bills, which always go to a division, along with the Lok Sabha’s votes on other bills that the Rajya Sabha also divided on. For the Lok Sabha, a member’s party comes from the member list of that Lok Sabha. The chart shows the members who voted that day, former members included; seats left over did not vote. Party is each member’s party now, as listed on Digital Sansad, which keeps no party history: a member who has since changed party appears under the new party. A few printed names are not yet matched to a member and are shown as Unknown. The ruling party is drawn on the right, from a short list of party sides kept with the data. The line on each chart is the votes needed: a simple majority of members present and voting, or for a Constitution amendment the larger of a majority of the full House and two-thirds of those present and voting.</p></div></div>
       <div class="ei-srow"><h3>Economy</h3><div><p>State figures from the Reserve Bank of India’s <a href="https://rbi.org.in/Scripts/AnnualPublications.aspx?head=Handbook%20of%20Statistics%20on%20Indian%20Economy">Handbook of Statistics on Indian Economy</a>, 2025-26 edition (Tables 6 to 10), which takes them from the National Statistics Office. Income per person is net state domestic product per person; India’s figure is net national income per person. Only the 2011-12 base year is shown: figures on older base years are measured differently and are not comparable. Blank cells in RBI’s tables are left blank, never counted as zero. Jammu &amp; Kashmir from 2019-20 is the Union Territory only, without Ladakh.</p></div></div>
+      <div class="ei-srow"><h3>Gram Panchayats and Municipal Corporations</h3><div><p>Reserve Bank of India, Panchayati Raj Institutions: Appendix I (Total Receipts of Gram Panchayats) and Appendix II (Total Expenditure of Gram Panchayats), 2022-23 to 2024-25, from Ministry of Panchayati Raj data and RBI staff estimates. Reserve Bank of India, Report on Municipal Finances, November 2024: Statements 1, 3 and 8, Municipal Corporations, 2019-20 to 2023-24. Both downloaded from RBI’s website by hand.</p></div></div>
       <div class="ei-srow"><h3>Governments</h3><div><p>Who is Chief Minister, their party, the date they took office, the mid-term changes in Bihar, Karnataka and Manipur, and the alliance grouping (NDA 22, Congress-led bloc 6, neither 3) come from <a href="https://anantamias.com/chief-ministers-of-india-list/">Anantam IAS, “Chief Ministers of India”</a>, which lists them as they stood in July 2026 (updated 3 September 2026; read 9 December 2026). This is a secondary source, not an official record. The party that formed each government was checked against this site’s ECI results: in 30 of 31 it is the party with the most seats; in Bihar 2025 it is the JD(U), with the second most. Majorities are counted on elected seats only.</p></div></div>
       <div class="ei-srow"><h3>Map</h3><div><p><a href="https://github.com/shijithpk/2024_maps_supplement">2024 maps supplement</a> (public domain), based on <a href="https://github.com/datameet/maps">DataMeet</a>, simplified.</p></div></div>
     </section>
@@ -782,8 +883,30 @@ $$('#quotes').forEach((card) => {{
 {ECON_JS}
 {GOV_JS}
 {INFRA_JS}
+{ESUM_JS}
+{DEVFX_JS}
+{STAGGER_JS}
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 go((location.hash || '').slice(1), true);
+// TEST: magnetic button: within 80px of it, the button leans towards the pointer and its label a little further
+{{ const b = document.getElementById('ei-magnet');
+  if (b) {{
+    b.addEventListener('click', () => window.scrollTo({{top: 0, behavior: 'smooth'}}));
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches, lab = b.firstElementChild, R = 80;
+    let raf = 0;
+    if (!still) window.addEventListener('pointermove', (e) => {{
+      if (e.pointerType !== 'mouse' || raf) return;
+      raf = requestAnimationFrame(() => {{
+        raf = 0;
+        const r = b.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2, dx = e.clientX - cx, dy = e.clientY - cy;
+        const near = Math.abs(dx) < r.width / 2 + R && Math.abs(dy) < r.height / 2 + R;
+        b.classList.toggle('is-near', near);
+        b.style.transform = near ? `translate(${{dx * 0.3}}px, ${{dy * 0.4}}px)` : '';
+        lab.style.transform = near ? `translate(${{dx * 0.12}}px, ${{dy * 0.15}}px)` : '';
+      }});
+    }}, {{passive: true}});
+  }}
+}}
 {{ let touched = false; ['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach((t) => window.addEventListener(t, () => {{ touched = true; }}, {{once: true, passive: true}}));
    window.addEventListener('load', () => {{ if (!touched) window.scrollTo(0, 0); }}); }}
 window.addEventListener('hashchange', () => {{ const h = location.hash.slice(1); if (PAGES.includes(h)) go(h, true); }});

@@ -30,8 +30,8 @@ function dfOK(st) {
   return true;
 }
 const dfOn = () => !!(DF.q || DF.zone || DF.type || DF.ally);
-const DFTOPICS = new Set(['dev-score', 'dev-scat', 'dev-infra', 'dev-industry', 'dev-health', 'dev-jobs', 'dev-budget', 'dev-crime']);
-const DFDRAW = ['dstory', 'dscore', 'dscoremore', 'dscat', 'dscatnote', 'infra', 'ind', 'health', 'jobs', 'budget', 'crime'];
+const DFTOPICS = new Set(['dev-score', 'dev-scat', 'dev-infra', 'dev-industry', 'dev-health', 'dev-jobs', 'dev-budget', 'dev-crime', 'dev-local']);
+const DFDRAW = ['dstory', 'dscore', 'dscoremore', 'dscat', 'dscatnote', 'infra', 'ind', 'health', 'jobs', 'budget', 'crime', 'gpan', 'muni', 'lsay', 'lchart'];
 // three groups, a word and a colour each: the colour never stands alone
 const IVS = [[1.25, 'Above India', '#2f9e8f'], [0.75, 'Near India', '#b07f00'], [-1, 'Below India', '#c8452f']];
 const IGR = [[6, 'Fast', '#2f9e8f'], [3, 'Steady', '#b07f00'], [-1e9, 'Slow', '#c8452f']];
@@ -235,11 +235,11 @@ function devTable(id, cols) {
         const td = tr.insertCell(), v = d[c.k];
         if (v === null) { td.textContent = '—'; td.className = 'ei-gna'; return; }
         const a = document.createElement('span'); a.textContent = c.fmt(v) + ' '; td.append(a);
-        if (I[c.k] !== null) {
+        if (I[c.k] !== null && c.band) {
           const [col, word] = SBAND[c.band(v, I[c.k])], s = document.createElement('span');
           s.className = 'ei-gchip'; s.style.background = col; s.style.color = '#1f1a14'; s.textContent = c.chip ? `${word} · ${c.chip(v, I[c.k])}` : word; td.append(s);
         }
-        const sm = document.createElement('small'); sm.className = 'ei-grk'; const rk = rank[c.k].get(d.state), n = rank[c.k].size; sm.textContent = (rk === 1 ? `Best of ${n}` : rk === n ? `Worst of ${n}` : `${ord(rk)} of ${n}`) + (c.sub ? c.sub(d) : ''); td.append(sm);
+        const sm = document.createElement('small'); sm.className = 'ei-grk'; const rk = rank[c.k].get(d.state), n = rank[c.k].size; sm.textContent = (rk === 1 ? `${c.band ? 'Best' : 'Highest'} of ${n}` : rk === n ? `${c.band ? 'Worst' : 'Lowest'} of ${n}` : `${ord(rk)} of ${n}`) + (c.sub ? c.sub(d) : ''); td.append(sm);
       });
       const c6 = tr.insertCell(); c6.className = 'ei-gel';
       if (d.gov) {
@@ -311,6 +311,176 @@ snote('crime', sCrime, ({I}, best, worst) => [
   `Crimes against Scheduled Castes: ${ifmt(I.sc, 1)} per lakh SC people; highest in ${worst('sc').state} (${ifmt(worst('sc').sc, 1)}).`,
   'These are cases the police registered. A higher figure can also mean people report more and police record more, not only that more crime happens.']);
 
+// ---- local bodies: Gram Panchayats and Municipal Corporations, in RBI's own terms (its appendix and statement headings) ----
+// Columns without a band are shown without a Better / Worse chip: larger receipts or a bigger budget are not by themselves better or worse.
+const glakh = (v) => `₹${v.toFixed(1)} lakh`, pc1 = (v) => `${v.toFixed(1)}%`, pc2 = (v) => `${v.toFixed(2)}%`;
+const GPCOLS = [
+  {k: 'own', m: 'gp_own', y: '2024-25', t: 'Own Source Revenue, % of Total Receipts', lower: false, fmt: pc1, band: ratioBand(false), chip: (v, i) => ix(v / i)},
+  {k: 'rec', m: 'gp_receipts', y: '2024-25', t: 'Total Receipts per Gram Panchayat', lower: false, fmt: glakh},
+  {k: 'cen', m: 'gp_centre', y: '2024-25', t: 'Grants from Centre, % of Total Receipts', lower: false, fmt: pc1},
+  {k: 'spd', m: 'gp_spend', y: '2024-25', t: 'Total Expenditure per Gram Panchayat', lower: false, fmt: glakh},
+];
+const MCCOLS = [
+  {k: 'own', m: 'mc_own', y: '2021-22', t: 'Own Revenue / Revenue Receipts', lower: false, fmt: (v) => `${Math.round(v)}%`, band: ratioBand(false), chip: (v, i) => ix(v / i)},
+  {k: 'rev', m: 'mc_rev_gsdp', y: '2021-22', t: 'Revenue Receipts, per cent of GSDP', lower: false, fmt: pc2},
+  {k: 'cap', m: 'mc_cap_gsdp', y: '2021-22', t: 'Capital Outlay, per cent of GSDP', lower: false, fmt: pc2},
+];
+const sGP = devTable('gpan', GPCOLS), sMC = devTable('muni', MCCOLS);
+snote('gpan', sGP, ({I, D}, best, worst) => [
+  `In 2024-25 the average Gram Panchayat in the ${D.length} states with figures had Total Receipts of ${glakh(I.rec)} and Total Expenditure of ${glakh(I.spd)}. Highest receipts: ${best('rec').state} (${glakh(best('rec').rec)} per Gram Panchayat); lowest: ${worst('rec').state} (${glakh(worst('rec').rec)}).`,
+  `Own Source Revenue (own tax and own non-tax revenue) was only ${pc1(I.own)} of Total Receipts; Grants from Centre were ${pc1(I.cen)}, and most of the rest came as Grants from State. Highest share of Own Source Revenue: ${best('own').state} (${pc1(best('own').own)}); lowest: ${worst('own').state} (${pc1(worst('own').own)}).`,
+  'Gram Panchayats differ a lot in size from state to state, so receipts per Gram Panchayat are not receipts per villager.']);
+snote('muni', sMC, ({I}, best, worst) => [
+  `In 2021-22 (Accounts), the latest audited year, Own Revenue was ${Math.round(I.own)}% of the Revenue Receipts of India’s Municipal Corporations; the rest came as grants and assigned revenue. Highest: ${best('own').state} (${Math.round(best('own').own)}%); lowest: ${worst('own').state} (${Math.round(worst('own').own)}%).`,
+  `Revenue Receipts came to ${pc2(I.rev)} of GSDP across the states with figures, from ${pc2(best('rev').rev)} in ${best('rev').state} to ${pc2(worst('rev').rev)} in ${worst('rev').state}.`,
+  `Capital Outlay was ${pc2(I.cap)} of GSDP. ${best('cap').state} was highest (${pc2(best('cap').cap)}); its Municipal Corporations account for much of the all-India figure.`]);
+
+// a heat map for each table: one measure at a time, five equal-sized groups of states, lightest lowest and darkest highest
+const LRAMP = {gpan: ['#eef0d8', '#cbd59b', '#9fb05e', '#6f8a34', '#3f5a18'], muni: ['#e4ebf3', '#b5cadf', '#7fa3c6', '#4b79a8', '#244a76']};
+const LNONE = '#e7ddcb', LPICK = {gpan: 'own', muni: 'own'};
+function devHeat(id, rows, cols) {
+  dash.draw(id + 'map', (el) => {
+    const G = egeo(); el.replaceChildren(); if (!G) { el.textContent = 'Loading the map…'; return; }
+    const {Y, I, D} = rows(), c = cols.find((x) => x.k === LPICK[id]) || cols[0], val = new Map(D.filter((d) => d[c.k] !== null).map((d) => [d.state, d[c.k]]));
+    // which measure: one button per column
+    const seg = document.createElement('div'); seg.className = 'ei-seg ei-lheatpick'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Colour the map by');
+    cols.forEach((x) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x.t; b.setAttribute('aria-pressed', String(x === c));
+      b.onclick = () => { LPICK[id] = x.k; dash.draw(id + 'map'); }; seg.append(b); });
+    const vs = [...val.values()].sort((a, b) => a - b), q = [1, 2, 3, 4].map((i) => d3.quantileSorted(vs, i / 5)), ramp = LRAMP[id];
+    const bin = (v) => q.filter((t) => v > t).length, col = (st) => val.has(st) ? ramp[bin(val.get(st))] : LNONE;
+    const key = document.createElement('div'); key.className = 'ei-key';
+    const edges = [vs[0], ...q, vs[vs.length - 1]];
+    ramp.forEach((r, i) => { const s = document.createElement('span'), b = document.createElement('i'); b.style.background = r; s.append(b, `${c.fmt(edges[i])} to ${c.fmt(edges[i + 1])}`); key.append(s); });
+    { const s = document.createElement('span'), b = document.createElement('i'); b.style.background = LNONE; s.append(b, 'No figure'); key.append(s); }
+    const box = document.createElement('div'); box.className = 'ei-econ ei-lheat';
+    el.append(seg, key, box);
+    const W = Math.min(box.clientWidth || 600, 640), kx = Math.cos(23 * Math.PI / 180);
+    let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+    G.S.forEach((s) => s.rings.forEach((r) => r.forEach(([x, yy]) => { if (x < x0) x0 = x; if (x > x1) x1 = x; if (yy < y0) y0 = yy; if (yy > y1) y1 = yy; })));
+    const k = (W - 16) / ((x1 - x0) * kx), H = Math.round((y1 - y0) * k + 16), px = (x) => (x - x0) * kx * k + 8, py = (yy) => (y1 - yy) * k + 8;
+    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+      .attr('aria-label', `Map of states shaded by ${c.t}, ${Y[c.k]}. The same figures are in the table below.`), tip = tipFor(box);
+    const say = (st) => `${st}\n${c.t}, ${Y[c.k]}: ${val.has(st) ? c.fmt(val.get(st)) : 'no figure'}${I[c.k] !== null ? `\nIndia: ${c.fmt(I[c.k])}` : ''}`;
+    svg.append('g').selectAll('path').data(G.S).join('path').attr('class', 'ei-itop').attr('fill-rule', 'evenodd')
+      .style('fill', (s) => col(s.state)).style('stroke', '#fffcf6').style('stroke-width', 0.8)
+      .attr('d', (s) => s.rings.map((r) => 'M' + r.map(([x, yy]) => px(x).toFixed(1) + ',' + py(yy).toFixed(1)).join('L') + 'Z').join(''))
+      .on('pointermove', (ev, s) => tip.show(ev, say(s.state))).on('pointerleave', () => tip.hide())
+      .on('click', (ev, s) => { tip.hide(); if (val.has(s.state)) epick(s.state); });
+  });
+}
+devHeat('gpan', sGP, GPCOLS); devHeat('muni', sMC, MCCOLS);
+
+// ---- local bodies, made simple: four numbers, then one chart at a time (pick the body and the question) ----
+const LBY = '2024-25', LBY0 = '2023-24', LMY = '2021-22', LMY0 = '2019-20';
+const lv = (m, st, y) => iAt(m, st, y);
+const r100 = (v) => `₹${Math.round(v)}`;
+const LGP = () => Object.keys(INFRA.gp_own || {}).filter((s) => s !== 'India' && lv('gp_own', s, LBY) !== null);
+const LMC = () => Object.keys(INFRA.mc_own || {}).filter((s) => s !== 'India' && lv('mc_own', s, LMY) !== null);
+const LREST = '#d3c7b3';
+let lState = '', lView = 'gp', lQ = 'fund', lAll = false;
+const LSET = {
+  gp: {name: 'Gram Panchayats', y: LBY, list: LGP, q: {
+    fund: {b: 'Who pays', segs: [['gp_own', 'Own Source Revenue', '#1f8a5c'], ['gp_statesh', 'Grants from State', '#4f6fc4'], ['gp_centre', 'Grants from Centre', '#e07b1f']], rest: 'Other, or not split', val: 'gp_own', lab: 'Own Source Revenue'},
+    spend: {b: 'What it is spent on', segs: [['gp_sp_trans', 'Transportation', '#6f9a1f'], ['gp_sp_water', 'Water Supply and Sanitation', '#1f7fb8'], ['gp_sp_pr', 'Panchayati Raj Programmes', '#d0661f'], ['gp_sp_welfare', 'Social Security and Welfare', '#a35cc9']], rest: 'Everything else', val: 'gp_sp_water', lab: 'Water Supply and Sanitation'},
+    trend: {b: 'Own money: up or down', m: 'gp_own', y0: LBY0, y1: LBY}}},
+  mc: {name: 'Municipal Corporations', y: LMY, list: LMC, q: {
+    fund: {b: 'Who pays', segs: [['mc_owntax', 'Own Tax Revenue', '#1f8a5c'], ['mc_ownnontax', 'Own Non-Tax Revenue', '#4f6fc4']], rest: 'Grants and other', val: 'mc_own', lab: 'Own Revenue (Own Tax plus Own Non-Tax)'},
+    spend: {b: 'What it is spent on', segs: [['mc_estab', 'Establishment (salaries, pensions)', '#e07b1f'], ['mc_om', 'Operation and Maintenance', '#4f6fc4']], rest: 'Other spending', val: 'mc_estab', lab: 'Establishment'},
+    trend: {b: 'Own money: up or down', m: 'mc_own', y0: LMY0, y1: LMY}}},
+};
+const LDRAW = ['lfind', 'lctl', 'lcard', 'lsay', 'lchart', 'gpanmap', 'munimap'];
+const lRedraw = () => ['lctl', 'lcard', 'lsay', 'lchart'].forEach((k) => dash.draw(k));
+const lPick = (st) => { lState = st; lRedraw(); };
+const lrank = (m, y, list) => list().map((s) => [s, lv(m, s, y)]).filter((x) => x[1] !== null).sort((p, q) => q[1] - p[1]);
+const lnames = (a) => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0];
+// the four numbers
+dash.draw('lfind', (el) => {
+  const T = [
+    [r100(lv('gp_own', 'India', LBY)), 'of every ₹100 a Gram Panchayat gets is money it raised itself. The rest is grants.'],
+    [r100(lv('gp_sp_water', 'India', LBY)), 'of every ₹100 a Gram Panchayat spends goes on water and sanitation.'],
+    [r100(lv('mc_own', 'India', LMY)), 'of every ₹100 a Municipal Corporation gets is money it raised itself.'],
+    [r100(lv('mc_estab', 'India', LMY)), 'of every ₹100 a Municipal Corporation spends goes on salaries and pensions.'],
+  ];
+  el.replaceChildren(...T.map(([n, t]) => { const d = document.createElement('div'); d.className = 'ei-lfact'; const b = document.createElement('b'); b.textContent = n; const p = document.createElement('span'); p.textContent = t; d.append(b, p); return d; }));
+});
+// the controls: which body, which question, your state
+dash.draw('lctl', (el) => {
+  el.replaceChildren();
+  const seg = (opts, cur, set, label) => { const g = document.createElement('div'); g.className = 'ei-seg'; g.setAttribute('role', 'group'); g.setAttribute('aria-label', label);
+    opts.forEach(([k, t]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.setAttribute('aria-pressed', String(k === cur)); b.onclick = () => { set(k); lAll = false; lRedraw(); }; g.append(b); }); return g; };
+  const S = LSET[lView];
+  const sel = document.createElement('select'); sel.setAttribute('aria-label', 'Your state');
+  sel.append(new Option('Your state…', ''), ...[...new Set([...LGP(), ...LMC()])].sort().map((s) => new Option(s, s))); sel.value = lState; sel.onchange = () => lPick(sel.value);
+  el.append(seg([['gp', 'Gram Panchayats'], ['mc', 'Municipal Corporations']], lView, (k) => { lView = k; }, 'Which local body'),
+    seg(Object.entries(S.q).map(([k, q]) => [k, q.b]), lQ, (k) => { lQ = k; }, 'Which question'), sel);
+});
+// your state, in two short lines
+dash.draw('lcard', (el) => {
+  el.replaceChildren(); if (!lState) return;   // empty hides it (CSS :empty)
+  const line = (lab, m, y, list) => { const v = lv(m, lState, y); if (v === null) return `${lab}: no RBI figures for ${lState}.`;
+    const r = lrank(m, y, list), i = r.findIndex((x) => x[0] === lState) + 1; return `${lab}: ${r100(v)} of every ₹100 is their own money (India ${r100(lv(m, 'India', y))}), ${ord(i)} of ${r.length} states.`; };
+  [line('Gram Panchayats', 'gp_own', LBY, LGP), line('Municipal Corporations', 'mc_own', LMY, LMC)].forEach((t) => { const p = document.createElement('p'); p.textContent = t; el.append(p); });
+});
+// the answer, in one line
+dash.draw('lsay', (el) => {
+  const S = LSET[lView], N = S.list().length;
+  const big = (m, y0, y1) => { const b = S.list().filter((st) => lv(m, st, y0) !== null && lv(m, st, y1) !== null && Math.abs(lv(m, st, y1) - lv(m, st, y0)) >= 10); return b.length ? ` Big jumps (${lnames(b)}) may come from provisional figures.` : ''; };
+  const updown = (m, y0, y1) => { const D = S.list().map((s) => [lv(m, s, y0), lv(m, s, y1)]).filter((x) => x[0] !== null && x[1] !== null); return [D.filter((x) => x[1] > x[0] + 0.5).length, D.filter((x) => x[1] < x[0] - 0.5).length]; };
+  let t = '';
+  if (lView === 'gp' && lQ === 'fund') { const n = S.list().filter((s) => lv('gp_own', s, LBY) < 10).length, top = lrank('gp_own', LBY, LGP)[0];
+    t = `Most Gram Panchayats live on grants: in ${n} of ${N} states they raise less than ₹10 of every ₹100 themselves. ${top[0]} raises the most (${Math.round(top[1])}%).`; }
+  if (lView === 'gp' && lQ === 'spend') t = `Water and sanitation is the biggest cost: ${r100(lv('gp_sp_water', 'India', LBY))} of every ₹100 across India, and ${Math.round(lrank('gp_sp_water', LBY, LGP)[0][1])}% in ${lrank('gp_sp_water', LBY, LGP)[0][0]}.`;
+  if (lView === 'gp' && lQ === 'trend') { const [u, d] = updown('gp_own', LBY0, LBY); t = `From ${LBY0} to ${LBY}, the share of their own money rose in ${u} states and fell in ${d}.` + big('gp_own', LBY0, LBY); }
+  if (lView === 'mc' && lQ === 'fund') { const low = lrank('mc_own', LMY, LMC).pop(); t = `Cities raise much more of their own money: ${r100(lv('mc_own', 'India', LMY))} of every ₹100 across India. Lowest: ${low[0]} (${Math.round(low[1])}%).`; }
+  if (lView === 'mc' && lQ === 'spend') t = `Salaries and pensions are the biggest cost: ${r100(lv('mc_estab', 'India', LMY))} of every ₹100, ${(lv('mc_estab', 'India', LMY) / lv('mc_om', 'India', LMY)).toFixed(1)} times what goes on running services.`;
+  if (lView === 'mc' && lQ === 'trend') { const [u, d] = updown('mc_own', LMY0, LMY); t = `From ${LMY0} to ${LMY}, the share of their own money rose in ${u} states and fell in ${d}.`; }
+  el.textContent = t;
+});
+// the chart: India, the top five and the bottom five (and your state), or every state
+dash.draw('lchart', (el) => {
+  el.replaceChildren();
+  const S = LSET[lView], Q = S.q[lQ], trend = lQ === 'trend', m = trend ? Q.m : Q.val, y = trend ? Q.y1 : S.y;
+  let L = S.list().filter((s) => dfOK(s) && lv(m, s, y) !== null && (!trend || lv(m, s, Q.y0) !== null));
+  L.sort(trend ? (a, b) => (lv(m, b, y) - lv(m, b, Q.y0)) - (lv(m, a, y) - lv(m, a, Q.y0)) : (a, b) => lv(m, b, y) - lv(m, a, y));
+  const total = L.length, cut = !lAll && total > 12;
+  let rows = cut ? [...L.slice(0, 5), '…', ...L.slice(-5)] : L;
+  if (cut && lState && L.includes(lState) && !rows.includes(lState)) rows = [...L.slice(0, 5), '…', lState, '…', ...L.slice(-5)];
+  const note = document.createElement('p'); note.className = 'ei-note';
+  note.textContent = trend ? `Share of money raised by themselves: open dot ${Q.y0}, filled dot ${Q.y1}. Green rose, red fell; the number is the change in points.` : `${S.name}, ${y}. Each bar is ₹100; the number on the right is ${Q.lab}.`;
+  el.append(note);
+  if (!trend) {
+    const key = document.createElement('div'); key.className = 'ei-key';
+    [...Q.segs.map(([, l, c]) => [c, l]), [LREST, Q.rest]].forEach(([c, l]) => { const s = document.createElement('span'), i = document.createElement('i'); i.style.background = c; s.append(i, l); key.append(s); });
+    el.append(key);
+  }
+  const box = document.createElement('div'); box.className = 'ei-lstack'; el.append(box);
+  ['India', ...rows].forEach((st) => {
+    const row = document.createElement('div');
+    if (st === '…') { row.className = 'ei-lrow ei-lgap'; row.textContent = '···'; box.append(row); return; }
+    row.className = 'ei-lrow' + (st === 'India' ? ' india' : '') + (st === lState ? ' on' : '');
+    const name = document.createElement('button'); name.type = 'button'; name.className = 'ei-lname'; name.textContent = st; name.onclick = () => lPick(st === lState || st === 'India' ? '' : st);
+    const bar = document.createElement('div'), val = document.createElement('span'); val.className = 'ei-lval';
+    if (trend) {
+      const a = lv(m, st, Q.y0), b = lv(m, st, y), up = b >= a, c = up ? '#1f8a5c' : '#c8452f', mx = 100;
+      bar.className = 'ei-ldots'; bar.title = `${st}: ${a.toFixed(1)}% in ${Q.y0}, ${b.toFixed(1)}% in ${Q.y1}`;
+      const ln = document.createElement('i'); ln.className = 'ln'; ln.style.left = Math.min(a, b) / mx * 100 + '%'; ln.style.width = Math.abs(b - a) / mx * 100 + '%'; ln.style.background = c;
+      const d0 = document.createElement('i'); d0.className = 'd0'; d0.style.left = a / mx * 100 + '%'; d0.style.borderColor = c;
+      const d1 = document.createElement('i'); d1.className = 'd1'; d1.style.left = b / mx * 100 + '%'; d1.style.background = c;
+      bar.append(ln, d0, d1); val.textContent = `${b - a >= 0 ? '+' : '−'}${Math.abs(b - a).toFixed(1)}`; val.style.color = c;
+    } else {
+      const p = Q.segs.map(([k]) => lv(k, st, y)), rest = Math.max(0, 100 - p.reduce((s, v) => s + (v || 0), 0));
+      bar.className = 'ei-lbar'; bar.title = [st, ...Q.segs.map(([, l], i) => `${l}: ${p[i] === null ? 'no figure' : p[i].toFixed(1) + '%'}`), `${Q.rest}: ${rest.toFixed(1)}%`].join('\n');
+      Q.segs.forEach(([, , c], i) => { if (p[i]) { const s = document.createElement('i'); s.style.width = p[i] + '%'; s.style.background = c; bar.append(s); } });
+      if (rest > 0.05) { const s = document.createElement('i'); s.style.width = rest + '%'; s.style.background = LREST; bar.append(s); }
+      val.textContent = `${Math.round(lv(m, st, y))}%`;
+    }
+    bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', bar.title.replace(/\n/g, '; '));
+    row.append(name, bar, val); box.append(row);
+  });
+  if (total > 12) { const b = document.createElement('button'); b.type = 'button'; b.className = 'ei-lmorebtn'; b.textContent = lAll ? 'Show fewer' : `Show all ${total} states`; b.onclick = () => { lAll = !lAll; dash.draw('lchart'); }; el.append(b); }
+});
+window.addEventListener('resize', () => { if (devTopic === 'dev-local') LDRAW.forEach((k) => dash.draw(k)); });
+
 // ===================== Making sense of the figures =====================
 // One list of measures (DEV) drives everything below: a 0-100 score per section, an overall rank, a trend badge per
 // measure, the change since each state's last assembly election, averages by ruling party and alliance, the state
@@ -369,6 +539,7 @@ function dSince(d, s, Y, gov) {
   return {from: before[0], to: last[0], a: before[1], b: last[1], rel, word: Math.abs(good) < 0.02 ? 'Flat' : good > 0 ? 'Better' : 'Worse'};
 }
 let DCACHE = null;
+const DSUM = {};   // filled in by 11_build_site.py from data/state_summaries.json
 function devScores() {
   const key = [ePrice, eyearNow(), erows().length].join('|');
   if (DCACHE && DCACHE.key === key) return DCACHE;
@@ -581,6 +752,10 @@ function dspark(pts, w = 84, h = 24) {
 dash.draw('dcard', (el) => {
   estateNow(); const {R, n} = devScores(), r = R.find((x) => x.state === eState) || R[0]; el.replaceChildren(); if (!r) return;
   const mk = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt !== undefined) x.textContent = txt; return x; };
+  const su = DSUM[r.state], rnd = (v) => v === null ? null : Math.round(v);
+  if (su && su.o === rnd(r.overall) && su.k === (r.overall === null ? null : r.rank) && su.b === (r.nsince ? r.better : null) && su.w === (r.nsince ? r.worse : null)) {
+    const box = mk('div', 'ei-dsum'); box.append(mk('p', '', su.t), mk('small', '', 'Written by AI from the figures below.')); el.append(box);
+  }
   const tiles = mk('div', 'ei-dtiles');
   const tile = (lab, big, sub, color) => { const t = mk('div', 'ei-dtile'); t.append(mk('span', 'ei-dtl', lab)); const b = mk('b', '', big); if (color) b.style.color = color; t.append(b); if (sub) t.append(mk('small', '', sub)); tiles.append(t); };
   const secs = DSEC.filter(([k]) => r.sec[k] !== null).sort((a, b) => r.sec[b[0]] - r.sec[a[0]]);
@@ -710,6 +885,7 @@ const DICON = {
   health: 'M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20zM7 12h3l1.5-2 2 4 1.5-2h2',
   school: 'M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6', budget: 'M6 4h12M6 9h12M8 4c7 0 7 10 0 10h-2l9 7',
   safety: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4',
+  local: 'M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6',
 };
 const DTOPICS = [
   {g: 'Make sense of it', id: 'dev-score', t: 'Scorecard', d: 'Every state ranked overall and in six sections', icon: 'score', c: '#2f9e7d', img: ''},
@@ -723,6 +899,7 @@ const DTOPICS = [
   {g: 'The figures', id: 'dev-jobs', t: 'Jobs, poverty and school', d: 'Unemployment, poverty, school enrolment', icon: 'school', c: '#9b70e6', img: ''},
   {g: 'The figures', id: 'dev-budget', t: 'State budgets', d: 'Borrowing, debt, building and social spending', icon: 'budget', c: '#d97a2c', img: ''},
   {g: 'The figures', id: 'dev-crime', t: 'Crime', d: 'All crimes, crimes against women and Scheduled Castes', icon: 'safety', c: '#d9534f', img: ''},
+  {g: 'The figures', id: 'dev-local', t: 'Gram Panchayats and Municipal Corporations', d: 'Who pays for village councils and city governments', icon: 'local', c: '#7a8f3c', img: ''},
 ];
 let devTopic = '';
 function devShow(id, scroll) {
@@ -741,6 +918,7 @@ function devShow(id, scroll) {
     bn.textContent = nx.t + ' ›'; bn.onclick = () => devShow(nx.id, true);
     if (id === 'dev-map') { if (!eInd.startsWith('dev_')) { eInd = 'dev_overall'; dash.draw('eindpick'); } dash.draw('eindmap'); }   // drawn while hidden they have no width
     if (id === 'dev-scat') dash.draw('dscat');
+    if (id === 'dev-local') LDRAW.forEach((k) => dash.draw(k));
   }
   if (scroll) document.querySelectorAll('#title').forEach((h) => h.scrollIntoView({block: 'start'}));
   if (T) bar.querySelector('.ei-devback').focus({preventScroll: true});

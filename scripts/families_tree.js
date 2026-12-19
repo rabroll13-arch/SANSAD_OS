@@ -18,7 +18,7 @@ function drawTree(){
   let i=selFam;if(i==null||!famVis(families[i])){const b=fam.querySelector('button[data-fam]');i=b?+b.dataset.fam:null;}
   if(i==null){tree.innerHTML='<p class="empty">No family in this view.</p>';return;}
   const F=families[i],G=F.gen,ord=new Map(F.ids.map((id,k)=>[id,k])),maxG=Math.max(...F.ids.map(id=>G.get(id)));
-  const W0=Math.max(320,tree.clientWidth-32),SP=W0<560?122:156,GAP=SP*1.25,RH=170,X=new Map();
+  const W0=Math.max(320,tree.clientWidth-32),SP=W0<560?122:156,GAP=SP*1.25,RH=186,X=new Map();
   const par=id=>F.edges.filter(e=>e.mp===id&&e.f!=='sp');
   // couples: spouse links, plus two parents of the same child
   const partner=new Map(),pair=(a,b)=>{if(a===b)return;(partner.get(a)||partner.set(a,new Set()).get(a)).add(b);(partner.get(b)||partner.set(b,new Set()).get(b)).add(a);};
@@ -40,27 +40,32 @@ function drawTree(){
     pos.forEach(([id,x])=>X.set(id,x+want-have));
   }
   const x0=Math.min(...X.values()),x1=Math.max(...X.values()),W=Math.max(W0,x1-x0+SP+40),off=(W-(x1-x0))/2-x0,H=(maxG+1)*RH-40;
-  const P=id=>[X.get(id)+off,34+G.get(id)*RH],LOW=72;   // LOW: below the name labels
+  const P=id=>[X.get(id)+off,44+G.get(id)*RH],LOW=84,NR=24;   // LOW: below the name labels; NR: half the size of a person's mark
   let s=`<svg width="${W}" height="${H}" role="img" aria-label="Family tree of the ${esc(F.name)}">`;
   // couple links: a short dotted line between partners, at the height of their marks
   const done=new Set();
   partner.forEach((qs,a)=>qs.forEach(b=>{const k=[a,b].sort().join('|');if(done.has(k)||G.get(a)!==G.get(b))return;done.add(k);
-    const[xa,y]=P(a),[xb]=P(b),l=Math.min(xa,xb)+15,r=Math.max(xa,xb)-15,sp=F.edges.some(e=>e.f==='sp'&&((e.mp===a&&e.rel_id===b)||(e.mp===b&&e.rel_id===a)));
+    const[xa,y]=P(a),[xb]=P(b),l=Math.min(xa,xb)+NR+2,r=Math.max(xa,xb)-NR-2,sp=F.edges.some(e=>e.f==='sp'&&((e.mp===a&&e.rel_id===b)||(e.mp===b&&e.rel_id===a)));
     s+=Math.abs(xa-xb)<=SP*1.05?`<path d="M${l},${y} H${r}" class="tlink tsp"><title>${esc(byId.get(a).n)} and ${esc(byId.get(b).n)}${sp?': spouses':': parents of the same child'}</title></path>`
-      :`<path d="M${xa},${y-15} C${xa},${y-60} ${xb},${y-60} ${xb},${y-15}" class="tlink tsp"><title>${esc(byId.get(a).n)} and ${esc(byId.get(b).n)}: spouses</title></path>`;}));
+      :`<path d="M${xa},${y-NR-2} C${xa},${y-70} ${xb},${y-70} ${xb},${y-NR-2}" class="tlink tsp"><title>${esc(byId.get(a).n)} and ${esc(byId.get(b).n)}: spouses</title></path>`;}));
   // parent to child: from the middle of the couple (or from the single parent), down past the labels, then a smooth curve
   F.ids.forEach(c=>{const ps=par(c);if(!ps.length)return;const[cx,cy]=P(c);
     let sx,sy,cls='tlink',tt;
     if(ps.length===2){const[a,ya]=P(ps[0].rel_id),[b]=P(ps[1].rel_id);sx=(a+b)/2;sy=ya;tt=`${byId.get(ps[0].rel_id).n} and ${byId.get(ps[1].rel_id).n} are parents of ${byId.get(c).n}`;
       s+=`<path d="M${sx},${sy} V${sy+LOW}" class="tlink"/>`;sy+=LOW;}
     else{const[a,ya]=P(ps[0].rel_id);sx=a;sy=ya+LOW;if(ps[0].f==='mo')cls+=' tmo';tt=`${byId.get(ps[0].rel_id).n} is ${RS[ps[0].f].name.toLowerCase()} of ${byId.get(c).n}`;}
-    const ym=(sy+cy-16)/2;s+=`<path d="M${sx},${sy} C${sx},${ym} ${cx},${ym} ${cx},${cy-16}" class="${cls}"><title>${esc(tt)}</title></path>`;});
+    const ym=(sy+cy-NR-2)/2;s+=`<path d="M${sx},${sy} C${sx},${ym} ${cx},${ym} ${cx},${cy-NR-2}" class="${cls}"><title>${esc(tt)}</title></path>`;});
   F.ids.forEach(id=>{const o=byId.get(id),[x,y]=P(id),c=pcol(o.p),y1=since(o),on=id===sel,fm=isFormer(id),nm=wrap2(o.n,18);
-    s+=`<g class="tnode" data-id="${id}"><title>${esc(o.n)} · ${esc(o.p)} · ${fm?'former MP':'sitting '+o.h+' MP'}${y1?', first in Parliament '+y1:''}</title>`
-      +(fm?`<rect x="${x-13}" y="${y-13}" width="26" height="26" rx="5" fill="${c}" stroke="${on?'var(--sel)':'var(--ink)'}" stroke-width="${on?3:1.4}"/>`
-          :`<circle cx="${x}" cy="${y}" r="14" fill="${c}" stroke="${on?'var(--sel)':'var(--ink)'}" stroke-width="${on?3:1.4}"/>`);
-    nm.forEach((t,k)=>{s+=`<text x="${x}" y="${y+31+k*15}" text-anchor="middle" class="tname">${esc(t)}</text>`;});
-    s+=`<text x="${x}" y="${y+31+nm.length*15}" text-anchor="middle" class="tsub">${esc(o.p)} · ${fm?(y1?'from '+y1:'former'):o.h+(y1?' · from '+y1:'')}</text></g>`;});
+    s+=`<g class="tnode" data-id="${id}"><title>${esc(o.n)} · ${esc(o.p)} · ${PM[id]?PM[id]+(fm?'':', sitting '+o.h+' MP'):fm?'former MP':'sitting '+o.h+' MP'}${y1?', first in Parliament '+y1:''}</title>`
+      // the person's official photo (sansad.in) inside their mark, ringed in their party's colour; a plain mark where there is none
+      +(()=>{const shp=(r,a)=>fm?`<rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" rx="${r*.3}" ${a}/>`:`<circle cx="${x}" cy="${y}" r="${r}" ${a}/>`,k='tc'+id.replace(/\W/g,'');
+        if(!o.ph)return shp(NR-6,`fill="${c}" stroke="${on?'var(--sel)':'var(--ink)'}" stroke-width="${on?3:1.4}"`);
+        return `<clipPath id="${k}">${shp(NR-3,'')}</clipPath>`+shp(NR,`fill="${c}"`)
+          +`<image href="data:image/jpeg;base64,${o.ph}" x="${x-NR+3}" y="${y-NR+3}" width="${2*NR-6}" height="${2*NR-6}" preserveAspectRatio="xMidYMin slice" clip-path="url(#${k})"/>`
+          +shp(NR,`fill="none" stroke="${on?'var(--sel)':c}" stroke-width="${on?4:3}"`);})();
+    nm.forEach((t,k)=>{s+=`<text x="${x}" y="${y+NR+18+k*15}" text-anchor="middle" class="tname">${esc(t)}</text>`;});
+    const pmL=PM[id]?1:0;if(pmL)s+=`<text x="${x}" y="${y+NR+18+nm.length*15}" text-anchor="middle" class="tsub tpm">${PM[id]}</text>`;
+    s+=`<text x="${x}" y="${y+NR+18+(nm.length+pmL)*15}" text-anchor="middle" class="tsub">${esc(o.p)} · ${fm?(y1?'from '+y1:'former'):o.h+(y1?' · from '+y1:'')}</text></g>`;});
   tree.innerHTML=`<div class="treehead"><b>${esc(F.name)}</b><span>${F.since?'in Parliament since '+F.since:''}</span>${F.cross?'<span class="xp">Across parties</span>':''}</div>`+s+'</svg>';
 }
 tree.addEventListener('click',e=>{const n=e.target.closest('.tnode');if(n)select(n.dataset.id,false);});

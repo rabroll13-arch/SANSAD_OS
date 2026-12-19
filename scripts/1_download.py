@@ -5,7 +5,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "raw"
 API = "https://www.eci.gov.in/eci-backend/public/api/election-result?category_id="
-CATS = [1,2,3,4,5,6,7,8,9,10,12,13,14,16,17,23,24,25,26,27,28,37,38]
+CATS = [1,2,3,4,5,6,7,8,9,10,12,13,14,16,17,23,24,25,26,27,28,37,38,
+        29,30,31,32,33,34,35,36]   # 2023 assembly elections (MZ, MP, RJ, TG) and by-elections Jul 2023 - Dec 2024
 UA = {"User-Agent": "Mozilla/5.0 (research data download)"}
 
 def get(url):

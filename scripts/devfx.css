@@ -1,0 +1,36 @@
+/* TEST (design): Development tab effects (devfx.js). Remove with it to undo. */
+#dev { position: relative; }
+.ei-darkbtn { position: absolute; top: 18px; right: 0; z-index: 3; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #ddd2c0; background: #fffcf6; color: #221d17; font-size: 19px; line-height: 1; cursor: pointer; }
+.ei-darkbtn:hover { border-color: #a39884; }
+#dev .ei-hero { padding-right: 52px; }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+/* dark look, Development tab only */
+html.ei-devdark, html.ei-devdark body { background: #15120e; color-scheme: dark; }
+.ei-devdark .ei { background: #15120e; --color-fg: #eee6da; --color-fg-muted: #b9ad9c; --color-bg: #15120e; --color-panel: #201b16; --color-border-line: #3a3229; --cds-text-secondary: #c9bdaa; --cds-chart-grid: #2c261f; color: #eee6da; }
+.ei-devdark #dev, .ei-devdark #dev .ei-lead, .ei-devdark #dev h2, .ei-devdark #dev h3, .ei-devdark #dev h4, .ei-devdark #dev b { color: #eee6da; }
+.ei-devdark #dev .ei-card, .ei-devdark #dev .ei-dtile, .ei-devdark #dev .ei-devtile, .ei-devdark #dev .ei-dswbox, .ei-devdark #dev .ei-dsum, .ei-devdark .ei-darkbtn { background: #201b16; border-color: #3a3229; color: #eee6da; }
+.ei-devdark #dev .ei-devpic { filter: brightness(.82) saturate(1.05); }
+.ei-devdark #dev .ei-note, .ei-devdark #dev small, .ei-devdark #dev .ei-dtl, .ei-devdark #dev .ei-devtile span, .ei-devdark #dev .ei-devgh, .ei-devdark #dev td, .ei-devdark #dev th, .ei-devdark #dev .ei-dsecbar span { color: #c9bdaa; }
+.ei-devdark #dev table, .ei-devdark #dev tr, .ei-devdark #dev td, .ei-devdark #dev th { background: transparent; border-color: #3a3229; }
+.ei-devdark #dev select, .ei-devdark #dev .ei-btn, .ei-devdark #dev input { background: #2a241d; color: #eee6da; border-color: #4a4035; }
+.ei-devdark #dev .ei-dtrack { background: #2c261f; }
+.ei-devdark #dev a { color: #8fb8f0; }
+.ei-devdark #dev svg text { fill: #c9bdaa; }
+
+/* odometer: each digit is a strip of 0-9 that slides to the right one */
+.ei-odo { display: inline-block; height: 1em; line-height: 1em; overflow: hidden; vertical-align: -0.12em; }
+.ei-odos { display: block; width: 0.62em; text-align: center; word-break: break-all; line-height: 1em; transition: transform .9s cubic-bezier(.2,.8,.2,1); }
+
+/* depth carousel */
+.ei-car { display: grid; gap: 10px; }
+.ei-devgrid.ei-carstage { display: block; position: relative; height: 290px; perspective: 1100px; transform-style: preserve-3d; overflow: hidden; touch-action: pan-y; }
+.ei-carstage .ei-devtile { position: absolute; top: 10px; left: 50%; width: min(250px, 70vw); transition: transform .6s cubic-bezier(.2,.8,.2,1), opacity .6s, filter .6s; will-change: transform; }
+.ei-carstage .ei-devtile.is-front { box-shadow: 0 16px 34px #0004; }
+.ei-carnav { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.ei-carbtn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid #ddd2c0; background: #fffcf6; font-size: 20px; line-height: 1; cursor: pointer; color: #221d17; }
+.ei-cardots { display: flex; gap: 6px; }
+.ei-cardots button { width: 9px; height: 9px; padding: 0; border-radius: 50%; border: 0; background: #cfc3b0; cursor: pointer; }
+.ei-cardots button[aria-pressed="true"] { background: #9f452f; width: 22px; border-radius: 5px; }
+.ei-devdark .ei-carbtn { background: #201b16; color: #eee6da; border-color: #3a3229; }
+@media (prefers-reduced-motion: reduce) { .ei-carstage .ei-devtile, .ei-odos { transition: none; } }

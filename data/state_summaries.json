@@ -1,0 +1,437 @@
+{
+ "Andaman & Nicobar Islands": {
+  "text": "Andaman & Nicobar Islands has an overall score of 27 out of 100, ranking 33 of 33 states. Its strongest performance is in jobs, poverty and school with a score of 42, while safety is its weakest section with a score of 20. The islands perform well on income per person at ₹2,88,584 compared with India’s ₹2,05,324, but road density is low at 23 km of roads per 100 sq km against the national figure of 180 km.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "358e9a9be1d1",
+  "check": {
+   "o": 27,
+   "k": 33,
+   "b": null,
+   "w": null
+  }
+ },
+ "Andhra Pradesh": {
+  "text": "Andhra Pradesh records an overall score of 48 out of 100, placing it 19 of 33 states. Health is its strongest section with a score of 60, whereas state finances is its weakest section at 36. Among individual measures, mothers’ deaths stand at 39 per lakh births compared with 87 for India. Since its last election, 1 measure got better and 1 got worse, out of 4 measures with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "117c5b1504d7",
+  "check": {
+   "o": 48,
+   "k": 19,
+   "b": 1,
+   "w": 1
+  }
+ },
+ "Arunachal Pradesh": {
+  "text": "Arunachal Pradesh achieves an overall score of 35 out of 100, ranking 29 of 33 states. Its highest-scoring section is safety at 64, while jobs, poverty and school is its lowest at 15. The state records social spending per person of ₹64,391 compared with the national average of ₹15,066. Since its last election, 3 measures got better and 1 got worse, out of 4 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "0c88fb24e5b3",
+  "check": {
+   "o": 35,
+   "k": 29,
+   "b": 3,
+   "w": 1
+  }
+ },
+ "Assam": {
+  "text": "Assam holds an overall score of 42 out of 100, placing it 25 of 33 states. Safety is its strongest section with a score of 60, while health is its weakest section at 27. Road density is notable at 639 km per 100 sq km compared with India’s 180 km, though electricity per person is 374 kWh against the national figure of 1,208 kWh. There are no figures yet from after the election to assess changes.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "23a5fbdc0ba6",
+  "check": {
+   "o": 42,
+   "k": 25,
+   "b": null,
+   "w": null
+  }
+ },
+ "Bihar": {
+  "text": "Bihar receives an overall score of 28 out of 100, ranking 32 of 33 states. Its best sections are power and roads and safety, each scoring 39, while income and industry is its weakest section with a score of 11. Multidimensional poverty affects 33.8% of people compared with 15.0% for India, and income per person is ₹69,211 against the national average of ₹2,05,324. It is too soon to assess changes since the last election.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "03469df3af62",
+  "check": {
+   "o": 28,
+   "k": 32,
+   "b": null,
+   "w": null
+  }
+ },
+ "Chandigarh": {
+  "text": "Chandigarh secures an overall score of 59 out of 100, placing it 10 of 33 states. Power and roads is its strongest section with a score of 83, whereas safety is its weakest at 27. The union territory reports a secondary school enrolment of 109.1% compared with India’s 71.7%. In addition, road density stands at 2,626 km per 100 sq km compared with the national figure of 180 km.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "56135b013220",
+  "check": {
+   "o": 59,
+   "k": 10,
+   "b": null,
+   "w": null
+  }
+ },
+ "Chhattisgarh": {
+  "text": "Chhattisgarh has an overall score of 38 out of 100, ranking 27 of 33 states. Among sections, Safety is its strongest with a score of 51, while Health is its weakest at 6. For infant deaths per 1,000 births, the state records 36, compared with the India figure of 24, while electricity per person is 1,391 kWh compared to India's 1,208 kWh. Since its last election, 4 measures got better and 2 worse, out of 7 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "e60e03ee35f0",
+  "check": {
+   "o": 38,
+   "k": 27,
+   "b": 4,
+   "w": 2
+  }
+ },
+ "Dadra & Nagar Haveli and Daman & Diu": {
+  "text": "Dadra & Nagar Haveli and Daman & Diu has no overall score as there are too few figures, with only two sections receiving scores. Among those evaluated, Safety is its strongest section with a score of 97, while Jobs, poverty and school scored 61. In individual measures, crimes per lakh people was 43 compared with India’s 419, and secondary school enrolment stood at 91.7% compared with the national level of 71.7%.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "6bbd636b158d",
+  "check": {
+   "o": null,
+   "k": null,
+   "b": null,
+   "w": null
+  }
+ },
+ "Goa": {
+  "text": "Goa ranks 1 of 33 states with an overall score of 75 out of 100. Its strongest section is Income and industry with a score of 97, while Safety is its weakest section with a score of 57. The state records an income per person of ₹6,36,703 compared to India's ₹2,05,324, and electricity per person of 3,426 kWh compared with India's 1,208 kWh. Since its last election, 9 measures got better and 2 worse, of 11 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "8a5c25320064",
+  "check": {
+   "o": 75,
+   "k": 1,
+   "b": 9,
+   "w": 2
+  }
+ },
+ "Gujarat": {
+  "text": "Gujarat has an overall score of 61 out of 100, placing it 5 of 33 states. Income and industry is its strongest section with a score of 84, while Safety is its weakest with a score of 45. Manufacturing accounts for a 32.8% share of the economy compared with India's 14.4%, and rural unemployment is 0.7% compared to 2.4% for India. Since its last election, 10 measures got better and 2 worse, of 12 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "d08090868737",
+  "check": {
+   "o": 61,
+   "k": 5,
+   "b": 10,
+   "w": 2
+  }
+ },
+ "Haryana": {
+  "text": "Haryana scores 50 out of 100 overall, ranking 17 of 33 states. Its strongest section is Income and industry with a score of 82, while its weakest is Safety with a score of 24. Factory workers per lakh people reach 3,526 compared to India's 1,168, and electricity per person stands at 2,277 kWh compared with 1,208 kWh for India. Since its last election, 2 measures got better and 2 worse, of 4 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "23f5ed176ae2",
+  "check": {
+   "o": 50,
+   "k": 17,
+   "b": 2,
+   "w": 2
+  }
+ },
+ "Himachal Pradesh": {
+  "text": "Himachal Pradesh has an overall score of 59 out of 100, ranking 8 of 33 states. Health is its strongest section with a score of 84, while State finances is its weakest at 33. Life expectancy at birth is 74.7 years compared with India's 70.6 years, and infant deaths per 1,000 births are 11 compared to 24 for India. Since its last election, 5 measures got better and 6 worse, of 11 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "5cc6352ef313",
+  "check": {
+   "o": 59,
+   "k": 8,
+   "b": 5,
+   "w": 6
+  }
+ },
+ "Jammu & Kashmir": {
+  "text": "Jammu & Kashmir has an overall score of 46 out of 100, ranking 20 of 33 states. Health is its strongest section with a score of 72, while Income and industry is its weakest at 20. Its life expectancy at birth of 74.6 years is higher than the national figure of 70.6 years, but secondary school enrolment is 56.7% compared to India's 71.7%. Since its last election, 3 measures became better and 0 worse out of 4 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "2b7a5d67ce71",
+  "check": {
+   "o": 46,
+   "k": 20,
+   "b": 3,
+   "w": 0
+  }
+ },
+ "Jharkhand": {
+  "text": "Jharkhand ranks 24 of 33 states with an overall score of 44 out of 100. Safety is its highest-performing section with a score of 76, whereas Power and roads is its lowest at 12. The manufacturing share of its economy is 19.7% against the national figure of 14.4%, but electricity per person stands at 381 kWh compared with India's 1,208 kWh. Since its last election, 2 measures got better and 2 worse, of 4 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "e4d8a46be095",
+  "check": {
+   "o": 44,
+   "k": 24,
+   "b": 2,
+   "w": 2
+  }
+ },
+ "Karnataka": {
+  "text": "Karnataka ranks 9 of 33 states with an overall score of 59 out of 100. Its strongest section is Jobs, poverty and school with a score of 71, while Safety is its lowest-scoring area at 47. Income per person stands at ₹3,86,156 compared to the national figure of ₹2,05,324, and secondary school enrolment is 82.3% compared with India's 71.7%. Since its last election, 4 measures got better and 2 worse, of 7 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "04f79a5ce65f",
+  "check": {
+   "o": 59,
+   "k": 9,
+   "b": 4,
+   "w": 2
+  }
+ },
+ "Kerala": {
+  "text": "Kerala ranks 13 of 33 states with an overall score of 55 out of 100. Health is its strongest section, scoring 93 and ranking first, while Safety is its weakest with a score of 16. The state records 8 infant deaths per 1,000 births compared with India's 24, and life expectancy at birth is 75.6 years versus 70.6 years nationally. Since its last election, it is too soon to tell because no figures are available yet from after the election.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "08391ba66f17",
+  "check": {
+   "o": 55,
+   "k": 13,
+   "b": null,
+   "w": null
+  }
+ },
+ "Ladakh": {
+  "text": "Ladakh does not have an overall score because there are too few figures available, with only two sections scored. Of those, Safety is its stronger section with a score of 81, while Jobs, poverty and school is weaker with a score of 44. In comparison with national benchmarks, infant deaths per 1,000 births was 3 against India’s 24, and multidimensional poverty stood at 3.5% compared with the national figure of 15.0%.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "5e9c66e8dbc3",
+  "check": {
+   "o": null,
+   "k": null,
+   "b": null,
+   "w": null
+  }
+ },
+ "Lakshadweep": {
+  "text": "Lakshadweep has no overall score because there are too few figures, with only 3 of 6 sections scored. Among those with scores, Safety is the strongest section at 79, while Jobs, poverty and school is the lowest at 43. It records 3 infant deaths per 1,000 births compared with India's 24, and has 743 km of roads per 100 sq km against 180 km nationally. Additionally, only 1.1% of people live in multidimensional poverty, compared to 15.0% across India.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "1854239ec9c5",
+  "check": {
+   "o": null,
+   "k": null,
+   "b": null,
+   "w": null
+  }
+ },
+ "Madhya Pradesh": {
+  "text": "Madhya Pradesh ranks 31 of 33 states with an overall score of 31 out of 100. State finances and Jobs, poverty and school are its highest-scoring sections at 53 each, whereas Health is its lowest at 5. Infant deaths stand at 35 per 1,000 births compared to India's 24, while rural unemployment is 0.9% against the national figure of 2.4%. Since its last election, 5 measures got better and 2 worse, of 7 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "9258a494c682",
+  "check": {
+   "o": 31,
+   "k": 31,
+   "b": 5,
+   "w": 2
+  }
+ },
+ "Maharashtra": {
+  "text": "Maharashtra records an overall score of 61 out of 100, ranking 7 of 33 states. Its strongest performance is in Health with a score of 74, while Safety is its weakest section with a score of 28. Income per person reaches ₹3,17,801 compared with ₹2,05,324 for India, and mothers’ deaths per lakh births are 37 against India’s 87. Since its last election, 3 measures got better and 1 worse, of 4 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "202904bb4820",
+  "check": {
+   "o": 61,
+   "k": 7,
+   "b": 3,
+   "w": 1
+  }
+ },
+ "Manipur": {
+  "text": "Manipur achieves an overall score of 40 out of 100, placing it 26 of 33 states. The state performs best in Safety with a score of 87, but records its lowest mark in Income and industry at 9. Infant deaths per 1,000 births stand at 2 compared with 24 for India, while crimes against women per lakh women are 12.0 against India's 64.6. Since its last election, 6 measures got better and 4 worse, of 11 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "76f8cf77e98b",
+  "check": {
+   "o": 40,
+   "k": 26,
+   "b": 6,
+   "w": 4
+  }
+ },
+ "Meghalaya": {
+  "text": "Meghalaya scores 44 out of 100 overall, ranking 23 of 33 states. Safety is its strongest section with a score of 79, whereas Income and industry and Jobs, poverty and school score lowest at 24. Spending on building assets reaches 8.5% of GSDP compared with 2.5% for India, while crimes per lakh people stand at 118 against India’s 419. Since its last election, 3 measures got better and 4 worse, of 7 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "3f06dff6036d",
+  "check": {
+   "o": 44,
+   "k": 23,
+   "b": 3,
+   "w": 4
+  }
+ },
+ "Mizoram": {
+  "text": "Mizoram holds an overall score of 46 out of 100, ranking 21 of 33 states. Jobs, poverty and school is its highest-performing section with a score of 74, while Power and roads is its lowest at 15. Social spending per person reaches ₹39,614 compared with ₹15,066 for India, and people in multidimensional poverty stand at 5.3% against 15.0% nationally. Since its last election, 2 measures got better and 3 worse, of 7 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "b19e70f83bdd",
+  "check": {
+   "o": 46,
+   "k": 21,
+   "b": 2,
+   "w": 3
+  }
+ },
+ "NCT of Delhi": {
+  "text": "NCT of Delhi holds an overall score of 61 out of 100, ranking 6 of 33 states. Power and roads is its strongest section with a score of 88, whereas Safety is its weakest at 31. Income per person is ₹4,92,592 compared with India's ₹2,05,324, while roads per 100 sq km reach 1,203 km against 180 km for India. Since its last election, it is too soon to tell as there are no figures yet from after the election.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "eda08fff7bc6",
+  "check": {
+   "o": 61,
+   "k": 6,
+   "b": null,
+   "w": null
+  }
+ },
+ "Nagaland": {
+  "text": "Nagaland receives an overall score of 50 out of 100, placing 18 of 33 states. Its strongest section is Safety with a score of 99, while Jobs, poverty and school is its weakest with a score of 13. Crimes against women per lakh women stand at 5.1 compared with India’s 64.6, and crimes per lakh people are 62 against 419 nationally. Since its last election, 1 measure got better and 3 worse, of 4 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "0f64b0d09714",
+  "check": {
+   "o": 50,
+   "k": 18,
+   "b": 1,
+   "w": 3
+  }
+ },
+ "Odisha": {
+  "text": "Odisha records an overall score of 45 out of 100, ranking 22 of 33 states. State finances is its strongest section with a score of 79, while Safety is its weakest with a score of 17. The state’s spending on building assets is 5.3% of GSDP compared with India’s 2.5%, though crimes against women per lakh women are 118.3 compared with 64.6 nationally. Since its last election, 3 measures got better and 0 worse, of 4 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "bb9eb058502c",
+  "check": {
+   "o": 45,
+   "k": 22,
+   "b": 3,
+   "w": 0
+  }
+ },
+ "Puducherry": {
+  "text": "Puducherry ranks 2 of 33 states with an overall score of 71 out of 100. Its strongest area is Power and roads with a score of 89, while Safety is its weakest section with a score of 60. Puducherry has 1,143 km of roads per 100 sq km compared to 180 km for India, and only 0.8% of people in multidimensional poverty compared with 15.0% nationally. Since its last election, it is too soon to tell whether measures improved because no figures are yet available from after the election.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "5831c261769e",
+  "edited": true,
+  "check": {
+   "o": 71,
+   "k": 2,
+   "b": null,
+   "w": null
+  }
+ },
+ "Punjab": {
+  "text": "Punjab ranks 11 of 33 states with an overall score of 57 out of 100. Its highest score is in Power and roads at 85, whereas State finances is its lowest-performing area with a score of 9. Punjab has 2,420 kWh of electricity per person compared with India's 1,208 kWh, but its debt stands at 45.8% of GSDP against the national average of 27.7%. Since its last election, 8 measures got better and 2 got worse out of 12 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "9c13db8cf30b",
+  "edited": true,
+  "check": {
+   "o": 57,
+   "k": 11,
+   "b": 8,
+   "w": 2
+  }
+ },
+ "Rajasthan": {
+  "text": "Rajasthan has an overall score of 33 out of 100, placing it 30 of 33 states. Its best section is Income and industry with a score of 46, while Safety ranks lowest with a score of 16. Among standout indicators, urban unemployment in the state stands at 10.1% compared to 4.8% for India, and roads per 100 sq km measure 84 km against the national 180 km. Since its last election, 5 measures got better and 2 got worse out of 7 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "ce878525416e",
+  "check": {
+   "o": 33,
+   "k": 30,
+   "b": 5,
+   "w": 2
+  }
+ },
+ "Sikkim": {
+  "text": "Sikkim ranks 4 of 33 states with an overall score of 66 out of 100. Its strongest performance is in Income and industry with a score of 96, while Power and roads is its weakest section at 39. The state records an income per person of ₹6,46,183 compared to India's ₹2,05,324, and a manufacturing share of 38.4% of the economy against 14.4% nationally. Since its last election, 0 measures got better and 3 got worse out of 4 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "c143e23ac14d",
+  "check": {
+   "o": 66,
+   "k": 4,
+   "b": 0,
+   "w": 3
+  }
+ },
+ "Tamil Nadu": {
+  "text": "Tamil Nadu places 3 of 33 states with an overall score of 68 out of 100. Its top-scoring areas are Income and industry and Health, both at 83, while State finances is its weakest section with a score of 38. The state reports 25 mothers’ deaths per lakh births compared to 87 for India, and secondary school enrolment reaches 91.4% against the national figure of 71.7%. Since its last election, it is too soon to tell whether measures improved as no figures are yet available.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "9a06e800fe95",
+  "check": {
+   "o": 68,
+   "k": 3,
+   "b": null,
+   "w": null
+  }
+ },
+ "Telangana": {
+  "text": "Telangana ranks 16 of 33 states with an overall score of 51 out of 100. Income and industry is its strongest section with a score of 63, whereas Safety is its weakest with a score of 11. The state has 2,270 kWh of electricity per person compared to 1,208 kWh for India, while crimes against women reach 128.6 per lakh women against 64.6 nationally. Since its last election, 5 measures got better and 2 got worse out of 7 with figures from before and after.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "b4bcb414eef2",
+  "edited": true,
+  "check": {
+   "o": 51,
+   "k": 16,
+   "b": 5,
+   "w": 2
+  }
+ },
+ "Tripura": {
+  "text": "Tripura has an overall score of 56 out of 100, ranking 12 of 33 states. Its strongest performance is in Safety, where it scores 86 and ranks 4, while its weakest is Income and industry with a score of 27. On individual indicators, the state recorded 96 crimes per lakh people in 2024 compared with India’s 419, but electricity per person was 450 kWh against the national figure of 1,208 kWh. Since its last election, 3 measures got better and 4 worse.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "dba5c5866230",
+  "check": {
+   "o": 56,
+   "k": 12,
+   "b": 3,
+   "w": 4
+  }
+ },
+ "Uttar Pradesh": {
+  "text": "Uttar Pradesh records an overall score of 36 out of 100, ranking 28 of 33 states. Its highest score is in State finances at 50, whereas Health is its weakest section with a score of 5. Among specific measures, income per person was ₹1,09,844 compared with India’s ₹2,05,324, and infant deaths per 1,000 births stood at 35 against the national average of 24. Since its last election, 8 measures got better and 4 worse.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "f4110af2852d",
+  "check": {
+   "o": 36,
+   "k": 28,
+   "b": 8,
+   "w": 4
+  }
+ },
+ "Uttarakhand": {
+  "text": "Uttarakhand holds an overall score of 54 out of 100, ranking 14 of 33 states. Income and industry is its strongest section with a score of 76, while Health is its lowest-scoring section at 40. For specific metrics, the state had 3,246 factory workers per lakh people compared with India’s 1,168, and secondary school enrolment reached 87.0% against 71.7% nationally. Since its last election, 10 measures got better and 2 worse out of 12.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "0abedcc9382f",
+  "check": {
+   "o": 54,
+   "k": 14,
+   "b": 10,
+   "w": 2
+  }
+ },
+ "West Bengal": {
+  "text": "West Bengal has an overall score of 52 out of 100, ranking 15 of 33 states. Safety is its highest-scoring section with a score of 68, while State finances is its weakest section at 29. Looking at specific measures, the state had 323 km of roads per 100 sq km compared with India’s 180 km, while electricity per person was 729 kWh against 1,208 kWh nationally. There are no figures yet from after its last election.",
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "facts": "43fb4bb0ecb8",
+  "check": {
+   "o": 52,
+   "k": 15,
+   "b": null,
+   "w": null
+  }
+ }
+}
